@@ -6,8 +6,9 @@
 # that file silently drops the site back to the default *.github.io address, so
 # it is carried across from the previous deploy.
 #
-#   scripts/deploy-gh-pages.sh            # normal deploy
-#   REMOTE=file:///tmp/x.git scripts/deploy-gh-pages.sh   # test against a local remote
+#   scripts/deploy-gh-pages.sh                              # normal deploy
+#   DOMAIN=industrychain.in scripts/deploy-gh-pages.sh      # set/keep a custom domain
+#   REMOTE=file:///tmp/x.git scripts/deploy-gh-pages.sh     # test against a local remote
 
 set -euo pipefail
 
@@ -32,6 +33,12 @@ if git fetch -q origin gh-pages 2>/dev/null; then
   if git show origin/gh-pages:CNAME > CNAME 2>/dev/null; then
     echo "keeping custom domain: $(cat CNAME)"
   fi
+fi
+
+# DOMAIN=... sets or replaces it (an explicit argument always wins)
+if [ -n "${DOMAIN:-}" ]; then
+  echo "$DOMAIN" > CNAME
+  echo "setting custom domain: $DOMAIN"
 fi
 
 git add -A
