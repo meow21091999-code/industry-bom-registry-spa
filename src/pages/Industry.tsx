@@ -165,7 +165,16 @@ export default function Industry() {
 
       <nav className="section-nav" aria-label="Sections">
         {SECTIONS.map((s) => (
-          <a key={s.id} href={`#${s.id}`}>
+          <a
+            key={s.id}
+            href={`#${s.id}`}
+            onClick={(e) => {
+              // HashRouter owns location.hash: a plain #anchor would replace the
+              // route with #overview and land on "Entry not found". Scroll instead.
+              e.preventDefault()
+              document.getElementById(s.id)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+            }}
+          >
             {s.label}
           </a>
         ))}

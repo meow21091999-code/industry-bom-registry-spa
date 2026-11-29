@@ -738,6 +738,9 @@ table.data thead th:first-child { background: var(--surface-recessed); z-index: 
 .breadcrumb a { color: var(--blue); }
 .breadcrumb__sep { opacity: 0.5; }
 
+/* jump targets must clear the sticky header + section nav */
+section.block[id] { scroll-margin-top: 104px; }
+
 /* sticky section nav on a detail page */
 .section-nav {
   position: sticky;

@@ -30,8 +30,10 @@ git remote add origin "$REMOTE"
 
 # carry the custom domain forward, if the branch already has one
 if git fetch -q origin gh-pages 2>/dev/null; then
-  if git show origin/gh-pages:CNAME > CNAME 2>/dev/null; then
+  if git show origin/gh-pages:CNAME > CNAME 2>/dev/null && [ -s CNAME ]; then
     echo "keeping custom domain: $(cat CNAME)"
+  else
+    rm -f CNAME   # an empty CNAME is cruft, not a domain
   fi
 fi
 
