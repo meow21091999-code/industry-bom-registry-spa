@@ -804,7 +804,6 @@
     ],
     "rows": [
       {
-        "name": "Havells India",
         "ticker": "HAVELLS",
         "cells": {
           "lamps": "D",
@@ -815,10 +814,10 @@
           "services": "I",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Havells India"
       },
       {
-        "name": "Crompton Greaves Consumer",
         "ticker": "CROMPTON",
         "cells": {
           "lamps": "D",
@@ -829,10 +828,10 @@
           "services": "I",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Crompton Greaves Consumer"
       },
       {
-        "name": "Bajaj Electricals",
         "ticker": "BAJAJELEC",
         "cells": {
           "lamps": "D",
@@ -843,10 +842,10 @@
           "services": "I",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Bajaj Electricals"
       },
       {
-        "name": "Surya Roshni",
         "ticker": "SURYAROSNI",
         "cells": {
           "lamps": "D",
@@ -857,10 +856,10 @@
           "services": "I",
           "mcpcb": "I",
           "magnetics": "I"
-        }
+        },
+        "company": "Surya Roshni"
       },
       {
-        "name": "Orient Electric",
         "ticker": "ORIENTELEC",
         "cells": {
           "lamps": "D",
@@ -871,10 +870,10 @@
           "services": "I",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Orient Electric"
       },
       {
-        "name": "Dixon Technologies",
         "ticker": "DIXON",
         "cells": {
           "lamps": "D",
@@ -885,11 +884,11 @@
           "services": "-",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Dixon Technologies"
       },
       {
-        "name": "Calcom Vision",
-        "ticker": "517236",
+        "ticker": "BSE 517236",
         "cells": {
           "lamps": "D",
           "luminaires": "D",
@@ -899,11 +898,11 @@
           "services": "-",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Calcom Vision"
       },
       {
-        "name": "Sahasra Electronic Solutions",
-        "ticker": "SAHASRA",
+        "ticker": "SAHASRA · NSE Emerge",
         "cells": {
           "lamps": "D",
           "luminaires": "D",
@@ -913,11 +912,11 @@
           "services": "-",
           "mcpcb": "D",
           "magnetics": "-"
-        }
+        },
+        "company": "Sahasra Electronic Solutions"
       },
       {
-        "name": "Cosmo Ferrites",
-        "ticker": "500269",
+        "ticker": "BSE 500269",
         "cells": {
           "lamps": "-",
           "luminaires": "-",
@@ -927,10 +926,10 @@
           "services": "-",
           "mcpcb": "-",
           "magnetics": "D"
-        }
+        },
+        "company": "Cosmo Ferrites"
       },
       {
-        "name": "Stovekraft",
         "ticker": "STOVEKRAFT",
         "cells": {
           "lamps": "C",
@@ -941,10 +940,10 @@
           "services": "-",
           "mcpcb": "C",
           "magnetics": "-"
-        }
+        },
+        "company": "Stovekraft"
       },
       {
-        "name": "MIC Electronics",
         "ticker": "MICEL",
         "cells": {
           "lamps": "C",
@@ -955,10 +954,10 @@
           "services": "-",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "MIC Electronics"
       },
       {
-        "name": "Cosmo Films",
         "ticker": "COSMOFIRST",
         "cells": {
           "lamps": "-",
@@ -969,11 +968,11 @@
           "services": "-",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Cosmo Films"
       },
       {
-        "name": "Eco Recycling",
-        "ticker": "530643",
+        "ticker": "BSE 530643",
         "cells": {
           "lamps": "-",
           "luminaires": "-",
@@ -983,10 +982,10 @@
           "services": "S",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Eco Recycling"
       },
       {
-        "name": "Linde India",
         "ticker": "LINDEINDIA",
         "cells": {
           "lamps": "-",
@@ -997,7 +996,8 @@
           "services": "-",
           "mcpcb": "-",
           "magnetics": "-"
-        }
+        },
+        "company": "Linde India"
       }
     ]
   },
