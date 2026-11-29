@@ -5,9 +5,12 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "predev": "node scripts/build-index.mjs",
     "build": "tsc --noEmit && vite build",
+    "prebuild": "node scripts/build-index.mjs",
     "preview": "vite preview",
-    "validate:data": "node scripts/validate-data.mjs"
+    "validate:data": "node scripts/validate-data.mjs",
+    "build:index": "node scripts/build-index.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",

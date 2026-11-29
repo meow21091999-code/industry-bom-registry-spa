@@ -163,3 +163,40 @@ export interface RankedIndustry {
   coverage: number
   scores: Record<string, number | null>
 }
+
+/* ------------------------------------------------------- generated index */
+/* Everything the grid, the ranking and the company list need about an entry.
+ * Generated at build time by scripts/build-index.mjs from the entry files —
+ * never hand-edited. The full entry is code-split and loaded per page. */
+
+export interface IndustrySummary {
+  slug: string
+  title: string
+  scope: string
+  sector: string
+  analysis_date: string
+  universe?: string
+  interest?: string
+  depth?: string
+  summary: string
+  derived_from?: DrillLink | null
+  drill_downs?: DrillLink[]
+  scores: Record<string, number | null>
+  scoreBasis?: Record<string, string>
+  scoreAsOf?: string
+}
+
+export interface RegistryIndex {
+  generated: string
+  industries: IndustrySummary[]
+  companies: CompanyRollup[]
+  stats: {
+    industries: number
+    sectors: number
+    companies: number
+    mappings: number
+    nodes: number
+    multiIndustry: number
+    latest: string
+  }
+}

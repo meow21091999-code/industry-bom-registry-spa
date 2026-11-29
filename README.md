@@ -36,9 +36,27 @@ No component library, no CSS framework, no state library.
 npm install
 npm run dev            # local dev server
 npm run validate:data  # check every industry JSON against the schema
-npm run build          # typecheck + production build into dist/
+npm run build          # index + typecheck + production build into dist/
+npm run build:index    # regenerate the summary index on its own
 npm run preview        # serve the production build
 ```
+
+`dev` and `build` regenerate the summary index first (`predev` / `prebuild`), so it can
+never drift from the entry files. It is gitignored — never edit or commit it.
+
+## How the data is loaded
+
+Two tiers, so first paint stays small however many industries the registry holds:
+
+| Tier | What | When |
+| --- | --- | --- |
+| `src/data/registry-index.json` | generated summary of every entry — slug, title, sector, scope, date, scores, plus the company roll-up and the stats | built by `scripts/build-index.mjs`, shipped with the app (~3 KB per entry) |
+| `src/data/industries/<slug>.json` | the full entry — metrics, digest, diagram, ladder, nodes, matrix, bottlenecks, pools | code-split into its own chunk, fetched only when its page opens (~3 KB gzipped) |
+
+The grid, `/ranked` and `/companies` read the index; a detail page calls `loadIndustry(slug)`
+and renders once its chunk arrives. Adding entries therefore grows the first load only by the
+index, not by the whole dataset. There is no API and no database — the JSON files in the repo
+are the store, and git is the history.
 
 ## Adding an industry
 
@@ -92,6 +110,8 @@ Rules the validator enforces:
 
 ## How the derived numbers work
 
+The company roll-up and the registry stats are computed at build time by
+`scripts/build-index.mjs`; the ranking is computed in the browser from the index's scores.
 Weights live in `src/data/weights.json` (six structural categories, two current, one risk
 category). Change them there — nothing else needs editing.
 

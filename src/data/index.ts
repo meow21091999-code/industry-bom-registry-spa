@@ -1,52 +1,83 @@
 /** Data access layer.
  *
- *  One JSON file per industry in ./industries is picked up at build time, so
- *  adding an industry is: drop a file in, rebuild. Everything else — the
- *  registry grid, the ranking table, the company master list — is derived from
- *  those files, which keeps a single source of truth. */
+ *  Two tiers, so the first paint stays small however many industries the
+ *  registry holds:
+ *
+ *  1. A generated SUMMARY INDEX (./registry-index.json) — slug, title, sector,
+ *     scope, date, scores, plus the company roll-up and the stats. It is built
+ *     from the entry files by scripts/build-index.mjs on every build, and it is
+ *     what the registry grid, the ranking and the company list read.
+ *
+ *  2. The FULL ENTRIES, code-split one chunk per industry and fetched only when
+ *     its page is opened (loadIndustry).
+ *
+ *  The source of truth is still one JSON file per industry in ./industries:
+ *  add a file, run the build, and both tiers regenerate. Never hand-edit the
+ *  index. */
 
 import type {
   CompanyRollup,
   Exposure,
   Industry,
+  IndustrySummary,
   RankedIndustry,
+  RegistryIndex,
   WeightsFile,
 } from '../types'
+import index from './registry-index.json'
 import weights from './weights.json'
 
-const modules = import.meta.glob('./industries/*.json', { eager: true }) as Record<
-  string,
-  { default: Industry }
->
-
 export const WEIGHTS = weights as WeightsFile
-
 export const CATEGORIES = WEIGHTS.categories
 export const RISK = WEIGHTS.risk
 
-const all: Industry[] = Object.values(modules)
-  .map((m) => m.default)
-  .filter((i) => Boolean(i?.slug))
+const registry = index as RegistryIndex
 
-/** Newest analysis first, then alphabetical — the registry's default order. */
-export const INDUSTRIES: Industry[] = [...all].sort(
-  (a, b) => (b.analysis_date || '').localeCompare(a.analysis_date || '') || a.title.localeCompare(b.title),
-)
+/** Summaries, newest analysis first — the registry's default order. */
+export const INDUSTRIES: IndustrySummary[] = registry.industries
 
 export const BY_SLUG = new Map(INDUSTRIES.map((i) => [i.slug, i]))
 
-export function getIndustry(slug: string | undefined): Industry | undefined {
+export function getSummary(slug: string | undefined): IndustrySummary | undefined {
   return slug ? BY_SLUG.get(slug) : undefined
+}
+
+/* ------------------------------------------------------------ full entries */
+/* Non-eager glob: Vite emits one chunk per industry and nothing is fetched
+   until a page asks for it. */
+
+const loaders = import.meta.glob('./industries/*.json') as Record<
+  string,
+  () => Promise<{ default: Industry }>
+>
+
+const cache = new Map<string, Industry>()
+
+/** Fetch one full entry (metrics, digest, tree, matrix, pools). Cached. */
+export async function loadIndustry(slug: string | undefined): Promise<Industry | undefined> {
+  if (!slug) return undefined
+  const hit = cache.get(slug)
+  if (hit) return hit
+  const loader = loaders[`./industries/${slug}.json`]
+  if (!loader) return undefined
+  const mod = await loader()
+  cache.set(slug, mod.default)
+  return mod.default
+}
+
+/** True when the slug exists — from the summary index, without loading the entry. */
+export function hasIndustry(slug: string | undefined): boolean {
+  return Boolean(slug && BY_SLUG.has(slug))
 }
 
 export interface SectorGroup {
   sector: string
-  industries: Industry[]
+  industries: IndustrySummary[]
 }
 
 /** Registry grid: sectors in first-seen order, industries newest first. */
 export const SECTORS: SectorGroup[] = (() => {
-  const map = new Map<string, Industry[]>()
+  const map = new Map<string, IndustrySummary[]>()
   for (const i of INDUSTRIES) {
     const list = map.get(i.sector) ?? []
     list.push(i)
@@ -59,7 +90,10 @@ export const SECTORS: SectorGroup[] = (() => {
 
 /* ---------------------------------------------------------------- ranking */
 
-function weightedScore(scores: Record<string, number | null>, lens: 'structural' | 'current'): number | null {
+function weightedScore(
+  scores: Record<string, number | null>,
+  lens: 'structural' | 'current',
+): number | null {
   const cats = CATEGORIES.filter((c) => c.lens === lens)
   let acc = 0
   let wsum = 0
@@ -76,14 +110,14 @@ function weightedScore(scores: Record<string, number | null>, lens: 'structural'
   return (acc / wsum) * 20
 }
 
-export function rankIndustry(i: Industry): RankedIndustry {
+export function rankIndustry(i: IndustrySummary): RankedIndustry {
   const structural = weightedScore(i.scores, 'structural')
   const current = weightedScore(i.scores, 'current')
   const resilience = typeof i.scores[RISK.id] === 'number' ? (i.scores[RISK.id] as number) : null
   const base =
     structural !== null && current !== null
       ? structural * WEIGHTS.overall.structural + current * WEIGHTS.overall.current
-      : structural ?? current
+      : (structural ?? current)
   const overall = base === null ? null : base * (resilience ? resilience / 5 : 1)
   const riskAdjusted = structural === null ? null : structural * (resilience ? resilience / 5 : 1)
   const scored = CATEGORIES.filter((c) => typeof i.scores[c.id] === 'number').length
@@ -107,67 +141,13 @@ export const RANKED: RankedIndustry[] = INDUSTRIES.map(rankIndustry).sort(
 
 /* --------------------------------------------------------------- companies */
 
-const exposureOrder: Exposure[] = ['direct', 'indirect', 'supplier', 'conglomerate']
+/** Rolled up at build time from every entry's nodes — see scripts/build-index.mjs. */
+export const COMPANIES: CompanyRollup[] = registry.companies
 
-export const COMPANIES: CompanyRollup[] = (() => {
-  const map = new Map<string, CompanyRollup>()
-  for (const industry of INDUSTRIES) {
-    for (const node of industry.nodes) {
-      for (const c of node.companies) {
-        let entry = map.get(c.name)
-        if (!entry) {
-          entry = {
-            name: c.name,
-            ticker: c.ticker,
-            industriesCount: 0,
-            directCount: 0,
-            nodesCount: 0,
-            industries: [],
-          }
-          map.set(c.name, entry)
-        }
-        if (!entry.ticker && c.ticker) entry.ticker = c.ticker
-        let ind = entry.industries.find((x) => x.slug === industry.slug)
-        if (!ind) {
-          ind = { slug: industry.slug, title: industry.title, sector: industry.sector, positions: [] }
-          entry.industries.push(ind)
-          entry.industriesCount += 1
-        }
-        let pos = ind.positions.find((p) => p.exposure === c.exposure)
-        if (!pos) {
-          pos = { exposure: c.exposure, nodes: [] }
-          ind.positions.push(pos)
-        }
-        if (!pos.nodes.includes(node.name)) {
-          pos.nodes.push(node.name)
-          entry.nodesCount += 1
-        }
-        if (c.exposure === 'direct') entry.directCount += 1
-      }
-    }
-  }
-  return [...map.values()]
-    .map((c) => ({
-      ...c,
-      industries: c.industries.map((i) => ({
-        ...i,
-        positions: [...i.positions].sort(
-          (a, b) => exposureOrder.indexOf(a.exposure) - exposureOrder.indexOf(b.exposure),
-        ),
-      })),
-    }))
-    .sort((a, b) => b.industriesCount - a.industriesCount || b.nodesCount - a.nodesCount || a.name.localeCompare(b.name))
-})()
+export const DATA_STATS = registry.stats
 
-export const DATA_STATS = {
-  industries: INDUSTRIES.length,
-  sectors: SECTORS.length,
-  companies: COMPANIES.length,
-  mappings: INDUSTRIES.reduce((s, i) => s + i.nodes.reduce((n, node) => n + node.companies.length, 0), 0),
-  nodes: INDUSTRIES.reduce((s, i) => s + i.nodes.length, 0),
-  multiIndustry: COMPANIES.filter((c) => c.industriesCount > 1).length,
-  latest: INDUSTRIES[0]?.analysis_date ?? '',
-}
+/** When the summary index was generated — useful for spotting a stale build. */
+export const INDEX_GENERATED = registry.generated
 
 /** Simple, case-insensitive substring match across any of the given strings. */
 export function matches(query: string, ...haystack: (string | undefined | null)[]): boolean {

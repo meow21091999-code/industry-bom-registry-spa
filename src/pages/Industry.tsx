@@ -1,12 +1,14 @@
-import { useEffect, useMemo } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import {
   BY_SLUG,
   COMPANIES,
   INDUSTRIES,
   RANKED,
-  getIndustry,
+  getSummary,
+  loadIndustry,
 } from '../data'
+import type { Industry as IndustryEntry } from '../types'
 import { fmtDate } from '../lib/text'
 import MetricCards from '../components/MetricCards'
 import Digest from '../components/Digest'
@@ -32,29 +34,52 @@ const SECTIONS = [
 
 export default function Industry() {
   const { slug } = useParams()
-  const industry = getIndustry(slug)
+  const summary = getSummary(slug)
+  const [industry, setIndustry] = useState<IndustryEntry | undefined>()
+  const [failed, setFailed] = useState(false)
+
+  // The full entry is code-split — one chunk per industry — so it is fetched
+  // when the route opens rather than shipped with the registry grid.
+  useEffect(() => {
+    let alive = true
+    setIndustry(undefined)
+    setFailed(false)
+    window.scrollTo({ top: 0 })
+    if (!summary) {
+      setFailed(true)
+      return
+    }
+    loadIndustry(slug).then((entry) => {
+      if (!alive) return
+      if (entry) setIndustry(entry)
+      else setFailed(true)
+    })
+    return () => {
+      alive = false
+    }
+  }, [slug, summary])
 
   useEffect(() => {
     if (industry) document.title = `${industry.title} (${industry.scope}) — Industry BOM Registry`
-    window.scrollTo({ top: 0 })
-  }, [industry, slug])
+  }, [industry])
 
-  const derivedFrom = industry?.derived_from ? BY_SLUG.get(industry.derived_from.slug) : undefined
+  const derivedFrom = summary?.derived_from ? BY_SLUG.get(summary.derived_from.slug) : undefined
   const drills = useMemo(
-    () => (industry?.drill_downs ?? []).map((d) => ({ ...d, exists: BY_SLUG.has(d.slug) })),
-    [industry],
+    () => (summary?.drill_downs ?? []).map((d) => ({ ...d, exists: BY_SLUG.has(d.slug) })),
+    [summary],
   )
   const sectorPeers = useMemo(
-    () => INDUSTRIES.filter((i) => i.sector === industry?.sector && i.slug !== industry?.slug).slice(0, 4),
-    [industry],
+    () => INDUSTRIES.filter((i) => i.sector === summary?.sector && i.slug !== summary?.slug).slice(0, 4),
+    [summary],
   )
   const mappedCompanies = useMemo(() => {
     const names = new Set(industry?.nodes.flatMap((n) => n.companies.map((c) => c.name)) ?? [])
     return COMPANIES.filter((c) => names.has(c.name)).length
   }, [industry])
-  const rank = RANKED.find((r) => r.slug === industry?.slug)
+  const rank = RANKED.find((r) => r.slug === summary?.slug)
 
-  if (!industry) return <NotFound />
+  if (failed) return <NotFound />
+  if (!industry) return <EntryLoading title={summary?.title} />
 
   return (
     <>
@@ -233,5 +258,16 @@ export default function Industry() {
 
       {industry.footnote ? <p className="footnote">{industry.footnote}</p> : null}
     </>
+  )
+}
+
+/** Shown for the few hundred milliseconds the entry chunk takes to arrive. */
+function EntryLoading({ title }: { title?: string }) {
+  return (
+    <div className="masthead" aria-busy="true">
+      <div className="eyebrow">Registry</div>
+      <h1>{title ?? 'Industry entry'}</h1>
+      <div className="subtitle">Loading the full entry…</div>
+    </div>
   )
 }
