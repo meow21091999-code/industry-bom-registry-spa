@@ -1,0 +1,1112 @@
+{
+  "slug": "led-lighting-india",
+  "title": "LED Lighting",
+  "sector": "Electrical & electronics",
+  "scope": "India — full chain: lamps, luminaires, LED packages, drivers, upstream chips",
+  "analysis_date": "2026-11-29",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research — company mapping to listed players",
+  "depth": "Breadth-first Phase 1 (full chain)",
+  "summary": "India's LED lighting industry is an assembly-and-branding business sitting on an imported core: about 41% of a 9W LED lamp's bill of materials by value is imported, 65-70% of LED chips and roughly 80% of phosphor come from China, and finished luminaire imports (HS 9405) reached about Rs 4,109 crore in FY26 against exports of about Rs 2,787 crore. Domestic value sits in luminaire design, driver and MCPCB assembly, brand, channel and increasingly in street-lighting service contracts; the PLI White Goods scheme (Rs 716 crore committed in LED components in round one, Rs 442 crore more in round three) is the main lever pushing the package, driver and magnetic-component layers onshore. Value is deflating faster than volume grows - every large listed player reported industry-wide price erosion in FY25 - so growth accrues to mix (professional, smart, outdoor) rather than to bulb volumes.",
+  "metrics": [
+    {
+      "val": "USD 3.8-5.2 bn",
+      "label": "INDIA LIGHTING MARKET · 2025",
+      "sub": "value · association vs research-firm scope",
+      "tone": "gold",
+      "bullets": [
+        "ELCOMA (the lamp and component manufacturers' association) puts the Indian lighting market at about USD 3.83 bn in 2025, rising to USD 5.12 bn by 2031 - an implied 5.0% value CAGR.",
+        "Ken Research sizes the same market at USD 5.2 bn for 2025 with 705 mn LED units; Mordor puts India LED lighting at USD 11.56 bn by including automotive and professional project lighting. The spread is scope, not error - never add or average these.",
+        "Label: [REPORTED-T2] for ELCOMA and Mordor, [REPORTED-T3] for Ken. As of 2026."
+      ]
+    },
+    {
+      "val": "~5%",
+      "label": "VALUE CAGR TO 2031",
+      "sub": "nominal · volume outgrows value",
+      "tone": "default",
+      "bullets": [
+        "Computed from ELCOMA's USD 3.83 bn (2025) to USD 5.12 bn (2031): (5.12/3.83)^(1/6)-1 = 4.96%. Label: [CALCULATED].",
+        "Volume grows faster than value: Crompton, Surya Roshni, Bajaj Electricals and Calcom all reported volume growth against flat or falling lighting revenue in FY25 because of industry-wide price erosion.",
+        "Research-firm view is far higher (Ken: 13.9% CAGR 2025-32 [REPORTED-T3]); treat as [CONFLICTING DATA] and check the volume series before using either."
+      ]
+    },
+    {
+      "val": "41%",
+      "label": "IMPORTED BOM · 9W LED LAMP",
+      "sub": "share of bill-of-materials value",
+      "tone": "high",
+      "bullets": [
+        "ELCOMA's BOM study splits a 9W LED lamp 41% imported / 59% local by value; an 18W LED tube (TLED) is also 41% imported / 59% local.",
+        "The imported block is concentrated in the LED emitter (10% of lamp value, 0% local) and driving electronics (31% imported, 4% local).",
+        "Label: [REPORTED-T2], ELCOMA BOM tables. Composition is [STRUCTURAL]; the split moves with localisation."
+      ]
+    },
+    {
+      "val": "65-70%",
+      "label": "LED CHIPS IMPORTED",
+      "sub": "~80% of phosphor · mostly China",
+      "tone": "high",
+      "bullets": [
+        "IMARC estimates India imports 65-70% of LED chips and about 80% of phosphor materials from China as of 2025.",
+        "Trade data shows China at 75-77% of India's LED lamps and fittings and parts imports (Deccan Chronicle, Aug 2025); China supplied 76% of semiconductor LED import value in 2024 (IndexBox).",
+        "Label: [REPORTED-T2]/[REPORTED-T3]. Chip and phosphor dependency is [STRUCTURAL] for 3-5 years; the share is [CYCLICAL]."
+      ]
+    },
+    {
+      "val": "Rs 4,109 cr",
+      "label": "LUMINAIRE IMPORTS · FY26",
+      "sub": "HS 9405 · exports Rs 2,787 cr",
+      "tone": "default",
+      "bullets": [
+        "TradeStat (Ministry of Commerce) HS 9405: imports Rs 3,937 crore in FY25 and Rs 4,109 crore in FY26 (+4.4%); exports Rs 2,654 crore and Rs 2,787 crore (+5.0%).",
+        "China is the origin of about 77% of HS 9405 imports; import-origin HHI 0.60 (high concentration).",
+        "Duty wall: 20% BCD plus 5% AIDC on luminaires from February 2025, with concessional rates on parts and inputs extended to 31 March 2028. Label: [REPORTED-T1]."
+      ]
+    },
+    {
+      "val": "Rs 1,720 cr",
+      "label": "GHMC STREET-LIGHT O&M · 10 YRS",
+      "sub": "7.6 lakh lights · Rs 153.60/light/month",
+      "tone": "default",
+      "bullets": [
+        "Telangana sanctioned Rs 1,720.83 crore in November 2026 for 10-year operation and maintenance of 7.60 lakh LED street lights across GHMC, Cyberabad and Malkajgiri - awarded to a private JV after a prolonged dues dispute with EESL.",
+        "It is the clearest marker of the shift from EESL-led capex to private performance-based O&M: the contractor runs lights and CCMS panels on service-level terms.",
+        "Comparable live pipeline: Delhi PWD Rs 473 crore for 96,000 smart LED street lights; EESL smart LED project across 123 Andhra Pradesh ULBs (about 10.5 lakh lights). Label: [REPORTED-T2]."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "India's LED lighting chain is a large, price-deflating assembly business: roughly USD 3.8-5.2 bn of 2025 lighting value, 407.9 crore LED bulbs sold since UJALA began, and about 41% of a 9W lamp's BOM still imported. Domestic capability is strong in luminaires, drivers, MCPCB, magnetics and branding; weak in chips, phosphor and control silicon."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "LED chips and epi-wafers: 65-70% imported, China about 65% of the origin mix - resilience YEARS, since epi capacity is a 4-5 year build.",
+        "Phosphor and rare-earth inputs: about 80% from China, no Indian formulator at scale - STRUCTURAL exposure.",
+        "Driver ICs and power semiconductors: no Indian fab; driver value is imported silicon assembled locally - MONTHS to requalify, YEARS to localise.",
+        "BIS CRS migration to IS 16102 (Part 1):2026 by 2 February 2027 - a decision-dated compliance bottleneck affecting every SKU.",
+        "Price deflation from driver-on-board commoditisation: the binding commercial constraint, visible in every FY25 lighting filing."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Brand, channel and luminaire assembly keep about 38% of industry operating profit and stay in India - but the pool is shrinking in real terms as bulb prices fall.",
+        "LED packages and emitters take about 20% of profit and leak almost entirely to imports (China, Taiwan, Korea).",
+        "Driver and power-electronics BOM takes about 15%; the assembly margin stays domestic, the IC value leaves.",
+        "Installation, O&M, ESCO and street-lighting services are about 13% and growing fastest, now that municipalities are awarding 10-year private O&M contracts instead of EESL capex.",
+        "Smart controls, CCMS and lighting software (about 9%) and recycling, spares and aftermarket (about 5%) are the smallest pools but the least import-exposed.",
+        "The localisation prize is the package-plus-driver-plus-magnetic cluster: PLI has committed Rs 716 crore (round 1) and Rs 442 crore (round 3) precisely there."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Value CAGR to 2031: 5.0% nominal [CALCULATED from ELCOMA: USD 3.83 bn 2025 to USD 5.12 bn 2031].",
+        "Volume: 705 mn LED units in 2025 rising to about 790 mn in 2026 [REPORTED-T3, Ken Research]; unit growth outruns value because average selling prices keep falling.",
+        "Last-year growth: flat to low single digit in value across the listed set - Havells lighting +1.6%, Crompton +2.2%, Bajaj -1.5%, Surya lighting +8% (helped by professional lighting) in FY25.",
+        "Research-firm alternative: 13.9% CAGR 2025-32 [REPORTED-T3]. The gap is scope and price assumptions - [CONFLICTING DATA], not averaged.",
+        "How much is price versus physical: in FY25 the split is negative price, positive volume - the industry sold more lamps for less money."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Downstream: SMT and reflow, wave or selective soldering, injection moulding, aluminium die-casting and extrusion, powder coating, final assembly, photometric and life testing.",
+        "Upstream (packaging): die attach, wire bonding, phosphor dispensing, silicone encapsulation, binning and sorting.",
+        "Equipment is almost entirely imported - SMT placers and reflow ovens, die and wire bonders, injection moulding machines, die-casting machines, integrating spheres and goniophotometers.",
+        "Machinery suppliers are the least documented layer of this chain in Indian disclosure: no listed Indian equipment maker covers it, and vendor names surface only in plant-commissioning coverage."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "2 February 2027: last date for IS 16102 (Part 1):2026 under BIS CRS - every lamp model re-tested and re-registered.",
+        "PLI White Goods runs to FY2028-29; incremental-sales incentive step-downs determine how much of the component base stays.",
+        "Concessional customs rates on LED parts and inputs run to 31 March 2028 - expiry is a cost step-up for assemblers.",
+        "Street-light receivables: EESL dues disputes and the shift to private O&M change who carries working capital.",
+        "No anti-dumping duty on LED lamps from China as of November 2026 - the duty wall is BCD plus BIS, not trade remedy."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "No NSE/BSE coverage: LED chips and epi-wafers, sapphire substrates, phosphor and rare earths, driver ICs, electrolytic capacitors, photometric test equipment, SMT machinery.",
+        "Thin coverage: LED package assembly (packaging capability exists at Surya and Havells per third-party research but is not disclosed as a segment), lens and diffuser optics.",
+        "Where the exposure exists only abroad (Signify, Ledvance, Syska, Halonix, Wipro Lighting, Uniglobus, Radhika Opto) it is excluded by the selected universe and listed as a gap, not substituted."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[LED lighting · India] --> B[Lamps & consumer lighting]\n  A --> C[Luminaires & professional]\n  A --> D[Driver / control electronics]\n  A --> E[Light engine: package + MCPCB + optics]\n  A --> F[Smart & connected layer]\n  A --> G[Assembly, test & certification]\n  A --> H[Brand, channel & distribution]\n  A --> I[Installation, O&M, ESCO]\n  A --> J[End-of-life & recycling]\n  E --> E1[LED chip / epi-wafer]\n  E --> E2[Phosphor & rare earths]\n  E --> E3[Sapphire substrate]\n  E --> E4[MCPCB / FR-4 PCB]\n  D --> D1[Driver IC & power semis]\n  D --> D2[Passives & electrolytic caps]\n  D --> D3[Ferrite cores, inductors]\n  D --> D4[MOSFET, bridge, MOV]\n  B --> B1[Heat sink, housing, diffuser, base]\n  C --> C1[Optics: lens, reflector]\n  C --> C2[Street-light pole & CCMS]\n  F --> F1[Wireless module, sensor, MCU]\n  G --> G1[SMT, reflow, moulding, die-cast]\n  G --> G2[Photometric & life test]\n  G --> G3[BIS CRS / BEE / EPR]\n  E1 --> X1[(China 65% · Taiwan 20%)]\n  E2 --> X2[(China ~80%)]\n  D1 --> X3[(No Indian fab)]\n  classDef bott fill:#fff4e5,stroke:#c2410c,stroke-width:2px;\n  class E1,E2,D1,G3 bott;",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Gallium, indium, rare-earth oxides (yttrium, cerium), sapphire crystal, copper, aluminium, silver, gold, silicon, iron oxide and zinc/manganese for ferrites, petrochemicals for PC/PMMA and epoxy.** Almost all imported or imported as processed feedstock; India supplies alumina and some rare earths as ore, not as LED-grade material."
+    },
+    {
+      "tier": "Refining & specialty material",
+      "body": "**Metal-organic precursors (TMGa, ammonia), high-purity phosphor powders, sapphire wafers, electronic-grade silicone, silver paste, solder paste, copper-clad laminate and metal-core laminate, metallized capacitor film.** India's share is thin: phosphor formulation is absent at scale, sapphire is absent, laminate is limited (PLI lists one laminate applicant), metallized film is present at Cosmo Films."
+    },
+    {
+      "tier": "Component",
+      "body": "**LED chips and packages, driver ICs, MOSFETs and bridge rectifiers, electrolytic and film capacitors, MOVs, ferrite cores, drum cores, wire-wound inductors, transformers, MCPCB and FR-4 boards, heat sinks, housings, diffusers, lens, lamp caps.** This is where PLI money landed: 16 beneficiaries committed Rs 716 crore in round one and 18 more applied for Rs 442 crore in round three.",
+      "suppliers": "Dixon, Surya Roshni, Orient Electric, Crompton, Signify, Calcom Vision, Cosmo Ferrites, Cosmo Films, Stovekraft, Sahasra; unlisted: Uniglobus, Radhika Opto, Epitome, R K Lighting, Luker, Syska, Halonix"
+    },
+    {
+      "tier": "Sub-assembly",
+      "body": "**LED light engine (packaged emitter on MCPCB with optics), driver board (SMPS with constant-current control), smart module (MCU + radio + sensor), heat-sink and housing kit.** Driver-on-board has collapsed the sub-assembly count in commodity bulbs: the driver is now printed on the same board as the LEDs, which is precisely why bulb prices fell."
+    },
+    {
+      "tier": "System / final product",
+      "body": "**Lamps (bulb, batten, TLED, downlight, panel, emergency), luminaires (street, flood, high-bay, industrial, architectural, decorative), and connected systems (sensors, gateways, central control and monitoring).** Branded players hold the consumer end; the unorganised tail holds price-sensitive volume."
+    },
+    {
+      "tier": "Distribution & channel",
+      "body": "**Electrical trade counters, dealer and sub-dealer networks, e-commerce, project and contractor sales, government tenders (ULB, EESL, PWD), exports.** Havells runs about 2.72 lakh retail outlets, Crompton about 2.75 lakh, Orient about 1.35 lakh, Bajaj about 84,000 - distribution reach is the real moat in consumer lighting."
+    },
+    {
+      "tier": "Installation & service",
+      "body": "**Retrofit and new installation, street-light operation and maintenance, central control and monitoring (CCMS), energy service contracts.** The fastest-growing value layer: GHMC's 10-year contract at Rs 153.60 per light per month, Delhi's Rs 473 crore smart street-light tender and EESL's 123-ULB Andhra programme all sit here."
+    },
+    {
+      "tier": "Aftermarket & end-of-life",
+      "body": "**Replacement drivers and LED modules, spares for street lights, warranty replacement, e-waste collection under EPR, lamp and luminaire recycling, aluminium and copper recovery.** EPR under the E-Waste (Management) Rules makes collection compulsory; Eco Recycling (BSE: 530643) is the listed route to that pool."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "lamps",
+      "name": "LED lamps & consumer lighting",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Finished consumer lamps - bulbs, battens, TLEDs, downlights, panels, emergency lamps - sold through trade and e-commerce.",
+      "importDep": "Low for finished lamps (duty wall plus BIS), high for the BOM inside them",
+      "concentration": "Moderately concentrated brands plus a long unorganised tail; top three branded players just under a quarter of 2025 revenue",
+      "companies": [
+        {
+          "name": "Havells India Ltd",
+          "ticker": "NSE/BSE: HAVELLS",
+          "exposure": "direct",
+          "metrics": "Lighting & fixtures Rs 1,653 cr in FY25, 7.6% of revenue, +1.6% YoY",
+          "evidence": "Havells Q4 FY25 information update and FY25 annual report segment mix"
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals Ltd",
+          "ticker": "NSE/BSE: CROMPTON",
+          "exposure": "direct",
+          "metrics": "Lighting Rs 1,018 cr FY25 standalone, 14.5% of standalone revenue, EBIT margin 11.8%",
+          "evidence": "Crompton FY25 results release, 15 May 2025"
+        },
+        {
+          "name": "Bajaj Electricals Ltd",
+          "ticker": "NSE/BSE: BAJAJELEC",
+          "exposure": "direct",
+          "metrics": "Lighting Solutions Rs 1,027 cr FY25, 21.3% of revenue, -1.5% YoY",
+          "evidence": "Bajaj Electricals segment results FY25 and CRISIL rating rationale, 2 July 2025"
+        },
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "direct",
+          "metrics": "LED lighting 63% of company sales in FY25 with about 12% EBITDA at product level; lighting and consumer durables segment Rs 1,690 cr",
+          "evidence": "Surya Roshni Q4 FY25 press release, 14 May 2025, and February 2026 investor presentation"
+        },
+        {
+          "name": "Orient Electric Ltd",
+          "ticker": "NSE/BSE: ORIENTELEC",
+          "exposure": "direct",
+          "metrics": "Lighting & switchgear Rs 248 cr in Q4 FY25 (+13.3% YoY), 28.8% of Q4 revenue",
+          "evidence": "Orient Electric Q4 FY25 investor presentation"
+        },
+        {
+          "name": "Calcom Vision Ltd",
+          "ticker": "BSE: 517236",
+          "exposure": "direct",
+          "metrics": "ODM for LED bulbs, luminaires and drivers; revenue Rs 157.3 cr FY25, Rs 218.3 cr FY26; PLI Large Investment category",
+          "evidence": "Calcom FY25 results press release 26 May 2025 and FY25/FY26 annual reports"
+        },
+        {
+          "name": "Sahasra Electronic Solutions Ltd",
+          "ticker": "NSE Emerge: SAHASRA",
+          "exposure": "direct",
+          "metrics": "Manufactures LED panels, street lights, downlights and LED drivers alongside PCB assembly; listed October 2024",
+          "evidence": "Sahasra Electronic Solutions FY25 annual report, objects of the issue and business description"
+        },
+        {
+          "name": "MIC Electronics Ltd",
+          "ticker": "NSE/BSE: MICEL",
+          "exposure": "conglomerate",
+          "metrics": "Lighting division revenue Rs 1.46 cr in FY25, 2.37% of standalone revenue; being hived off by slump sale",
+          "evidence": "MIC Electronics FY25 annual report and BSE disclosure 30 March 2026"
+        }
+      ]
+    },
+    {
+      "id": "luminaires",
+      "name": "LED luminaires & professional lighting",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Street, flood, high-bay, industrial, architectural and decorative luminaires, including poles and IP-rated enclosures.",
+      "importDep": "Partial - finished luminaires attract 20% BCD plus 5% AIDC, so assembly is domestic; optics and drivers inside are imported",
+      "concentration": "Fragmented across brands, contractors and unorganised fabricators; project share concentrated in a few brands",
+      "companies": [
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "direct",
+          "metrics": "Street-lighting volumes up more than 2.5x in Q4 FY25; professional lighting order book Rs 150 cr",
+          "evidence": "Surya Roshni Q4 FY25 press release, 14 May 2025"
+        },
+        {
+          "name": "Bajaj Electricals Ltd",
+          "ticker": "NSE/BSE: BAJAJELEC",
+          "exposure": "direct",
+          "metrics": "Professional (B2B) lighting inside the Lighting Solutions segment; FY25 degrowth from delayed urban-local-body order execution",
+          "evidence": "CRISIL rating rationale, 2 July 2025"
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals Ltd",
+          "ticker": "NSE/BSE: CROMPTON",
+          "exposure": "direct",
+          "metrics": "Pivoting to B2B panels, floodlights and pole lighting; new B2B products launched in FY25",
+          "evidence": "Crompton FY25 results release and ICICI Direct update, August 2025"
+        },
+        {
+          "name": "Havells India Ltd",
+          "ticker": "NSE/BSE: HAVELLS",
+          "exposure": "direct",
+          "metrics": "Professional lighting sits inside Lighting & Fixtures (Rs 1,653 cr FY25); segment split not disclosed separately",
+          "evidence": "Havells FY25 segment disclosure"
+        },
+        {
+          "name": "Orient Electric Ltd",
+          "ticker": "NSE/BSE: ORIENTELEC",
+          "exposure": "direct",
+          "metrics": "B2B lighting mid-teens growth in Q4 FY25 on street lighting and facade projects",
+          "evidence": "Orient Electric Q4 FY25 investor presentation"
+        },
+        {
+          "name": "Calcom Vision Ltd",
+          "ticker": "BSE: 517236",
+          "exposure": "direct",
+          "metrics": "Outdoor lighting (street, flood, high-bay, solar street) added as a new segment in FY25",
+          "evidence": "Calcom FY25 annual report"
+        }
+      ]
+    },
+    {
+      "id": "driver",
+      "name": "LED driver & control electronics",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Constant-current power supply that converts mains AC to the LED's drive current, plus dimming and protection circuitry.",
+      "importDep": "High on silicon (driver ICs, MOSFETs), partial on assembly - about 31% of a 9W lamp's BOM is imported driving electronics",
+      "concentration": "Driver assembly fragmented and domestic; driver IC supply an offshore oligopoly",
+      "companies": [
+        {
+          "name": "Calcom Vision Ltd",
+          "ticker": "BSE: 517236",
+          "exposure": "direct",
+          "metrics": "LED drivers are a PLI-approved product line; drivers designed in-house for own and third-party products",
+          "evidence": "Calcom FY25 annual report, PLI Large Investment category disclosure"
+        },
+        {
+          "name": "Dixon Technologies (India) Ltd",
+          "ticker": "NSE/BSE: DIXON",
+          "exposure": "direct",
+          "metrics": "LED drivers among PLI-approved products; lighting business (Rs 828 cr FY25) moved into the 50:50 Lightanium JV with Signify, completed 1 August 2025",
+          "evidence": "Dixon Q4 FY25 earnings call 20 May 2025 and BSE disclosure 1 August 2025"
+        },
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "direct",
+          "metrics": "LED drivers, engines, modules, MCPCB, heat sinks and diffusers under PLI; Rs 25.43 cr committed investment",
+          "evidence": "DPIIT PLI White Goods beneficiary list, 3 November 2021"
+        },
+        {
+          "name": "Orient Electric Ltd",
+          "ticker": "NSE/BSE: ORIENTELEC",
+          "exposure": "direct",
+          "metrics": "PLI beneficiary for LED drivers, Rs 10 cr committed investment",
+          "evidence": "DPIIT PLI White Goods beneficiary list, 3 November 2021"
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals Ltd",
+          "ticker": "NSE/BSE: CROMPTON",
+          "exposure": "direct",
+          "metrics": "Named among LED-component PLI investors by DPIIT",
+          "evidence": "DPIIT PLI White Goods press release, October 2024"
+        },
+        {
+          "name": "Sahasra Electronic Solutions Ltd",
+          "ticker": "NSE Emerge: SAHASRA",
+          "exposure": "direct",
+          "metrics": "LED drivers and lighting assemblies in the objects of the issue; PCB assembly under one roof",
+          "evidence": "Sahasra Electronic Solutions FY25 annual report"
+        }
+      ]
+    },
+    {
+      "id": "lightengine",
+      "name": "LED light engine (package, MCPCB, optics)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The light-producing sub-assembly: packaged LED emitters mounted on metal-core board with secondary optics and thermal interface.",
+      "importDep": "Very high - the LED emitter is 10% of a 9W lamp's value with 0% local content in ELCOMA's BOM study",
+      "concentration": "Global oligopoly in chips and phosphor; Indian packaging capability exists but is small and not separately disclosed",
+      "companies": [
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "indirect",
+          "metrics": "LED engines and modules are PLI-approved products; third-party research records LED packaging presence at Surya, though packaging revenue is not disclosed as a segment",
+          "evidence": "DPIIT PLI beneficiary list, 3 November 2021; Techadyant Labs LED dependency scorecard, 2026"
+        },
+        {
+          "name": "Calcom Vision Ltd",
+          "ticker": "BSE: 517236",
+          "exposure": "direct",
+          "metrics": "LED engines in the PLI product scope; light engines built from imported emitters on domestic boards",
+          "evidence": "Calcom FY25 annual report and PLI disclosure"
+        },
+        {
+          "name": "Stovekraft Ltd",
+          "ticker": "NSE/BSE: STOVEKRAFT",
+          "exposure": "conglomerate",
+          "metrics": "PLI beneficiary for LED chips, MCPCB and housings with Rs 36 cr committed investment; lighting is a small share of a kitchen-appliances business",
+          "evidence": "DPIIT PLI White Goods beneficiary list, 3 November 2021"
+        }
+      ]
+    },
+    {
+      "id": "smart",
+      "name": "Smart & connected lighting",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Wireless modules, sensors, gateways and lighting management software that turn fixtures into monitored, dimmable nodes.",
+      "importDep": "High on silicon (radio modules, MCUs); software and integration are domestic",
+      "concentration": "Fragmented; firmware and CCMS integration is the differentiator, not hardware",
+      "companies": [
+        {
+          "name": "Dixon Technologies (India) Ltd",
+          "ticker": "NSE/BSE: DIXON",
+          "exposure": "direct",
+          "metrics": "LED light management systems among PLI-approved products; JV with Signify targets connected and professional categories plus exports",
+          "evidence": "DPIIT PLI list and Dixon Q4 FY25 earnings call"
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals Ltd",
+          "ticker": "NSE/BSE: CROMPTON",
+          "exposure": "indirect",
+          "metrics": "Smart and connected lighting inside the lighting portfolio; B2B controls sold with professional luminaires",
+          "evidence": "Crompton FY25 results and ICICI Direct update, August 2025"
+        },
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "indirect",
+          "metrics": "Positions smart lighting solutions within professional lighting; LMS is a PLI-approved product",
+          "evidence": "Surya Roshni investor presentation, February 2026"
+        },
+        {
+          "name": "Calcom Vision Ltd",
+          "ticker": "BSE: 517236",
+          "exposure": "direct",
+          "metrics": "Smart bulbs, battens and downlights designed in-house on IoT platforms",
+          "evidence": "Calcom FY25 annual report"
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly, test & certification",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "SMT and reflow, soldering, moulding, die-casting, final assembly, photometric and life testing, and BIS/BEE compliance per model.",
+      "importDep": "High on equipment (SMT lines, bonders, test gear); labour and factory space are domestic",
+      "concentration": "Assembly capacity abundant and fragmented; BIS-recognised test-lab capacity is the real constraint",
+      "companies": [
+        {
+          "name": "Calcom Vision Ltd",
+          "ticker": "BSE: 517236",
+          "exposure": "direct",
+          "metrics": "Integrated ODM facility at Greater Noida; PLI investment of Rs 25 cr completed ahead of schedule",
+          "evidence": "Calcom FY25 annual report"
+        },
+        {
+          "name": "Sahasra Electronic Solutions Ltd",
+          "ticker": "NSE Emerge: SAHASRA",
+          "exposure": "direct",
+          "metrics": "PCB fabrication plus automated JUKI SMT lines and box-build under one roof; UL-approved metal-core PCB capability in the group",
+          "evidence": "Sahasra group and Infopower capability disclosures; Sahasra FY25 annual report"
+        },
+        {
+          "name": "Dixon Technologies (India) Ltd",
+          "ticker": "NSE/BSE: DIXON",
+          "exposure": "direct",
+          "metrics": "Lighting capacity of about 200 mn LED lamps, 40 mn battens and 24 mn downlighters a year",
+          "evidence": "Dixon FY25 investor disclosures on installed capacity"
+        }
+      ]
+    },
+    {
+      "id": "channel",
+      "name": "Brand, channel & distribution",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Brand equity, dealer and sub-dealer networks, e-commerce, contractor relationships and tender participation.",
+      "importDep": "None - this is the domestic moat",
+      "concentration": "Top brands hold just under a quarter of revenue; long unorganised tail",
+      "companies": [
+        {
+          "name": "Havells India Ltd",
+          "ticker": "NSE/BSE: HAVELLS",
+          "exposure": "direct",
+          "metrics": "About 2.72 lakh retail outlets and 17 plants; lighting is 7.6% of revenue",
+          "evidence": "Screener peer data from FY26 filings; Havells FY25 annual report"
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals Ltd",
+          "ticker": "NSE/BSE: CROMPTON",
+          "exposure": "direct",
+          "metrics": "About 2.75 lakh retail outlets, 7 plants",
+          "evidence": "Screener peer data from September 2026 filings"
+        },
+        {
+          "name": "Orient Electric Ltd",
+          "ticker": "NSE/BSE: ORIENTELEC",
+          "exposure": "direct",
+          "metrics": "About 1.35 lakh outlets, 4 plants; direct-to-market channel programme",
+          "evidence": "Orient Electric FY25 investor presentation"
+        },
+        {
+          "name": "Bajaj Electricals Ltd",
+          "ticker": "NSE/BSE: BAJAJELEC",
+          "exposure": "direct",
+          "metrics": "About 84,000 outlets, 4 plants; expanding to Middle East markets",
+          "evidence": "CRISIL rating rationale, 2 July 2025; Screener peer data"
+        }
+      ]
+    },
+    {
+      "id": "services",
+      "name": "Installation, O&M, ESCO & street lighting",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Retrofit and new installation, street-light operation and maintenance, central control and monitoring, energy service contracts.",
+      "importDep": "Low - service value is local",
+      "concentration": "Concentrated in a handful of EPC and O&M contractors per city; EESL's role is shrinking as municipalities go direct",
+      "companies": [
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "direct",
+          "metrics": "Street-lighting volumes up more than 2.5x in Q4 FY25 with a Rs 150 cr order book",
+          "evidence": "Surya Roshni Q4 FY25 press release"
+        },
+        {
+          "name": "Bajaj Electricals Ltd",
+          "ticker": "NSE/BSE: BAJAJELEC",
+          "exposure": "direct",
+          "metrics": "Professional lighting execution for urban local bodies; order-execution delays cited as the FY25 drag",
+          "evidence": "CRISIL rating rationale, 2 July 2025"
+        },
+        {
+          "name": "Crompton Greaves Consumer Electricals Ltd",
+          "ticker": "NSE/BSE: CROMPTON",
+          "exposure": "indirect",
+          "metrics": "B2B street, flood and pole lighting supplied into municipal and infrastructure projects",
+          "evidence": "Crompton FY25 results release"
+        }
+      ]
+    },
+    {
+      "id": "eol",
+      "name": "End-of-life, e-waste & lamp recycling",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "EPR-driven collection and recycling of lamps and luminaires; recovery of aluminium, copper, glass and electronics.",
+      "importDep": "None",
+      "concentration": "Fragmented; a few CPCB-registered organised recyclers",
+      "companies": [
+        {
+          "name": "Eco Recycling Ltd",
+          "ticker": "BSE: 530643",
+          "exposure": "supplier",
+          "metrics": "CPCB-registered recycler offering EPR compliance and lamp recycling; revenue Rs 48.2 cr in FY26; 31,200 MTPA capacity",
+          "evidence": "Eco Recycling annual report FY2025-26"
+        }
+      ]
+    },
+    {
+      "id": "chip",
+      "name": "LED chip / epi-wafer",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "GaN epitaxial layers grown on sapphire and diced into LED dies - the actual light source.",
+      "importDep": "Very high - 65-70% of LED chips imported; origin China about 65%, Taiwan about 20%, South Korea about 10%",
+      "concentration": "Global oligopoly; China controls roughly 80% of LED epi capacity",
+      "companies": [
+        {
+          "name": "Stovekraft Ltd",
+          "ticker": "NSE/BSE: STOVEKRAFT",
+          "exposure": "conglomerate",
+          "metrics": "PLI beneficiary for LED chips with Rs 36 cr committed investment; kitchen appliances remain the core business",
+          "evidence": "DPIIT PLI White Goods beneficiary list, 3 November 2021"
+        }
+      ]
+    },
+    {
+      "id": "phosphor",
+      "name": "Phosphor & rare-earth inputs",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "YAG:Ce and nitride phosphors that convert blue LED light to white; require yttrium, cerium and other rare earths at high purity.",
+      "importDep": "Very high - about 80% of phosphor materials from China",
+      "concentration": "Few global formulators; China dominant in both rare-earth feedstock and phosphor powder",
+      "companies": []
+    },
+    {
+      "id": "sapphire",
+      "name": "Sapphire substrate",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Single-crystal sapphire wafer on which GaN is grown.",
+      "importDep": "Total - no Indian sapphire wafer capacity for LED",
+      "concentration": "Oligopoly (China, Taiwan, Korea, Russia)",
+      "companies": []
+    },
+    {
+      "id": "mcpcb",
+      "name": "MCPCB / FR-4 PCB",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Metal-core and FR-4 boards that carry the LEDs and driver circuit and conduct heat away.",
+      "importDep": "Partial - domestic fabrication exists including UL-approved metal-core boards; high-layer and specialty laminate imported",
+      "concentration": "Fragmented domestic fabrication; laminate supply concentrated",
+      "companies": [
+        {
+          "name": "Sahasra Electronic Solutions Ltd",
+          "ticker": "NSE Emerge: SAHASRA",
+          "exposure": "direct",
+          "metrics": "Group PCB fabrication covers single-sided, multi-layer and metal-core boards to IPC Class II with UL approval; PCB assembly is the listed entity's main revenue line",
+          "evidence": "Sahasra group and Infopower capability pages; Sahasra FY25 annual report"
+        },
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "indirect",
+          "metrics": "PCB including metal-clad PCB is a PLI-approved product under its Rs 25.43 cr commitment",
+          "evidence": "DPIIT PLI beneficiary list, 3 November 2021"
+        },
+        {
+          "name": "Stovekraft Ltd",
+          "ticker": "NSE/BSE: STOVEKRAFT",
+          "exposure": "conglomerate",
+          "metrics": "PCB including metal-clad PCB among PLI-approved products",
+          "evidence": "DPIIT PLI beneficiary list, 3 November 2021"
+        }
+      ]
+    },
+    {
+      "id": "driveric",
+      "name": "Driver IC & power semiconductors",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Constant-current controller ICs, MOSFETs, bridge rectifiers and diodes that regulate LED current.",
+      "importDep": "Total for the silicon - no Indian LED driver IC fab; assembly of the board is domestic",
+      "concentration": "Offshore oligopoly of analogue and power semiconductor vendors",
+      "companies": []
+    },
+    {
+      "id": "passives",
+      "name": "Passives & protection components",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Electrolytic and film capacitors, resistors, MOVs and fuses that set driver life and surge survival.",
+      "importDep": "High - electrolytic capacitors and MOVs largely imported; metallized film domestic",
+      "concentration": "Imported electrolytics concentrated in Japan, China, Korea and Taiwan",
+      "companies": [
+        {
+          "name": "Cosmo Films Ltd",
+          "ticker": "NSE/BSE: COSMOFIRST",
+          "exposure": "supplier",
+          "metrics": "Metallized film for capacitors is a PLI-approved LED product line with Rs 32.01 cr committed investment; packaging films remain the core business",
+          "evidence": "DPIIT PLI White Goods beneficiary list, 3 November 2021"
+        }
+      ]
+    },
+    {
+      "id": "magnetics",
+      "name": "Ferrite cores, inductors & transformers",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Wire-wound inductors, drum cores, LED transformers and EMI filters in the driver.",
+      "importDep": "Partial - domestic soft-ferrite and wound-component capacity exists and is PLI-supported",
+      "concentration": "Few organised Indian soft-ferrite makers",
+      "companies": [
+        {
+          "name": "Cosmo Ferrites Ltd",
+          "ticker": "BSE: 500269",
+          "exposure": "direct",
+          "metrics": "PLI beneficiary for ferrite cores and LED transformers with Rs 33.30 cr committed investment; wound components made through its Alisha Coils unit",
+          "evidence": "DPIIT PLI beneficiary list, 3 November 2021; company disclosures on the Alisha Coils unit"
+        },
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "indirect",
+          "metrics": "LED transformers, drum cores and wire-wound inductors in PLI product scope",
+          "evidence": "DPIIT PLI beneficiary list, 3 November 2021"
+        }
+      ]
+    },
+    {
+      "id": "thermomech",
+      "name": "Heat sink, housing, diffuser & base",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Aluminium die-cast or extruded heat sink, plastic housing, PC/PMMA diffuser, lens, gasket and Edison or bayonet cap.",
+      "importDep": "Low - largely domestic metal and plastics; specialty optical grades imported",
+      "concentration": "Fragmented job-work base",
+      "companies": [
+        {
+          "name": "Surya Roshni Ltd",
+          "ticker": "NSE/BSE: SURYAROSNI",
+          "exposure": "direct",
+          "metrics": "Heat sinks, housings and diffusers in PLI product scope",
+          "evidence": "DPIIT PLI beneficiary list, 3 November 2021"
+        },
+        {
+          "name": "Calcom Vision Ltd",
+          "ticker": "BSE: 517236",
+          "exposure": "direct",
+          "metrics": "Mechanical housings, heat sinks and diffusers added to its PLI portfolio after the Rs 25 cr investment",
+          "evidence": "Calcom FY25 annual report"
+        },
+        {
+          "name": "Sahasra Electronic Solutions Ltd",
+          "ticker": "NSE Emerge: SAHASRA",
+          "exposure": "indirect",
+          "metrics": "Metal and plastic fixtures and LED lighting assemblies in the objects of the issue",
+          "evidence": "Sahasra FY25 annual report"
+        }
+      ]
+    },
+    {
+      "id": "smt",
+      "name": "SMT, reflow & moulding equipment",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Screen printers, pick-and-place machines, reflow ovens, wave/selective solder, injection moulding, die-casting and extrusion presses.",
+      "importDep": "Total - no Indian maker of SMT lines, die bonders or wire bonders",
+      "concentration": "Global equipment oligopoly (Japan, China, Korea, Germany)",
+      "companies": []
+    },
+    {
+      "id": "testequip",
+      "name": "Photometric & reliability test equipment",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Integrating spheres, goniophotometers, spectroradiometers, thermal chambers and life-test racks used for LM-79/LM-80 style validation and BIS testing.",
+      "importDep": "Total for instruments; test services partly domestic through BIS-recognised labs",
+      "concentration": "Imported instruments; lab capacity concentrated in a few NABL/BIS-recognised facilities",
+      "companies": []
+    },
+    {
+      "id": "gases",
+      "name": "Industrial & specialty gases",
+      "level": 4,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Nitrogen for inert reflow and storage, argon and hydrogen for upstream epi, ammonia and metal-organics for GaN growth, oxygen and specialty dopants.",
+      "importDep": "Low for bulk gases, total for electronic-grade specialty gases",
+      "concentration": "Bulk gases a domestic oligopoly; electronic specialty gases imported",
+      "companies": [
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Supplies industrial and specialty gases to electronics manufacturing, including nitrogen for soldering and inert atmospheres",
+          "evidence": "Linde India business disclosures; node-level materiality not disclosed [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "certification",
+      "name": "BIS CRS, BEE & EPR compliance",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Compulsory BIS registration per model under IS 16102, IS 10322 and IS 16103, BEE star labelling, e-waste EPR registration and customs verification at import.",
+      "importDep": "None - regulatory, domestic",
+      "concentration": "Single gatekeeper (BIS) with a limited pool of recognised labs",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "lamps",
+        "short": "Lamps"
+      },
+      {
+        "id": "luminaires",
+        "short": "Luminaires"
+      },
+      {
+        "id": "driver",
+        "short": "Driver"
+      },
+      {
+        "id": "lightengine",
+        "short": "Light engine"
+      },
+      {
+        "id": "smart",
+        "short": "Smart"
+      },
+      {
+        "id": "services",
+        "short": "O&M / ESCO"
+      },
+      {
+        "id": "mcpcb",
+        "short": "MCPCB"
+      },
+      {
+        "id": "magnetics",
+        "short": "Magnetics"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Havells India",
+        "ticker": "HAVELLS",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "I",
+          "lightengine": "I",
+          "smart": "I",
+          "services": "I",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Crompton Greaves Consumer",
+        "ticker": "CROMPTON",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "I",
+          "lightengine": "-",
+          "smart": "I",
+          "services": "I",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Bajaj Electricals",
+        "ticker": "BAJAJELEC",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "I",
+          "lightengine": "-",
+          "smart": "-",
+          "services": "I",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Surya Roshni",
+        "ticker": "SURYAROSNI",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "D",
+          "lightengine": "I",
+          "smart": "I",
+          "services": "I",
+          "mcpcb": "I",
+          "magnetics": "I"
+        }
+      },
+      {
+        "name": "Orient Electric",
+        "ticker": "ORIENTELEC",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "D",
+          "lightengine": "-",
+          "smart": "-",
+          "services": "I",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Dixon Technologies",
+        "ticker": "DIXON",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "D",
+          "lightengine": "I",
+          "smart": "D",
+          "services": "-",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Calcom Vision",
+        "ticker": "517236",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "D",
+          "lightengine": "D",
+          "smart": "I",
+          "services": "-",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Sahasra Electronic Solutions",
+        "ticker": "SAHASRA",
+        "cells": {
+          "lamps": "D",
+          "luminaires": "D",
+          "driver": "D",
+          "lightengine": "D",
+          "smart": "-",
+          "services": "-",
+          "mcpcb": "D",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Cosmo Ferrites",
+        "ticker": "500269",
+        "cells": {
+          "lamps": "-",
+          "luminaires": "-",
+          "driver": "S",
+          "lightengine": "-",
+          "smart": "-",
+          "services": "-",
+          "mcpcb": "-",
+          "magnetics": "D"
+        }
+      },
+      {
+        "name": "Stovekraft",
+        "ticker": "STOVEKRAFT",
+        "cells": {
+          "lamps": "C",
+          "luminaires": "C",
+          "driver": "C",
+          "lightengine": "C",
+          "smart": "-",
+          "services": "-",
+          "mcpcb": "C",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "MIC Electronics",
+        "ticker": "MICEL",
+        "cells": {
+          "lamps": "C",
+          "luminaires": "-",
+          "driver": "-",
+          "lightengine": "-",
+          "smart": "-",
+          "services": "-",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Cosmo Films",
+        "ticker": "COSMOFIRST",
+        "cells": {
+          "lamps": "-",
+          "luminaires": "-",
+          "driver": "S",
+          "lightengine": "-",
+          "smart": "-",
+          "services": "-",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Eco Recycling",
+        "ticker": "530643",
+        "cells": {
+          "lamps": "-",
+          "luminaires": "-",
+          "driver": "-",
+          "lightengine": "-",
+          "smart": "-",
+          "services": "S",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      },
+      {
+        "name": "Linde India",
+        "ticker": "LINDEINDIA",
+        "cells": {
+          "lamps": "-",
+          "luminaires": "-",
+          "driver": "S",
+          "lightengine": "-",
+          "smart": "-",
+          "services": "-",
+          "mcpcb": "-",
+          "magnetics": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "LED chips and epi-wafers — 65-70% imported, China about 65% of origin",
+      "risk": "Every Indian lamp and luminaire is exposed to a supply chain the country does not control; a Chinese export restriction or a sapphire/GaN squeeze hits finished-goods output within weeks because there is no alternate qualified source. Resilience class: YEARS for genuine localisation (epi is a 4-5 year build), WEEKS to re-route origin at higher cost.",
+      "oppTitle": "Chip packaging now, epi later",
+      "opp": "Packaging imported dies into emitters is the first rung and already attracts PLI money (Stovekraft LED chips, Uniglobus, Radhika Opto, Surya). A domestic packager with BIS-grade binning and a 2-3 year ramp captures the emitter layer without needing a fab. Epi is a 4-5 year, capital-heavy play that only makes sense with a committed anchor customer and state incentive."
+    },
+    {
+      "title": "Phosphor and rare earths — about 80% from China, no Indian formulator at scale",
+      "risk": "Phosphor sets colour quality and efficacy; a disruption cannot be designed out quickly and cannot be substituted without re-testing every SKU. Resilience class: STRUCTURAL for the powder, YEARS for a qualified alternate.",
+      "oppTitle": "Phosphor formulation on Indian rare-earth feedstock",
+      "opp": "India mines and processes rare-earth sands (IREL) but does not make LED-grade phosphor. A phosphor blending and synthesis line tied to IREL feedstock, qualified against BIS test labs, would be a genuinely defensible niche with few global competitors."
+    },
+    {
+      "title": "Driver ICs and power semiconductors — no Indian fab",
+      "risk": "The control silicon inside every driver is imported; the domestic driver industry is a board-assembly business on imported silicon, so margins and lead times follow global analogue allocation. Resilience class: MONTHS to requalify an alternate IC, YEARS to localise.",
+      "oppTitle": "Driver design houses plus OSAT",
+      "opp": "Design ownership of driver ICs (as Calcom and Sahasra do at board level) plus domestic assembly and test is the realistic entry: design in India, fabricate abroad, package and test locally under the semiconductor mission. The prize is the ~15% of industry profit now leaving as imported silicon."
+    },
+    {
+      "title": "BIS CRS migration to IS 16102 (Part 1):2026 by 2 February 2027",
+      "risk": "Every self-ballasted lamp model must be re-tested and re-registered to the 2026 edition - which adds photobiological safety, ingress protection, abnormal-operation and Edison-cap axial strength tests and extends scope to 60W and battery-fitted lamps. Licences become inoperative after the deadline. Resilience class: WEEKS for a well-resourced brand, MONTHS for the long tail.",
+      "oppTitle": "Test-lab capacity and compliance services",
+      "opp": "The deadline creates a one-off demand spike for BIS-recognised labs and for compliance service providers, and it thins the unorganised tail - which hands share to organised brands and ODMs with regulatory teams. Small brands will pay to piggyback on a compliant ODM's registrations."
+    },
+    {
+      "title": "Price deflation from driver-on-board commoditisation",
+      "risk": "DOB collapsed the driver into the LED board, cutting cost and with it price. Every large listed player reported industry-wide price erosion in FY25 while volumes grew - so revenue is flat in a growing unit market, and margin recovery depends on mix, not volume. Resilience class: STRUCTURAL (a permanent feature of the commodity end).",
+      "oppTitle": "Mix migration: professional, smart, outdoor, export",
+      "opp": "The players moving to B2B, street, flood, high-bay and connected lighting earn materially better margins - Crompton's lighting EBIT margin went from 10.6% to 11.8% in FY25 on mix, with Q4 at 15.9%. The opportunity is to exit the bulb price war rather than win it."
+    },
+    {
+      "title": "Street-light O&M receivables and the EESL model's unwind",
+      "risk": "Municipal energy-service contracts have carried payment risk that surfaced as unpaid dues and degraded assets - GHMC moved to a private 10-year O&M contract after a prolonged dispute with EESL, with more than 70% of fixtures past life. Working capital, not technology, is the binding constraint in this layer. Resilience class: MONTHS (contractual, but slow to resolve).",
+      "oppTitle": "Private performance-based O&M and CCMS",
+      "opp": "The shift from EESL capex to municipal-paid private O&M creates a services pool with annuity economics: Rs 153.60 per light per month over 10 years in Hyderabad, Rs 473 crore of smart street lighting in Delhi, 10.5 lakh lights across 123 Andhra ULBs. Lamps-plus-CCMS-plus-maintenance bundled bids favour players who can finance and monitor."
+    },
+    {
+      "title": "Thin UL-approved metal-core PCB capacity",
+      "risk": "MCPCB is where heat and current meet; UL-approved Indian metal-core fabrication is concentrated in a few facilities, so a demand surge in professional lighting queues behind board availability. Resilience class: MONTHS.",
+      "oppTitle": "MCPCB and laminate expansion",
+      "opp": "PLI explicitly funds PCB including metal-clad PCB (Surya, Stovekraft, Radhika Opto) and laminate (Epitome). A UL-approved MCPCB line serving luminaire makers is a modest-capex, import-substituting node with clear qualification barriers."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Brand, channel & luminaire assembly",
+      "share": 38,
+      "note": "Stays in India; the largest pool but the most price-deflated. Leaders earn 10-16% EBIT on lighting, and distribution reach is the moat.",
+      "leaks": false
+    },
+    {
+      "name": "LED packages & emitters",
+      "share": 20,
+      "note": "Leaks almost entirely to China, Taiwan and Korea; the emitter is 10% of a 9W lamp's BOM with 0% local content in ELCOMA's study.",
+      "leaks": true
+    },
+    {
+      "name": "Driver & power-electronics BOM",
+      "share": 15,
+      "note": "Board assembly is domestic; the IC and MOSFET value leaves. About 31% of a 9W lamp's BOM is imported driving electronics.",
+      "leaks": true
+    },
+    {
+      "name": "Installation, O&M, ESCO & street lighting",
+      "share": 13,
+      "note": "Fastest-growing pool and fully domestic; annuity-style contracts now that municipalities buy O&M directly rather than through EESL capex.",
+      "leaks": false
+    },
+    {
+      "name": "Smart controls, CCMS & lighting software",
+      "share": 9,
+      "note": "Small today but the least commoditised; hardware silicon imported, firmware and integration domestic.",
+      "leaks": false
+    },
+    {
+      "name": "Spares, aftermarket & recycling",
+      "share": 5,
+      "note": "Replacement drivers and modules plus EPR-driven recycling; compulsory under the E-Waste Rules, so volume is regulation-backed.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 2,
+    "opportunity": 3,
+    "competitive": 2,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 3,
+    "valuation": 2,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Lighting EBIT margins run about 10-16% for the leaders (Crompton 11.8% FY25, Surya 9.6% EBITDA, Bajaj lighting segment PBT about 6.6%) while industry value grows about 5% nominal and 41% of a 9W lamp's BOM is imported - so 2, not 3: returns are real but the value-add is capped and prices keep falling.",
+    "opportunity": "ELCOMA implies a 5.0% value CAGR to 2031 and research firms argue 8-14% depending on scope; volume growth, replacement cycles, smart lighting and a live street-lighting pipeline (GHMC Rs 1,720 cr, Delhi Rs 473 cr, Andhra 10.5 lakh lights) support 3 - growth exists but it is price-deflated.",
+    "competitive": "Top three brands hold just under a quarter of 2025 revenue, the rest is a long unorganised tail, switching costs for a bulb buyer are nil and BIS is the only entry gate - 2, because brand and distribution defend share but do not confer pricing power.",
+    "value_chain": "India holds assembly, branding, channel and services; chips (65-70% imported), phosphor (about 80% from China), driver silicon and equipment are offshore - 2, because the domestic position is structurally downstream and PLI has only begun to move the component layer.",
+    "capital": "Assembly capex is modest and PLI subsidises 4-6% of incremental sales; working capital is the real burden, especially in B2B and municipal lighting - 3, since capital is not a barrier to entry but receivables can be.",
+    "technology": "LED technology is mature and the Indian industry is a fast follower; innovation is in driver-on-board cost engineering, smart modules and optics rather than in devices - 2, with localisation of chips and phosphor still 3-5 years out.",
+    "cycle": "FY25 was the trough of a price-erosion cycle with volume growth and flat value; FY25-26 shows margin recovery on mix (Crompton lighting EBIT 10.6% to 11.8%, Q4 at 15.9%), street-lighting order books building and professional lighting growing double digit - 3, an improving but not buoyant point.",
+    "valuation": "Havells trades at about 41-44x earnings against a 5% industry value CAGR, Orient about 30x, Crompton about 28x on screener data with a conflicting trailing-EPS picture after exceptional items, Bajaj not meaningfully profitable on a trailing basis - 2, because expectations for the branded names exceed what the industry's growth can deliver.",
+    "risk": "China supplies 65-77% of chips and lamp imports, phosphor is about 80% Chinese, the BIS standard changes by 2 February 2027, street-light receivables have already defaulted once and commodity prices are deflating - 2, since several of these can hit simultaneously."
+  },
+  "scoreAsOf": "2026-11-29",
+  "footnote": "Phase 1 of a phased dissection. Market size is presented as a range because published estimates differ in scope (ELCOMA covers lighting products; Mordor includes automotive and project lighting; research firms differ by up to 1.9x) - figures are never averaged. Industry-level data comes from industry sources (ELCOMA, DPIIT, TradeStat, BIS, company filings used only where a segment figure is disclosed); company-level figures are as reported in FY25 or FY26 filings and are labelled in the evidence lines. Data labels follow the agent's convention: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market research and commentary, [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [UNAVAILABLE], [CONFLICTING DATA]. Coverage is 9 of 9 categories. Company mapping universe: NSE/BSE only, all exposures including minor conglomerate segments, no outside-universe context per the intake answer.",
+  "derived_from": null,
+  "drill_downs": []
+}
