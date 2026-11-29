@@ -21,8 +21,9 @@ Plus three derived views that rebuild themselves from the industry files:
 | `/ranked` | Industry ranking table, sortable on every column | category scores × `src/data/weights.json` |
 | `/companies` | Company master list, expandable positions | every `companies[]` on every node |
 
-> **The shipped data is sample data.** Six placeholder entries exist so every screen is
-> populated. Replace them with your own research — nothing in the UI is hard-coded to them.
+> **The registry is empty until you publish.** `src/data/industries/` holds the entries —
+> one JSON file per industry, added by the agent as it analyses each one. Every screen reads
+> from those files; nothing in the UI is hard-coded.
 
 ## Stack
 
