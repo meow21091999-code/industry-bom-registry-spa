@@ -1,0 +1,1467 @@
+{
+  "slug": "gear-train-india",
+  "title": "Gear Train",
+  "sector": "Industrial machinery & mobility",
+  "scope": "India — the gear train as a machine sub-system: toothed elements, shafts, bearings, heat treatment, hard finishing, and the machines and tooling that make them",
+  "analysis_date": "2026-11-29",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research — company mapping to listed players",
+  "depth": "Breadth-first Phase 1 (Levels 0–2 full; HIGH-priority nodes expanded)",
+  "summary": "A gear train is the oldest precision sub-system in engineering and India is unusually deep in it: the country cuts, forges, heat-treats and assembles gears for its own vehicles, for wind turbines and for European and American OEMs — Sona Comstar alone holds 8.7% of world differential-gear supply. The gap sits one layer down. India makes the gears but not the gear grinders, not the AAA-class hobs, not the clean bearing steels, and it still imports USD 2.29 bn of HS 8483 transmission hardware a year, 53.8% of it from China. That split — strong conversion capability, thin capital-goods and materials base — is the whole investment story of the node.",
+  "metrics": [
+    {
+      "val": "₹4,040 cr",
+      "label": "INDIA INDUSTRIAL GEARBOX MARKET · FY26",
+      "sub": "value · heavy-duty units above 15 kNm · nominal",
+      "tone": "gold",
+      "bullets": [
+        "Frost & Sullivan, prepared for the Bonfiglioli Transmissions RHP (Oct 2026): the Indian industrial gearbox market grew from ₹3,326 cr in FY23 to ₹4,040 cr in FY26 — a 6.7% value CAGR — and is projected at ₹5,790 cr by FY31, a 7.5% CAGR.",
+        "Product split FY26: helical ₹1,510 cr, planetary ₹1,145 cr, bevel ₹1,015 cr, worm ₹370 cr. Planetary and helical are the growing end; worm is the legacy, price-pressured end.",
+        "Scope boundary: heavy-duty industrial units above 15 kNm only. Gearmotors below 15 kNm are a separate ~₹2,965 cr market in FY26 (same source). Never add the two to a single 'gearbox market' figure without saying so.",
+        "Label: [REPORTED-T2], Frost & Sullivan via the RHP, dated Oct 2026."
+      ]
+    },
+    {
+      "val": "US$2.29 bn",
+      "label": "INDIA IMPORTS · HS 8483 · CY2025",
+      "sub": "transmission shafts, gears, gearboxes, couplings · China 53.8%",
+      "tone": "high",
+      "bullets": [
+        "UN Comtrade data compiled for CY2025: India imported US$2.29 bn of HS 8483 and exported US$2.27 bn — near-balanced in aggregate, which hides the mix: India exports machined and forged components and imports finished gearboxes and commodity gearing.",
+        "China supplied US$1.21 bn, 53.8% of the total; Germany US$316 mn, the US US$128 mn, Italy US$111 mn, Japan US$102 mn.",
+        "Within it, HS 848340 (gears, gear boxes and drives) alone was US$762 mn in CY2025, and HS 848390 (transmission parts) US$524 mn — the latter up 21.5% in CY2025 over CY2024.",
+        "Label: [REPORTED-T2], UN Comtrade via trade-data compilations, CY2025. DGCI&S puts the 2024 total at US$1,977 mn with China at 46.9%, so the Chinese share is rising."
+      ]
+    },
+    {
+      "val": "₹98,700 cr",
+      "label": "DRIVE TRANSMISSION & STEERING · INDIA · FY26",
+      "sub": "13% of ₹7.59 lakh cr auto-component turnover · calculated",
+      "tone": "default",
+      "bullets": [
+        "ACMA's FY26 performance review puts the auto-component industry at ₹7.59 lakh cr (US$85.9 bn), +12.7% YoY, and gives Drive Transmission & Steering a 13% share of component sales by category.",
+        "13% of ₹7,59,234 cr = ₹98,700 cr. [CALCULATED] — the arithmetic is ours, the inputs are ACMA's.",
+        "Scope caution: ACMA's category includes axles, gearboxes, shafts and steering parts together, and covers OEM sales plus aftermarket plus trade balance. A separate industry report (KAMRIT, Aug 2026) sizes OEM transmission components at ₹72,515 cr for FY26. The two differ in scope; do not average them.",
+        "Label: [REPORTED-T2] ACMA, 7 July 2026; the ₹98,700 cr is [CALCULATED]."
+      ]
+    },
+    {
+      "val": "7.5%",
+      "label": "VALUE CAGR · INDUSTRIAL GEARBOXES · FY26–FY31",
+      "sub": "nominal · volume series not published",
+      "tone": "default",
+      "bullets": [
+        "Forecast value CAGR of 7.5% for industrial gearboxes above 15 kNm (₹4,040 cr FY26 to ₹5,790 cr FY31) and 8.0% for gearmotors below 15 kNm (₹2,965 cr to ₹4,350 cr) — both Frost & Sullivan via the Bonfiglioli RHP.",
+        "Horizons: 3-year historic FY23–FY26 was 6.7% value CAGR [CALCULATED from ₹3,326 cr to ₹4,040 cr]; 5-year forecast 7.5%; last-year growth [UNAVAILABLE] — the source gives no FY25 base.",
+        "Volume: [UNAVAILABLE]. No unit series is published for the Indian industrial gearbox market. The only unit figure in the public domain is company-level: Bonfiglioli made 341,133 gearmotors and gearboxes in CY25, which is not the market.",
+        "A wider 'India gear market' estimate of USD 4.4 bn in 2025 growing at 2.59% to 2034 (IMARC, Sep 2026) covers all gears including automotive and is [CONFLICTING DATA] against the industrial-only series — different scope, not different opinion."
+      ]
+    },
+    {
+      "val": "8,000 MW",
+      "label": "DOMESTIC WIND GEARBOX CAPACITY / YEAR",
+      "sub": "NITI Aayog, Mar 2024 · gearbox ≈ 12% of turbine cost",
+      "bullets": [
+        "NITI Aayog's wind-sector manufacturing review puts Indian gearbox capacity at 8,000 MW a year, against 5,200 MW for towers and 11,590 MW for castings, with the gearbox carrying about 12% of wind turbine generator cost.",
+        "Three domestic gearbox sources were named at the time: Flender (Winergy), ZF Wind Power Coimbatore and NGC Transmission Chennai — the last exporting 100% of output.",
+        "Flender has since expanded aggressively: capacity raised from 800 MW to over 16 GW, more than €100 mn invested in four years, a 13.5 MW test rig added in Chennai, and a new generator plant opened August 2026 — with more than half of Indian output exported.",
+        "Label: [REPORTED-T2] NITI Aayog Mar 2024; [REPORTED-T2] Times of India / Flender releases 2024–2026."
+      ]
+    },
+    {
+      "val": "49% + 21%",
+      "label": "GERMANY + JAPAN SHARE OF GEAR-CUTTING MACHINE IMPORTS · 2024",
+      "sub": "no Indian maker of gear grinding machines",
+      "tone": "high",
+      "bullets": [
+        "IndexBox trade analysis for 2024: Germany supplied 49% of India's gear-cutting, gear-grinding and gear-finishing machine imports (US$57 mn), Japan 21% (US$25 mn), China 2.6% — a structural deficit in the highest-value tier.",
+        "Domestic machine builders cover conventional hobbing, shaping and finishing for SME customers; ultra-precision gear grinding, CNC skiving centres and integrated finishing cells are not made in India.",
+        "The gap is officially acknowledged: an ASPIRE/ICAT-funded project exists specifically to develop an indigenous gear grinding machine because 'gear grinding machines are totally imported in the country'.",
+        "Context: India's overall machine-tool import dependence is about 60% of consumption by value in FY26, and critical aggregates — CNC controllers, spindles, ball screws, guideways, servo drives — are largely imported (IMTMA, Oct 2026)."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "A gear train — toothed wheels on shafts, carried in bearings, hardened and ground — is the sub-system that turns speed into torque in every vehicle, gearbox, mill and turbine. India's position is lopsided in a useful way: conversion capability is world class and export-competitive (Sona Comstar 8.7% of global differential gears; RACL exporting 75% of a ₹512 cr turnover to Europe), while the inputs that set quality — grinders, AAA hobs, clean bearing steels, vacuum carburising lines — are imported."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Gear grinding and hard-finishing machines: no Indian OEM at all, Germany 49% and Japan 21% of imports — resilience YEARS, because a machine-tool franchise is a decade-long build.",
+        "Gear steel at the clean end: 20MnCr5-class bar is domestic, but bearing steels, large-section hardenability and aerospace/defence alloys are imported — MONTHS to YEARS depending on grade approval.",
+        "Bearings: about 40% of Indian bearing demand is imported and China is 44.5% of bearing imports; tapered and large-bore gearbox bearings sit with foreign-owned leaders — MONTHS.",
+        "China's share of HS 8483 imports rose from 46.9% in 2024 to 53.8% in 2025 — commodity gearing and finished gearboxes arrive cheaper than Indian cost of capital allows — STRUCTURAL price pressure.",
+        "Skills: gear metrology, grinding operators and heat-treat metallurgists are certification-gated (IATF 16949, AS9100 for defence) and cannot be bought quickly at any price — YEARS."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Industrial gearboxes and gearmotors keep the best margins in the chain: Elecon's gear division earned 18.8% EBIT in FY26 and Triveni's high-speed gear business about 35% PBIT — engineering, not metal, is what is paid for.",
+        "Bonfiglioli's listing (23 Oct 2026) crystallised the concentration: about 25% of low/medium-duty gearboxes, 32% of off-highway drives and 68% of Indian wind drives by value sit in one company — a royalty-paying subsidiary of an Italian parent.",
+        "Automotive transmission gears are the biggest revenue pool and the thinnest: Him Teknoforge 10% EBITDA, Hi-Tech Gears 14.7%, Shivam Autotech loss-making on working capital — scale and export mix decide who survives.",
+        "The imported pools are the visible ones: gear grinders, AAA-class tooling, special bearing steels and vacuum furnaces all leave the country as capital goods, not as components.",
+        "Aftermarket and service is the under-owned annuity — Him Teknoforge's KAG brand in auto, OEM service arms in industrial gearboxes — riding a ₹1.08 lakh cr auto-component aftermarket growing 9%.",
+        "EVs do not kill the gear train, they re-cut it: single-speed reduction gears and differential assemblies carry more precision content per vehicle, and 70% of Sona Comstar's ₹23,700 cr order book is electric."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Industrial gearboxes above 15 kNm: ₹4,040 cr in FY26, 7.5% nominal value CAGR to ₹5,790 cr by FY31 [REPORTED-T2, Frost & Sullivan via Bonfiglioli RHP, Oct 2026].",
+        "Gearmotors below 15 kNm: ₹2,965 cr FY26 to ₹4,350 cr FY31, 8.0% CAGR [CALCULATED from RHP figures].",
+        "Historic: 6.7% value CAGR FY23–FY26 [CALCULATED, ₹3,326 cr to ₹4,040 cr]. Last-year growth [UNAVAILABLE] — no FY25 base published.",
+        "Volume CAGR: [UNAVAILABLE]. No unit series exists for the Indian industrial gearbox market; growth is quoted in value only, so price/mix versus physical volume cannot be separated from public data.",
+        "Broader India gear market (all gears, including automotive): USD 4.4 bn 2025 to USD 5.6 bn 2034, 2.59% CAGR [REPORTED-T3, IMARC Sep 2026] — a different scope and a much slower rate than the industrial series. Shown side by side, never averaged."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "The chain is: alloy bar or forging → soft machining (hobbing, shaping, skiving) → case carburise and quench → hard finish (grind, hone, shave, lap) → inspect (profile, lead, pitch, contact pattern) → assemble and test.",
+        "Distortion at heat treatment decides how much stock the grinder must remove — which is why vacuum carburising with high-pressure gas quench (10–16 bar N₂/He) is displacing atmosphere furnaces at automotive tier-1s.",
+        "Indian furnace builders (Therelek, Lakshmi Vacuum, Trimurti, Bharat Gears) now supply atmosphere and some vacuum carburising lines; European OEMs (Seco/Warwick, ECM, Ipsen, ALD) still hold the highest-specification end.",
+        "Metrology is the quiet gatekeeper: a plant cannot certify DIN/ISO gear class or PPAP a new part without Klingelnberg, Gleason or Zeiss measuring equipment, all imported."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "Bonfiglioli Transmissions listed 23 Oct 2026 at ₹586 (flat), ₹11,017 cr market cap, entirely an offer for sale — the first listed pure-play Indian gearbox franchise, now with quarterly disclosure to test the concentration story.",
+        "Triveni's Power Transmission Business (₹340 cr FY26, ~35% PBIT margin) was demerged into Triveni Power Transmission Ltd with effect from 1 April 2026 and will be accounted in FY27 — check the listing status of the new entity before mapping it.",
+        "PLI-Auto (₹25,938 cr, FY23–FY27) pays 8–13% on non-EV advanced automotive technology components and 13–18% on EV/H2 components, with a 50% domestic value-addition test — the main live subsidy for localising transmission hardware.",
+        "EV mix: Sona Comstar's BEV share fell to 35% in FY26 from 36% after rare-earth magnet export controls and a customer-model weakness — a reminder that the electrification tailwind is not monotonic.",
+        "Elecon's gear revenue fell 3.6% in FY26 on deferred deliveries while its order book rose 53% — order-book-led recovery is the claim to test in FY27."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Gear grinding and hard-finishing machines: NO COVERAGE IN SELECTED UNIVERSE. No Indian listed maker; nearest proxies are general CNC builders (Jyoti CNC, Macpower CNC) and the unlisted Gleason Works India.",
+        "Synchroniser rings, dog clutches and shift hardware: NO COVERAGE. No listed Indian pure-play; nearest are transmission-gear makers with in-house assembly.",
+        "Gear metrology: NO COVERAGE. Klingelnberg, Gleason and Zeiss instruments are imported; no Indian listed supplier.",
+        "Gear design software: NO COVERAGE. KISSsoft, Romax, MASTA and Gleason KBE are all foreign.",
+        "Large wind-gearbox bearings and castings: partial coverage only, via bearing makers whose large-bore lines are thin and foundries that cannot yet scale to current turbine sizes."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[Gear train · India] --> B[Toothed elements: spur / helical / bevel / planetary]\n  A --> C[Shafts, splines & keys]\n  A --> D[Bearings]\n  A --> E[Housing, casing & lubrication]\n  A --> F[Heat treatment & hard finishing]\n  A --> G[Machine tools & tooling]\n  A --> H[Inspection & validation]\n  A --> I[Systems: industrial gearbox, wind drive, e-axle, marine]\n  A --> J[Aftermarket, service & scrap]\n  B --> B1[Gear body & teeth]\n  B --> B2[Case-hardening gear steel]\n  B --> B3[Forged or rolled blank]\n  B --> B4[Mesh geometry: module, pressure angle, helix]\n  C --> C1[Input / output / lay shaft]\n  C --> C2[Spline & keyway]\n  C --> C3[Shaft steel]\n  D --> D1[Tapered roller]\n  D --> D2[Cylindrical / needle roller]\n  D --> D3[Bearing steel & cages]\n  E --> E1[Cast or fabricated housing]\n  E --> E2[Gear oil, seals, breathers]\n  F --> F1[Carburise / carbonitride / nitride]\n  F --> F2[Press quench & fixture hardening]\n  F --> F3[Grind, hone, shave, lap]\n  F --> F4[Shot peen & surface finish]\n  G --> G1[Hobbing, shaping, skiving machines]\n  G --> G2[Gear grinding machines]\n  G --> G3[Hobs, shaper & shaving cutters, bevel blades]\n  G --> G4[Carburising & vacuum furnaces]\n  H --> H1[Gear measuring centre]\n  H --> H2[NDT: MPI, UT, crack detection]\n  H --> H3[Back-to-back load test rig]\n  I --> I1[Industrial gearbox & gearmotor]\n  I --> I2[Wind gearbox, yaw & pitch drive]\n  I --> I3[EV reduction gear & e-axle]\n  I --> I4[High-speed, marine & defence gearing]\n  J --> J1[Spares & overhaul]\n  J --> J2[Condition monitoring]\n  J --> J3[Scrap & alloy recovery]\n  B2 -.-> K[Imported: clean bearing & special alloys]\n  G2 -.-> L[Imported: Germany 49%, Japan 21%]\n  D3 -.-> M[Imported: about 40% of demand]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Iron ore, coking coal, scrap and alloying elements — manganese, chromium, nickel, molybdenum.** India is long on iron ore and scrap and short on nickel, molybdenum and cobalt, so the alloying package that makes a gear steel hardenable arrives as import. No gear plant buys ore; it buys bar, which is why this tier captures little value and sets a floor on cost."
+    },
+    {
+      "tier": "Refining & specialty material",
+      "body": "**Case-hardening alloy steel bar and billet — 20MnCr5 and 16MnCr5 as the volume grades, EN353/SAE 8620 for heavier duty, nitriding steels for special cases.** Domestic mills (Kalyani Steels, Mukand, Sunflag, SAarloha, SAIL Salem, VISL Bhadravathi) cover the mainstream; the clean bearing grades and large-section alloys come from Japan, Germany, Austria and Sweden. This is where gear fatigue life is decided, before a tooth is cut.",
+      "suppliers": "Kalyani Steels · Mukand · Sunflag Iron & Steel · SAIL · JSW Steel"
+    },
+    {
+      "tier": "Component forming",
+      "body": "**Forged, ring-rolled or bar-cut gear blanks, then soft machining.** Closed-die forging sets grain flow along the tooth; hobbing, shaping and skiving cut the space. India's forging base is genuinely world scale — Bharat Forge, Ramkrishna Forgings and Happy Forgings all cut gears in-house to DIN 3962 class 7–9.",
+      "suppliers": "Bharat Forge · Ramkrishna Forgings · Happy Forgings · Him Teknoforge · Sona Comstar"
+    },
+    {
+      "tier": "Thermal & surface engineering",
+      "body": "**Case carburising at 900–950°C to a 0.8–1.5 mm case of 58–62 HRC over a 30–45 HRC core, then quench, then temper.** Vacuum carburising with 10–16 bar gas quench is displacing atmosphere lines because it removes intergranular oxidation and cuts distortion — which directly reduces the grinding stock the next tier has to remove.",
+      "suppliers": "Bharat Gears (furnaces) · Therelek · Lakshmi Vacuum · Trimurti · Seco/Warwick (imported)"
+    },
+    {
+      "tier": "Hard finishing & metrology",
+      "body": "**Grind, hone, shave, lap and superfinish to DIN/ISO quality 5–7, then measure profile, lead, pitch and contact pattern.** This is the tier India does not own: the machines are imported from Germany and Japan, the measuring centres from Klingelnberg, Gleason and Zeiss. It is also the tier that decides whether an Indian gear can go into a European EV or a naval gearbox.",
+      "suppliers": "Reishauer · Kapp Niles · Gleason · Liebherr · Klingelnberg (all imported)"
+    },
+    {
+      "tier": "Subassembly & system",
+      "body": "**Gear sets on shafts in bearings inside a housing, with lubrication and shift elements — sold as a gearbox, gearmotor, e-axle, wind drive or marine gear.** Value capture concentrates here because qualification, not machining, is the barrier: once a gearbox is designed into an OEM platform, replacement means re-testing and re-validation.",
+      "suppliers": "Bonfiglioli · Elecon · Shanthi Gears · Triveni · Sona Comstar"
+    },
+    {
+      "tier": "Final product & OEM",
+      "body": "**Vehicles, machine tools, mills, turbines, ships.** The gear train is a cost line to these buyers and a reliability line to their customers, which is why they pay for validated suppliers and audit them annually under IATF 16949 or AS9100."
+    },
+    {
+      "tier": "Distribution, aftermarket & end-of-life",
+      "body": "**Spares, overhauls, condition monitoring, retrofits and eventually scrap.** Auto aftermarket is ₹1.08 lakh cr in FY26 (+9%); industrial gearbox service is an OEM annuity; gear scrap and swarf return to the melt with nickel, molybdenum and chromium still in them."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "gearsets",
+      "name": "Toothed elements — spur, helical, bevel and planetary sets",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The gear pair itself: pinion and wheel, external and internal teeth, sun-planet-annulus sets. Sets torque density, ratio, noise and fatigue life, and is the node India is globally competitive at.",
+      "importDep": "Low for cut gears; high for the precision grades above DIN 6 and for large spiral-bevel sets",
+      "concentration": "Fragmented across automotive tier-2 and job-work shops; organised leaders hold platform-specific positions rather than market share",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "8.7% of global differential gears in CY25; differential gears 11% and differential assemblies 17% of FY26 revenue; India share 55–60% PV, 80–90% CV, 75–85% tractors",
+          "evidence": "Sona Comstar FY26 annual report and Q4 FY26 earnings presentation, 30 Apr 2026"
+        },
+        {
+          "name": "RACL Geartech Ltd",
+          "ticker": "NSE/BSE: RACLGEAR",
+          "exposure": "direct",
+          "metrics": "FY26 consolidated revenue ₹512 cr (+20.6%), 75% exports, Europe 69%; transmission gears and shafts, 1,600+ SKUs, 29 customers",
+          "evidence": "RACL FY26 annual report and Q4 FY26 earnings call, 12 Jun 2026"
+        },
+        {
+          "name": "Shivam Autotech Ltd",
+          "ticker": "NSE/BSE: SHIVAMAUTO",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹410 cr, down from ₹454 cr; management cites working-capital constraints limiting capacity — the clearest margin-of-survival case in the node",
+          "evidence": "Shivam Autotech FY26 annual report, Board Report"
+        },
+        {
+          "name": "The Hi-Tech Gears Ltd",
+          "ticker": "NSE/BSE: HITECHGEAR",
+          "exposure": "direct",
+          "metrics": "FY25 consolidated revenue ₹927 cr, down 16.3% YoY; EBITDA margin 14.7%; five plants including Canada and USA",
+          "evidence": "Hi-Tech Gears Q4 and FY25 earnings presentation, 30 May 2025"
+        },
+        {
+          "name": "GNA Axles Ltd",
+          "ticker": "NSE/BSE: GNA",
+          "exposure": "direct",
+          "metrics": "FY25 revenue ₹1,540 cr; exports ₹840 cr (55%) against domestic ₹672 cr; CV and tractor gears, shafts and axle assemblies",
+          "evidence": "GNA Axles FY25 annual report"
+        },
+        {
+          "name": "Him Teknoforge Ltd",
+          "ticker": "NSE/BSE: HIMTEK",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹435 cr (+8%), PAT ₹13 cr (+29%); gears, shafts, gearbox assemblies; 84% domestic, aftermarket under the KAG brand",
+          "evidence": "Him Teknoforge FY26 press release, 8 Jun 2026"
+        },
+        {
+          "name": "Bharat Gears Ltd",
+          "ticker": "NSE/BSE: BHARATGEAR",
+          "exposure": "direct",
+          "metrics": "Listed gear maker that also builds its own heat-treating equipment — mesh-belt carburising lines and atmosphere systems — a rare case of process-equipment capability inside a component maker",
+          "evidence": "Bharat Gears website, heat-treating equipment and systems page, accessed Nov 2026"
+        },
+        {
+          "name": "Ramkrishna Forgings Ltd",
+          "ticker": "NSE/BSE: RKFORGE",
+          "exposure": "indirect",
+          "metrics": "FY26 consolidated revenue ₹4,238 cr; in-house gear cutting to DIN 3962 class 8–9 at hobbing and class 7 after shaving; 62 new gear-cutting developments in FY26",
+          "evidence": "Ramkrishna Forgings FY26 annual report"
+        }
+      ]
+    },
+    {
+      "id": "gearsteel",
+      "name": "Case-hardening gear steel — 20MnCr5, 16MnCr5, EN353, SAE 8620",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Low-carbon alloy bar or billet with 0.14–0.22% base carbon that carburises to a hard case over a tough core. Cleanliness — oxide inclusions, banding, hardenability scatter — sets pitting and bending fatigue life before any machining starts.",
+      "importDep": "Mainstream 20MnCr5-class bar is domestic; clean bearing steels, large-section hardenability, aerospace and defence alloys are imported from Japan, Germany, Austria, Sweden and Korea",
+      "concentration": "A handful of domestic alloy-steel mills plus a stockist layer; imports concentrated in five countries",
+      "companies": [
+        {
+          "name": "Kalyani Steels Ltd",
+          "ticker": "NSE/BSE: KSL",
+          "exposure": "supplier",
+          "metrics": "Forging-quality alloy steel bars and billets from Pune (Mundhwa) and Hospet; the reference domestic source for gear and forging grades",
+          "evidence": "Forging industry supply-chain compilation, forgingindustry.in, accessed Nov 2026"
+        },
+        {
+          "name": "Mukand Ltd",
+          "ticker": "NSE/BSE: MUKANDLTD",
+          "exposure": "supplier",
+          "metrics": "Alloy steel bars and wire rods for gears, axles, crankshafts and transmission shafts; Hospet steelmaking",
+          "evidence": "Mukand FY25 annual report, alloy steel section"
+        },
+        {
+          "name": "Sunflag Iron & Steel Co Ltd",
+          "ticker": "NSE/BSE: SUNFLAG",
+          "exposure": "supplier",
+          "metrics": "Forging and spring steels, alloy bars from Bhandara and Nagpur; named as a forging-steel source for the gear and shaft chain",
+          "evidence": "Forging industry supply-chain compilation, forgingindustry.in, accessed Nov 2026"
+        },
+        {
+          "name": "JSW Steel Ltd",
+          "ticker": "NSE/BSE: JSWSTEEL",
+          "exposure": "conglomerate",
+          "metrics": "Supplies carbon and alloy grades into the forging chain; gear steel is a minor segment of a diversified steel business",
+          "evidence": "Forging industry supply-chain compilation, forgingindustry.in; segment attribution [INFERENCE]"
+        },
+        {
+          "name": "Steel Authority of India Ltd",
+          "ticker": "NSE/BSE: SAIL",
+          "exposure": "conglomerate",
+          "metrics": "SAIL Salem is named among alloy steel suppliers to the auto-component ancillary chain; immaterial to group revenue",
+          "evidence": "Automotive steel supply-chain note, ASC Forging, Jul 2026"
+        }
+      ]
+    },
+    {
+      "id": "forging",
+      "name": "Gear blanks — forged, ring-rolled and machined",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Produces near-net gear blanks with grain flow aligned to the tooth and enough stock left for hobbing and grinding. Blank quality determines how much expensive hard finishing is needed.",
+      "importDep": "Domestic and export-competitive; large wind-gearbox forgings and some precision blanks still imported",
+      "concentration": "Consolidated at the top — three or four large forgers — with a long job-work tail",
+      "companies": [
+        {
+          "name": "Bharat Forge Ltd",
+          "ticker": "NSE/BSE: BHARATFORGE",
+          "exposure": "indirect",
+          "metrics": "FY26 consolidated revenue ₹16,812 cr; industrial business ₹2,522 cr (+8.4%); a major supplier of transmission and driveline components into steel, power, cement and mining",
+          "evidence": "Bharat Forge FY26 Board's Report and Q4 FY26 results"
+        },
+        {
+          "name": "Happy Forgings Ltd",
+          "ticker": "NSE/BSE: HAPPYFORGE",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹1,546 cr (+9.8%), EBITDA margin 30.4%; makes wind gearbox housings, output shafts and planetary carriers, plus e-axle components",
+          "evidence": "Happy Forgings Q4 FY26 results release and FY26 annual report"
+        },
+        {
+          "name": "Ramkrishna Forgings Ltd",
+          "ticker": "NSE/BSE: RKFORGE",
+          "exposure": "direct",
+          "metrics": "FY26 consolidated revenue ₹4,238 cr; 43,626 tonnes forged; gear cutting in-house with 62 new gear developments in the year",
+          "evidence": "Ramkrishna Forgings FY26 annual report"
+        },
+        {
+          "name": "Him Teknoforge Ltd",
+          "ticker": "NSE/BSE: HIMTEK",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹435 cr from forgings and finished transmission, differential, steering and suspension components",
+          "evidence": "Him Teknoforge FY26 press release, 8 Jun 2026"
+        }
+      ]
+    },
+    {
+      "id": "shafts",
+      "name": "Shafts, splines, lay shafts and keys",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Carries torque between gears and out to the load; splines and keyways index the gear to the shaft and transmit the full torque through a small section, so shaft steel and heat treatment matter as much as the gear.",
+      "importDep": "Domestic",
+      "concentration": "Fragmented; integrated with gear making in most plants",
+      "companies": [
+        {
+          "name": "GNA Axles Ltd",
+          "ticker": "NSE/BSE: GNA",
+          "exposure": "direct",
+          "metrics": "FY25 revenue ₹1,540 cr; shafts and axle assemblies are core products, with exports at 55% of revenue",
+          "evidence": "GNA Axles FY25 annual report"
+        },
+        {
+          "name": "RACL Geartech Ltd",
+          "ticker": "NSE/BSE: RACLGEAR",
+          "exposure": "direct",
+          "metrics": "Transmission shafts alongside gears; FY26 revenue ₹512 cr, 75% exports",
+          "evidence": "RACL FY26 annual report"
+        },
+        {
+          "name": "The Hi-Tech Gears Ltd",
+          "ticker": "NSE/BSE: HITECHGEAR",
+          "exposure": "direct",
+          "metrics": "Precision gears, shafts and transmission components; FY25 revenue ₹927 cr",
+          "evidence": "Hi-Tech Gears FY25 earnings presentation"
+        }
+      ]
+    },
+    {
+      "id": "bearings",
+      "name": "Gearbox bearings — tapered, cylindrical, needle and ball",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Locates the shaft, carries radial and axial tooth loads and sets the mesh alignment that decides noise, efficiency and life. A gearbox fails at its bearings more often than at its teeth.",
+      "importDep": "About 40% of Indian bearing demand is imported; China about 44.5% of bearing imports; special-purpose and large-bore bearings largely imported because volumes do not justify local tooling",
+      "concentration": "Top five hold about 80% of the Indian bearing market — SKF, Schaeffler, NEI/NBC, Timken, NRB — with Timken leading tapered roller and NRB needle roller",
+      "companies": [
+        {
+          "name": "Schaeffler India Ltd",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "supplier",
+          "metrics": "Among the top two bearing suppliers by share; leads cylindrical and spherical roller bearings used in gearboxes and mining equipment",
+          "evidence": "Bearing industry note (JM Financial, via Rolex Rings IPO note) and Mathmarkets sector review, 21 Nov 2026"
+        },
+        {
+          "name": "SKF India Ltd",
+          "ticker": "NSE/BSE: SKFINDIA",
+          "exposure": "supplier",
+          "metrics": "Largest single share of the Indian bearing market (about 19%) and over 40% of the ball-bearing segment; also supplies seals into gearbox assemblies",
+          "evidence": "Bearing market share tables, JM Financial via Rolex Rings IPO note; Mathmarkets review, Nov 2026"
+        },
+        {
+          "name": "Timken India Ltd",
+          "ticker": "NSE/BSE: TIMKEN",
+          "exposure": "supplier",
+          "metrics": "Leader in tapered roller bearings — the workhorse bearing of gearboxes and wheel hubs — with 50–65% share in that segment and a strong railway franchise",
+          "evidence": "Bearing segment note, JM Financial via Rolex Rings IPO note; Mathmarkets review, Nov 2026"
+        },
+        {
+          "name": "NRB Bearings Ltd",
+          "ticker": "NSE/BSE: NRBBEARING",
+          "exposure": "supplier",
+          "metrics": "Dominant in needle roller bearings, the segment used in gearboxes and transmissions",
+          "evidence": "Bearing segment note, JM Financial via Rolex Rings IPO note"
+        },
+        {
+          "name": "Harsha Engineers International Ltd",
+          "ticker": "NSE/BSE: HARSHA",
+          "exposure": "supplier",
+          "metrics": "Bearing cages and stampings — a tier-2 input to every bearing maker; cage supply is a quiet constraint on bearing capacity",
+          "evidence": "Harsha Engineers industry research report on bearings, cages and stampings, accessed Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "housing",
+      "name": "Housing, casing, castings and mounts",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Holds bearing bores in alignment, contains the oil, dissipates heat and mounts the unit to the machine or chassis. Misalignment here destroys the gear set regardless of gear quality.",
+      "importDep": "Domestic castings and fabrications; large wind-gearbox castings constrained by size and order visibility",
+      "concentration": "Fragmented foundry base; NITI Aayog notes low volumes make it hard for Indian suppliers to upgrade to ever-larger turbine castings",
+      "companies": [
+        {
+          "name": "Nelcast Ltd",
+          "ticker": "NSE/BSE: NELCAST",
+          "exposure": "indirect",
+          "metrics": "Commercial-vehicle castings including transmission and axle housings; gear-train exposure is indirect through driveline castings",
+          "evidence": "Company product scope; gear-train attribution [INFERENCE]"
+        },
+        {
+          "name": "Kirloskar Ferrous Industries Ltd",
+          "ticker": "NSE/BSE: KIRLFER",
+          "exposure": "indirect",
+          "metrics": "Grey-iron and machined castings for automotive and industrial use; housing and casing supply [INFERENCE] — segment not disclosed by gear application",
+          "evidence": "Company product scope; attribution [INFERENCE]"
+        },
+        {
+          "name": "Happy Forgings Ltd",
+          "ticker": "NSE/BSE: HAPPYFORGE",
+          "exposure": "supplier",
+          "metrics": "Supplies wind gearbox housings, output shafts and planetary carriers — the structural side of a wind gear train",
+          "evidence": "Happy Forgings FY26 annual report product portfolio"
+        }
+      ]
+    },
+    {
+      "id": "lubrication",
+      "name": "Lubrication, sealing and filtration",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The oil film separates the teeth and carries away heat; additives suppress micropitting and scuffing; seals keep the oil in and grit out. Cheap inputs that decide expensive failures.",
+      "importDep": "Base oils and blending domestic; high-performance industrial gear oils, speciality seals and some additives imported",
+      "concentration": "Lubricants are an oligopoly of state-owned and private blenders; seals concentrated in a few global brands",
+      "companies": [
+        {
+          "name": "Castrol India Ltd",
+          "ticker": "NSE/BSE: CASTROLIND",
+          "exposure": "supplier",
+          "metrics": "Industrial and automotive lubricants including gear oils; gear-train exposure is a segment of a lubricants business, not disclosed separately [INFERENCE]",
+          "evidence": "Company product scope; segment attribution [INFERENCE]"
+        },
+        {
+          "name": "Savita Oil Technologies Ltd",
+          "ticker": "NSE/BSE: SOTL",
+          "exposure": "supplier",
+          "metrics": "Industrial and transformer oils plus lubricants; supplies the oil and quench side of the chain [INFERENCE]",
+          "evidence": "Company product scope; segment attribution [INFERENCE]"
+        },
+        {
+          "name": "SKF India Ltd",
+          "ticker": "NSE/BSE: SKFINDIA",
+          "exposure": "supplier",
+          "metrics": "Seals and lubrication solutions alongside bearings; the same customer buys both",
+          "evidence": "SKF India product portfolio; seal supply to gearbox assemblies [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "shift",
+      "name": "Synchronisers, dog clutches and shift elements",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Engages and disengages ratios: synchroniser rings and cones, sliding sleeves, shift forks and, in automatics, clutch packs and hydraulic or electric actuators.",
+      "importDep": "Assembled domestically inside gearboxes; friction materials and some automatic-transmission hardware imported",
+      "concentration": "Few specialists; automatic-transmission hardware concentrated with global tier-1s — ACMA and McKinsey flag CVT and DCT hardware as a high-import-dependence area",
+      "companies": []
+    },
+    {
+      "id": "heattreat",
+      "name": "Heat treatment — carburising, carbonitriding, nitriding, press quenching",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Diffuses carbon into the tooth surface at 900–950°C, quenches to a 58–62 HRC martensitic case over a 30–45 HRC core, then tempers. Also sets distortion, which sets how much grinding stock — and grinding cost — the next step carries.",
+      "importDep": "Atmosphere carburising furnaces largely domestic; vacuum carburising with 10–16 bar high-pressure gas quench and sealed-quench lines largely imported from Poland, Germany and Italy; carburising and quench gases domestic",
+      "concentration": "Split between Indian furnace builders and European OEMs at the high-specification end",
+      "companies": [
+        {
+          "name": "Bharat Gears Ltd",
+          "ticker": "NSE/BSE: BHARATGEAR",
+          "exposure": "supplier",
+          "metrics": "Builds conveyor mesh-belt furnace lines (200–2,500 kg/hr) and endothermic atmosphere systems for carburising and carbonitriding, alongside its own gear business",
+          "evidence": "Bharat Gears heat-treating equipment page, accessed Nov 2026"
+        },
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Supplies nitrogen, argon, helium, hydrogen and acetylene/propane to heat treaters — the gas package behind every vacuum carburising line [INFERENCE on gear-shop volumes]",
+          "evidence": "Linde India product scope; gear-industry volumes not disclosed"
+        }
+      ]
+    },
+    {
+      "id": "hardfinish",
+      "name": "Hard finishing — grinding, honing, shaving, lapping, superfinishing",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Corrects heat-treat distortion and cuts the final tooth geometry that governs noise, contact pattern and load capacity at DIN/ISO quality 5–7. The single most capability-defining step in gear making.",
+      "importDep": "Effectively 100% imported machines — gear grinding machines are not manufactured in India, a gap acknowledged by an ASPIRE/ICAT-funded indigenous development project",
+      "concentration": "Reishauer, Kapp Niles, Gleason, Liebherr and Mitsubishi dominate globally; Gleason operates an Indian works but there is no Indian-owned gear grinder maker",
+      "companies": []
+    },
+    {
+      "id": "machines",
+      "name": "Gear cutting and grinding machine tools",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Hobbing, shaping, skiving, broaching and grinding machines — the capital goods that set achievable gear quality, cycle time and unit cost.",
+      "importDep": "Gear-cutting machine imports were 49% German and 21% Japanese by value in 2024; India's overall machine-tool import dependence is about 60% of consumption, with CNC controllers, spindles, ball screws, guideways and servo drives largely imported",
+      "concentration": "Global oligopoly (Gleason, Liebherr, Kapp Niles, Reishauer, Mitsubishi, DMG Mori); Indian builders serve conventional hobbing and shaping for SME customers",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation Ltd",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "indirect",
+          "metrics": "India's largest listed CNC machine-tool builder, but its range is turning, milling, VMC and HMC — it does not make dedicated gear-cutting or gear-grinding machines [INFERENCE on product scope]",
+          "evidence": "Company product range; gear-machine absence noted against IndexBox gear-cutting machine import data, 2026"
+        },
+        {
+          "name": "Macpower CNC Machines Ltd",
+          "ticker": "NSE/BSE: MACPOWER",
+          "exposure": "indirect",
+          "metrics": "Listed CNC builder serving general machining; no gear-specific machine in the disclosed range [INFERENCE]",
+          "evidence": "Company product range; attribution [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Gear cutting tools and abrasives — hobs, shaper cutters, shaving cutters, bevel blades, grinding worms",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Consumable tooling that cuts the tooth space. Tool accuracy class (AAA/AA/A per DIN 3968) caps the quality the machine can deliver, so tooling is a capability gate, not a consumable.",
+      "importDep": "Domestic for HSS hobs, shaper and shaving cutters up to AA class; powder-metallurgy HSS, solid carbide hobs, AAA-class hobs and bevel cutter blades largely imported",
+      "concentration": "Fragmented domestic tool shops (CMH Tools in JV with Saacke, Super Hobs, LMT Tools India, Motherson Advanced Tooling) against global leaders Saacke, Gleason, LMT and Klingelnberg",
+      "companies": [
+        {
+          "name": "Grindwell Norton Ltd",
+          "ticker": "NSE/BSE: GRINDWELL",
+          "exposure": "supplier",
+          "metrics": "Abrasives and superabrasives — grinding wheels and vitrified/CBN products used in gear grinding and honing; gear-specific volume not disclosed [INFERENCE]",
+          "evidence": "Company product scope; segment attribution [INFERENCE]"
+        },
+        {
+          "name": "Carborundum Universal Ltd",
+          "ticker": "NSE/BSE: CUMI",
+          "exposure": "supplier",
+          "metrics": "Abrasives, superabrasives and ceramics; a domestic source of grinding media for hard finishing [INFERENCE on gear-shop share]",
+          "evidence": "Company product scope; segment attribution [INFERENCE]"
+        },
+        {
+          "name": "Kennametal India Ltd",
+          "ticker": "NSE/BSE: KENNAMETAL",
+          "exposure": "supplier",
+          "metrics": "Cutting tools and hard-metal tooling for machining cells around gear production; not a gear-hob specialist [INFERENCE]",
+          "evidence": "Company product scope; attribution [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "metrology",
+      "name": "Gear metrology and inspection",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Measures profile, lead, pitch, runout and contact pattern. Without a gear measuring centre a plant cannot certify DIN/ISO class, close a PPAP or prove a change to an OEM.",
+      "importDep": "Imported — Klingelnberg, Gleason and Zeiss instruments; Indian tool rooms and gear plants buy imported measuring centres",
+      "concentration": "Global oligopoly of three",
+      "companies": []
+    },
+    {
+      "id": "consumables",
+      "name": "Process consumables and industrial gases",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Cutting oils, quench oils and polymers, carburising gas (acetylene, propane, endothermic gas), nitrogen, argon and helium for gas quench, ammonia for nitriding, phosphating and coating chemicals, and shot-peening media.",
+      "importDep": "Gases and base oils domestic; speciality quenchants, coating chemicals and helium imported",
+      "concentration": "Industrial gases concentrated in three suppliers; lubricant blending competitive",
+      "companies": [
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Bulk and packaged industrial gases including nitrogen, argon and helium used in vacuum carburising and gas quenching [INFERENCE on gear-shop volumes]",
+          "evidence": "Company product scope; gear-industry volumes not disclosed"
+        },
+        {
+          "name": "Castrol India Ltd",
+          "ticker": "NSE/BSE: CASTROLIND",
+          "exposure": "supplier",
+          "metrics": "Cutting and quenching fluids plus gear oils; a supplier to the machining and heat-treat steps [INFERENCE]",
+          "evidence": "Company product scope; segment attribution [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "igeabox",
+      "name": "Industrial gearboxes and gearmotors",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Enclosed gear trains for steel, cement, power, mining, material handling, sugar and water — helical, bevel-helical, planetary and worm units, plus gearmotors. The node where qualification and application engineering, not machining, set the price.",
+      "importDep": "Largely domestic for standard units; imported for very large custom drives, high-speed turbo gears and some precision servo gearboxes, with cheap Chinese worm units pressing the commodity end",
+      "concentration": "Organised segment concentrated — Bonfiglioli about 25% of low/medium-duty gearboxes below 15 kNm; Elecon and Shanthi lead heavy-duty; a long unorganised worm-gearbox tail competes on price",
+      "companies": [
+        {
+          "name": "Bonfiglioli Transmissions Ltd",
+          "ticker": "NSE/BSE: BONFIGLIOLI",
+          "exposure": "direct",
+          "metrics": "Listed 23 Oct 2026 at ₹586 (flat), ₹11,017 cr market cap; about 25% share of low/medium-duty gearboxes, 32% of off-highway drives, 68% of wind drives; 341,133 gearmotors and gearboxes built in CY25 across three plants",
+          "evidence": "BSE listing notice 20261022-34; Bonfiglioli RHP investor presentation Nov 2026; Moneycontrol listing report 23 Oct 2026"
+        },
+        {
+          "name": "Elecon Engineering Co Ltd",
+          "ticker": "NSE/BSE: ELECON",
+          "exposure": "direct",
+          "metrics": "FY26 consolidated revenue ₹2,366 cr; Gear Division ₹1,699 cr (−3.6%) at 18.8% EBIT; gear order book ₹894 cr, up 53% YoY; gears are 72% of consolidated revenue",
+          "evidence": "Elecon Q4 and FY26 results release, 15 Apr 2026; Elecon FY26 annual report"
+        },
+        {
+          "name": "Shanthi Gears Ltd",
+          "ticker": "NSE/BSE: SHANTIGEAR",
+          "exposure": "direct",
+          "metrics": "FY25 revenue ₹604.6 cr (+13%) with PBT ₹130 cr; FY26 net sales ₹518.7 cr — a sharp reversal in the industrial gearbox cycle",
+          "evidence": "Shanthi Gears FY25 results release, 24 Apr 2025; FY26 figures per Economic Times yearly results table, accessed Nov 2026"
+        },
+        {
+          "name": "Triveni Engineering & Industries Ltd",
+          "ticker": "NSE/BSE: TRIVENI",
+          "exposure": "direct",
+          "metrics": "Power Transmission Business FY26 revenue ₹340 cr (−8.1%) at ₹120 cr PBIT (~35% margin), order book ₹485 cr; demerged into Triveni Power Transmission Ltd with effect from 1 Apr 2026",
+          "evidence": "Triveni FY26 investor presentation and earnings call, 29 May and 9 Jun 2026"
+        }
+      ]
+    },
+    {
+      "id": "wind",
+      "name": "Wind turbine gearboxes, yaw and pitch drives",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Multi-megawatt gearboxes that step rotor speed up to generator speed, plus yaw and pitch drives that orient the nacelle and blades. Gearbox is about 12% of turbine cost and the most reliability-critical bought-out system.",
+      "importDep": "About 8,000 MW a year of domestic gearbox capacity exists, but several OEMs still import; yaw and pitch drives are strongly localised",
+      "concentration": "Bonfiglioli about 68% of Indian wind drives by value; on the gearbox side Flender/Winergy, ZF Wind and NGC hold the capacity, much of it export-oriented",
+      "companies": [
+        {
+          "name": "Bonfiglioli Transmissions Ltd",
+          "ticker": "NSE/BSE: BONFIGLIOLI",
+          "exposure": "direct",
+          "metrics": "About 68% share of Indian wind drives by value (over 50% on the narrower definition); wind was 27.4% of H1CY26 revenue",
+          "evidence": "Bonfiglioli RHP investor presentation, Nov 2026; LKP and HDFC Securities IPO notes, Oct 2026"
+        },
+        {
+          "name": "Suzlon Energy Ltd",
+          "ticker": "NSE/BSE: SUZLON",
+          "exposure": "conglomerate",
+          "metrics": "Turbine OEM, not a merchant gearbox supplier — NITI Aayog lists Suzlon among OEMs with domestic gearbox content (about 85% domestic content on the S120 model)",
+          "evidence": "NITI Aayog wind manufacturing report, Mar 2024"
+        },
+        {
+          "name": "Inox Wind Ltd",
+          "ticker": "NSE/BSE: INOXWIND",
+          "exposure": "conglomerate",
+          "metrics": "Turbine OEM that imports gearboxes per the NITI Aayog component table — a demand-side exposure, not a gearbox maker",
+          "evidence": "NITI Aayog wind manufacturing report, Mar 2024"
+        },
+        {
+          "name": "Happy Forgings Ltd",
+          "ticker": "NSE/BSE: HAPPYFORGE",
+          "exposure": "supplier",
+          "metrics": "Wind gearbox housings, output shafts and planetary carriers — the forged and machined structure around the gear set",
+          "evidence": "Happy Forgings FY26 annual report"
+        }
+      ]
+    },
+    {
+      "id": "marine",
+      "name": "High-speed, marine and defence gearing",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Turbo gears for steam and gas turbines — up to 70 MW and 70,000 rpm — plus marine propulsion gearboxes and naval gearing. The highest-precision, lowest-volume end of the Indian gear business.",
+      "importDep": "Domestic capability exists at Triveni (Mysuru) and Elecon; specialised marine gearing is still partly imported or licence-built with global partners",
+      "concentration": "Very few qualified suppliers; Navy and defence approvals gate entry absolutely",
+      "companies": [
+        {
+          "name": "Triveni Engineering & Industries Ltd",
+          "ticker": "NSE/BSE: TRIVENI",
+          "exposure": "direct",
+          "metrics": "High-speed gears and gearboxes since 1976, installations in 80+ countries; won Asia's first axial compressor test gearbox order from a defence establishment; new defence plant commissioned in Q4 FY26",
+          "evidence": "Triveni FY26 investor presentation and earnings call, Jun 2026"
+        },
+        {
+          "name": "Elecon Engineering Co Ltd",
+          "ticker": "NSE/BSE: ELECON",
+          "exposure": "direct",
+          "metrics": "Holds capability to supply the Indian Navy from its gear division; defence and marine are part of a 35-industry gear portfolio rather than a disclosed segment",
+          "evidence": "Elecon FY26 annual report, gear division capability page"
+        }
+      ]
+    },
+    {
+      "id": "evdriveline",
+      "name": "EV reduction gears, e-axle and differential assemblies",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Single-speed reduction gear sets, differential assemblies and integrated e-axle drives that replace the multi-speed gearbox in a battery-electric vehicle — fewer ratios, higher precision per tooth, more grinding content.",
+      "importDep": "Domestic and export-competitive; India is a global differential-gear supplier. The power electronics and rare-earth magnets inside an e-axle are imported",
+      "concentration": "Concentrated in a few qualified suppliers; Sona Comstar holds 8.7% of global differential gears and 55–90% of Indian vehicle segments",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹4,475 cr (+26%); BEV 35% of automotive revenue; net order book ₹23,700 cr with about 70% from EV programmes; 67 EV programmes across 35 customers",
+          "evidence": "Sona Comstar FY26 annual report and Q4 FY26 earnings presentation, 30 Apr 2026"
+        },
+        {
+          "name": "Happy Forgings Ltd",
+          "ticker": "NSE/BSE: HAPPYFORGE",
+          "exposure": "indirect",
+          "metrics": "E-axle components are a named product line in the passenger-vehicle portfolio; a small share of FY26 revenue [INFERENCE]",
+          "evidence": "Happy Forgings FY26 annual report product portfolio"
+        },
+        {
+          "name": "RACL Geartech Ltd",
+          "ticker": "NSE/BSE: RACLGEAR",
+          "exposure": "indirect",
+          "metrics": "E-mobility and other applications were about 1% of FY26 sales — early-stage exposure inside a transmission-gear business",
+          "evidence": "RACL Q4 FY26 earnings call presentation, 12 Jun 2026"
+        }
+      ]
+    },
+    {
+      "id": "aftermarket",
+      "name": "Aftermarket, spares, service and remanufacture",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Replacement gears and gearboxes, overhauls, condition monitoring and retrofits — a service annuity on the installed base of vehicles and industrial drives.",
+      "importDep": "Domestic for the auto aftermarket, though low-cost imported bearings and gears take share at the price-sensitive end; industrial gearbox spares increasingly served by OEM service arms",
+      "concentration": "Fragmented; OEM service arms plus independent job-work and a large informal segment",
+      "companies": [
+        {
+          "name": "Him Teknoforge Ltd",
+          "ticker": "NSE/BSE: HIMTEK",
+          "exposure": "direct",
+          "metrics": "Sells into the Indian aftermarket under the KAG brand, with 84% of FY26 revenue domestic",
+          "evidence": "Him Teknoforge FY26 press release, 8 Jun 2026"
+        },
+        {
+          "name": "Elecon Engineering Co Ltd",
+          "ticker": "NSE/BSE: ELECON",
+          "exposure": "indirect",
+          "metrics": "After-sales service is called out as a growth driver for the MHE and gear businesses; about 70% of customers are repeat buyers",
+          "evidence": "Elecon FY26 annual report and investor presentation"
+        },
+        {
+          "name": "Bonfiglioli Transmissions Ltd",
+          "ticker": "NSE/BSE: BONFIGLIOLI",
+          "exposure": "indirect",
+          "metrics": "Multibrand drivetrain service is part of the group's wind offering; Indian service revenue is not separately disclosed [INFERENCE]",
+          "evidence": "Bonfiglioli RHP investor presentation, Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "scrap",
+      "name": "Scrap, recycling and alloy recovery",
+      "level": 3,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Gear and gearbox scrap, machining swarf and end-of-life units return to the melt, carrying nickel, molybdenum and chromium back into the alloy-steel cycle.",
+      "importDep": "Domestic collection; alloy-grade scrap often imported because Indian segregation is poor",
+      "concentration": "Fragmented and largely informal; captured by the steel mills rather than by specialist recyclers",
+      "companies": []
+    },
+    {
+      "id": "design",
+      "name": "Gear design, simulation and manufacturing software",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Tooth-form design, load-capacity calculation to ISO 6336, transmission-error and NVH simulation, KBE tooling design and shop-floor MES. Invisible in the BOM, decisive in the lead time.",
+      "importDep": "Imported — KISSsoft, Romax, MASTA, Gleason KBE and general CAE suites; no Indian pure-play",
+      "concentration": "Global specialists",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "gearsets",
+        "short": "Gear sets"
+      },
+      {
+        "id": "igeabox",
+        "short": "Ind. gearbox"
+      },
+      {
+        "id": "wind",
+        "short": "Wind drive"
+      },
+      {
+        "id": "evdriveline",
+        "short": "EV driveline"
+      },
+      {
+        "id": "gearsteel",
+        "short": "Gear steel"
+      },
+      {
+        "id": "bearings",
+        "short": "Bearings"
+      },
+      {
+        "id": "heattreat",
+        "short": "Heat treat"
+      },
+      {
+        "id": "machines",
+        "short": "Machines"
+      },
+      {
+        "id": "tools",
+        "short": "Tooling"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Bonfiglioli Transmissions",
+        "ticker": "BONFIGLIOLI",
+        "cells": {
+          "gearsets": "I",
+          "igeabox": "D",
+          "wind": "D",
+          "evdriveline": "I",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Elecon Engineering",
+        "ticker": "ELECON",
+        "cells": {
+          "gearsets": "I",
+          "igeabox": "D",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Shanthi Gears",
+        "ticker": "SHANTIGEAR",
+        "cells": {
+          "gearsets": "I",
+          "igeabox": "D",
+          "wind": "I",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Triveni Engineering",
+        "ticker": "TRIVENI",
+        "cells": {
+          "gearsets": "I",
+          "igeabox": "D",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Sona Comstar",
+        "ticker": "SONACOMS",
+        "cells": {
+          "gearsets": "D",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "D",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "I",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "RACL Geartech",
+        "ticker": "RACLGEAR",
+        "cells": {
+          "gearsets": "D",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "I",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "I",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Shivam Autotech",
+        "ticker": "SHIVAMAUTO",
+        "cells": {
+          "gearsets": "D",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "I",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Hi-Tech Gears",
+        "ticker": "HITECHGEAR",
+        "cells": {
+          "gearsets": "D",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "I",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "GNA Axles",
+        "ticker": "GNA",
+        "cells": {
+          "gearsets": "D",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "I",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Him Teknoforge",
+        "ticker": "HIMTEK",
+        "cells": {
+          "gearsets": "D",
+          "igeabox": "I",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "I",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Bharat Gears",
+        "ticker": "BHARATGEAR",
+        "cells": {
+          "gearsets": "D",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "S",
+          "machines": "I",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Ramkrishna Forgings",
+        "ticker": "RKFORGE",
+        "cells": {
+          "gearsets": "I",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Happy Forgings",
+        "ticker": "HAPPYFORGE",
+        "cells": {
+          "gearsets": "I",
+          "igeabox": "-",
+          "wind": "S",
+          "evdriveline": "I",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Bharat Forge",
+        "ticker": "BHARATFORGE",
+        "cells": {
+          "gearsets": "I",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Kalyani Steels",
+        "ticker": "KSL",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "S",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Mukand",
+        "ticker": "MUKANDLTD",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "S",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Sunflag Iron & Steel",
+        "ticker": "SUNFLAG",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "S",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Schaeffler India",
+        "ticker": "SCHAEFFLER",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "S",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "S",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "SKF India",
+        "ticker": "SKFINDIA",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "S",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "S",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Timken India",
+        "ticker": "TIMKEN",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "S",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "S",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "NRB Bearings",
+        "ticker": "NRBBEARING",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "S",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Harsha Engineers",
+        "ticker": "HARSHA",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "S",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Linde India",
+        "ticker": "LINDEINDIA",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "S",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Castrol India",
+        "ticker": "CASTROLIND",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "S",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Savita Oil Technologies",
+        "ticker": "SOTL",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "S",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Grindwell Norton",
+        "ticker": "GRINDWELL",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "S"
+        }
+      },
+      {
+        "company": "Carborundum Universal",
+        "ticker": "CUMI",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "S"
+        }
+      },
+      {
+        "company": "Kennametal India",
+        "ticker": "KENNAMETAL",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "S"
+        }
+      },
+      {
+        "company": "Jyoti CNC Automation",
+        "ticker": "JYOTICNC",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "I",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Macpower CNC Machines",
+        "ticker": "MACPOWER",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "-",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "I",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Suzlon Energy",
+        "ticker": "SUZLON",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "C",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      },
+      {
+        "company": "Inox Wind",
+        "ticker": "INOXWIND",
+        "cells": {
+          "gearsets": "-",
+          "igeabox": "-",
+          "wind": "C",
+          "evdriveline": "-",
+          "gearsteel": "-",
+          "bearings": "-",
+          "heattreat": "-",
+          "machines": "-",
+          "tools": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Gear grinding and hard-finishing machines — no Indian maker, Germany 49% and Japan 21% of imports",
+      "risk": "Every Indian gear plant that wants to supply a European EV, a naval gearbox or a wind turbine must buy its hard-finishing capability abroad, in euros and yen, with lead times and export-control exposure it does not control. Resilience class: YEARS — a gear-grinder franchise is a decade-long build, not a capex line. An ASPIRE/ICAT-funded project exists precisely because the machines are 100% imported.",
+      "oppTitle": "The single largest localisation prize in the chain",
+      "opp": "A domestic gear grinding machine would sell into every gear plant in the country and into the machine-tool export market. India's machine-tool production has grown fourfold since FY15 to ₹17,387 cr in FY26 and now ranks ninth in the world, so the base exists; what is missing is the precision aggregate — CNC controller, spindle, guideway — and a customer willing to qualify the first unit. The buyer of record would be a CNC builder partnering a gear maker, with the gear maker as the qualification site."
+    },
+    {
+      "title": "China's share of HS 8483 imports rose to 53.8% in 2025 — US$1.21 bn of transmission hardware",
+      "risk": "Commodity gearing, worm gearboxes and finished drives arrive at prices Indian cost of capital cannot match, capping domestic price realisation in the unorganised and SME end of the market. Resilience class: STRUCTURAL — this is a cost position, not a supply interruption, and duties only relocate it. The same import stream is the reason Indian gear makers chase export orders instead of defending the domestic commodity tier.",
+      "oppTitle": "Substitution is a segment game, not a tariff game",
+      "opp": "The import mix is the map of where localisation pays: HS 848340 gears and gearboxes (US$762 mn) and HS 848390 parts (US$524 mn, +21.5%) are the two addresses. PLI-Auto's 8–13% incentive on advanced automotive technology components with a 50% domestic value-addition test is the live mechanism, and precision reduction gears for EVs sit squarely inside it."
+    },
+    {
+      "title": "Bearings — about 40% of Indian demand imported, China 44.5% of bearing imports",
+      "risk": "A gearbox carries its loads through its bearings, and the largest and most specialised of them are not made in India because volumes do not justify tooling. Every wind gearbox and heavy industrial drive therefore embeds imported rolling elements. Resilience class: MONTHS — qualified alternates exist but require requalification with the OEM.",
+      "oppTitle": "Large-bore and special-purpose bearings",
+      "opp": "The top five bearing makers hold about 80% of the Indian market, and the missing tier is exactly the one wind and heavy industry need: large-bore, special-purpose and railway-grade bearings. The railway precedent is instructive — strict approvals kept low-cost imports out and Timken built a 50–65% tapered-roller position. A wind-gearbox bearing approved under a similar regime would be a defensible niche for an existing Indian bearing maker rather than a new entrant."
+    },
+    {
+      "title": "Gear steel at the clean end — bearing steels, large-section hardenability and defence alloys imported",
+      "risk": "20MnCr5-class bar is domestic and adequate, but oxide cleanliness, hardenability scatter in large sections and aerospace/defence alloy grades come from Japan, Germany, Austria and Sweden. A gear that fails fatigue qualification traces back to a steel heat, not to a machine. Resilience class: MONTHS for mainstream substitution, YEARS where an OEM or a defence standard names the grade.",
+      "oppTitle": "Clean steel is a metallurgy project, not a capacity project",
+      "opp": "Secondary-metallurgy and vacuum-degassing upgrades at an existing alloy-steel mill (Kalyani Steels, Mukand, Sunflag, Saarloha) would close the bearing-steel and large-section gap without a greenfield plant. The customer is already there: every bearing maker in the country imports a share of its steel, and every wind gearbox forger imports its large-section bar."
+    },
+    {
+      "title": "Vacuum carburising with high-pressure gas quench — the highest-specification furnaces are imported",
+      "risk": "Distortion at heat treatment sets how much stock the grinder removes, so furnace choice is a cost decision across two tiers. Indian builders (Therelek, Lakshmi Vacuum, Trimurti, Bharat Gears) now offer atmosphere and some vacuum carburising lines, but 10–16 bar gas-quench systems with the tightest uniformity still come from Poland, Germany and Italy. Resilience class: MONTHS to YEARS depending on specification.",
+      "oppTitle": "A furnace industry that already exists, one specification short",
+      "opp": "The domestic furnace builders are real businesses with export references; the gap is the top specification, not the capability to build. A 15-bar HPGQ line built and process-qualified in India would serve automotive tier-1s switching from atmosphere carburising, and the metallurgy recipe development — not the steel box — is where the margin sits."
+    },
+    {
+      "title": "Skills — gear metrology, grinding operators and heat-treat metallurgists are certification-gated",
+      "risk": "Gear quality is a people problem before it is a machine problem: a grinder is only as good as the person dressing the wheel, and a carburising recipe is only as good as the metallurgist who owns it. IATF 16949 for automotive and AS9100 for defence/aerospace gate the plant, not the person, and the audit cycle runs 18–30 months for a new part. Resilience class: YEARS — this cannot be bought at any price on a short timeline.",
+      "oppTitle": "The training and validation layer as a business",
+      "opp": "Gear-metrology labs, heat-treat job shops with in-house metallurgy, and NDT/PPAP consultancies are a services pool that grows with every new gear plant and every EV programme. It is low-capex, high-trust work that the existing gear makers are already doing in-house — the opening is to sell it."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Industrial gearboxes and gearmotors",
+      "share": 30,
+      "note": "The best margins in the chain because qualification, not machining, sets the price: Elecon's gear division earned 18.8% EBIT on ₹1,699 cr in FY26 and Triveni's high-speed business about 35% PBIT on ₹340 cr. Bonfiglioli's 23 Oct 2026 listing crystallised the concentration — 25% of low/medium-duty gearboxes, 32% of off-highway drives, 68% of wind drives.",
+      "leaks": false
+    },
+    {
+      "name": "Automotive transmission gears and driveline",
+      "share": 28,
+      "note": "The largest revenue pool and the thinnest margin: Him Teknoforge at 10% EBITDA, Hi-Tech Gears at 14.7%, Shivam Autotech loss-making on working capital. Export mix decides survival — RACL at 75% exports and GNA at 55% earn where domestic-only peers struggle.",
+      "leaks": false
+    },
+    {
+      "name": "Gear steel and forging",
+      "share": 10,
+      "note": "Captured upstream by alloy-steel mills and forgers, and largely commodity in behaviour — but the clean-steel and large-section grades that carry a premium are still imported, so part of this pool leaks.",
+      "leaks": true
+    },
+    {
+      "name": "Bearings",
+      "share": 9,
+      "note": "A top-five oligopoly holds about 80% of the Indian market, and roughly 40% of demand — including the large-bore and special-purpose bearings wind and heavy industry need — is imported. Value is stable but the growth tier leaks.",
+      "leaks": true
+    },
+    {
+      "name": "Machine tools and cutting tooling",
+      "share": 9,
+      "note": "The clearest leak in the chain: gear-cutting machine imports are 49% German and 21% Japanese, gear grinders are 100% imported, and AAA-class hobs and powder-metallurgy HSS come from abroad. India captures the conventional-machine and HSS-tool tier only.",
+      "leaks": true
+    },
+    {
+      "name": "Heat treatment and hard finishing services",
+      "share": 8,
+      "note": "Split between in-house capability at every serious gear plant and independent job-work. Furnace supply is partly domestic; the highest-specification vacuum and gas-quench equipment is imported, so the equipment pool leaks while the process pool stays.",
+      "leaks": false
+    },
+    {
+      "name": "Wind gearboxes, yaw and pitch drives",
+      "share": 4,
+      "note": "Concentrated and partly repatriated: about 8,000 MW of domestic gearbox capacity exists, much of it export-oriented, and the largest Indian player is a royalty-paying subsidiary of an Italian parent — technology rent leaves the country even when the factory does not.",
+      "leaks": true
+    },
+    {
+      "name": "Aftermarket, service and scrap recovery",
+      "share": 2,
+      "note": "The under-owned annuity: a ₹1.08 lakh cr auto-component aftermarket growing 9%, OEM service arms on industrial gearboxes, and alloy-rich scrap that returns to the melt with nickel and molybdenum still in it.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 3,
+    "competitive": 3,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 3,
+    "valuation": 2,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Gearbox economics are good — Elecon gear division 18.8% EBIT FY26, Triveni PTB about 35% PBIT, Shanthi Gears ₹130 cr PBT on ₹605 cr FY25 — but the larger automotive gear pool earns 10–15% EBITDA and one listed peer is loss-making on working capital. Blended returns are real, not exceptional, and the commodity worm-gearbox tail competes with Chinese imports: 3, not 4.",
+    "opportunity": "Industrial gearboxes grow 7.5% value CAGR to FY31 (Frost & Sullivan via Bonfiglioli RHP) and gearmotors 8.0%, but the wider all-gear market grows only 2.59% (IMARC, 2025–34) and no volume series exists. EV driveline, wind and defence add real optionality — Sona Comstar's ₹23,700 cr order book is 70% EV — but the core is a mid-single-digit replacement market: 3.",
+    "competitive": "Concentrated where it matters (Bonfiglioli 25%/32%/68% shares, top-five bearings at about 80%) and fragmented where it does not (gear sets, job-work, aftermarket). High switching costs from OEM qualification cut both ways — they protect incumbents and make it hard for a new Indian entrant to break in: 3.",
+    "value_chain": "India converts well and supplies the inputs badly. Gear grinders 100% imported, gear-cutting machines 49% German and 21% Japanese, about 40% of bearings imported, clean gear steels imported, US$1.21 bn of HS 8483 from China in 2025. The country captures machining and assembly value and pays capital-goods rent: 2.",
+    "capital": "Capex is heavy at the machine level (a single gear grinder is a multi-crore import) but asset turns and returns are respectable where utilisation is high — Elecon's gear division carries 72% of a ₹2,366 cr business on 18.8% EBIT. Working capital is the real burden: Shivam Autotech's FY26 decline is explicitly a working-capital story: 3.",
+    "technology": "Gear technology is mature and standardised — DIN/ISO quality grades, ISO 6336 load capacity, case depth and hardness already codified — so there is little invention premium and the differentiator is process capability India has not fully bought. Electrification re-cuts the product (single-speed reduction, more grinding content) without rewarding the current machine base: 2.",
+    "cycle": "Mixed and turning: FY26 was soft in industrial gearboxes (Elecon gear revenue −3.6%, Shanthi ₹519 cr against ₹605 cr) even as order books rose 53% at Elecon and 25% at Triveni; auto component demand grew 16.3% to OEMs. Recovery is order-book-led and dated, not yet in revenue: 3.",
+    "valuation": "Widely-reported multiples for the listed leaders have run well ahead of the growth rate — Elecon's market capitalisation was ₹10,079 cr at 31 March 2025 against ₹415 cr FY25 PAT, about 24× [CALCULATED], for a business whose gear revenue fell 3.6% in FY26. Bonfiglioli listed flat at ₹586 on a ₹11,017 cr market cap after a 46× subscribed offer. Rich multiples on mid-single-digit volume growth: 2. This is a March 2025 snapshot and a data point, not a recommendation.",
+    "risk": "Four structural exposures: 53.8% of HS 8483 imports come from one country, the hard-finishing machine base is entirely imported, about 40% of bearings are imported, and EV transition reduces the number of gear sets per vehicle while raising precision content. Concentration is high — one company holds 68% of wind drives — and FY26 showed revenue can fall while order books rise: 2."
+  },
+  "scoreAsOf": "2026-11-29",
+  "footnote": "Phase 1 of a phased dissection, breadth-first: Levels 0–2 in full with HIGH-priority nodes expanded. The target is the gear train as a machine sub-system, so the analysis covers both the sub-system's own BOM and the Indian industry that makes it. Industry-level figures come from industry sources first — Frost & Sullivan work prepared for the Bonfiglioli RHP, ACMA's FY26 performance review, NITI Aayog's wind manufacturing report, IMTMA and DGCI&S/UN Comtrade trade data — with company filings used only for company-level facts and, where explicitly framed as an industry estimate, as corroboration. Market-size figures with different scopes are shown side by side and never averaged: the industrial gearbox series covers units above 15 kNm, the gearmotor series below 15 kNm, and IMARC's India gear market covers all gears including automotive. Where a company figure appears (Elecon's 18.8% gear EBIT, Sona Comstar's 8.7% global share) it is labelled as a company disclosure, not an industry number. Figures dated CY2025 or FY26 are as reported at those dates; market shares move quarterly and should be re-checked before acting. All company-level investment implications are inference, not advice.",
+  "derived_from": null,
+  "drill_downs": []
+}
