@@ -1,0 +1,1125 @@
+{
+  "slug": "satellite-india",
+  "title": "Satellite & Space",
+  "sector": "Aerospace & defence",
+  "scope": "India — whole space value chain: launch vehicles, satellite buses, payloads, ground segment, satcom, Earth observation, upstream EEE and materials",
+  "analysis_date": "2026-11-29",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research — company mapping to listed players",
+  "depth": "Breadth-first Phase 1 (full chain)",
+  "summary": "India's space industry is a ~USD 9 billion ecosystem (August 2026) that is deep in engineering and shallow in electronics: the country designs and flies its own launch vehicles and satellites, yet roughly 50-55% of a satellite's content by value is imported and electronic, electrical and electromechanical parts alone are about 50% of satellite cost. Launch is the most expensive per kilogram in the world at a modelled USD 13,302/kg against USD 3,225/kg in the United States, on a cadence of four orbital launches in 2025. Value in the listed universe therefore sits in qualified subsystem suppliers - RF and microwave, optics, precision mechanics, titanium alloys, space-grade solar panels - where space is usually a single-digit slice of a defence-led book. There is no listed Indian space prime: Skyroot, Agnikul, Pixxel, Digantara, Dhruva and Ananth Technologies are all unlisted. The 2026 regime change is demand-side: the Pixxel-led 12-satellite Earth-observation PPP worth Rs 1,200 crore, Jio's 1,600-satellite LEO plan and the pending satcom spectrum decision could, for the first time, turn a project-based single-buyer industry into one with serial production.",
+  "metrics": [
+    {
+      "val": "USD 9 bn",
+      "label": "INDIA SPACE ECONOMY · AUG 2026",
+      "sub": "value · government estimate, not an audited survey",
+      "tone": "gold",
+      "bullets": [
+        "The Department of Space put the space economy at about USD 9 bn in August 2026, up from USD 8.4 bn in 2022-23, which was about 2% of the global space economy. Label: [REPORTED-T1], PIB press note 15 Nov 2026 and 24 Nov 2026.",
+        "The target is USD 44 bn by 2033 (about 8% of the global market, including USD 11 bn of exports) and USD 100 bn by 2040. IN-SPACe's Decadal Vision splits the 2033 figure as USD 32.1 bn space-for-Earth, USD 10.6 bn access-to-space and USD 1.3 bn space-for-space.",
+        "Scope warning: the USD 9 bn covers space-for-Earth applications, satellite manufacturing, launch and ground segment. It excludes defence-space applications and does not reconcile to the sum of listed company revenues - never treat it as a TAM for the listed universe."
+      ]
+    },
+    {
+      "val": "~25%",
+      "label": "CAGR NEEDED TO REACH USD 44 bn BY 2033",
+      "sub": "target-implied · realised growth was far slower",
+      "tone": "default",
+      "bullets": [
+        "Computed from USD 9 bn in August 2026 to USD 44 bn in 2033: (44/9)^(1/7)-1 = 25.3% a year. Label: [CALCULATED].",
+        "Realised growth from the USD 8.4 bn 2022-23 estimate to the USD 9 bn August 2026 estimate is about 1.7% a year - (9/8.4)^(1/4)-1. Label: [CALCULATED] from two government point estimates of differing methodology.",
+        "The gap is the single most important number in this industry: the plan assumes a step change in demand, not a continuation of trend. No 3-year or last-year series exists publicly - MoSPI was still working on a formal measurement with DoS in April 2026, so those horizons are [UNAVAILABLE]."
+      ]
+    },
+    {
+      "val": "Rs 13,706 cr",
+      "label": "DEPARTMENT OF SPACE BUDGET · FY27",
+      "sub": "+10% on revised FY26 · capital spend Rs 6,376 cr",
+      "tone": "default",
+      "bullets": [
+        "BE 2026-27 is Rs 13,705.63 crore (revenue Rs 7,329.71 cr, capital Rs 6,375.92 cr) against a revised Rs 12,448.60 crore for FY26, about 0.26% of the Union Budget. Label: [REPORTED-T1], Union Budget 2026-27 Demand No. 95.",
+        "Within it: Space Technology Rs 10,397 cr, Space Applications Rs 1,725 cr, Space Sciences Rs 570 cr, INSAT systems Rs 131 cr, IN-SPACe schemes (venture capital fund, technology adoption fund) Rs 170.52 cr.",
+        "The Department asked for Rs 15,604.80 crore and received 87.8% of it; a Parliamentary Standing Committee noted the Department has historically under-utilised sanctioned outlays. Budget size, not policy intent, is the binding constraint on upstream demand."
+      ]
+    },
+    {
+      "val": "50-55%",
+      "label": "IMPORT CONTENT OF AN INDIAN SATELLITE",
+      "sub": "by value · launch vehicles are only ~10% imported",
+      "tone": "high",
+      "bullets": [
+        "ISRO's own indigenisation note puts the import component at about 10% for a launch vehicle and 50-55% for a satellite. Label: [REPORTED-T1].",
+        "IN-SPACe's Supply Chain Landscape of Satellite Manufacturing in India, made public 25 November 2026, costs a typical satellite as 50% electronic/electrical/electromechanical components, 20% materials, 15% manpower, 10% facilities, 5% miscellaneous, and groups EEE plus specialised materials at nearly 60% of cost, much of it imported. It lists 53 Indian and 162 foreign suppliers.",
+        "Critical components take 12-16 months to procure, and testing/accreditation capacity is the second gap: internationally accredited commercial thermal-vacuum, vibration, EMC and radiation test facilities are scarce, so qualification, not assembly, is what a new entrant cannot buy."
+      ]
+    },
+    {
+      "val": "USD 13,302/kg",
+      "label": "MODELLED LAUNCH COST TO LEO · 2025",
+      "sub": "highest of six spacefaring regions · US USD 3,225/kg",
+      "tone": "high",
+      "bullets": [
+        "Terzi and Nicoli, Economics Letters (September 2026 edition), modelled India at USD 13,302/kg against USD 3,225/kg for the US, USD 5,809 China, USD 5,287 Japan, USD 6,682 Russia, USD 9,897 Europe and a USD 3,868 global average. Label: [REPORTED-T2] via Mint, 21 Aug 2026.",
+        "Operating data is less brutal but still uncompetitive: Carnegie India estimates put PSLV at USD 21-31 million a launch (about USD 8,500/kg) and GSLV at about USD 47 million (USD 10,000-12,000/kg); NSIL's modelled tariffs run USD 10,000-14,000/kg on SSLV and USD 9,000-18,000/kg on PSLV. Label: [REPORTED-T2]/[DERIVED].",
+        "The modelled figure is inflated by cadence - five launches across three vehicle types in the sample - which is exactly the problem: capital and range costs amortised over four orbital launches a year. DoS disputes the methodology, citing NSIL subsidies of 30% capped at USD 3,000/kg for small vehicles. Label: [CONFLICTING DATA] on the absolute number; the ranking is not in dispute."
+      ]
+    },
+    {
+      "val": "56",
+      "label": "OPERATIONAL SATELLITES · FEB 2026",
+      "sub": "of 135 launched · 21 EO, 20 comms, 8 navigation",
+      "tone": "default",
+      "bullets": [
+        "Department of Space reply in the Rajya Sabha, 12 February 2026: 135 satellites launched across five categories, 56 operational. Label: [REPORTED-T1].",
+        "Different counts answer different questions and must not be added: ISSAR-2025 counts 144 Indian spacecraft launched including private and academic operators, with 22 government satellites in LEO and 31 in GEO at end-2025; GCAT-based trackers count about 79 active Indian-owned satellites in November 2026. Label: [CONFLICTING DATA] on scope, not on fact.",
+        "Fleet age is the commercial opening: 79 of 135 launched satellites are no longer operational, and NavIC was reported to Parliament in July 2026 as giving positioning service from only three satellites against eight listed as operational."
+      ]
+    },
+    {
+      "val": "4",
+      "label": "ORBITAL LAUNCHES BY INDIA IN 2025",
+      "sub": "vs 8 by SpaceX in August 2026 alone",
+      "tone": "high",
+      "bullets": [
+        "Four successful orbital launches in calendar 2025, all ISRO (two GSLV Mk II, two LVM3). Label: [REPORTED-T2], Mint 21 Aug 2026.",
+        "PSLV lost two consecutive flights - C61 in May 2025 and C62 in January 2026 - both to third-stage anomalies, which is why cadence, not payload capacity, is the live constraint on every downstream plan in this file.",
+        "Skyroot's Vikram-1 reached a 450 km orbit on 18 July 2026, the first private Indian orbital launch, carrying up to 350 kg; a second flight was targeted before end-2026 with Vikram-2 (1,000 kg) in 2027. Agnikul has flown one suborbital mission (May 2024) and had not attempted orbit as of October 2026. Label: [REPORTED-T2], company statements - treat dates as company guidance."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "A ~USD 9 bn (Aug 2026) national space ecosystem run by ISRO and commercialised through NSIL, now opening to about 440 registered start-ups. India builds complete launch vehicles and satellites but buys roughly half of every satellite's content and flies at four orbital launches a year. Listed exposure is entirely in subsystems, not in a space prime."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Space-grade EEE components - about 50% of satellite cost, mostly imported, 12-16 month lead times.",
+        "Space-grade solar cells and Li-ion cells - imported; ISRO free-issues cells to Indian panel assemblers.",
+        "Launch cadence and cost - USD 13,302/kg modelled, four orbital launches in 2025, two consecutive PSLV failures.",
+        "Test and qualification capacity - accredited thermal-vacuum, vibration, EMC and radiation facilities are scarce, so qualification gates entry harder than fabrication.",
+        "Demand visibility - project-based, single-buyer ordering that discourages automation; the EO-PPP and Jio's constellation are the first serial-production signals."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Downstream services and analytics (satcom, EO, navigation applications) are the largest pool and the one that stays in India - but foreign constellations capture the consumer broadband layer if spectrum stays pending.",
+        "Space-grade EEE and payload imports leak roughly a fifth of industry operating profit abroad; this is the single biggest localisation prize.",
+        "Satellite assembly and AIT is domestic and growing (Ananth's 20,000 sq m Bengaluru facility, first private ISRO AIT contract in 2024) but thin-margin and project-based.",
+        "Launch services are a state-anchored pool with negative headroom on price: NSIL tariffs sit above SpaceX rideshare, so volume, not margin, is the only route to returns.",
+        "Ground segment and user terminals split - gateways and civil works domestic, RF chains, modems and terminal chipsets imported.",
+        "Materials are a genuine Indian moat: MIDHANI supplies titanium for every ISRO propellant tank and gas bottle, though it imports the sponge."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Size: about USD 9 bn in August 2026 (government estimate), from USD 8.4 bn in 2022-23. Label: [REPORTED-T1].",
+        "Value CAGR: 1.7% a year realised 2022-2026 (calculated); 25.3% a year required to reach the USD 44 bn 2033 target from here (calculated). The plan is a step change, not a trend line.",
+        "Volume: no reliable physical series exists. The closest proxy is orbital launches - four in 2025 - and satellites launched per year, both lumpy and mission-driven. Volume CAGR is [UNAVAILABLE].",
+        "Price versus physical: growth to date is mostly new-programme value (EO-PPP, constellations, defence demand), not unit-price inflation. Government spending, not price, is the demand driver."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Vehicle and structure fabrication: filament-wound composite motor cases (SS3 is ISRO's first carbon-epoxy case, +90 kg payload), machining, welding, precision assembly.",
+        "Satellite build: cleanroom AIT at ISO-8/ISO-9, vibration and acoustic shakers, thermal-vacuum chambers, CG-MI measurement, solar-array deployment rigs, antenna ranges.",
+        "Electronics: high-density PCB assembly (SMD, BGA, QFN, LGA), RF and microwave module build, harness assembly, conformal coating, screening and burn-in.",
+        "Equipment is largely imported: environmental chambers, shakers, EMC suites, rad-hard testers, wire bonders and die attach for hybrid microcircuits. Machinery supply is a standing [INFERENCE] gap - no public Indian installed-base census exists."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "Satcom spectrum: TRAI recommended a five-year assignment at 4% of AGR in May 2025; the Digital Communications Commission approved a framework at 5% of AGR with a 1 percentage point rural rebate in September 2026, and a Cabinet note was pending in November 2026. Commercial launch of Starlink, OneWeb and Jio Satcom waits on it. [LIVE]",
+        "OneWeb's trial spectrum was withdrawn in late November 2026 after security trials concluded; Jio Satellite's renewal fell due in December 2026. [LIVE]",
+        "PSLV return to flight after the C61 and C62 third-stage failures - unresolved in the public record as of November 2026. [LIVE]",
+        "HAL's SSLV line: two prototypes under a two-year absorption phase from September 2025, then ten years of production; 15 SSLVs are to be realised through NSIL for the SBS-3 programme.",
+        "Jio's sovereign LEO plan: 1,600-1,650 satellites, USD 10-15 bn estimated, 23 ground stations, first test flight targeted September 2027, 400-450 satellites by 2030. [LIVE]"
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "No listed satellite prime, launch operator or constellation owner in India - the primes (Ananth, Skyroot, Agnikul, Pixxel, Dhruva, Digantara, GalaxEye, Azista) are all unlisted.",
+        "No listed pure-play in test and qualification, space-grade solar cells, payload optics or space situational awareness.",
+        "Every listed exposure in this file is a supplier or a conglomerate segment; none has space above a single-digit share of revenue except Paras and Centum, and neither discloses space separately."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[Satellite & space · India] --> B[Launch vehicles]\n  A --> C[Spacecraft bus]\n  A --> D[Payloads]\n  A --> E[Ground segment]\n  A --> F[Services and applications]\n  A --> G[Cross-cutting inputs]\n  B --> B1[PSLV / GSLV / LVM3 / SSLV]\n  B --> B2[Vikram-1 / Agnibaan]\n  B --> B3[Propulsion and propellants]\n  B --> B4[Launch pads and range]\n  C --> C1[Structure and thermal]\n  C --> C2[Power: solar arrays and Li-ion]\n  C --> C3[AOCS and avionics]\n  C --> C4[Harness and mechanisms]\n  D --> D1[Communication transponders and HTS]\n  D --> D2[Optical and SAR imaging]\n  D --> D3[Navigation payloads]\n  E --> E1[Gateways and teleports]\n  E --> E2[TT and C and mission control]\n  E --> E3[User terminals and chipsets]\n  F --> F1[Satcom services]\n  F --> F2[Earth observation analytics]\n  F --> F3[Navigation services]\n  F --> F4[Space situational awareness]\n  G --> G1[Space-grade EEE]\n  G --> G2[Materials: titanium, CFRP, honeycomb]\n  G --> G3[Test and qualification]\n  G --> G4[Skills and capital]\n  G1 -.->|import gap 50% of satellite cost| C\n  G3 -.->|qualification bottleneck| D",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "Titanium sponge, nickel and cobalt, aluminium and magnesium, maraging steel, high-modulus carbon fibre, quartz, gallium and germanium for solar cells, rare earths for magnets and optics. India mines almost none of the critical inputs; titanium sponge capacity at Chavara is 500 tpa with actual output around 150 tpa, so MIDHANI imports sponge from East European suppliers."
+    },
+    {
+      "tier": "Refining and alloy making",
+      "body": "Vacuum arc remelting and vacuum induction melting into aerospace-grade titanium and superalloy stock. **MIDHANI is the domestic anchor** - it supplies titanium for every ISRO propellant tank and gas bottle and superalloys for nozzles and hot sections.",
+      "suppliers": "MIDHANI, BHEL (titanium domes and rings)"
+    },
+    {
+      "tier": "Specialty material and component",
+      "body": "Space-grade solar cells, rad-hard semiconductors and FPGAs, PCB laminates, honeycomb cores, thermal interface materials, optical solar reflectors, multi-layer insulation, carbon-phenolic ablatives. **This is where the import wall sits** - IN-SPACe names space-grade semiconductors, high-efficiency solar cells, high-modulus CFRP, aluminium honeycomb and optical solar reflectors as the recurring foreign buys.",
+      "suppliers": "BHEL (panel assembly), Centum (power and data systems), Ananth (power packages)"
+    },
+    {
+      "tier": "Subsystem",
+      "body": "RF and microwave modules, travelling-wave tube amplifiers, star sensors, inertial sensors, reaction wheels, thrusters, transponders, optical benches, detectors and focal planes. Qualification to ISRO and MIL standards is the barrier, not design capability.",
+      "suppliers": "Astra Microwave, Data Patterns, Centum, Paras, BEL, Ananth"
+    },
+    {
+      "tier": "Subassembly",
+      "body": "Propulsion stages and engines, motor casings, interstages, solar array wings, antenna reflectors, payload decks, harness sets. HAL and L&T now build whole PSLV stages; Godrej Aerospace fabricates liquid engines; MTAR supplies precision assemblies.",
+      "suppliers": "HAL, L&T, MTAR, Walchandnagar, Godrej (unlisted)"
+    },
+    {
+      "tier": "System",
+      "body": "Complete satellites and complete launch vehicles. ISRO designs both; the private share is assembly, integration and test (Ananth, HAL) and, from September 2025, full SSLV technology ownership at HAL. **No listed company operates at this tier.**",
+      "suppliers": "Ananth (unlisted), HAL (SSLV), ISRO/URSC"
+    },
+    {
+      "tier": "Final product and service",
+      "body": "Launch services sold by NSIL and now by Skyroot; satellites owned and operated by ISRO, Pixxel, Dhruva, GalaxEye, Digantara and the planned Jio constellation; satcom licences held by Eutelsat OneWeb, Jio Satellite and Starlink; EO data sold as imagery and analytics."
+    },
+    {
+      "tier": "Distribution",
+      "body": "Satcom capacity wholesaled through NSIL leases and gateways; EO data through resellers and about 25 channel partners for the newer constellations; launch capacity through NSIL and direct commercial contracting. India launched 399 foreign satellites between 2014 and January 2026, so the distribution channel to global customers already exists."
+    },
+    {
+      "tier": "Aftermarket and end-of-life",
+      "body": "In-orbit life extension, station-keeping and collision avoidance, transponder re-leasing, ground-segment upgrades, deorbit compliance, debris tracking and salvage. **Space situational awareness is the emerging aftermarket** - Digantara's MOSAIC network and ISRO's NETRA programme, with no listed Indian participant."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "launch-vehicles",
+      "name": "Launch vehicles",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Orbital launch vehicles - PSLV, GSLV Mk II, LVM3 and SSLV from ISRO, plus the private Vikram-1 and Agnibaan class - that place satellites in orbit. Four vehicle families, four orbital launches in 2025.",
+      "importDep": "Low at vehicle level - ISRO puts launch-vehicle import content at about 10% - but high in electronics, sensors and specialty materials",
+      "concentration": "State-anchored: ISRO designs, NSIL sells, HAL and L&T now build; two private startups have flown or are near orbital flight",
+      "companies": [
+        {
+          "name": "Hindustan Aeronautics",
+          "ticker": "NSE/BSE: HAL",
+          "exposure": "direct",
+          "metrics": "Full SSLV technology transfer - Rs 511 crore winning bid, agreement signed 10 September 2025, two-year absorption then ten-year production; also produces PSLV under an NSIL contract for five PSLV-XL vehicles. FY26 revenue Rs 33,050 cr, order book Rs 2,54,538 cr - space is a small but strategically rising share.",
+          "evidence": "ISRO technology-transfer release 11 Sep 2025; Reuters 20 Jun 2025; company disclosures FY26"
+        },
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE/BSE: LT",
+          "exposure": "supplier",
+          "metrics": "Consortium partner with HAL on industry-realised PSLV; structures, motor casings and launch infrastructure. Space is a minor segment of a diversified engineering book.",
+          "evidence": "ISRO FY2025-26 achievements note on the HAL-L&T PSLV consortium"
+        },
+        {
+          "name": "MTAR Technologies",
+          "ticker": "NSE/BSE: MTAR",
+          "exposure": "supplier",
+          "metrics": "Precision components and assemblies for launch vehicles and engines; FY26 revenue Rs 876 cr, order book Rs 5,143 cr, but clean energy and nuclear are larger segments than space.",
+          "evidence": "Company FY26 disclosures; sector compilation Sep 2026"
+        },
+        {
+          "name": "Bharat Dynamics",
+          "ticker": "NSE/BSE: BDL",
+          "exposure": "indirect",
+          "metrics": "Was one of three finalists in the SSLV technology-transfer bid, losing to HAL; solid-motor manufacturing capability is the relevant asset.",
+          "evidence": "Reuters 20 Jun 2025"
+        },
+        {
+          "name": "Walchandnagar Industries",
+          "ticker": "NSE/BSE: WALCHANNAG",
+          "exposure": "supplier",
+          "metrics": "Long-standing fabrication supplier of rocket hardware and structures to ISRO; space is a minor line inside a stressed heavy-engineering business. Materiality [INFERENCE] - not separately disclosed.",
+          "evidence": "Company disclosures; sector coverage. Exposure size inferred, not reported."
+        }
+      ]
+    },
+    {
+      "id": "spacecraft-bus",
+      "name": "Satellite bus and structure",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The satellite platform - structure, thermal control, power, attitude and orbit control, avionics, harnessing, mechanisms - on which payloads are integrated. ISRO flies I-1K, I-2K, I-3K and IMS bus families.",
+      "importDep": "High - 50-55% of satellite content by value is imported, concentrated in EEE and materials",
+      "concentration": "ISRO/URSC designs; private assembly, integration and testing is concentrated in Ananth Technologies with HAL, BEL, L&T and Godrej as subsystem suppliers; no listed satellite prime exists",
+      "companies": [
+        {
+          "name": "Centum Electronics",
+          "ticker": "NSE/BSE: CENTUM",
+          "exposure": "supplier",
+          "metrics": "Supplies satellite bus systems, payload subsystems, power management and data recorders to ISRO since 2002; FY26 revenue Rs 953 cr, standalone order book about Rs 1,800 cr. Space is not separately reported, so materiality is [INFERENCE].",
+          "evidence": "Company disclosures FY26; sector compilation Sep 2026"
+        },
+        {
+          "name": "Hindustan Aeronautics",
+          "ticker": "NSE/BSE: HAL",
+          "exposure": "supplier",
+          "metrics": "Aerospace structures and hardware for ISRO spacecraft and launch vehicles; space remains a small share of a Rs 33,050 cr defence revenue base.",
+          "evidence": "Company disclosures FY26"
+        },
+        {
+          "name": "Data Patterns (India)",
+          "ticker": "NSE/BSE: DATAPATTNS",
+          "exposure": "supplier",
+          "metrics": "Satellite payload and avionics electronics for ISRO programmes; FY26 revenue Rs 953 cr at 40% EBITDA margin, but the book is radar, electronic warfare and defence electronics - space is a minor, undisclosed slice [INFERENCE].",
+          "evidence": "Annual Report 2025-26; sector compilation Sep 2026"
+        }
+      ]
+    },
+    {
+      "id": "payloads",
+      "name": "Payloads",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "What the satellite does: communication transponders and high-throughput payloads, optical and SAR imagers, hyperspectral sensors, navigation payloads, scientific instruments.",
+      "importDep": "High - IN-SPACe names optical and radar payloads and high-power amplifiers among the persistent import gaps",
+      "concentration": "Indian supply is build-to-print under ISRO design (SAC, LEOS); high-end SAR and hyperspectral payloads are still bought abroad or built with foreign detectors",
+      "companies": [
+        {
+          "name": "Astra Microwave Products",
+          "ticker": "NSE/BSE: ASTRAMICRO",
+          "exposure": "supplier",
+          "metrics": "RF and microwave subsystems for space payloads and ground systems; space was 4.8% of Q2 FY27 revenue and only 0.8% of the order book, with ISRO/SAC orders of Rs 11 cr and Rs 22 cr development work in the top-ten list. FY26 revenue Rs 1,163 cr, P/E about 73x. Space is real but small.",
+          "evidence": "Company investor presentation 12 Nov 2026; FY26 results; NSE filing"
+        },
+        {
+          "name": "Paras Defence and Space Technologies",
+          "ticker": "NSE/BSE: PARAS",
+          "exposure": "supplier",
+          "metrics": "Optics and optronics (42% of FY26 revenue) including hyperspectral imaging and space-grade optical assemblies; FY26 revenue Rs 477 cr, EBITDA Rs 120 cr, order book Rs 986 cr, P/E about 98x. Defence, not space, is the majority of the book.",
+          "evidence": "Annual Report 2025-26; ICRA rating rationale 2026"
+        },
+        {
+          "name": "Data Patterns (India)",
+          "ticker": "NSE/BSE: DATAPATTNS",
+          "exposure": "supplier",
+          "metrics": "Payload electronics and processing subsystems; space share undisclosed and small against a defence electronics book.",
+          "evidence": "Annual Report 2025-26"
+        },
+        {
+          "name": "Bharat Electronics",
+          "ticker": "NSE/BSE: BEL",
+          "exposure": "supplier",
+          "metrics": "Defence electronics prime that also supplies space electronics and ground systems; FY26 revenue Rs 27,480 cr with space a marginal share.",
+          "evidence": "Company disclosures FY26; sector compilation Sep 2026"
+        }
+      ]
+    },
+    {
+      "id": "eee-components",
+      "name": "Space-grade EEE components",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Radiation-hardened semiconductors, FPGAs, memories, power devices, connectors, relays, PCB assemblies and hermetic packages. About 50% of a satellite's cost and the largest single import block.",
+      "importDep": "Very high - IN-SPACe's November 2026 supply-chain report names space-grade microelectronics as the top gap and puts EEE at about half of satellite cost",
+      "concentration": "Global oligopoly of US and European rad-hard vendors; Indian capability is board-level assembly and screening, not device fabrication",
+      "companies": [
+        {
+          "name": "Centum Electronics",
+          "ticker": "NSE/BSE: CENTUM",
+          "exposure": "direct",
+          "metrics": "Mission-critical electronics design and build for ISRO and DRDO - the closest listed proxy to space-grade electronics integration; FY26 revenue Rs 953 cr, with French subsidiaries restructured in June 2026. Space not separately disclosed.",
+          "evidence": "Company disclosures FY26; sector compilation Sep 2026"
+        },
+        {
+          "name": "Astra Microwave Products",
+          "ticker": "NSE/BSE: ASTRAMICRO",
+          "exposure": "supplier",
+          "metrics": "RF and microwave module manufacture including space-qualified builds; space 0.8% of order book.",
+          "evidence": "Company investor presentation 12 Nov 2026"
+        },
+        {
+          "name": "Data Patterns (India)",
+          "ticker": "NSE/BSE: DATAPATTNS",
+          "exposure": "supplier",
+          "metrics": "Designs and builds high-reliability electronics for defence and space; 63% gross margin and 40% EBITDA margin in FY26 reflect the qualification moat.",
+          "evidence": "Annual Report 2025-26"
+        },
+        {
+          "name": "Apollo Micro Systems",
+          "ticker": "NSE/BSE: APOLLO",
+          "exposure": "supplier",
+          "metrics": "Defence electronics with an avionics and space-adjacent product line; space contribution not separately reported [INFERENCE]. P/E about 121x on FY26 earnings.",
+          "evidence": "Company disclosures; peer valuation table Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "name": "Space materials",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Titanium and its alloys, maraging steel, aluminium and magnesium, nickel and cobalt superalloys, high-modulus carbon fibre, aluminium honeycomb, thermal protection and ablatives.",
+      "importDep": "Mixed - bulk alloys are domestic, but titanium sponge, high-modulus CFRP, honeycomb cores and optical solar reflectors are imported",
+      "concentration": "MIDHANI is close to a domestic monopoly in aerospace-grade titanium and superalloys; CFRP and honeycomb have no meaningful Indian space-grade producer",
+      "companies": [
+        {
+          "name": "Mishra Dhatu Nigam",
+          "ticker": "NSE/BSE: MIDHANI",
+          "exposure": "direct",
+          "metrics": "Supplies titanium for every ISRO propellant tank and gas bottle and superalloys for nozzles and hot sections; order book about Rs 741 cr of titanium alloys, plant running near capacity, and it imports titanium sponge because Chavara's 500 tpa capacity runs at about 150 tpa actual.",
+          "evidence": "Q3 FY26 earnings call transcript"
+        },
+        {
+          "name": "Bharat Heavy Electricals",
+          "ticker": "NSE/BSE: BHEL",
+          "exposure": "supplier",
+          "metrics": "Supplies titanium domes and rings for satellite propellant tanks alongside its solar panel work.",
+          "evidence": "BHEL defence and space brochure"
+        },
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE/BSE: LT",
+          "exposure": "supplier",
+          "metrics": "Heavy fabrication and structures including launch-vehicle and space hardware; a minor segment of the group.",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "solar-power",
+      "name": "Solar arrays, cells and batteries",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Multijunction space-grade solar cells, CFRP-aluminium honeycomb panel substrates, array mechanisms, Li-ion cells and batteries, power electronics and shunt regulators - the satellite's power plant.",
+      "importDep": "Very high - solar cells and cell assemblies are imported; ISRO free-issues cells to Indian panel makers, which signals that the cell, not the panel, is the gap",
+      "concentration": "Panel assembly is domestic and concentrated in BHEL with a few qualified vendors; cell supply is foreign",
+      "companies": [
+        {
+          "name": "Bharat Heavy Electricals",
+          "ticker": "NSE/BSE: BHEL",
+          "exposure": "direct",
+          "metrics": "Has fabricated more than 600 sq m of space-grade panels for over 60 satellites, including the 500 sq m array on GSAT-30 and panels and Li-ion batteries for GSAT-11 and Chandrayaan-2; 350 sq m bonding and 200 sq m welding facilities.",
+          "evidence": "BHEL defence brochure; ISRO URSC expression of interest 16 Jul 2026 on end-to-end solar array realisation"
+        },
+        {
+          "name": "Centum Electronics",
+          "ticker": "NSE/BSE: CENTUM",
+          "exposure": "supplier",
+          "metrics": "Power management and power-processing subsystems for satellites; space share undisclosed.",
+          "evidence": "Company disclosures FY26"
+        }
+      ]
+    },
+    {
+      "id": "propulsion",
+      "name": "Propulsion and propellants",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Liquid engines (Vikas, CE-20 cryogenic, the under-development SCE-200 semi-cryogenic), solid motors and casings, thrusters, turbo pumps, valves, propellant tanks and the propellants themselves - UDMH, MMH, nitrogen tetroxide, LOX, liquid hydrogen, HTPB and kerosene.",
+      "importDep": "Low to medium - about 10% of launch-vehicle content; ISRO has transferred HTPB, UDMH, MMH and space-grade Li-ion cell technology to industry",
+      "concentration": "ISRO/LPSC designs; Godrej Aerospace is the principal private liquid-engine fabricator; HAL, L&T and MTAR hold the structures and precision work",
+      "companies": [
+        {
+          "name": "MTAR Technologies",
+          "ticker": "NSE/BSE: MTAR",
+          "exposure": "supplier",
+          "metrics": "Precision components and assemblies for launch vehicles and engines; FY26 revenue Rs 876 cr, order book Rs 5,143 cr, P/E about 128x - the richest multiple in this file on the thinnest space disclosure.",
+          "evidence": "Company disclosures FY26; peer valuation Nov 2026"
+        },
+        {
+          "name": "Hindustan Aeronautics",
+          "ticker": "NSE/BSE: HAL",
+          "exposure": "supplier",
+          "metrics": "Engine modules, structures and integration capability that carries directly into the SSLV and PSLV programmes.",
+          "evidence": "Company disclosures; ISRO SSLV transfer release"
+        },
+        {
+          "name": "Mishra Dhatu Nigam",
+          "ticker": "NSE/BSE: MIDHANI",
+          "exposure": "supplier",
+          "metrics": "Alloys for nozzles, hot sections and tanks across every ISRO launch vehicle stage.",
+          "evidence": "Q3 FY26 earnings call transcript"
+        }
+      ]
+    },
+    {
+      "id": "structures",
+      "name": "Structures and fabrication",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Interstages, nose cones and payload fairings, booster casings, satellite decks, honeycomb sandwich panels, brackets and precision mechanisms.",
+      "importDep": "Medium - fabrication is domestic; honeycomb core and high-modulus CFRP are imported",
+      "concentration": "Fragmented across HAL, L&T, Godrej, Ananth, Aequs and Walchandnagar",
+      "companies": [
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE/BSE: LT",
+          "exposure": "supplier",
+          "metrics": "Structures and motor casings for launch vehicles and space infrastructure.",
+          "evidence": "ISRO HAL-L&T PSLV consortium disclosures"
+        },
+        {
+          "name": "Walchandnagar Industries",
+          "ticker": "NSE/BSE: WALCHANNAG",
+          "exposure": "supplier",
+          "metrics": "Rocket hardware and structures; minor line inside a stressed heavy-engineering business [INFERENCE].",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "test-qual",
+      "name": "Test and qualification",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Thermal-vacuum, vibration, acoustic, EMC/EMI, radiation, CG-MI measurement, antenna ranges, solar simulation and qualification testing - the gate every component must pass before flight.",
+      "importDep": "Facilities are domestic but capacity is scarce and accreditation is missing; the equipment itself - shakers, chambers, EMC suites - is imported",
+      "concentration": "Centralised in ISRO with emerging private capability (Ananth's AIT facility, IN-SPACe's technical centre); no listed pure-play",
+      "companies": []
+    },
+    {
+      "id": "launch-infra",
+      "name": "Launch pads and range infrastructure",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Launch pads and integration buildings at Sriharikota (First and Second Launch Pads, the third pad under construction), the new SSLV Launch Complex at Kulasekarapattinam for polar launches, range instrumentation, propellant storage and tracking.",
+      "importDep": "Low - civil works and integration domestic; range instrumentation and telemetry partly imported",
+      "concentration": "ISRO-owned; Agnikul's Dhanush is India's first privately built pad",
+      "companies": [
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE/BSE: LT",
+          "exposure": "supplier",
+          "metrics": "Engineering and construction for launch and space infrastructure; minor share of group revenue.",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "ground-segment",
+      "name": "Ground segment and gateways",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Satellite gateways and teleports, TT&C stations, mission control centres, antenna systems, modems and network management.",
+      "importDep": "Medium to high - RF chains, modems and antenna control imported; civil works, integration and operations domestic",
+      "concentration": "BEL, Astra and Ananth in equipment; operators build their own gateways - OneWeb has Mehsana and Thoothukudi, Jio plans 23 stations",
+      "companies": [
+        {
+          "name": "Bharat Electronics",
+          "ticker": "NSE/BSE: BEL",
+          "exposure": "supplier",
+          "metrics": "Ground terminals, antennas and defence-grade communication electronics; space a marginal share of Rs 27,480 cr FY26 revenue.",
+          "evidence": "Company disclosures FY26"
+        },
+        {
+          "name": "Nelco",
+          "ticker": "NSE/BSE: NELCO",
+          "exposure": "direct",
+          "metrics": "Tata group satcom services business running VSAT and teleport operations, partnered with Eutelsat OneWeb for LEO connectivity in India - the closest listed pure-play on ground-segment operations.",
+          "evidence": "Eutelsat/OneWeb India partnership disclosures; company filings"
+        },
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "Plans 23 ground stations for its satellite network through Jio Platforms; space is immaterial to consolidated revenue.",
+          "evidence": "Mint 16 Nov 2026"
+        }
+      ]
+    },
+    {
+      "id": "user-terminals",
+      "name": "User terminals and chipsets",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "VSAT terminals, flat-panel LEO user terminals, phased-array antennas, modems and satellite chipsets - the customer-facing hardware that determines whether satcom is affordable.",
+      "importDep": "Very high - terminal chipsets and phased arrays are imported; Indian activity is assembly and integration",
+      "concentration": "Foreign OEMs dominate globally; Indian assembly is nascent",
+      "companies": [
+        {
+          "name": "Nelco",
+          "ticker": "NSE/BSE: NELCO",
+          "exposure": "indirect",
+          "metrics": "Distributes and integrates VSAT and LEO terminals as part of its satcom service business.",
+          "evidence": "Company filings; OneWeb India partnership"
+        },
+        {
+          "name": "Bharat Electronics",
+          "ticker": "NSE/BSE: BEL",
+          "exposure": "supplier",
+          "metrics": "Antenna and terminal electronics capability that could serve satcom terminals; no disclosed satellite-terminal programme at scale [INFERENCE].",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "satcom-services",
+      "name": "Satellite communication services",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "DTH and broadcast, VSAT and enterprise connectivity, cellular backhaul, in-flight and maritime connectivity, and consumer satellite broadband - the largest single value pool in the 2033 target at about USD 14.8 bn.",
+      "importDep": "Service delivery is domestic; capacity is largely foreign - NSIL leases foreign satellite capacity to meet Indian DTH and VSAT demand",
+      "concentration": "Three GMPCS licensees - Eutelsat OneWeb, Jio Satellite Communications and Starlink - plus DTH incumbents; commercial launch all pending spectrum and security clearance",
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "Jio Satellite Communications holds a GMPCS licence and runs JioSpaceFiber on SES capacity; Jio Platforms is separately planning a 1,600-1,650 satellite sovereign LEO constellation at an estimated USD 10-15 bn, with a September 2027 test flight target and 400-450 satellites by 2030. Space is a rounding error in consolidated revenue today and a capital commitment tomorrow.",
+          "evidence": "Mint 16 Nov 2026; Business Standard 15 Oct 2026; ET 2 Oct 2026"
+        },
+        {
+          "name": "Bharti Airtel",
+          "ticker": "NSE/BSE: BHARTIARTL",
+          "exposure": "direct",
+          "metrics": "Bharti group backs Eutelsat OneWeb, which holds the first IN-SPACe commercial authorisation for satellite broadband in India (November 2023) and has gateways at Mehsana and Thoothukudi; commercial launch awaits spectrum. Space is immaterial to Airtel's consolidated revenue.",
+          "evidence": "ET 2 Oct 2026; Mint 24 Nov 2026; Reuters 6 Jun 2025"
+        },
+        {
+          "name": "Nelco",
+          "ticker": "NSE/BSE: NELCO",
+          "exposure": "direct",
+          "metrics": "Satcom services and VSAT operator, the listed pure-play closest to the service layer.",
+          "evidence": "Company filings"
+        }
+      ]
+    },
+    {
+      "id": "eo-downstream",
+      "name": "Earth observation and downstream analytics",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Earth observation constellations and the data, analytics and decision products sold from them - agriculture, infrastructure, disaster response, defence, maritime and climate.",
+      "importDep": "Data supply is shifting domestic (Pixxel, GalaxEye, ISRO's EO fleet); analytics is domestic software",
+      "concentration": "Data supply consolidating around the Pixxel-led EO-PPP consortium; analytics remains fragmented",
+      "companies": [
+        {
+          "name": "Paras Defence and Space Technologies",
+          "ticker": "NSE/BSE: PARAS",
+          "exposure": "supplier",
+          "metrics": "Hyperspectral and optronic imaging hardware that feeds EO payloads; space share not separately disclosed.",
+          "evidence": "Annual Report 2025-26"
+        },
+        {
+          "name": "Data Patterns (India)",
+          "ticker": "NSE/BSE: DATAPATTNS",
+          "exposure": "supplier",
+          "metrics": "Imaging and signal-processing electronics for EO payloads; small undisclosed share.",
+          "evidence": "Annual Report 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "navigation",
+      "name": "Navigation (NavIC)",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The NavIC regional navigation constellation, its ground segment, and the receivers and chipsets that use it.",
+      "importDep": "High in receivers and chipsets - the space segment is Indian, the user equipment is largely imported",
+      "concentration": "ISRO owns the space segment; receiver supply is fragmented and foreign-dominated",
+      "companies": [
+        {
+          "name": "Bharat Electronics",
+          "ticker": "NSE/BSE: BEL",
+          "exposure": "supplier",
+          "metrics": "NavIC receivers and ground electronics; marginal share of revenue.",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "ssa",
+      "name": "Space situational awareness and debris",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Tracking of resident space objects, collision avoidance, fragmentation analysis, missile warning and space domain intelligence - the emerging aftermarket of the orbital economy.",
+      "importDep": "Medium - optics partly imported, software largely domestic; Digantara reports about 80% of its electro-optical systems built locally",
+      "concentration": "Government NETRA programme plus Digantara privately; no listed Indian participant",
+      "companies": []
+    },
+    {
+      "id": "mission-ops",
+      "name": "Satellite operations and mission control",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Fleet operations, telemetry, orbit determination, station-keeping, payload tasking and ground-station scheduling across ISTRAC's Indian and overseas stations.",
+      "importDep": "Medium - mission-control software and station equipment partly imported",
+      "concentration": "ISRO/ISTRAC plus private mission-operation centres emerging (Dhruva, Pixxel, Digantara)",
+      "companies": []
+    },
+    {
+      "id": "skills",
+      "name": "Skilled workforce",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Satellite systems engineers, propulsion and structures specialists, RF and optics engineers, quality assurance and qualification engineers, NDT and cleanroom technicians - the constraint IN-SPACe names explicitly alongside components.",
+      "importDep": "Domestic, but scarce: IN-SPACe's November 2026 report cites shortages in systems engineering, quality assurance and testing, with thin private R&D",
+      "concentration": "Concentrated in ISRO centres, IIST and a small set of defence primes; startups hire from the same pool",
+      "companies": []
+    },
+    {
+      "id": "capital-policy",
+      "name": "Capital and policy layer",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "IN-SPACe authorisation and promotion, NSIL demand aggregation and technology transfer, the Rs 1,000 crore Antariksh venture capital fund, the Rs 500 crore Technology Adoption Fund (up to 60% of project cost for startups, capped at Rs 25 crore), and liberalised FDI - 74% automatic in satellite manufacturing, 49% in launch vehicles and spaceports, 100% in components.",
+      "importDep": "Not applicable - this is the enabling layer",
+      "concentration": "Single-window regulator (IN-SPACe) plus one commercial arm (NSIL); 113 authorisations to 52 non-government entities by mid-2026",
+      "companies": []
+    },
+    {
+      "id": "eol-debris",
+      "name": "End-of-life, deorbit and salvage",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Post-mission disposal compliance, deorbit, active debris removal, in-orbit servicing and material recovery - largely regulatory today, market tomorrow.",
+      "importDep": "Capability largely absent in India; no domestic debris-removal mission flown",
+      "concentration": "No commercial Indian participant at scale",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "launch-vehicles",
+        "short": "Launch vehicles"
+      },
+      {
+        "id": "spacecraft-bus",
+        "short": "Bus & structure"
+      },
+      {
+        "id": "payloads",
+        "short": "Payloads"
+      },
+      {
+        "id": "eee-components",
+        "short": "EEE components"
+      },
+      {
+        "id": "materials",
+        "short": "Materials"
+      },
+      {
+        "id": "solar-power",
+        "short": "Solar & power"
+      },
+      {
+        "id": "propulsion",
+        "short": "Propulsion"
+      },
+      {
+        "id": "ground-segment",
+        "short": "Ground segment"
+      },
+      {
+        "id": "satcom-services",
+        "short": "Satcom services"
+      },
+      {
+        "id": "eo-downstream",
+        "short": "EO downstream"
+      },
+      {
+        "id": "test-qual",
+        "short": "Test & qual"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Hindustan Aeronautics (HAL)",
+        "cells": {
+          "launch-vehicles": "D",
+          "spacecraft-bus": "S",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "S",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Larsen & Toubro (LT)",
+        "cells": {
+          "launch-vehicles": "S",
+          "spacecraft-bus": "S",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "S",
+          "solar-power": "-",
+          "propulsion": "S",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Bharat Electronics (BEL)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "-",
+          "payloads": "S",
+          "eee-components": "S",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "S",
+          "satcom-services": "I",
+          "eo-downstream": "-",
+          "test-qual": "I"
+        }
+      },
+      {
+        "name": "Bharat Heavy Electricals (BHEL)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "S",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "S",
+          "solar-power": "D",
+          "propulsion": "S",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Mishra Dhatu Nigam (MIDHANI)",
+        "cells": {
+          "launch-vehicles": "S",
+          "spacecraft-bus": "S",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "D",
+          "solar-power": "-",
+          "propulsion": "S",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Astra Microwave (ASTRAMICRO)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "-",
+          "payloads": "S",
+          "eee-components": "S",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "S",
+          "satcom-services": "I",
+          "eo-downstream": "-",
+          "test-qual": "I"
+        }
+      },
+      {
+        "name": "Data Patterns (DATAPATTNS)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "S",
+          "payloads": "S",
+          "eee-components": "S",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "S",
+          "test-qual": "I"
+        }
+      },
+      {
+        "name": "Centum Electronics (CENTUM)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "S",
+          "payloads": "S",
+          "eee-components": "D",
+          "materials": "-",
+          "solar-power": "S",
+          "propulsion": "-",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "I"
+        }
+      },
+      {
+        "name": "Paras Defence (PARAS)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "-",
+          "payloads": "S",
+          "eee-components": "S",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "S",
+          "satcom-services": "-",
+          "eo-downstream": "S",
+          "test-qual": "S"
+        }
+      },
+      {
+        "name": "MTAR Technologies (MTAR)",
+        "cells": {
+          "launch-vehicles": "S",
+          "spacecraft-bus": "-",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "S",
+          "solar-power": "-",
+          "propulsion": "S",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Walchandnagar (WALCHANNAG)",
+        "cells": {
+          "launch-vehicles": "S",
+          "spacecraft-bus": "S",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "S",
+          "solar-power": "-",
+          "propulsion": "S",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Bharat Dynamics (BDL)",
+        "cells": {
+          "launch-vehicles": "I",
+          "spacecraft-bus": "-",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "S",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Apollo Micro Systems (APOLLO)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "-",
+          "payloads": "-",
+          "eee-components": "S",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "-",
+          "satcom-services": "-",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Reliance Industries (RELIANCE)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "-",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "D",
+          "satcom-services": "D",
+          "eo-downstream": "I",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Bharti Airtel (BHARTIARTL)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "-",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "I",
+          "satcom-services": "D",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      },
+      {
+        "name": "Nelco (NELCO)",
+        "cells": {
+          "launch-vehicles": "-",
+          "spacecraft-bus": "-",
+          "payloads": "-",
+          "eee-components": "-",
+          "materials": "-",
+          "solar-power": "-",
+          "propulsion": "-",
+          "ground-segment": "D",
+          "satcom-services": "D",
+          "eo-downstream": "-",
+          "test-qual": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Space-grade EEE components - about 50% of satellite cost, mostly imported",
+      "risk": "Every Indian satellite, civilian or strategic, carries a content block the country cannot supply and takes 12-16 months to procure. A single export-control change on rad-hard FPGAs or power devices stops integration lines, and the exposure scales with the constellation ambitions now being announced.",
+      "oppTitle": "Space-grade packaging and board-level qualification",
+      "opp": "India already has the assembly and screening layer (Centum, Astra, Data Patterns, Ananth) and a semiconductor mission building fabs and OSAT capacity. The defensible first step is not device fabrication but qualified space-grade assembly, screening and radiation testing under an Indian space quality standard - a Rs 500-1,000 crore scale opportunity that can serve ISRO, private constellations and exports. IN-SPACe's recommendation of long-term procurement agreements and strategic inventory is the demand signal."
+    },
+    {
+      "title": "Launch cadence and cost - USD 13,302/kg modelled, four orbital launches in 2025",
+      "risk": "India cannot price into the commercial smallsat market against SpaceX rideshare at roughly USD 7,000/kg, and cannot serve its own announced constellations: Jio's 1,600 satellites cannot be launched on four flights a year. Two consecutive PSLV third-stage failures in May 2025 and January 2026 make cadence a reliability question as well as a cost one.",
+      "oppTitle": "Serial production of SSLV and private small-lift",
+      "opp": "HAL now owns SSLV outright - Rs 511 crore, ten years of production, 15 vehicles ordered through NSIL - and Skyroot has proven orbital capability with Vikram-1. India is deliberately building 20-30 small-lift slots a year by 2028 against roughly one flight of verified domestic commercial demand: the opportunity is demand aggregation (constellation launches, export customers in the Indian Ocean region) and reusable or semi-reusable cost-down, not more capacity."
+    },
+    {
+      "title": "Test and qualification capacity - the gate, not the factory",
+      "risk": "Accredited thermal-vacuum, vibration, acoustic, EMC and radiation facilities are scarce and centralised in ISRO, so qualification queues, not fabrication, set programme timelines. Without ECSS/NASA/ESA-aligned accreditation, Indian-built components cannot be sold into Western primes even when they are technically compliant.",
+      "oppTitle": "Commercially operated, accredited test houses",
+      "opp": "A private test facility serving ISRO, startups and export customers is one of the few space businesses with recurring revenue and no technology risk: every component, every satellite and every launch needs it, and IN-SPACe has explicitly recommended commercially operated facilities with international accreditation. Paras already supplies test-adjacent optronics; Ananth's AIT facility is the template."
+    },
+    {
+      "title": "Space-grade solar cells and Li-ion cells",
+      "risk": "Cells are imported and ISRO free-issues them to Indian panel assemblers, which caps the value Indian industry can capture and exposes every satellite schedule to a foreign cell supplier. The 2021 solar-cell import delay that held up a communications satellite is the precedent.",
+      "oppTitle": "Cell-to-array integration and domestic cell capacity",
+      "opp": "Panel-level work is already Indian (BHEL, 600+ sq m across 60+ satellites) and ISRO has invited end-to-end solar array realisation with technology transfer. The larger prize is domestic multijunction cell or space-grade Li-ion cell capacity, where ISRO has already transferred cell technology to industry and the defence demand base can underwrite the line."
+    },
+    {
+      "title": "Payloads - optical, SAR, hyperspectral and high-power amplifiers",
+      "risk": "India can build a bus but buys the sensor. High-resolution optics, SAR antennae and high-power amplifiers are named by IN-SPACe as import gaps, which is why EO constellations depend on foreign detectors and why imagery quality is capped by what can be imported.",
+      "oppTitle": "Indigenous payload industry pulled by the EO-PPP",
+      "opp": "The Pixxel-led 12-satellite EO-PPP (Rs 1,200 crore, all satellites to be built domestically, operational by 2029) is a committed order book for Indian optics, detectors and SAR payloads - the first time a domestic customer has ordered payloads at constellation scale rather than one mission at a time. Paras in optics, Ananth in EO assembly and Astra in RF are the listed and unlisted anchors."
+    },
+    {
+      "title": "Demand visibility - a single buyer ordering project by project",
+      "risk": "IN-SPACe's report is blunt: most firms run a project-based manufacturing model, which discourages investment in automation and capacity, and private capacity sits under-utilised for want of government and commercial orders. Unit costs stay high because volumes never arrive.",
+      "oppTitle": "Anchor orders that convert projects into production",
+      "opp": "Three anchor orders now exist: 15 SSLVs through NSIL, the 12-satellite EO-PPP, and Jio's 1,600-satellite LEO plan. If even the first two hold schedule, they create the serial demand that justifies automation in structures, harnesses, solar arrays and EEE assembly - and the companies that win qualification now get the volume later."
+    },
+    {
+      "title": "Regulatory gating - spectrum, security clearance and quality standards",
+      "risk": "Three satcom licensees hold GMPCS licences but none can launch commercially: spectrum assignment sat with the Cabinet in November 2026, security clearance with the Home Ministry, and OneWeb's trial spectrum was withdrawn that month. India also lacks a national space quality standard, which blocks export credibility.",
+      "oppTitle": "Domestic ground infrastructure and security hardware",
+      "opp": "Every foreign constellation that wants Indian customers must localise gateways, route traffic through Indian ground stations and accept hardware security checkpoints - a ground-segment build-out (Jio alone plans 23 stations) plus a compliance-hardware market that Indian electronics firms can serve. A national space quality standard, once written, becomes the certification moat for whoever qualifies first."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Downstream services and applications",
+      "share": 28,
+      "note": "Satcom services, EO analytics, navigation applications - the largest pool in the USD 44 bn 2033 target (space-for-Earth is USD 32.1 bn of it). Stays in India only if Indian operators and constellations win the consumer layer; a foreign-constellation-dominated outcome exports the pool. Share is an analytical estimate of operating profit, [DERIVED], not a reported figure.",
+      "leaks": false
+    },
+    {
+      "name": "Space-grade EEE and payload imports",
+      "share": 20,
+      "note": "About 50% of satellite cost and roughly 60% when materials are added; this profit accrues to US and European rad-hard vendors and payload houses. The single largest leak in the Indian chain and the largest localisation prize. [DERIVED] from IN-SPACe's November 2026 cost chart.",
+      "leaks": true
+    },
+    {
+      "name": "Satellite assembly, AIT and structures",
+      "share": 13,
+      "note": "Domestic and growing - Ananth's 20,000 sq m Bengaluru facility supports four 4,000 kg-class satellites simultaneously and has completed the first private ISRO AIT contract. Thin margin, project-based, and no listed participant. [DERIVED].",
+      "leaks": false
+    },
+    {
+      "name": "Launch services",
+      "share": 13,
+      "note": "State-anchored through NSIL with HAL and L&T moving in and Skyroot now orbital. The pool exists but has negative price headroom against SpaceX rideshare, so returns depend on volume and subsidy rather than pricing power. [DERIVED].",
+      "leaks": false
+    },
+    {
+      "name": "Ground segment and user terminals",
+      "share": 11,
+      "note": "Splits cleanly: gateways, civil works and integration are Indian; RF chains, modems, terminal chipsets and phased arrays are imported. Jio's 23-station build-out and the security-checkpoint requirement are the domestic capture points. [DERIVED].",
+      "leaks": true
+    },
+    {
+      "name": "Materials, propellants and alloys",
+      "share": 7,
+      "note": "A genuine Indian moat - MIDHANI supplies titanium for every ISRO tank and gas bottle and runs near capacity - but the sponge is imported and volumes are small. [DERIVED].",
+      "leaks": false
+    },
+    {
+      "name": "Test, qualification and certification",
+      "share": 5,
+      "note": "Recurring, technology-light, capacity-constrained and almost entirely inside ISRO today. The clearest unclaimed pool in the chain, with no listed participant. [DERIVED].",
+      "leaks": false
+    },
+    {
+      "name": "Space situational awareness and software",
+      "share": 3,
+      "note": "Digantara's MOSAIC network, ISRO's NETRA programme and mission-operations software; small today, growing with constellation density. [DERIVED].",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Industry revenue is government-budget-anchored (Rs 13,706 crore DoS budget for FY27) and project-based, with a single dominant buyer; the component layer earns strong margins (Data Patterns 40% EBITDA, Paras 25%, Astra about 18%) but system-level returns are thin and NSIL's launch tariffs sit above global prices. A 3, not a 4, because the profit pool is in imports and downstream services rather than in Indian manufacturing value-add.",
+    "opportunity": "The government's own path implies 25.3% a year from USD 9 bn to USD 44 bn by 2033, and three anchor orders now exist - 15 SSLVs through NSIL, the Rs 1,200 crore EO-PPP, and Jio's 1,600-satellite LEO plan - with private investment rising from USD 100.5 mn in FY22 to USD 618.5 mn by March 2026 and USD 187 mn in 2026 alone. A 4, not a 5, because realised growth from 2022 to 2026 was only about 1.7% a year.",
+    "competitive": "Domestic moats are real - ISRO qualification, MIL-standard screening and 12-16 month requalification cycles lock in approved suppliers, and RF and optics are effectively two-to-three player oligopolies - but the industry faces a structurally cheaper global competitor in launch (USD 3,225/kg US against USD 13,302/kg India) and imported payloads that Indian firms cannot yet displace. 3.",
+    "value_chain": "India holds assembly, AIT, structures, materials and services, but loses the two largest blocks: EEE components at about 50% of satellite cost and payloads, plus the terminal and chipset layer. Import content of 50-55% per satellite, against 10% per launch vehicle, is the quantitative statement of a weak position. 2.",
+    "capital": "Component and subsystem work is asset-light with high ROCE (Data Patterns 21.9% ROCE, Astra 15.9% ROE, near-zero debt at Data Patterns), but the industry's growth plans are capital-hungry - USD 10-15 bn for Jio's constellation, Rs 1,200 crore for the EO-PPP - and HAL's SSLV line needs a decade to amortise. A 3: good returns at the supplier tier, uninvestable capex at the system tier.",
+    "technology": "India has genuine propulsion depth (semi-cryogenic SCE-200, the CE-20 cryogenic engine, the first carbon-epoxy SSLV third-stage case worth 90 kg of payload, VTVL and 3D-printed engine work at Agnikul) but trails on reusability, high-throughput payloads, rad-hard silicon and terminal chipsets. 3.",
+    "cycle": "This is the top of a policy-driven upcycle: DoS budget up 10%, 440 registered startups against one in 2014, satcom licences issued and commercial launch imminent, the EO-PPP awarded, and the first private orbital launch achieved in July 2026. A 4, tempered by the two PSLV failures and the unresolved spectrum decision.",
+    "valuation": "Every listed space proxy trades at a defence-sector multiple that already prices in the space option: Data Patterns 95.7x, MTAR 127.9x, Apollo Micro 121x, Paras 97.9x, Astra 71.1x, against a defence industry median of about 46x and HAL at 33.7x and BEL at 45.5x. Space is typically under 5% of these companies' revenue. 2 - the exposure is real but the price is not.",
+    "risk": "Import dependence of 50-55% per satellite, 12-16 month component lead times, a single dominant customer, two consecutive PSLV failures, a satcom launch held up by an unresolved Cabinet decision and security clearance, and listed proxies priced for perfection. A 2 - resilient in engineering, fragile in supply chain and policy dependence."
+  },
+  "scoreAsOf": "2026-11-29",
+  "footnote": "Phase 1 of a phased dissection, India scope, India/localisation lens on, listed universe NSE/BSE with foreign and private players shown only as context. Market size is the government's own estimate (PIB, August and November 2026) and is not an audited survey; MoSPI and DoS were still building a formal measurement in April 2026. Cost, import-content and supplier counts come from IN-SPACe's Supply Chain Landscape of Satellite Manufacturing in India, released 25 November 2026, which describes itself as a reference map rather than a statistical survey. Launch cost per kilogram is a modelled figure from Terzi and Nicoli, Economics Letters, September 2026, disputed by the Department of Space on methodology; operating cost ranges from Carnegie India are shown alongside. Value-pool shares are analytical estimates of operating profit, not reported figures, and are labelled as derived. Company valuations are as of 26-27 November 2026 and move daily. Companies outside NSE/BSE - Skyroot, Agnikul, Pixxel, Dhruva, GalaxEye, Digantara, Ananth Technologies, Godrej Aerospace, Azista - appear only as context and are not in the main map.",
+  "derived_from": null,
+  "drill_downs": []
+}
