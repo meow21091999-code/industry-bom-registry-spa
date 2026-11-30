@@ -215,7 +215,11 @@ code { font-family: var(--font-mono); font-size: 12px; }
 .masthead h1 { font-size: clamp(23px, 3.2vw, 32px); letter-spacing: -0.7px; margin: 0 0 6px; }
 .masthead h1 span { color: var(--blue); }
 .subtitle { font-family: var(--font-mono); font-size: 12px; color: var(--text-dim); }
-.scope-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.scope-bar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; min-width: 0; }
+/* a data-driven chip (e.g. the listed universe) can be a whole sentence: let it
+   wrap instead of stretching the page wider than the viewport, which would
+   push the fixed-position metric modal off-screen on mobile */
+.scope-bar .chip { max-width: 100%; white-space: normal; }
 
 /* ------------------------------------------------------------------ chips */
 .chip {
