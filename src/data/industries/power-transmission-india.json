@@ -1,0 +1,1595 @@
+{
+  "slug": "power-transmission-india",
+  "title": "Power Transmission (Grid)",
+  "sector": "Power & grid infrastructure",
+  "scope": "India - transmission at 220 kV and above only: EHV/HVDC lines, towers, conductors, insulators and hardware, substations and transformers, switchgear and protection, HVDC and grid-stability assets, EHV cable and OPGW, EPC, TBCB project development and ownership, materials (CRGO steel, transformer oil, insulation), testing, grid digital, O&M and end-of-life. Distribution below 220 kV is out of scope.",
+  "analysis_date": "2026-11-30",
+  "universe": "INDIA - NSE / BSE listed; all exposures including minor conglomerate segments; foreign and private players in a separate context tier",
+  "interest": "Investment research - company mapping to listed players",
+  "depth": "Breadth-first Phase 1 (whole industry)",
+  "summary": "India's transmission build-out is the largest funded grid programme in the world outside China: the National Electricity Plan prices it at Rs 9.15 lakh crore to 2031-32, of which Rs 4.90 lakh crore falls in 2027-32, and TBCB awards crossed Rs 3.4 trillion in the 30 months to September 2026. The equipment layer - 765 kV transformers, GIS, HVDC converter stations, conductors - is a five-to-six-player oligopoly running at 85-91% utilisation with record backlogs; the materials layer underneath it is the weak link, with a 30% shortfall in CRGO electrical steel and near-total import dependence in HVDC valves, RIP bushings, tap changers and protection relays. Value is captured in regulated asset ownership and in EHV/HVDC equipment; the leak is upstream, and that is where the localisation money is.",
+  "metrics": [
+    {
+      "val": "Rs 9.15 lakh cr",
+      "label": "Transmission capex in the National Electricity Plan to FY32",
+      "sub": "Rs 4.90 lakh cr of it in 2027-32 [REPORTED-T1]",
+      "tone": "gold",
+      "bullets": [
+        "Scope: 220 kV and above, central and state transmission, per the National Electricity Plan (Transmission) notified 20 March 2025.",
+        "Source: CEA National Electricity Plan Vol II, notified 20 March 2025, reported by Moneycontrol, 21 March 2025; PIB, 23 September 2024, puts the ten-year plan at Rs 9.15 lakh crore.",
+        "The plan adds 1,91,000 ckm of lines and 1,270 GVA of transformation capacity over 2022-23 to 2031-32, plus 33 GW of HVDC bipole.",
+        "Peak demand is projected at 458 GW by 2032, with transmission built for 600 GW of renewables."
+      ]
+    },
+    {
+      "val": "12,139 ckm",
+      "label": "Lines added in FY26 against a 15,382 ckm target",
+      "sub": "~79% of target; transformation 1,13,013 MVA vs 1,26,007 MVA [REPORTED-T1]",
+      "tone": "high",
+      "bullets": [
+        "Scope: 220 kV and above, all-India additions during April 2025 to March 2026.",
+        "Source: IEEMA, Indian Electrical Industry status report April-March 2026.",
+        "FY25 addition was 8,830 ckm, 38% below FY24's 14,203 ckm (CEA data via Mint, 26 July 2025).",
+        "ICRA estimates 19,000-20,000 ckm a year is needed to FY30; the run-rate is still short of that."
+      ]
+    },
+    {
+      "val": "Rs 3.4 trn",
+      "label": "TBCB transmission awards in the 30 months to September 2026",
+      "sub": "H1FY27 alone was a record ~Rs 1.4 trn [REPORTED-T2]",
+      "tone": "default",
+      "bullets": [
+        "Scope: inter-state and intra-state transmission projects awarded through tariff-based competitive bidding.",
+        "Source: ICICI Securities note on POWERGRID, 4 November 2026, citing CTUIL and PFC Consulting award data.",
+        "POWERGRID's work in hand rose 2.5x in 30 months to Rs 2.20 lakh crore at 30 September 2026.",
+        "The same note flags this as a peak-award period, not a steady-state run-rate."
+      ]
+    },
+    {
+      "val": "$59 bn -> $170 bn+",
+      "label": "India electrical equipment consumption, 2025 -> 2035",
+      "sub": "T&D is ~40% of it; 11-13% CAGR [REPORTED-T2]",
+      "tone": "default",
+      "bullets": [
+        "Scope: domestic consumption of electrical equipment, all voltage classes, not transmission alone.",
+        "Source: McKinsey with IEEMA, 'Wired for growth', 21 May 2026.",
+        "T&D equipment share is led by cables and wires, transformers, and high- and low-voltage switchgear.",
+        "Storage, grid management and power electronics are the fastest-growing segments, above 14% CAGR."
+      ]
+    },
+    {
+      "val": "4 vendors",
+      "label": "Qualified HVDC converter suppliers in India",
+      "sub": "32.3 GW pipeline, 14.5 GW already awarded [REPORTED-T2]",
+      "tone": "high",
+      "bullets": [
+        "Scope: HVDC converter stations and converter transformers for the National Electricity Plan pipeline.",
+        "Source: Motilal Oswal transmission equipment initiation, 20 April 2026; The Hindu BusinessLine, 2 May 2026.",
+        "Qualified pool: Hitachi Energy India, Siemens Energy India, GE Vernova T&D India and BHEL.",
+        "Local content in LCC substations is mandated to rise from 30% in FY28 to 60% by FY35; VSC currently carries no localisation requirement."
+      ]
+    },
+    {
+      "val": "30% shortfall",
+      "label": "CRGO electrical steel gap against transformer demand",
+      "sub": "~4 lakh t demand vs ~50,000 t domestic output [REPORTED-T2]",
+      "tone": "high",
+      "bullets": [
+        "Scope: cold-rolled grain-oriented steel consumed by transformer and motor makers in India, FY24-FY26.",
+        "Source: GTRI report, December 2024, cited by The Hindu BusinessLine, 14 March 2025; Parliamentary Standing Committee on Energy, FY26 demand-for-grants report.",
+        "CRGO is 32-35% of transformer input cost (Transformers & Rectifiers investor call, 8 April 2025).",
+        "JSW-JFE are taking combined Indian GOES capacity to 350,000 tpa by 2030 (JFE Steel release, 4 August 2025)."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "India is building the world's largest funded transmission programme outside China: Rs 9.15 lakh crore to FY32, 1,91,000 ckm of new lines, 33 GW of HVDC and inter-regional capacity rising from 119 GW to 168 GW. The equipment layer is a qualified oligopoly with record backlogs; the materials layer underneath is import-exposed. This entry covers 220 kV and above only - distribution is a separate industry."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "CRGO electrical steel: ~30% shortfall, ~50,000 t domestic output against ~4 lakh t demand, imports rationed by BIS licensing - resilience YEARS.",
+        "HVDC converters and valves: four qualified vendors, VSC still carries a zero-localisation requirement - YEARS to STRUCTURAL.",
+        "EHV transformer capacity: 400-765 kV lines running at 85-91% utilisation with limited new entrants in a decade - MONTHS to YEARS.",
+        "Right of way and forest clearance: only 16% of TBCB projects commissioned on schedule, median delay above seven months - MONTHS.",
+        "Frontline workforce: fitters and linemen are the binding constraint on line execution, not steel or money - MONTHS, and it cannot be bought quickly."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "EHV/HVDC equipment captures the largest pool - roughly 30% of industry operating profit - and it stays with four to six qualified OEMs; the technology royalty and the valve and core content leak abroad.",
+        "Regulated asset ownership (TBCB and RTM) is the second pool, annuity-like and low-risk, dominated by POWERGRID at a 44% cumulative TBCB tariff share, with Adani Energy Solutions and IndiGrid as the private platforms.",
+        "EPC and construction is the biggest revenue pool but the thinnest margin pool, working-capital heavy and increasingly consolidated into five listed contractors.",
+        "Conductors are India's genuine export strength - APAR is the world's largest aluminium conductor maker at Rs 12,712 crore of FY26 conductor revenue - but aluminium passes through as a commodity.",
+        "The leak sits upstream: CRGO, RIP bushings, tap changers, HVDC valves and protection relays. Each is a localisation market with a named domestic entrant already moving - JSW-JFE in steel, Yash Highvoltage and CG Power in bushings, GE Vernova and BHEL in valves."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "India electrical equipment consumption was $59 bn in 2025, heading to more than $170 bn by 2035 - 11-13% nominal CAGR, with T&D about 40% of the base [REPORTED-T2].",
+        "Output growth is faster than value growth in the current cycle: the IEEMA index rose 12.6% in FY26, with power transformers +31.6%, insulators +27.4%, conductors +18.4%, HV GIS +41.8% and EHV cable +10.3% [REPORTED-T1].",
+        "Transmission capex itself grows from Rs 4.25 lakh crore in 2022-27 to Rs 4.90 lakh crore in 2027-32 - about 2.9% a year in real terms, so the growth is in the equipment mix (HVDC, GIS, stability) rather than in line kilometres [CALCULATED from NEP].",
+        "Volume and value diverge: 12,139 ckm added in FY26 was below the 15,382 ckm target, while transformer output value rose 31.6% - price, mix and voltage class are doing more work than physical length."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "HVDC local-content ladder: 30% by FY28, 40% by FY30, 50% by FY32, 60% by FY35 for LCC substations (Power Ministry roadmap, 2 May 2026) - watch whether VSC gets a similar mandate.",
+        "Next VSC award: the Bhadla-Raigarh project, ~Rs 33,500 crore, with the VSC package at 50-55% of value; Siemens Energy has publicly flagged confidence (27 November 2026).",
+        "JSW-JFE GOES capacity: Vijayanagar 100,000 t from 2027, Nashik 50,000 -> 250,000 t phased from 2028 - the single biggest swing factor in the CRGO shortfall.",
+        "Transformer capacity additions at Siemens Energy (Kalwa doubling, Ujjain 30,000 MVA by SY31), Hitachi Energy and CG Power - watch for the EHV premium compressing after FY28.",
+        "Peak-demand and monsoon-driven schedule slippage: FY26 line addition missed target by 21%, and RoW litigation remains the main cause."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Tap changers and on-load tap changers: no Indian manufacturer of scale; Reinhausen (Germany) dominates - no listed exposure.",
+        "Line hardware, fittings and dampers: fragmented and largely unlisted - the nearest listed proxies are tower and conductor makers.",
+        "Insulators: the two largest makers, Aditya Birla Insulators (16% share) and Modern Insulators (13%), sit inside Grasim and a private group respectively - only a conglomerate exposure is available.",
+        "Testing and certification: CPRI is a government society, not investable; high-voltage test capability is a capex line inside CG Power, Siemens Energy and the cable makers.",
+        "Recycling and end-of-life: no listed player despite used-oil EPR obligations and e-waste rules covering electrical equipment."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[\"Power transmission - India (220 kV+)\"] --> B[Overhead lines and towers]\n  A --> C[Substations and transformation]\n  A --> D[HVDC systems]\n  A --> E[Grid stability assets]\n  A --> F[EHV cable and OPGW]\n  A --> G[EPC and construction]\n  A --> H[Project development and ownership]\n  B --> B1[Towers and structures]\n  B --> B2[Conductors: ACSR, AL-59, HTLS]\n  B --> B3[Insulators and line hardware]\n  C --> C1[Power and converter transformers]\n  C --> C2[GIS and AIS switchgear, circuit breakers]\n  C --> C3[Protection relays, SAS and SCADA]\n  C --> C4[Bushings, tap changers, instrument transformers]\n  D --> D1[Converter valves and thyristors]\n  D --> D2[Converter transformers and valve halls]\n  E --> E1[STATCOM and synchronous condensers]\n  E --> E2[Shunt reactors and series compensation]\n  F --> F1[220-400 kV XLPE and HVDC cable]\n  F --> F2[OPGW and optical ground wire]\n  G --> G1[Survey, foundations and civil]\n  G --> G2[Erection, stringing and commissioning]\n  H --> H1[TBCB bids and SPVs]\n  H --> H2[InvIT and regulated asset base]\n  A --> I[Materials layer]\n  I --> I1[CRGO and GOES electrical steel]\n  I --> I2[Transformer oil, pressboard, kraft paper]\n  I --> I3[Aluminium and copper rod]\n  A --> J[Enablers]\n  J --> J1[Testing and type certification: CPRI, BIS, IEC]\n  J --> J2[Grid digital and cyber security]\n  J --> J3[Skilled fitters, linemen, HVDC engineers]\n  J --> J4[O and M, spares, refurbishment]\n  J --> J5[End-of-life and recycling]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Iron ore, coking coal, aluminium ingot, copper cathode, crude oil, kaolin and feldspar for porcelain, silica for glass, steel scrap.** India has the ore, the aluminium (Hindalco, NALCO, Vedanta) and the copper capacity; it does not have the grain-oriented steel rolling technology that turns that iron into transformer cores.",
+      "suppliers": "Hindalco, NALCO, Vedanta, JSW Steel, Tata Steel; imported CRGO from Japan, Korea, China, Russia"
+    },
+    {
+      "tier": "Refining and specialty material",
+      "body": "**CRGO/GOES electrical steel, amorphous ribbon, transformer oil, pressboard and kraft paper, XLPE compound, RIP epoxy-impregnated paper, porcelain and composite insulator bodies.** The weakest link in the chain: domestic CRGO output is ~50,000 t against ~4 lakh t demand, high-density pressboard and RIP cores are imported, and EHV cable compound comes from a handful of global compounders.",
+      "suppliers": "JSW JFE Electrical Steel (J2ES Vijayanagar and Nashik), APAR, Savita Oil, Raman Boards; imports from JFE, Nippon, POSCO, thyssenkrupp, Nynas, Weidmann"
+    },
+    {
+      "tier": "Component manufacturing",
+      "body": "**Towers, conductors, insulators, bushings, tap changers, transformer cores and windings, GIS bays, circuit breakers, relays, valves.** India is genuinely strong in towers (Skipper 375,000 MTPA, Transrail 172,400 MTPA) and conductors (APAR, DICABS, Sterlite); it is weak in tap changers, RIP bushings above 245 kV and protection relays, where imports run at 55-65% of consumption value.",
+      "suppliers": "Skipper, Transrail, APAR, Grasim (Aditya Birla Insulators), Yash Highvoltage, CG Power, ABB India"
+    },
+    {
+      "tier": "Subassembly and system",
+      "body": "**Power transformers and reactors to 765 kV, GIS and AIS substations, HVDC converter stations, STATCOM and synchronous condensers, EHV cable systems with joints and terminations.** The qualified club is four to six deep at 765 kV and above; CG Power's EHV GIS plant ran at 91% utilisation in FY26 and is doubling capacity.",
+      "suppliers": "Hitachi Energy India, Siemens Energy India, GE Vernova T&D India, CG Power, BHEL, Transformers & Rectifiers"
+    },
+    {
+      "tier": "Project delivery",
+      "body": "**Survey, right of way, foundations, tower erection, stringing, testing and commissioning.** Delivery is where the plan slips: only 16% of TBCB projects were commissioned on schedule, with a median delay above seven months, driven by RoW and forest clearance.",
+      "suppliers": "KEC International, Kalpataru Projects, Skipper, Transrail Lighting, Techno Electric"
+    },
+    {
+      "tier": "Ownership and operation",
+      "body": "**TBCB concessions on 35-year transmission service agreements, regulated asset base, inter-state transmission charges, InvIT structures.** POWERGRID holds a 44% cumulative share of TBCB tariffs; Adani Energy Solutions and IndiGrid are the private platforms, and PGInvIT holds operational assets.",
+      "suppliers": "POWERGRID, Adani Energy Solutions, IndiGrid, PGInvIT"
+    },
+    {
+      "tier": "Aftermarket and end-of-life",
+      "body": "**Refurbishment, relay retrofit, transformer repair and oil reclamation, spares, condition monitoring, scrap and used-oil EPR.** Services are already 24% of Hitachi Energy India's quarterly order intake; end-of-life is regulated through used-oil EPR and e-waste rules but has no listed player.",
+      "suppliers": "Hitachi Energy India, Siemens Energy India, GE Vernova T&D India, POWERGRID in-house; unorganised repair clusters"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "line",
+      "name": "Overhead transmission lines (765/400 kV corridors)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The physical corridor: towers, conductors, insulators, hardware and foundations carrying power between pooling stations and load centres. India added 12,139 ckm in FY26 and needs 19,000-20,000 ckm a year to FY30.",
+      "importDep": "Low - towers, conductors and hardware are domestically made and exported",
+      "concentration": "Fragmented EPC and tower supply; five listed contractors dominate the organised tier",
+      "companies": [
+        {
+          "name": "Skipper Ltd",
+          "ticker": "NSE: SKIPPER / BSE: 538562",
+          "exposure": "direct",
+          "metrics": "FY26 order book Rs 8,502 cr, tower capacity 375,000 MTPA, ~5,000 ckm of EHV and HVDC lines under execution",
+          "evidence": "Skipper FY26 annual report; Skipper Q2 FY27 press release, 30 October 2026."
+        },
+        {
+          "name": "Transrail Lighting Ltd",
+          "ticker": "NSE: TRANSRAILL / BSE: 544317",
+          "exposure": "direct",
+          "metrics": "FY26 revenue Rs 6,880 cr (+30%), 1,900 ckm executed, order book including L1 Rs 16,361 cr",
+          "evidence": "Transrail FY26 annual report and investor presentation, May-September 2026."
+        },
+        {
+          "name": "KEC International Ltd",
+          "ticker": "NSE: KEC / BSE: 532714",
+          "exposure": "direct",
+          "metrics": "T&D was 63% of Q1 FY26 revenue; consolidated order book Rs 34,409 cr at 30 June 2025",
+          "evidence": "KEC Q1 FY26 results, via CD Research note, 15 September 2025."
+        },
+        {
+          "name": "Kalpataru Projects International Ltd",
+          "ticker": "NSE: KPIL / BSE: 522287",
+          "exposure": "direct",
+          "metrics": "Consolidated order book Rs 65,475 cr at 30 June 2025; T&D revenue +56% YoY in Q1 FY26",
+          "evidence": "KPIL Q1 FY26 results, via CD Research note, 15 September 2025."
+        }
+      ]
+    },
+    {
+      "id": "tower",
+      "name": "Towers and structures",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Lattice towers, monopoles and pole structures, hot-dip galvanised; the most steel-intensive and least technology-gated part of the chain, which is why Indian capacity is large and export-competitive.",
+      "importDep": "Domestic - India is a net exporter of towers",
+      "concentration": "Fragmented: Skipper 375,000 MTPA and Transrail 172,400 MTPA lead, with Karamtara, Sterlite and dozens of regional fabricators below",
+      "companies": [
+        {
+          "name": "Skipper Ltd",
+          "ticker": "NSE: SKIPPER / BSE: 538562",
+          "exposure": "direct",
+          "metrics": "Commissioned 75,000 MTPA in FY26, taking installed tower capacity to 375,000 MTPA at above 85% utilisation",
+          "evidence": "Skipper FY26 annual report."
+        },
+        {
+          "name": "Transrail Lighting Ltd",
+          "ticker": "NSE: TRANSRAILL / BSE: 544317",
+          "exposure": "direct",
+          "metrics": "Tower capacity doubled to 172,400 MTPA; 1,50,000 MT of towers supplied in FY26; new Butibori plant",
+          "evidence": "Transrail FY26 investor presentation, May 2026."
+        }
+      ]
+    },
+    {
+      "id": "conductor",
+      "name": "Overhead conductors (ACSR, AL-59, HTLS)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Stranded aluminium and aluminium-alloy conductors with steel or composite cores. Premium high-temperature low-sag (HTLS) grades are the growth segment because they raise capacity on existing corridors without new right of way.",
+      "importDep": "Domestic, with exports to 140+ countries; input aluminium is commodity-priced",
+      "concentration": "Consolidated at the top (APAR is the world's largest aluminium conductor maker) with a long tail of 15+ IEEMA members",
+      "companies": [
+        {
+          "name": "APAR Industries Ltd",
+          "ticker": "NSE: APARINDS / BSE: 532259",
+          "exposure": "direct",
+          "metrics": "FY26 conductor revenue Rs 12,712 cr, 5-year CAGR 34.2%; 46% of conductor revenue from HTLS and AL-59; six plants",
+          "evidence": "APAR Industries corporate presentation, 28 May 2026; APAR BRSR FY2025-26."
+        },
+        {
+          "name": "Transrail Lighting Ltd",
+          "ticker": "NSE: TRANSRAILL / BSE: 544317",
+          "exposure": "direct",
+          "metrics": "31,000 km of conductors supplied in FY26; conductor plant brownfield expansion under way",
+          "evidence": "Transrail FY26 annual report, September 2026."
+        },
+        {
+          "name": "Diamond Power Infrastructure Ltd",
+          "ticker": "NSE: DIACABS / BSE: 522163",
+          "exposure": "indirect",
+          "metrics": "Conductor and cable manufacturer with an EHV cable franchise; conductor share not disclosed [INFERENCE]",
+          "evidence": "Company disclosures; no verified FY26 conductor volume in this run."
+        }
+      ]
+    },
+    {
+      "id": "insulator",
+      "name": "Insulators (disc, post, hollow, composite)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Porcelain, glass and composite insulators that hold live conductors off structures and earth; specification-driven, qualification-gated and currently in domestic overcapacity with Chinese import pressure at the low end.",
+      "importDep": "Largely domestic; direct imports fell 40% but project imports of Rs 350 cr persist",
+      "concentration": "Moderately concentrated: Aditya Birla Insulators 16%, Modern Insulators 13%, BHEL 8%, top five 48% (2025)",
+      "companies": [
+        {
+          "name": "Grasim Industries Ltd (Aditya Birla Insulators)",
+          "ticker": "NSE: GRASIM / BSE: 500300",
+          "exposure": "conglomerate",
+          "metrics": "India's largest insulator maker at 41,727 tpa capacity and 16% market share; insulators are a small division of a cement, pulp and chemicals conglomerate",
+          "evidence": "Grasim FY25 annual report (Insulators section); Global Market Insights, India electric insulators market, October 2026."
+        },
+        {
+          "name": "BHEL",
+          "ticker": "NSE: BHEL / BSE: 500103",
+          "exposure": "conglomerate",
+          "metrics": "8% insulator market share in 2025, alongside power equipment",
+          "evidence": "Global Market Insights, India electric insulators market, October 2026."
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "name": "Line hardware, fittings and stringing accessories",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Clamps, spacers, dampers, armour rods, jumpers and earthwire accessories; small value per unit but a genuine quality gate, and the component most exposed to lowest-cost bidding.",
+      "importDep": "Domestic, fragmented and largely unlisted",
+      "concentration": "Highly fragmented MSME base",
+      "companies": []
+    },
+    {
+      "id": "transformer",
+      "name": "Power and converter transformers, reactors",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The core of the substation: 400-765 kV power transformers, HVDC converter transformers, shunt reactors. A qualified, capital-intensive oligopoly with multi-year lead times and 32-35% of input cost in CRGO steel.",
+      "importDep": "High at the top of the range - converter transformers and 765 kV units are made in India by four to six firms, but the core steel, bushings and tap changers are imported",
+      "concentration": "Oligopoly: Hitachi Energy India, Siemens Energy India, GE Vernova T&D India, CG Power, BHEL and Transformers & Rectifiers at EHV; hundreds of makers below 220 kV",
+      "companies": [
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE: POWERINDIA / BSE: 543187",
+          "exposure": "direct",
+          "metrics": "FY26 revenue Rs 8,147.7 cr (+27.6%), order backlog Rs 29,555.3 cr (+53.5%), Q4 EBITDA margin 16.4%",
+          "evidence": "Hitachi Energy India Q4 FY26 press release, 25 May 2026."
+        },
+        {
+          "name": "Siemens Energy India Ltd",
+          "ticker": "NSE: ENRIN",
+          "exposure": "direct",
+          "metrics": "FY26 revenue Rs 10,243 cr (+30.9%), EBIT margin 21.7%, backlog Rs 20,362 cr; Rs 2,060 cr capex for ~30,000 MVA of large power transformer capacity",
+          "evidence": "Siemens Energy India Q4 FY26 press release, 25 November 2026."
+        },
+        {
+          "name": "GE Vernova T&D India Ltd",
+          "ticker": "NSE: GVT&D / BSE: 522275",
+          "exposure": "direct",
+          "metrics": "FY26 revenue Rs 62.1 bn at a 27.1% EBITDA margin; backlog ~Rs 334 bn after the Barmer HVDC award, about 5x book-to-bill",
+          "evidence": "PL Capital note on GE Vernova T&D India, 22 September 2026; company Q2 FY27 analyst presentation, October 2026."
+        },
+        {
+          "name": "CG Power and Industrial Solutions Ltd",
+          "ticker": "NSE: CGPOWER / BSE: 500093",
+          "exposure": "direct",
+          "metrics": "EHV circuit breaker capacity raised from 9,000 to 16,000 units a year; Rs 748 cr greenfield switchgear plant; 400 kV GIS commercialisation targeted FY27",
+          "evidence": "CG Power board disclosures, 4 June 2026 and 23 October 2026."
+        },
+        {
+          "name": "Transformers & Rectifiers (India) Ltd",
+          "ticker": "NSE: TARIL / BSE: 532928",
+          "exposure": "direct",
+          "metrics": "Capacity being taken to 75,000 MVA; acquired a controlling stake in a CRGO processing unit for backward integration",
+          "evidence": "TARIL Q4 FY25 earnings call transcript, 8 April 2025."
+        },
+        {
+          "name": "Voltamp Transformers Ltd",
+          "ticker": "NSE: VOLTAMP / BSE: 532757",
+          "exposure": "direct",
+          "metrics": "Power and distribution transformer maker at a much smaller scale than the EHV majors [INFERENCE]",
+          "evidence": "Company disclosures; no FY26 figure verified in this run."
+        }
+      ]
+    },
+    {
+      "id": "switchgear",
+      "name": "GIS and AIS switchgear, circuit breakers",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Gas-insulated and air-insulated switchgear, circuit breakers, disconnectors and instrument-integrated bays that isolate and protect every substation. Space constraints in cities and the 765 kV build are pushing the mix from AIS to GIS.",
+      "importDep": "Mixed - 765 kV GIS is largely imported or made by foreign-parent plants; GIS is still imported for private projects",
+      "concentration": "Very concentrated: an industry expert puts qualified Indian manufacture at four players - Siemens Energy (400 kV), Hitachi Energy (132-220 kV), Hyosung (765 kV) and GE Vernova (765 kV)",
+      "companies": [
+        {
+          "name": "CG Power and Industrial Solutions Ltd",
+          "ticker": "NSE: CGPOWER / BSE: 500093",
+          "exposure": "direct",
+          "metrics": "EHV GIS plant at 228 equivalent units and 91% utilisation in FY26, being doubled to 468 units; Rs 44.62 cr brownfield capex including an 800 kV test system",
+          "evidence": "CG Power board disclosures, 24 July 2026 and 23 October 2026."
+        },
+        {
+          "name": "Siemens Energy India Ltd",
+          "ticker": "NSE: ENRIN",
+          "exposure": "direct",
+          "metrics": "High-voltage switchgear capacity being doubled at Chhatrapati Sambhajinagar; Rs 740 cr ongoing capex across Kalwa transformers and switchgear",
+          "evidence": "Siemens Energy India Q4 FY26 release, 25 November 2026; Mint, 30 November 2026."
+        },
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE: POWERINDIA / BSE: 543187",
+          "exposure": "direct",
+          "metrics": "Large GIS and AIS station orders led its Q2 FY26 intake; Rs 20 bn plus a further ~Rs 20 bn fast-track capex for capacity",
+          "evidence": "Hitachi Energy India Q2 FY26 release, 3 November 2025; Motilal Oswal capital goods note, 6 July 2026."
+        },
+        {
+          "name": "GE Vernova T&D India Ltd",
+          "ticker": "NSE: GVT&D / BSE: 522275",
+          "exposure": "direct",
+          "metrics": "765 kV switchgear capability; ~Rs 10 bn capex programme alongside existing capacity",
+          "evidence": "PL Capital note, 22 September 2026."
+        }
+      ]
+    },
+    {
+      "id": "protection",
+      "name": "Protection relays, substation automation and SCADA",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Numerical relays, IEC 61850 substation automation, RTUs and control centres that decide in milliseconds whether to trip or ride through a fault. The highest-value small component in the chain and the one with the deepest import dependence.",
+      "importDep": "High - imports estimated at 55-65% of domestic relay consumption value; India is the world's largest importer of PCB power relays",
+      "concentration": "Global oligopoly: SEL, Siemens, ABB, GE Vernova, Hitachi Energy; domestic players (Ashida, C&S, Jain) serve the mid-voltage tier",
+      "companies": [
+        {
+          "name": "ABB India Ltd",
+          "ticker": "NSE: ABB / BSE: 500002",
+          "exposure": "direct",
+          "metrics": "Relay manufacturing at the expanded Vadodara digital substation factory, exporting to 50+ countries",
+          "evidence": "ABB India press release on the Vadodara factory expansion."
+        },
+        {
+          "name": "Siemens Energy India Ltd",
+          "ticker": "NSE: ENRIN",
+          "exposure": "indirect",
+          "metrics": "SIPROTEC relay range and substation automation sold alongside its switchgear and transformer business",
+          "evidence": "Siemens Energy India product and results disclosures, November 2026."
+        },
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE: POWERINDIA / BSE: 543187",
+          "exposure": "indirect",
+          "metrics": "Relion protection and control plus SCADA upgrades; service was 23.9% of Q4 FY26 order intake",
+          "evidence": "Hitachi Energy India Q4 FY26 release, 25 May 2026."
+        }
+      ]
+    },
+    {
+      "id": "bushing",
+      "name": "Bushings, tap changers and transformer accessories",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Condenser-graded OIP and RIP bushings, on-load tap changers, Buchholz relays, breathers and gaskets - small cost items that gate transformer delivery and fail most often in service.",
+      "importDep": "High - RIP bushings above 245 kV, RIP cores and essentially all OLTCs are imported",
+      "concentration": "Bushings: a narrow club of Indian makers plus imports; tap changers: Reinhausen (Germany) dominates globally with no Indian manufacturer of scale",
+      "companies": [
+        {
+          "name": "Yash Highvoltage Ltd",
+          "ticker": "BSE: 544310 (BSE SME)",
+          "exposure": "direct",
+          "metrics": "FY26 turnover Rs 235 cr; ~7,000 bushings a year capacity, of which 3,000 RIP; localised RIP bushings to 245 kV from 2016; greenfield RIP plant under way",
+          "evidence": "Yash Highvoltage investor presentation, 13 May 2026; T&D India interview, 25 December 2025."
+        },
+        {
+          "name": "CG Power and Industrial Solutions Ltd",
+          "ticker": "NSE: CGPOWER / BSE: 500093",
+          "exposure": "indirect",
+          "metrics": "Rs 300 cr approved to raise OIP bushing and instrument transformer capacity to 800 kV by 4,236 equivalent units a year, in 30-36 months",
+          "evidence": "CG Power board disclosure, 23 October 2026."
+        }
+      ]
+    },
+    {
+      "id": "it",
+      "name": "Instrument transformers, CVTs and surge arresters",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Current and voltage transformers, capacitor voltage transformers and surge arresters that feed measurement and protection; a metrology-gated business where accuracy class and type approval matter more than scale.",
+      "importDep": "Partial - 765 kV and HVDC-class units are made by the same four to six OEMs; lower classes are domestic",
+      "concentration": "Oligopoly at EHV, fragmented below 220 kV",
+      "companies": [
+        {
+          "name": "CG Power and Industrial Solutions Ltd",
+          "ticker": "NSE: CGPOWER / BSE: 500093",
+          "exposure": "direct",
+          "metrics": "Instrument transformers and OIP bushings up to 800 kV being expanded under the Rs 300 cr Ambad programme",
+          "evidence": "CG Power board disclosure, 23 October 2026."
+        }
+      ]
+    },
+    {
+      "id": "hvdc",
+      "name": "HVDC transmission systems",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converter stations, valves, converter transformers and controls for 800 kV ultra-high-voltage DC links. HVDC is how 6 GW moves from a Rajasthan renewable complex to a Maharashtra load centre without a 3,000 km AC corridor; 32.3 GW is planned, 14.5 GW awarded.",
+      "importDep": "High in technology, mixed in manufacture - GE Vernova makes LCC valves at Pallavaram, BHEL builds converter transformers, but VSC valves and controls are imported",
+      "concentration": "Four qualified vendors globally and in India: Hitachi Energy, Siemens Energy, GE Vernova, BHEL",
+      "companies": [
+        {
+          "name": "GE Vernova T&D India Ltd",
+          "ticker": "NSE: GVT&D / BSE: 522275",
+          "exposure": "direct",
+          "metrics": "L1 for the Barmer II-South Kalamb 6 GW, +/-800 kV LCC terminal station; valves to be made at Pallavaram; order booked Q4 2026",
+          "evidence": "GE Vernova T&D India NSE disclosure, 7 September 2026; GE Vernova press release, 6 November 2026."
+        },
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE: POWERINDIA / BSE: 543187",
+          "exposure": "direct",
+          "metrics": "Khavda-Nagpur and Bhadla-Fatehpur 6 GW LCC links in consortium with BHEL; commissioned India's first HVDC city-centre infeed in Mumbai",
+          "evidence": "Motilal Oswal transmission equipment note, 20 April 2026; Hitachi Energy India Q4 FY26 release, 25 May 2026."
+        },
+        {
+          "name": "BHEL",
+          "ticker": "NSE: BHEL / BSE: 500103",
+          "exposure": "direct",
+          "metrics": "Consortium partner on two 6 GW LCC links; manufactures converter transformers, shunt reactors and switchgear to +/-800 kV",
+          "evidence": "Motilal Oswal note, 20 April 2026; BHEL press releases, November 2026."
+        },
+        {
+          "name": "Siemens Energy India Ltd",
+          "ticker": "NSE: ENRIN",
+          "exposure": "direct",
+          "metrics": "Publicly confident of the next VSC HVDC award, tied to the ~Rs 33,500 cr Bhadla-Raigarh project where VSC is 50-55% of value",
+          "evidence": "Conference-call coverage, 27 November 2026; not a confirmed order."
+        }
+      ]
+    },
+    {
+      "id": "valve",
+      "name": "HVDC valves, thyristors and converter control",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The semiconductor stack that converts AC to DC and back, plus the control and protection system that runs it. This is the deepest technology layer in Indian transmission and the one with no domestic semiconductor content.",
+      "importDep": "High - thyristors and IGBT modules are imported; valve assembly is partly local (GE Vernova Pallavaram), control logic is largely foreign",
+      "concentration": "Global: Hitachi Energy, Siemens Energy, GE Vernova, plus Infineon and ABB semis upstream",
+      "companies": [
+        {
+          "name": "GE Vernova T&D India Ltd",
+          "ticker": "NSE: GVT&D / BSE: 522275",
+          "exposure": "direct",
+          "metrics": "Most advanced LCC valve assembled at the Pallavaram factory, with the eLumina control system",
+          "evidence": "GE Vernova press release, 6 November 2026."
+        }
+      ]
+    },
+    {
+      "id": "stability",
+      "name": "Grid stability: STATCOM, synchronous condensers, reactors",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Dynamic reactive power and inertia equipment that keeps a renewable-heavy, low-short-circuit-strength grid stable: STATCOM units, synchronous condensers, shunt reactors and series capacitors. The fastest-growing equipment category in the plan and the least commoditised.",
+      "importDep": "Mixed - synchronous condensers are now being built indigenously by BHEL; STATCOM converters and controls are largely imported technology",
+      "concentration": "STATCOM is effectively a two-player market in India with Siemens Energy at roughly 50% share; synchronous condensers have one Indian OEM in BHEL",
+      "companies": [
+        {
+          "name": "Siemens Energy India Ltd",
+          "ticker": "NSE: ENRIN",
+          "exposure": "direct",
+          "metrics": "~50% share of the Indian STATCOM market; named as a growth lever alongside VSC HVDC",
+          "evidence": "Prabhudas Lilladher result update, 29 November 2026."
+        },
+        {
+          "name": "BHEL",
+          "ticker": "NSE: BHEL / BSE: 500103",
+          "exposure": "direct",
+          "metrics": "Won POWERGRID orders for four synchronous condensers of +300/-200 MVAr at Barmer and Kalyanpur, its first indigenously designed units; the Kalyanpur pair is valued at Rs 600-900 cr with 35-month delivery",
+          "evidence": "BHEL press release, 12 November 2026; BHEL stock-exchange disclosure, 11 November 2026."
+        },
+        {
+          "name": "CG Power and Industrial Solutions Ltd",
+          "ticker": "NSE: CGPOWER / BSE: 500093",
+          "exposure": "direct",
+          "metrics": "L1 for a 765 kV reactor package (14 x 80 MVAr single-phase units) under POWERGRID bulk procurement",
+          "evidence": "POWERGRID award of contract 22044, 29 June 2026."
+        },
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE: POWERINDIA / BSE: 543187",
+          "exposure": "direct",
+          "metrics": "STATCOM and FACTS systems plus 765 kV reactor supply under bulk procurement",
+          "evidence": "POWERGRID award of contract listing Hitachi Energy as L1, 2026."
+        }
+      ]
+    },
+    {
+      "id": "cable",
+      "name": "EHV and HVDC cable, OPGW",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Underground 220-400 kV XLPE and +/-320 kV DC cable with joints, terminations and cross-bonding, plus optical ground wire for telecom on the line. Bought as a system, not a product; the qualification cycle runs three years or more.",
+      "importDep": "High historically - EHV cable above 220 kV was largely imported; domestic capability now exists to 400 kV",
+      "concentration": "A narrow qualified club: Universal Cables, Polycab, KEI, Sterlite Electric, Diamond Power; the number able to quote 220 kV and above is in low single digits",
+      "companies": [
+        {
+          "name": "Polycab India Ltd",
+          "ticker": "NSE: POLYCAB / BSE: 542652",
+          "exposure": "direct",
+          "metrics": "Rs 1,480 cr of FY26 capex including EHV capability; Rs 6,000-8,000 cr Project Spring capex over five years; EHV range to 220 kV type-tested to IEC 62067",
+          "evidence": "Electrical India, 20 October 2026; Polycab annual report FY2024-25."
+        },
+        {
+          "name": "Universal Cables Ltd",
+          "ticker": "NSE: UNIVCABLES / BSE: 504212",
+          "exposure": "direct",
+          "metrics": "400 kV EHV cable on vertical continuous vulcanisation at Satna, exported to Europe; EHV segment revenue up ~33% in FY26; in-house 700 kV test ecosystem",
+          "evidence": "TradeBrains analysis of Universal Cables, 30 September 2026, citing the FY26 annual report."
+        },
+        {
+          "name": "KEI Industries Ltd",
+          "ticker": "NSE: KEI / BSE: 517569",
+          "exposure": "direct",
+          "metrics": "Expanding high-voltage cable capacity to serve transmission demand",
+          "evidence": "Global Market Insights, Asia-Pacific underground HV cable market, November 2026."
+        },
+        {
+          "name": "Diamond Power Infrastructure Ltd",
+          "ticker": "NSE: DIACABS / BSE: 522163",
+          "exposure": "direct",
+          "metrics": "Manufacturing capability to 400 kV with an in-house 700 kV test ecosystem",
+          "evidence": "Company management discussion and analysis, FY26."
+        }
+      ]
+    },
+    {
+      "id": "crgo",
+      "name": "CRGO and GOES electrical steel",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Cold-rolled grain-oriented steel: the magnetic core of every transformer and reactor. Grain orientation is what stops the core from heating, and the rolling technology is held by a handful of global mills.",
+      "importDep": "Very high - ~50,000 t domestic output against ~4 lakh t demand, a 30% shortfall even after imports",
+      "concentration": "Global oligopoly: JFE, Nippon Steel, POSCO, thyssenkrupp, Baosteel. India has one producer of scale, JSW JFE Electrical Steel, a 50:50 JV",
+      "companies": [
+        {
+          "name": "JSW Steel Ltd",
+          "ticker": "NSE: JSWSTEEL / BSE: 500228",
+          "exposure": "indirect",
+          "metrics": "50:50 JV with JFE: J2ES Vijayanagar to 100,000 tpa from 2027, J2ES Nashik 50,000 -> 250,000 tpa phased from 2028, combined 350,000 tpa by 2030",
+          "evidence": "JFE Steel Corporation release, 4 August 2025."
+        },
+        {
+          "name": "Transformers & Rectifiers (India) Ltd",
+          "ticker": "NSE: TARIL / BSE: 532928",
+          "exposure": "indirect",
+          "metrics": "Acquired a controlling stake in a CRGO processing unit for near-complete backward integration, with 80% of core steel to come in-house",
+          "evidence": "TARIL Q4 FY25 earnings call transcript, 8 April 2025."
+        }
+      ]
+    },
+    {
+      "id": "oil",
+      "name": "Transformer oil, pressboard and insulation",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Mineral and ester insulating oil, high-density pressboard, kraft and crepe paper. Only 5-10% of transformer cost but decisive for life and failure rate; India is a large net exporter of oil and a net importer of high-grade pressboard.",
+      "importDep": "Partial - oil is domestic and exported; high-density pressboard, special papers and RIP cores are imported",
+      "concentration": "Oil: APAR and Savita lead, with Nynas imported for special grades. Pressboard: Weidmann and a few specialists",
+      "companies": [
+        {
+          "name": "APAR Industries Ltd",
+          "ticker": "NSE: APARINDS / BSE: 532259",
+          "exposure": "direct",
+          "metrics": "Transformer and specialty oils were 21.9% of FY26 turnover; ~85% share of India's HVDC transformer oil market; third-largest T-oil maker globally",
+          "evidence": "APAR BRSR FY2025-26; Fortune India, 7 October 2024."
+        },
+        {
+          "name": "Savita Oil Technologies Ltd",
+          "ticker": "NSE: SOTL / BSE: 524667",
+          "exposure": "direct",
+          "metrics": "Mineral and ester transformer oils under the Transol brand, with exports",
+          "evidence": "Company product disclosures; transformer oil export trade data cited by TransformerIndustry.in."
+        }
+      ]
+    },
+    {
+      "id": "civil",
+      "name": "Civil works, foundations and right of way",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Route survey, tower foundations, access roads, forest and wildlife clearance, and land compensation. The least glamorous node and the most common cause of delay: only 16% of TBCB projects were commissioned on schedule.",
+      "importDep": "Fully domestic, labour-intensive",
+      "concentration": "Fragmented subcontractor base under the listed EPC contractors",
+      "companies": [
+        {
+          "name": "Kalpataru Projects International Ltd",
+          "ticker": "NSE: KPIL / BSE: 522287",
+          "exposure": "indirect",
+          "metrics": "Civil and T&D execution both sit inside the same order book of Rs 65,475 cr at June 2025",
+          "evidence": "KPIL Q1 FY26 results, via CD Research, 15 September 2025."
+        },
+        {
+          "name": "KEC International Ltd",
+          "ticker": "NSE: KEC / BSE: 532714",
+          "exposure": "indirect",
+          "metrics": "Civil business is reported alongside T&D, which was 63% of Q1 FY26 revenue",
+          "evidence": "KEC Q1 FY26 results, via CD Research, 15 September 2025."
+        }
+      ]
+    },
+    {
+      "id": "epc",
+      "name": "Transmission EPC and construction",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Engineering, procurement and construction of lines and substations for utilities and TBCB developers, including survey, foundations, erection, stringing, testing and commissioning. The largest revenue pool and the thinnest margin pool in the chain.",
+      "importDep": "Low - execution is domestic, with tower and hardware exports as a growth leg",
+      "concentration": "Consolidating into five listed players plus POWERGRID's in-house RTM execution; dozens of regional contractors below",
+      "companies": [
+        {
+          "name": "KEC International Ltd",
+          "ticker": "NSE: KEC / BSE: 532714",
+          "exposure": "direct",
+          "metrics": "Consolidated order book Rs 34,409 cr at 30 June 2025 excluding L1 of over Rs 6,000 cr; domestic 65% of the mix",
+          "evidence": "KEC Q1 FY26 results, via CD Research, 15 September 2025."
+        },
+        {
+          "name": "Kalpataru Projects International Ltd",
+          "ticker": "NSE: KPIL / BSE: 522287",
+          "exposure": "direct",
+          "metrics": "Order book Rs 65,475 cr at 30 June 2025; tender pipeline stated above Rs 1,20,000 cr",
+          "evidence": "KPIL Q1 FY26 results, via CD Research, 15 September 2025."
+        },
+        {
+          "name": "Techno Electric & Engineering Ltd",
+          "ticker": "NSE: TECHNOE / BSE: 542302",
+          "exposure": "direct",
+          "metrics": "One of the five directly comparable listed T&D EPC names alongside KEC, Kalpataru, Skipper and Transrail",
+          "evidence": "Transrail research note, 'Steel towers supercycle', 2026, listing the comparable set."
+        },
+        {
+          "name": "Skipper Ltd",
+          "ticker": "NSE: SKIPPER / BSE: 538562",
+          "exposure": "direct",
+          "metrics": "H1 FY27 order inflows Rs 3,785.5 cr, including large domestic EPC contracts from POWERGRID; closing order book Rs 10,065.7 cr at September 2026",
+          "evidence": "Skipper Q2 FY27 press release, 30 October 2026."
+        }
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "Project development, TBCB bidding and asset ownership",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Winning 35-year transmission service agreements through tariff-based competitive bidding, funding the build, and operating the asset for a regulated annuity - or holding it inside an InvIT. This is where the industry's most durable cash flow sits.",
+      "importDep": "Not applicable - a financing and ownership function",
+      "concentration": "POWERGRID at a 44% cumulative TBCB tariff share; Adani Energy Solutions, IndiGrid and Sterlite Power as the private platforms",
+      "companies": [
+        {
+          "name": "Power Grid Corporation of India Ltd",
+          "ticker": "NSE: POWERGRID / BSE: 532898",
+          "exposure": "direct",
+          "metrics": "FY26 capex Rs 39,967 cr against Rs 35,000 cr guidance; works in hand Rs 2.20 lakh cr at 30 September 2026; FY27 capex guidance Rs 37,000-40,000 cr",
+          "evidence": "POWERGRID FY26 investor presentation, May 2026; Q2 FY27 investor presentation, 3 November 2026."
+        },
+        {
+          "name": "Adani Energy Solutions Ltd",
+          "ticker": "NSE: ADANIENSOL / BSE: 539254",
+          "exposure": "direct",
+          "metrics": "Developer of the Bhadla-Fatehpur 6 GW and Khavda-South Olepad 2.5 GW HVDC SPVs",
+          "evidence": "Motilal Oswal transmission equipment note, 20 April 2026 (project table naming AESL Projects Ltd as developer)."
+        },
+        {
+          "name": "India Grid Trust (IndiGrid)",
+          "ticker": "NSE: INDIGRID / BSE: 540565",
+          "exposure": "direct",
+          "metrics": "Owns the Amargarh and Patran substations covered by the Northern Region STATCOM scheme",
+          "evidence": "T&D India, 23 October 2026."
+        },
+        {
+          "name": "POWERGRID Infrastructure Investment Trust",
+          "ticker": "NSE: PGINVIT / BSE: 543290",
+          "exposure": "direct",
+          "metrics": "Listed InvIT holding operational TBCB transmission assets transferred from POWERGRID",
+          "evidence": "POWERGRID FY26 investor presentation."
+        }
+      ]
+    },
+    {
+      "id": "digital",
+      "name": "Grid digital: EMS, SCADA and cyber security",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Energy management systems, wide-area monitoring, digital substations, asset performance analytics and the cyber-security layer that IEC 62443 and the CEA cyber regulations now require. Small revenue, high switching cost.",
+      "importDep": "High - control-centre platforms are foreign products; integration and cyber services are increasingly domestic",
+      "concentration": "Oligopoly at the platform layer (GE, Siemens, Hitachi, ABB), fragmented in systems integration",
+      "companies": [
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE: POWERINDIA / BSE: 543187",
+          "exposure": "direct",
+          "metrics": "SCADA upgrades and lifecycle services among its key Q4 FY26 service orders",
+          "evidence": "Hitachi Energy India Q4 FY26 release, 25 May 2026."
+        },
+        {
+          "name": "ABB India Ltd",
+          "ticker": "NSE: ABB / BSE: 500002",
+          "exposure": "direct",
+          "metrics": "Digital substation products and centralised protection and control systems from the Vadodara campus",
+          "evidence": "ABB India press release on the Vadodara digital substation factory expansion."
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "name": "Testing, type certification and standards",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "High-voltage and short-circuit testing, type approval and vendor qualification under IEC, IS and CEA requirements. A qualification gate rather than a cost item: a 765 kV product cannot be sold without witnessed type tests.",
+      "importDep": "Mostly domestic capability; CPRI is the national short-circuit and high-voltage test authority, with private 700-800 kV labs now being built by manufacturers",
+      "concentration": "CPRI is a government society; in-house test capability is concentrated in CG Power, Siemens Energy, Universal Cables and Polycab",
+      "companies": []
+    },
+    {
+      "id": "om",
+      "name": "O&M, spares and refurbishment",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Preventive and breakdown maintenance of lines and substations, relay retrofit, transformer repair and oil reclamation, condition monitoring and spares. An annuity business that grows with the installed base rather than with capex.",
+      "importDep": "Low for labour, high for spares on imported equipment",
+      "concentration": "Utilities maintain in-house; OEM service arms (Hitachi, Siemens, GE) dominate high-end retrofit",
+      "companies": [
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE: POWERINDIA / BSE: 543187",
+          "exposure": "direct",
+          "metrics": "Service was 23.9% of Q4 FY26 order intake, including system refurbishment and SCADA upgrades",
+          "evidence": "Hitachi Energy India Q4 FY26 release, 25 May 2026."
+        }
+      ]
+    },
+    {
+      "id": "recycle",
+      "name": "End-of-life, scrap and recycling",
+      "level": 3,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Retirement and dismantling of lines and transformers, recovery of copper, aluminium and steel, re-refining of used transformer oil and handling of SF6. Regulated by used-oil EPR targets and the E-Waste Rules, but not yet organised as a market.",
+      "importDep": "Not applicable",
+      "concentration": "Unorganised; no listed player",
+      "companies": []
+    },
+    {
+      "id": "skills",
+      "name": "Skilled workforce: fitters, linemen, HVDC engineers",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Erection gangs, fitters, linemen, protection and testing engineers, HVDC and cyber specialists. The constraint that cannot be bought with capex: a gang takes months to train and often leaves soon after.",
+      "importDep": "Domestic, but scarce - and the shortage is in exactly the roles that execute the plan",
+      "concentration": "POWERGRID runs 5 skill development centres, going to 7, training ~1,400-1,500 fitters a year; the Power Sector Skill Council runs PMKVY-linked programmes",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "line",
+        "short": "Lines"
+      },
+      {
+        "id": "tower",
+        "short": "Towers"
+      },
+      {
+        "id": "conductor",
+        "short": "Conductor"
+      },
+      {
+        "id": "insulator",
+        "short": "Insulator"
+      },
+      {
+        "id": "bushing",
+        "short": "Bushing"
+      },
+      {
+        "id": "transformer",
+        "short": "Transformer"
+      },
+      {
+        "id": "switchgear",
+        "short": "Switchgear"
+      },
+      {
+        "id": "protection",
+        "short": "Protection"
+      },
+      {
+        "id": "hvdc",
+        "short": "HVDC"
+      },
+      {
+        "id": "stability",
+        "short": "Stability"
+      },
+      {
+        "id": "cable",
+        "short": "Cable"
+      },
+      {
+        "id": "crgo",
+        "short": "CRGO"
+      },
+      {
+        "id": "oil",
+        "short": "Oil"
+      },
+      {
+        "id": "epc",
+        "short": "EPC"
+      },
+      {
+        "id": "dev",
+        "short": "Dev/own"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Power Grid Corporation",
+        "ticker": "NSE: POWERGRID / BSE: 532898",
+        "cells": {
+          "line": "I",
+          "epc": "I",
+          "hvdc": "I",
+          "stability": "I",
+          "dev": "D",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-"
+        }
+      },
+      {
+        "name": "Adani Energy Solutions",
+        "ticker": "NSE: ADANIENSOL / BSE: 539254",
+        "cells": {
+          "dev": "D",
+          "hvdc": "I",
+          "line": "I",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-"
+        }
+      },
+      {
+        "name": "India Grid Trust (IndiGrid)",
+        "ticker": "NSE: INDIGRID / BSE: 540565",
+        "cells": {
+          "dev": "D",
+          "stability": "I",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-"
+        }
+      },
+      {
+        "name": "POWERGRID InvIT",
+        "ticker": "NSE: PGINVIT / BSE: 543290",
+        "cells": {
+          "dev": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-"
+        }
+      },
+      {
+        "name": "Hitachi Energy India",
+        "ticker": "NSE: POWERINDIA / BSE: 543187",
+        "cells": {
+          "transformer": "D",
+          "switchgear": "D",
+          "protection": "D",
+          "hvdc": "D",
+          "stability": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "I",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Siemens Energy India",
+        "ticker": "NSE: ENRIN",
+        "cells": {
+          "transformer": "D",
+          "switchgear": "D",
+          "protection": "I",
+          "hvdc": "D",
+          "stability": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "I",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "GE Vernova T&D India",
+        "ticker": "NSE: GVT&D / BSE: 522275",
+        "cells": {
+          "transformer": "D",
+          "switchgear": "D",
+          "protection": "I",
+          "hvdc": "D",
+          "stability": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "I",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "CG Power",
+        "ticker": "NSE: CGPOWER / BSE: 500093",
+        "cells": {
+          "transformer": "D",
+          "switchgear": "D",
+          "protection": "I",
+          "hvdc": "I",
+          "stability": "I",
+          "bushing": "I",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "BHEL",
+        "ticker": "NSE: BHEL / BSE: 500103",
+        "cells": {
+          "transformer": "D",
+          "switchgear": "D",
+          "hvdc": "D",
+          "stability": "D",
+          "insulator": "C",
+          "epc": "I",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "bushing": "-",
+          "protection": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "ABB India",
+        "ticker": "NSE: ABB / BSE: 500002",
+        "cells": {
+          "switchgear": "D",
+          "protection": "D",
+          "transformer": "I",
+          "stability": "I",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "hvdc": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Transformers & Rectifiers",
+        "ticker": "NSE: TARIL / BSE: 532928",
+        "cells": {
+          "transformer": "D",
+          "crgo": "I",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Voltamp Transformers",
+        "ticker": "NSE: VOLTAMP / BSE: 532757",
+        "cells": {
+          "transformer": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Skipper",
+        "ticker": "NSE: SKIPPER / BSE: 538562",
+        "cells": {
+          "tower": "D",
+          "line": "D",
+          "epc": "D",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Transrail Lighting",
+        "ticker": "NSE: TRANSRAILL / BSE: 544317",
+        "cells": {
+          "tower": "D",
+          "conductor": "D",
+          "line": "D",
+          "epc": "D",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "KEC International",
+        "ticker": "NSE: KEC / BSE: 532714",
+        "cells": {
+          "line": "D",
+          "tower": "D",
+          "epc": "D",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Kalpataru Projects",
+        "ticker": "NSE: KPIL / BSE: 522287",
+        "cells": {
+          "line": "D",
+          "epc": "D",
+          "tower": "I",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Techno Electric",
+        "ticker": "NSE: TECHNOE / BSE: 542302",
+        "cells": {
+          "epc": "D",
+          "line": "I",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "APAR Industries",
+        "ticker": "NSE: APARINDS / BSE: 532259",
+        "cells": {
+          "conductor": "D",
+          "oil": "D",
+          "cable": "I",
+          "line": "-",
+          "tower": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "crgo": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Polycab India",
+        "ticker": "NSE: POLYCAB / BSE: 542652",
+        "cells": {
+          "cable": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "KEI Industries",
+        "ticker": "NSE: KEI / BSE: 517569",
+        "cells": {
+          "cable": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Universal Cables",
+        "ticker": "NSE: UNIVCABLES / BSE: 504212",
+        "cells": {
+          "cable": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Diamond Power Infrastructure",
+        "ticker": "NSE: DIACABS / BSE: 522163",
+        "cells": {
+          "cable": "D",
+          "conductor": "I",
+          "line": "-",
+          "tower": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Grasim Industries (ABI)",
+        "ticker": "NSE: GRASIM / BSE: 500300",
+        "cells": {
+          "insulator": "C",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "bushing": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Yash Highvoltage",
+        "ticker": "BSE: 544310 (BSE SME)",
+        "cells": {
+          "bushing": "D",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "transformer": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "JSW Steel",
+        "ticker": "NSE: JSWSTEEL / BSE: 500228",
+        "cells": {
+          "crgo": "I",
+          "transformer": "-",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "oil": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      },
+      {
+        "name": "Savita Oil Technologies",
+        "ticker": "NSE: SOTL / BSE: 524667",
+        "cells": {
+          "oil": "D",
+          "transformer": "-",
+          "line": "-",
+          "tower": "-",
+          "conductor": "-",
+          "insulator": "-",
+          "bushing": "-",
+          "switchgear": "-",
+          "protection": "-",
+          "hvdc": "-",
+          "stability": "-",
+          "cable": "-",
+          "crgo": "-",
+          "epc": "-",
+          "dev": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "CRGO electrical steel",
+      "risk": "A 30% shortfall against ~4 lakh t of demand, with domestic output of roughly 50,000 t and imports rationed by BIS licensing of foreign mills. CRGO is 32-35% of transformer input cost, so the shortage sets transformer price and lead time for the whole plan. Resilience class: YEARS.",
+      "oppTitle": "A domestic grain-oriented steel chain",
+      "opp": "JSW JFE Electrical Steel is the vehicle: 100,000 tpa at Vijayanagar from 2027 and 250,000 tpa at Nashik phased from 2028, 350,000 tpa combined by 2030, on a Yen 290 bn programme. That still leaves a gap, and GTRI puts a new 100,000-150,000 t plant at $400-600 mn and three to five years - a bankable, policy-supported import-substitution case for a second entrant, with zero-duty raw material imports as the enabling condition. [INFERENCE]"
+    },
+    {
+      "title": "HVDC converters, valves and control",
+      "risk": "Four qualified suppliers, and every one of them sources the semiconductor stack and much of the control logic abroad. VSC HVDC still carries a zero-localisation requirement, and the next VSC award (Bhadla-Raigarh, ~Rs 33,500 cr, VSC at 50-55% of value) will be decided on that basis. Resilience class: YEARS to STRUCTURAL.",
+      "oppTitle": "The local-content ladder is the market",
+      "opp": "The Power Ministry roadmap - 30% local content by FY28, 40% by FY30, 50% by FY32, 60% by FY35 - converts a technology gap into a dated procurement pipeline. GE Vernova already assembles LCC valves at Pallavaram and BHEL builds converter transformers, so the missing step is valve sub-assembly and control hardware, not system design. Each 10 percentage points of mandated local content is roughly Rs 5,000-6,000 cr of annual addressable content at current award rates. [INFERENCE]"
+    },
+    {
+      "title": "EHV transformer and GIS capacity",
+      "risk": "400-765 kV capacity is running at 85-91% utilisation, new entrants have been blocked for a decade by qualification and performance-record requirements, and converter transformers are a four-player business. Lead times on 765 kV units gate substation commissioning. Resilience class: MONTHS to YEARS.",
+      "oppTitle": "Brownfield debottlenecking is the near-term return",
+      "opp": "Every incumbent is adding capacity - Siemens Energy Rs 2,060 cr for 30,000 MVA at Ujjain plus a Kalwa doubling, Hitachi Energy Rs 40 bn of capex, CG Power doubling EHV GIS to 468 equivalent units and raising breakers from 9,000 to 16,000 a year, TARIL to 75,000 MVA. The opportunity is in the ancillary layer those plants need: 800 kV test systems, winding and core-cutting machinery, vacuum oil plants - all imported today. [INFERENCE]"
+    },
+    {
+      "title": "Right of way, forest clearance and land",
+      "risk": "Only 16% of TBCB projects were commissioned on schedule, with delays from two months to three years and a median above seven months. No amount of equipment capacity fixes a corridor that cannot be cleared. Resilience class: MONTHS, but recurring.",
+      "oppTitle": "Execution technology and state-level corridors",
+      "opp": "Helicopter and drone stringing, prefabricated foundations, GIS-based route optimisation and early-stage RoW acquisition are the substitutes; POWERGRID already trains for advanced construction methods. The commercial opening is in intra-state transmission, where GEC-III carries Rs 1.36 lakh crore of InSTS work that the central TBCB market does not reach. [INFERENCE]"
+    },
+    {
+      "title": "Skilled frontline workforce",
+      "risk": "Fitters, linemen and erection gangs are the binding constraint on line execution. POWERGRID trains 1,400-1,500 technicians a year across five centres, enough for roughly 100-plus gangs, against a plan that needs close to 20,000 ckm a year. Trained workers frequently leave for other trades. Resilience class: MONTHS, and not buyable at any price.",
+      "oppTitle": "Certified training as a service",
+      "opp": "The Power Sector Skill Council is prioritising large-scale skilling of fitters and line workers under PMKVY 4.0, and CEA safety regulations now make certification of field staff a compliance requirement. A certified-gang supply model, contracted to EPC majors, is a services business with almost no capital intensity and a structural shortage behind it. [INFERENCE]"
+    },
+    {
+      "title": "Bushings, tap changers and RIP cores",
+      "risk": "RIP bushings above 245 kV, RIP cores and essentially all on-load tap changers are imported; Reinhausen dominates the OLTC market globally and has no Indian manufacturing of scale. These are the components that hold up transformer dispatch. Resilience class: MONTHS to YEARS.",
+      "oppTitle": "Accessory localisation is already happening",
+      "opp": "Yash Highvoltage localised RIP bushings to 245 kV in 2016 and is building a greenfield RIP plant; CG Power has approved Rs 300 cr to take OIP bushings and instrument transformers to 800 kV. Tap changers remain the open gap - a licensed joint venture is the realistic route, and the buyer is captive. [INFERENCE]"
+    },
+    {
+      "title": "Protection, automation and HVDC control software",
+      "risk": "Imports run at an estimated 55-65% of relay consumption value, and on every major HVDC corridor the protection logic has come from a foreign firm. Cyber-security requirements under IEC 62443 raise the cost of substituting an unproven supplier. Resilience class: YEARS.",
+      "oppTitle": "The mid-voltage relay tier is winnable first",
+      "opp": "ABB India manufactures relays at Vadodara for 50+ export markets, and Ashida, C&S Electric and Jain Electricals already serve the industrial and mid-voltage tier. The entry point is 33-220 kV numerical relays with IEC 61850 and IEC 62443 certification, where qualification cycles are shorter than at 765 kV. [INFERENCE]"
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "EHV and HVDC equipment (transformers, GIS, converter stations, valves)",
+      "share": 30,
+      "note": "Captured by four to six qualified OEMs - Hitachi Energy India, Siemens Energy India, GE Vernova T&D India, CG Power, BHEL - at 16-27% EBITDA margins and 22-57% ROE. The Indian arms manufacture locally but pay technology and royalty to foreign parents, and the valve, core and control content still crosses a border.",
+      "leaks": true
+    },
+    {
+      "name": "Transmission asset ownership (TBCB and RTM annuities)",
+      "share": 15,
+      "note": "The most durable pool: 35-year transmission service agreements with fixed charges, held by POWERGRID at a 44% cumulative TBCB tariff share, with Adani Energy Solutions, IndiGrid and PGInvIT as the other vehicles. Returns are regulated and low-risk, and the pool grows with every award.",
+      "leaks": false
+    },
+    {
+      "name": "EPC and construction",
+      "share": 18,
+      "note": "The largest revenue pool and the thinnest margin pool - working-capital heavy, milestone-billed, exposed to commodity escalation and RoW delay. Consolidating into KEC, Kalpataru, Skipper, Transrail and Techno Electric.",
+      "leaks": false
+    },
+    {
+      "name": "Conductors and cable",
+      "share": 14,
+      "note": "India's genuine export strength: APAR is the world's largest aluminium conductor maker at Rs 12,712 cr of FY26 conductor revenue, and EHV cable has moved from import dependence to a domestic club. Value is real but aluminium and copper pass through as commodity.",
+      "leaks": false
+    },
+    {
+      "name": "Towers and structures",
+      "share": 8,
+      "note": "Domestic and export-competitive, but the least technology-gated node in the chain: Skipper at 375,000 MTPA and Transrail at 172,400 MTPA compete with dozens of fabricators on steel price and galvanising cost.",
+      "leaks": false
+    },
+    {
+      "name": "Insulators, hardware, bushings and accessories",
+      "share": 7,
+      "note": "Domestic in insulators and hardware, import-dependent in RIP bushings above 245 kV and in all on-load tap changers. The insulator market is in domestic overcapacity with Chinese import pressure at the low end.",
+      "leaks": true
+    },
+    {
+      "name": "Protection, automation and grid digital",
+      "share": 5,
+      "note": "High value per unit and high switching cost, but the platform layer is foreign: SEL, Siemens, ABB, GE Vernova and Hitachi Energy hold the protection logic, with Indian firms confined to mid-voltage relays and systems integration.",
+      "leaks": true
+    },
+    {
+      "name": "O&M, spares and refurbishment",
+      "share": 3,
+      "note": "Small today and growing with the installed base: services were 23.9% of Hitachi Energy India's Q4 FY26 order intake, and relay retrofit and transformer repair are increasingly contracted rather than done in-house.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 4,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 3,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 3,
+    "valuation": 1,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Domestic electrical equipment consumption of $59 bn in 2025 with T&D about 40% of it (McKinsey-IEEMA, May 2026) and 12.6% output growth in FY26 (IEEMA) is real scale, and EHV OEMs earn 16-27% EBITDA with 22-57% ROE (Hitachi, Siemens Energy, GE Vernova FY26 disclosures). Marked 4, not 5, because the EPC half of the industry is working-capital heavy with thin margins and because 32-35% of transformer input cost is a single imported material.",
+    "opportunity": "Rs 9.15 lakh crore of transmission capex is published and funded to FY32, TBCB awards crossed Rs 3.4 trn in 30 months and H1FY27 set a record ~Rs 1.4 trn (ICICI Securities, 4 November 2026); electrical equipment consumption is projected to triple to $170 bn+ by 2035. Scored 4 rather than 5 because the capex curve is a policy-driven build cycle - Rs 4.25 lakh crore in 2022-27 to Rs 4.90 lakh crore in 2027-32 is only ~2.9% a year - not a compounding secular market.",
+    "competitive": "The equipment layer is a genuine qualified oligopoly - four HVDC vendors, four GIS manufacturers, six EHV transformer makers - with entry blocked by type testing and performance records. But the tower and EPC layers are fragmented and price-competitive, and every incumbent is adding capacity simultaneously (Siemens Energy 15,000 -> 60,000 MVA, Hitachi Rs 40 bn, CG doubling GIS), which is how oligopoly pricing erodes. 3.",
+    "value_chain": "India has moved up the chain in conductors, towers, transformers and cable, and now manufactures 765 kV transformers and LCC valves locally. But CRGO, RIP bushings, OLTCs, HVDC valves and protection platforms are still imported, and the technology royalty flows to foreign parents. Improving, not yet secure - 3.",
+    "capital": "Equipment capacity is relatively cheap to add - CG Power's EHV GIS doubling costs Rs 44.6 cr against a plant already at 91% utilisation - and asset turns are high. Offset by EPC working capital and by the Rs 2,000 cr-plus transformer programmes. 3.",
+    "technology": "Real capability at 765 kV and in LCC valve assembly, and BHEL has designed its first indigenous synchronous condenser. But the frontier - VSC HVDC, HVDC control and protection, 1,100 kV UHVAC - is licensed or imported, and R&D spend is low relative to revenue. 3.",
+    "cycle": "Order books and utilisation are at cycle peaks: 85-91% utilisation, record backlogs (Hitachi Rs 29,555 cr, GE Vernova ~Rs 334 bn), a record H1FY27 award year, and margins at 16-27%. That is a good place to be operating and a late place to be buying. 3, not 4.",
+    "valuation": "The three EHV majors trade at extraordinary multiples on FY26 earnings - Hitachi Energy India 141.7x, GE Vernova T&D 87.7x, Siemens Energy India 71.2x - easing to 87x, 73x and 58x on FY27 estimates (PL Capital, 22 September 2026; Nuvama via Mint, 30 November 2026). Even after a year of earnings growth the market is pricing the entire capex cycle in. 1.",
+    "risk": "Demand visibility is high, but four risks are structural: 21% slippage against the FY26 line target, only 16% of TBCB projects on schedule, a 30% CRGO shortfall, and a four-vendor HVDC base that concentrates delivery risk on every large link. Offsetting that, contracts are cost-plus or indexed and counterparties are utilities. 3."
+  },
+  "scoreAsOf": "2026-11-30",
+  "footnote": "Phase 1, breadth-first, India, 220 kV and above. Company mapping uses the NSE/BSE universe with all exposures including minor conglomerate segments; foreign and private players appear only in prose as context. Industry figures come from industry sources - CEA and the National Electricity Plan, PIB, CTUIL, IEEMA, ICRA, GTRI and the Parliamentary Standing Committee - with company disclosures used only where the claim is about that company. Market-size estimates for insulators and switchgear conflict across research houses and are shown as ranges, not averaged. Valuations are a data point, not a recommendation. Not investment advice.",
+  "derived_from": null,
+  "drill_downs": []
+}
