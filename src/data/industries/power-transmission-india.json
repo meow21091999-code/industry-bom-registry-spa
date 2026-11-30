@@ -372,8 +372,8 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Gas-insulated and air-insulated switchgear, circuit breakers, disconnectors and instrument-integrated bays that isolate and protect every substation. Space constraints in cities and the 765 kV build are pushing the mix from AIS to GIS.",
-      "importDep": "Mixed - 765 kV GIS is largely imported or made by foreign-parent plants; GIS is still imported for private projects",
+      "fn": "Gas-insulated and air-insulated switchgear, circuit breakers, disconnectors and instrument-integrated bays that isolate and protect every substation, insulated with SF6 or a green-gas mixture and sealed in an aluminium or steel enclosure. Space constraints in cities and the 765 kV build are pushing the mix from AIS to GIS.",
+      "importDep": "Mixed - 765 kV GIS is largely imported or made by foreign-parent plants, GIS is still imported for private projects, SF6 and green-gas alternatives are imported or licensed, and the cast-resin insulators and aluminium enclosures are domestic",
       "concentration": "Very concentrated: an industry expert puts qualified Indian manufacture at four players - Siemens Energy (400 kV), Hitachi Energy (132-220 kV), Hyosung (765 kV) and GE Vernova (765 kV)",
       "companies": [
         {
