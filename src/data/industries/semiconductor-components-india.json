@@ -1123,5 +1123,10 @@
   "scoreAsOf": "2026-11-30",
   "footnote": "Phase 1 of a phased dissection, India scope, NSE/BSE universe, India localisation lens ON. Market size is shown as a range because published estimates differ in base year and scope (Deloitte/PIB USD 45-50 bn FY25; EY-IESA USD 64 bn for 2026; Kotak USD 62 bn for 2026) - figures are never averaged. Industry-level data is taken from industry and government sources (PIB, MeitY, NITI Aayog, DSCI, HSIE, Techadyant Labs); company figures are from FY26 filings and are labelled in the evidence lines. Data labels: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market commentary, [CALCULATED], [INFERENCE], [UNAVAILABLE], [CONFLICTING DATA]. Company-level exposure does not imply investability; materiality below 5% of revenue is treated as a conglomerate exposure.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [
+    {
+      "slug": "semiconductor-manufacturing-india",
+      "label": "Semiconductor Manufacturing — fabs, OSAT & supply chain"
+    }
+  ]
 }
