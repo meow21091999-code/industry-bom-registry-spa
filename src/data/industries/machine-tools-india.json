@@ -1,1307 +1,1312 @@
 {
- "slug": "machine-tools-india",
- "title": "Machine tools — India",
- "sector": "Capital goods · machine tools",
- "scope": "INDIA",
- "analysis_date": "2026-11-30",
- "universe": "NSE / BSE listed (India)",
- "interest": "Investment research — listed-company mapping",
- "depth": "Breadth-first Phase 1",
- "summary": "Machine tools are the machines that make machines — CNC turning centres, machining centres, lathes, grinders, EDM and presses. India consumed ₹36,419 crore of them in FY26, produced ₹17,387 crore and imported ₹21,628 crore, so imports fill about 59% of demand by value. The industry is in its strongest cycle in three decades (production +19%, exports +76%), yet value capture is lopsided: domestic builders assemble world-competitive low-to-mid-range machines around imported brains and joints — CNC controllers, servo drives, ball screws, linear guideways, precision bearings and high-speed spindles. That import bill, not machine assembly, is the investable gap.",
- "metrics": [
-  {
-   "val": "₹36,419 cr",
-   "label": "INDIA MACHINE TOOL CONSUMPTION · FY26",
-   "sub": "value · nominal · +15% YoY · US$4.1 bn",
-   "tone": "gold",
-   "bullets": [
-    "IMTMA revised estimates for FY2025-26: consumption ₹36,419 cr, production ₹17,387 cr (+19%), imports ₹21,628 cr (+16%), exports ₹2,596 cr (+76%). Consumption crossed ₹35,000 cr for the first time.",
-    "Scope boundary: metal-cutting and metal-forming machine tools only. Cutting tools, abrasives, hydraulics and metrology are separate markets and are NOT added into this figure.",
-    "India ranks 9th in world production and 4th–5th in consumption (CECIMO/Gardner World Machine Tool Survey). The ranking of consumption is reported as 4th for CY2024 and 5th in an October 2026 IMTMA interview — [CONFLICTING DATA], shown as a range.",
-    "Label: [REPORTED-T2] IMTMA, via its FY26 press release and November 2026 media briefing."
-   ]
-  },
-  {
-   "val": "59.4%",
-   "label": "IMPORT SHARE OF CONSUMPTION · FY26",
-   "sub": "₹21,628 cr of ₹36,419 cr · China 30%, Japan 21%, Germany 12%",
-   "tone": "high",
-   "bullets": [
-    "Calculated: imports ₹21,628 cr ÷ consumption ₹36,419 cr = 59.4%. IMTMA states the same figure in round terms as \"about 60% of consumption by value\".",
-    "The value/volume split matters: roughly 60% of the market by value but only 20–25% by volume is imported — India has solved the basics and imports the high end.",
-    "Import mix FY26: presses 16%, VMCs 12%, lathes 10% — ₹8,122 cr, about 38% of all machine tool imports. Top origins China 30%, Japan 21%, Germany 12% (63% combined).",
-    "Label: share [CALCULATED] from IMTMA FY26 figures; mix and origins [REPORTED-T2] IMTMA trade data."
-   ]
-  },
-  {
-   "val": "₹17,387 cr",
-   "label": "DOMESTIC PRODUCTION · FY26",
-   "sub": "+19% YoY · US$2.0 bn · CNC above 60% of output",
-   "tone": "default",
-   "bullets": [
-    "Production grew 19% in FY26 after 7% in FY25 — the fastest growth in the current cycle, and the highest ever recorded by IMTMA.",
-    "Composition: about three-quarters metal-cutting, the balance metal-forming; CNC machines now above 60% of domestic output, up from a largely conventional mix two decades ago.",
-    "Clusters: Bengaluru, Pune, Rajkot, Coimbatore, Ludhiana and Batala; the industry exports to 65+ countries, with Russia 34%, Vietnam 9% and UAE 7% of FY26 exports.",
-    "Label: [REPORTED-T2] IMTMA FY26 estimates."
-   ]
-  },
-  {
-   "val": "11%",
-   "label": "5-YEAR CAGR TO FY31",
-   "sub": "value (nominal) · volume CAGR [UNAVAILABLE] · to >₹62,000 cr",
-   "tone": "default",
-   "bullets": [
-    "IMTMA guidance (November 2026): the Indian machine tool market grows at about 11% CAGR over five years to more than ₹62,000 cr. Base: FY26 consumption of ₹36,419 cr.",
-    "Value vs volume: IMTMA does not publish a public physical-unit series, so a volume CAGR is [UNAVAILABLE]. Value growth is partly price and mix — the imported share is 60% of value against 20–25% of units.",
-    "Growth mix: automotive and auto components are ~50% of demand, general engineering 19%, emerging sectors (electronics, semiconductor, aerospace, defence, renewables) 11%.",
-    "Label: forecast [REPORTED-T2] IMTMA; CAGR arithmetic [CALCULATED]."
-   ]
-  },
-  {
-   "val": "~40%",
-   "label": "IMPORTED AGGREGATE CONTENT OF A CNC MACHINE",
-   "sub": "controllers · drives · screws · guides · bearings · spindles",
-   "tone": "high",
-   "bullets": [
-    "CNC controllers, ball screws and other high-precision components have historically represented about 40% of the value of a machine tool, per academic work on Indian machine-tool catching-up; IMTMA's 2026 commentary names the same list as \"largely imported\".",
-    "The list is consistent across sources: CNC controllers and systems, servo motors and drives, encoders and feedback elements, precision ball screws, linear guideways, high-speed spindles and P4/P2 precision bearings.",
-    "Macpower's management states the position plainly on its Q2 FY27 call: ball screws, linear motion guideways, CNC controls and bearings are bought in, because global scale sits with a handful of makers.",
-    "Label: [REPORTED-T3] academic and management commentary; the 40% figure is indicative, not a current measured BOM."
-   ]
-  }
- ],
- "digest": [
-  {
-   "h": "Snapshot",
-   "text": "India is the world's ninth-largest machine tool producer and fourth or fifth-largest consumer, but the smaller half of its own market: ₹17,387 cr of output against ₹36,419 cr of consumption in FY26. The industry builds good low-to-mid-range CNC turning and machining centres, has genuine 5-axis capability at Jyoti CNC, and is doubling capacity — while the high end (large HMCs, 5-axis, precision grinders, presses, multitasking machines) and the aggregates inside every machine still come from Japan, China, Germany and Taiwan."
-  },
-  {
-   "h": "Bottlenecks",
-   "bullets": [
-    "CNC controllers — a three-supplier world (Fanuc, Siemens, Mitsubishi) with a global backlog that IMTMA says is already constraining machine deliveries; some advanced controllers are not sold into India at all. Resilience YEARS.",
-    "Precision aggregates — ball screws, linear guideways, P4/P2 spindle bearings, high-speed spindles: imported, and the imported content is roughly 40% of machine value. Resilience MONTHS to YEARS.",
-    "High-end machine capability — 5-axis, large HMC, precision grinding, multitasking: capability exists in patches, application engineering and reliability do not yet match. Resilience YEARS.",
-    "Export controls and end-use screening — buyers of certain imported machines must prove they are not in defence manufacturing. STRUCTURAL.",
-    "Skills — application engineers, precision machinists and hand-scraping fitters bind tighter than steel; IMTMA has a three-year programme with Japan to close it.",
-    "No dedicated PLI for machine tools — the ₹1,207 cr Capital Goods Scheme Phase II funds shared R&D and testing, not volume; IMTMA's ₹3,000 cr technology-acquisition fund is a Budget proposal, not a notified scheme."
-   ]
-  },
-  {
-   "h": "Value pools",
-   "bullets": [
-    "Machine building and integration keeps about a third of industry operating profit — and is where all six listed Indian OEMs sit. It is competitive, working-capital heavy, and priced against imports.",
-    "Cutting tools and abrasives are the annuity: inserts, drills, end mills and grinding wheels are re-bought for the life of every machine. Kennametal India, Grindwell Norton, Carborundum Universal and Wendt sit here on 16–23% margins.",
-    "The two biggest pools leak abroad. CNC controllers and drives (Fanuc, Siemens, Mitsubishi) and precision aggregates (ball screws, guides, spindles, bearings) are imported into almost every Indian machine, so the highest-margin slices of the BOM are earned in Japan, Germany and Taiwan.",
-    "Hydraulics is the one aggregate where India has a genuine, listed, import-substituting leader — Yuken India builds power packs and valves locally and is using India as a global manufacturing hub.",
-    "Aftermarket and retrofit is under-monetised: spares and service are about 4.3% of Jyoti's FY26 revenue against about 45% at Makino India — the same installed base, a tenth of the annuity.",
-    "The localisation prize is the ₹21,628 cr import bill, not the ₹17,387 cr of output. Controllers, screws, guides, spindles and presses are five separate ₹1,000–4,000 cr substitution markets."
-   ]
-  },
-  {
-   "h": "Process & equipment",
-   "bullets": [
-    "A machine tool is built from a stress-relieved grey-iron bed and column, hardened and ground guideways, a ballscrew-and-servo feed train, a precision spindle, a bought-in CNC controller and a sheet-metal enclosure — then scraped, aligned and laser-calibrated by hand.",
-    "The machines that make machine tools are themselves imported: large plano-millers and boring mills, guideway and thread grinders, jig borers, induction hardening lines, stress-relieving furnaces and laser interferometers.",
-    "Metrology is the gate: ISO 230 geometric accuracy, ISO 10791 machining-centre tests, ballbar and laser interferometry. CMTI Bengaluru and IMTT Batala are the domestic reference labs.",
-    "Assembly labour is not generic — hand-scraping, spindle fitting and geometric alignment are certified trades, and they set final accuracy more than the BOM does."
-   ]
-  },
-  {
-   "h": "Market & growth",
-   "bullets": [
-    "FY26: consumption ₹36,419 cr (+15% nominal), production ₹17,387 cr (+19%), imports ₹21,628 cr (+16%), exports ₹2,596 cr (+76%).",
-    "Forward: ~11% value CAGR to >₹62,000 cr by FY31 [REPORTED-T2] IMTMA. Volume CAGR [UNAVAILABLE] — no public unit series.",
-    "Price vs physical: value growth is running ahead of units because the mix is shifting to CNC and to imported high-end machines; imports are 60% of value but 20–25% of units.",
-    "Demand base is diversifying but still auto-led: auto and auto components ~50%, general engineering 19%, emerging sectors 11%. IMTMA calls FY26 the first year in three decades in which every end-sector is growing at once."
-   ]
-  },
-  {
-   "h": "Watch items",
-   "bullets": [
-    "China's share of imports: 25% in FY25 to 30% in FY26 — the single cleanest indicator of whether localisation is winning.",
-    "CNC controller lead times: a global backlog already delays Indian machine deliveries; watch Fanuc's FA-division commentary and Indian order books together.",
-    "Union Budget FY28: IMTMA's ₹3,000 cr Machine Tool Technology Acquisition Fund and a PLI-like indigenisation scheme are proposals awaiting a decision.",
-    "Jyoti CNC's Huron (France) subsidiary investigation and the ~₹67 cr revenue reversal in Q4FY26 — a live accounting and governance question.",
-    "Lokesh Machines' return to normal export channels after its June 2026 removal from the US OFAC SDN list.",
-    "IMTEX 2027 (21–27 January, Bengaluru): enquiry conversion is the near-term order-flow signal."
-   ]
-  },
-  {
-   "h": "Coverage gaps",
-   "bullets": [
-    "CNC controllers: no listed Indian pure-play. Fanuc India Pvt Ltd is unlisted (~₹2,000–2,250 cr revenue, FY26); Siemens India and Mitsubishi Electric India are the other routes, neither a controller pure-play.",
-    "Linear guideways, high-speed spindles, encoders and press/die tooling: private or foreign only — THK India, Precision Machinekraft, Bharat Machine Tools, Hiwin/PMI, and the press makers.",
-    "Ball screws: MTAR Technologies and HMT Machine Tools are the only domestic makers, both with ball screws as a minor line.",
-    "Metrology and CAD/CAM: Zeiss, Hexagon, Renishaw and the software vendors operate in India through unlisted subsidiaries."
-   ]
-  }
- ],
- "diagram": "graph TD\n  MT[\"Machine tools — India<br/>₹36,419 cr consumption · 59% imported\"]\n  MT --> ST[\"Structure and guideways\"]\n  MT --> DR[\"Feed drive train\"]\n  MT --> SP[\"Spindle and tooling\"]\n  MT --> CT[\"Control and electronics\"]\n  MT --> HY[\"Hydraulics, pneumatics, lube\"]\n  MT --> FM[\"Metal forming — press and die\"]\n  MT --> AU[\"Automation and peripherals\"]\n  MT --> ME[\"Metrology and testing\"]\n  MT --> AS[\"Assembly, commissioning, application engineering\"]\n  MT --> AM[\"Aftermarket, retrofit, reconditioning\"]\n  ST --> CA[\"Grey / SG iron castings\"]\n  ST --> FB[\"Welded fabrication\"]\n  DR --> BS[\"Ball screws\"]\n  DR --> LG[\"Linear guideways\"]\n  DR --> SM[\"Servo motors and drives\"]\n  DR --> EN[\"Encoders and feedback\"]\n  CT --> NC[\"CNC controller\"]\n  CT --> PN[\"Panel, switchgear, wiring\"]\n  SP --> SU[\"Precision spindles\"]\n  SP --> BR[\"Precision bearings\"]\n  SP --> TL[\"Tool holders and ATC\"]\n  FM --> PR[\"Press structure and drive\"]\n  FM --> DI[\"Dies and forming tooling\"]\n  AU --> RB[\"Robots and gantries\"]\n  ME --> CM[\"CMM, ballbar, laser interferometer\"]\n  AM --> CS[\"Cutting tools and abrasives\"]\n  CA -.->|imported high-end| NC\n  BS -.->|60% imported| DR\n  LG -.->|imported| DR\n  SU -.->|imported| SP\n  BR -.->|P4/P2 imported| SP\n  classDef gap fill:#3a1d1d,stroke:#c05252,color:#f3d7d7\n  classDef core fill:#1d2f3a,stroke:#4f8fb0,color:#d7e9f3\n  class NC,BS,LG,SU,BR,EN gap\n  class MT,DR,SP,CT core",
- "ladder": [
-  {
-   "tier": "Raw material",
-   "body": "Iron and steel scrap, pig iron, alloy steel bar, tungsten and cobalt powder, aluminium, copper, rare-earth magnets, sheet metal, polymers.",
-   "suppliers": "SAIL, Tata Steel, JSW Steel, Kirloskar Ferrous (pig iron and castings); tungsten and cobalt concentrates imported"
-  },
-  {
-   "tier": "Refining and melting",
-   "body": "Induction melting and foundry pouring of grey and SG iron; alloy steel making and rolling; carbide powder blending.",
-   "suppliers": "Captive and merchant foundries in Coimbatore, Rajkot, Belgaum, Batala and Bengaluru"
-  },
-  {
-   "tier": "Specialty material and semi-finished",
-   "body": "Stress-relieved castings, hardened and ground guideway bars, ballscrew blanks, bearing races, carbide inserts and rods, CBN and diamond grit.",
-   "suppliers": "Technocast, Prabhat Castings, Carbotech Metacast (castings); carbide largely imported"
-  },
-  {
-   "tier": "Aggregates and components",
-   "body": "**The decisive tier.** CNC controllers, servo motors and drives, encoders, ball screws, linear guideways, precision bearings, spindles, tool holders, hydraulics, panels.",
-   "suppliers": "Fanuc, Siemens, Mitsubishi, Heidenhain, THK, Hiwin/PMI, SKF, Schaeffler, Timken; Yuken India, MTAR, HMT MT domestically"
-  },
-  {
-   "tier": "Sub-assembly",
-   "body": "Bed-and-column sub-assemblies, feed axes, spindle cartridges, tool-change mechanisms, coolant and chip systems, hydraulic power packs, electrical panels.",
-   "suppliers": "In-house at the OEMs plus tier-2 machining shops in Bengaluru, Pune, Coimbatore and Rajkot"
-  },
-  {
-   "tier": "System — machine building",
-   "body": "CNC turning centres, VMCs, HMCs, 5-axis and multitasking machines, grinders, EDM, presses and press brakes, SPMs.",
-   "suppliers": "Jyoti CNC, Macpower CNC, LMW, Batliboi, Lokesh Machines, HMT; unlisted BFW, Ace Micromatic, Godrej & Boyce, Toshiba Machine India"
-  },
-  {
-   "tier": "Distribution and commissioning",
-   "body": "Direct sales, dealer and agency networks, application engineering, try-outs on customer parts, installation and geometric alignment.",
-   "suppliers": "OEM sales and service networks; Batliboi's agency division represents imported lines"
-  },
-  {
-   "tier": "End customer",
-   "body": "Auto and auto components ~50%, general engineering 19%, emerging sectors (electronics, semiconductor, aerospace, defence, renewables) 11%.",
-   "suppliers": "Maruti, M&M, Tata Motors and the tier-1 auto chain; HAL, BEL and the defence PSUs; EMS and semiconductor fabs"
-  },
-  {
-   "tier": "Aftermarket and circularity",
-   "body": "Spares, consumables (inserts, wheels, coolant), retrofits and CNC re-controls, reconditioning and re-scraping, machine-tool remanufacture, scrap recovery.",
-   "suppliers": "OEM service arms, independent reconditioners, Kennametal, Grindwell Norton, CUMI, Wendt"
-  }
- ],
- "nodes": [
-  {
-   "id": "mt",
-   "name": "Machine tool industry — India (metal-cutting and metal-forming)",
-   "level": 0,
-   "priority": "high",
-   "bottleneck": false,
-   "fn": "Builds the machines that cut and form metal: turning centres, machining centres, lathes, grinders, EDM, presses and press brakes, and special-purpose machines.",
-   "importDep": "59.4% of consumption by value imported (FY26); about 60% by value but 20–25% by units",
-   "concentration": "Fragmented domestically — top seven CNC builders hold about 50% of the Indian CNC market; imports concentrated in China, Japan, Germany, Taiwan",
-   "companies": [
+  "slug": "machine-tools-india",
+  "title": "Machine tools — India",
+  "sector": "Capital goods · machine tools",
+  "scope": "INDIA",
+  "analysis_date": "2026-11-30",
+  "universe": "NSE / BSE listed (India)",
+  "interest": "Investment research — listed-company mapping",
+  "depth": "Breadth-first Phase 1",
+  "summary": "Machine tools are the machines that make machines — CNC turning centres, machining centres, lathes, grinders, EDM and presses. India consumed ₹36,419 crore of them in FY26, produced ₹17,387 crore and imported ₹21,628 crore, so imports fill about 59% of demand by value. The industry is in its strongest cycle in three decades (production +19%, exports +76%), yet value capture is lopsided: domestic builders assemble world-competitive low-to-mid-range machines around imported brains and joints — CNC controllers, servo drives, ball screws, linear guideways, precision bearings and high-speed spindles. That import bill, not machine assembly, is the investable gap.",
+  "metrics": [
     {
-     "name": "Jyoti CNC Automation Ltd",
-     "ticker": "NSE/BSE: JYOTICNC",
-     "exposure": "direct",
-     "metrics": "India's largest listed CNC pure-play and third-largest supplier with ~10% domestic CNC share. FY26 standalone revenue ₹1,949 cr (+21%), consolidated ₹2,093 cr; PAT ₹336 cr; order book ₹4,732 cr at March 2026 and ₹5,082 cr at September 2026 (2.4× revenue); 5,550 machines sold; capacity moving 6,000→16,000 machines on a ₹426 cr expansion; aerospace and defence 36–38% of the order book.",
-     "evidence": "Jyoti CNC FY26 annual report and Q4FY26 investor presentation (NSE filing, May 2026); Yes Securities initiation, October 2025; Screener peer data, November 2026"
+      "val": "₹36,419 cr",
+      "label": "INDIA MACHINE TOOL CONSUMPTION · FY26",
+      "sub": "value · nominal · +15% YoY · US$4.1 bn",
+      "tone": "gold",
+      "bullets": [
+        "IMTMA revised estimates for FY2025-26: consumption ₹36,419 cr, production ₹17,387 cr (+19%), imports ₹21,628 cr (+16%), exports ₹2,596 cr (+76%). Consumption crossed ₹35,000 cr for the first time.",
+        "Scope boundary: metal-cutting and metal-forming machine tools only. Cutting tools, abrasives, hydraulics and metrology are separate markets and are NOT added into this figure.",
+        "India ranks 9th in world production and 4th–5th in consumption (CECIMO/Gardner World Machine Tool Survey). The ranking of consumption is reported as 4th for CY2024 and 5th in an October 2026 IMTMA interview — [CONFLICTING DATA], shown as a range.",
+        "Label: [REPORTED-T2] IMTMA, via its FY26 press release and November 2026 media briefing."
+      ]
     },
     {
-     "name": "Macpower CNC Machines Ltd",
-     "ticker": "NSE: MACPOWER",
-     "exposure": "direct",
-     "metrics": "FY26 revenue ₹333.18 cr (+27.3%), EBITDA ₹53.90 cr (16.2%), PAT ₹33.87 cr; order book ₹406 cr at March 2026 and ₹476.7 cr at September 2026; 1,900 machines on 2,500 capacity (80% utilisation); ROCE 29.1%; defence bids ₹376 cr.",
-     "evidence": "Macpower CNC annual report FY2025-26 and Q4FY26 investor presentation (NSE, May 2026); Q2 FY27 call transcript, October 2026"
+      "val": "59.4%",
+      "label": "IMPORT SHARE OF CONSUMPTION · FY26",
+      "sub": "₹21,628 cr of ₹36,419 cr · China 30%, Japan 21%, Germany 12%",
+      "tone": "high",
+      "bullets": [
+        "Calculated: imports ₹21,628 cr ÷ consumption ₹36,419 cr = 59.4%. IMTMA states the same figure in round terms as \"about 60% of consumption by value\".",
+        "The value/volume split matters: roughly 60% of the market by value but only 20–25% by volume is imported — India has solved the basics and imports the high end.",
+        "Import mix FY26: presses 16%, VMCs 12%, lathes 10% — ₹8,122 cr, about 38% of all machine tool imports. Top origins China 30%, Japan 21%, Germany 12% (63% combined).",
+        "Label: share [CALCULATED] from IMTMA FY26 figures; mix and origins [REPORTED-T2] IMTMA trade data."
+      ]
     },
     {
-     "name": "Lakshmi Machine Works Ltd",
-     "ticker": "NSE/BSE: LMW",
-     "exposure": "conglomerate",
-     "metrics": "Machine tool and foundry segment revenue ₹1,205 cr in FY26 (+20%, segment profit +64%) inside a ₹4,600 cr-class company where textile machinery is about 74% of revenue; 4,231 CNC machines sold; capacity 6,750; order book ₹3,400 cr at September 2026; ROCE 5.6%.",
-     "evidence": "LMW FY26 results and Screener peer comparison, November 2026; manufacturingtales segment commentary, August 2026"
+      "val": "₹17,387 cr",
+      "label": "DOMESTIC PRODUCTION · FY26",
+      "sub": "+19% YoY · US$2.0 bn · CNC above 60% of output",
+      "tone": "default",
+      "bullets": [
+        "Production grew 19% in FY26 after 7% in FY25 — the fastest growth in the current cycle, and the highest ever recorded by IMTMA.",
+        "Composition: about three-quarters metal-cutting, the balance metal-forming; CNC machines now above 60% of domestic output, up from a largely conventional mix two decades ago.",
+        "Clusters: Bengaluru, Pune, Rajkot, Coimbatore, Ludhiana and Batala; the industry exports to 65+ countries, with Russia 34%, Vietnam 9% and UAE 7% of FY26 exports.",
+        "Label: [REPORTED-T2] IMTMA FY26 estimates."
+      ]
     },
     {
-     "name": "Batliboi Ltd",
-     "ticker": "NSE/BSE: BATLIBOI",
-     "exposure": "direct",
-     "metrics": "FY26 consolidated revenue ₹440 cr (+7%), PAT ₹7 cr; machine tools order inflow ₹232 cr and backlog ₹163 cr at March 2026; 115 machines installed in FY26; also runs an agency division selling imported machine tools and Quickmill (Canada).",
-     "evidence": "Batliboi 4QFY26 press release and investor presentation (BSE, May 2026)"
+      "val": "11%",
+      "label": "5-YEAR CAGR TO FY31",
+      "sub": "value (nominal) · volume CAGR [UNAVAILABLE] · to >₹62,000 cr",
+      "tone": "default",
+      "bullets": [
+        "IMTMA guidance (November 2026): the Indian machine tool market grows at about 11% CAGR over five years to more than ₹62,000 cr. Base: FY26 consumption of ₹36,419 cr.",
+        "Value vs volume: IMTMA does not publish a public physical-unit series, so a volume CAGR is [UNAVAILABLE]. Value growth is partly price and mix — the imported share is 60% of value against 20–25% of units.",
+        "Growth mix: automotive and auto components are ~50% of demand, general engineering 19%, emerging sectors (electronics, semiconductor, aerospace, defence, renewables) 11%.",
+        "Label: forecast [REPORTED-T2] IMTMA; CAGR arithmetic [CALCULATED]."
+      ]
     },
     {
-     "name": "Lokesh Machines Ltd",
-     "ticker": "NSE: LOKESHMACH",
-     "exposure": "direct",
-     "metrics": "FY26 revenue ₹208.56 cr, machinery division ₹194.91 cr (+29.6%); order book ₹271 cr at August 2026 with 36% defence; removed from the US OFAC SDN list in June 2026 after a year of supply disruption.",
-     "evidence": "Lokesh Machines 42nd AGM presentation, September 2026; CARE Ratings rationale, September 2026"
-    },
-    {
-     "name": "HMT Ltd",
-     "ticker": "NSE/BSE: HMT",
-     "exposure": "conglomerate",
-     "metrics": "FY26 revenue ₹142.65 cr; subsidiary HMT Machine Tools sales ₹70.55 cr with a ₹148.46 cr net loss — a distressed CPSE, not a going-concern growth story.",
-     "evidence": "HMT Ltd annual report FY2025-26 and segment results, September 2026"
+      "val": "~40%",
+      "label": "IMPORTED AGGREGATE CONTENT OF A CNC MACHINE",
+      "sub": "controllers · drives · screws · guides · bearings · spindles",
+      "tone": "high",
+      "bullets": [
+        "CNC controllers, ball screws and other high-precision components have historically represented about 40% of the value of a machine tool, per academic work on Indian machine-tool catching-up; IMTMA's 2026 commentary names the same list as \"largely imported\".",
+        "The list is consistent across sources: CNC controllers and systems, servo motors and drives, encoders and feedback elements, precision ball screws, linear guideways, high-speed spindles and P4/P2 precision bearings.",
+        "Macpower's management states the position plainly on its Q2 FY27 call: ball screws, linear motion guideways, CNC controls and bearings are bought in, because global scale sits with a handful of makers.",
+        "Label: [REPORTED-T3] academic and management commentary; the 40% figure is indicative, not a current measured BOM."
+      ]
     }
-   ]
-  },
-  {
-   "id": "structure",
-   "name": "Machine structure — bed, column, base and guideways",
-   "level": 1,
-   "priority": "high",
-   "bottleneck": false,
-   "fn": "The vibration-damping skeleton. Grey iron beds and columns hold geometry for the life of the machine; guideways set straightness and repeatability before any control loop acts.",
-   "importDep": "Castings domestic up to about 1,500 kg single piece; large and precision structures partly imported; hardened guideway bars and linear guides imported",
-   "concentration": "Castings fragmented across Coimbatore, Rajkot, Belgaum and Batala foundries; linear guideways an effective global oligopoly",
-   "companies": []
-  },
-  {
-   "id": "castings",
-   "name": "Grey and SG iron castings — beds, columns, saddles, headstocks",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": false,
-   "fn": "Graphite-flake grey iron damps chatter, which is why machine structures are cast rather than welded. Stress relieving after casting decides whether the bed moves after machining.",
-   "importDep": "Domestic for mainstream sizes; very large or high-precision structures imported",
-   "concentration": "Fragmented — dozens of foundries, machine-tool work typically a tenth of each plant's output",
-   "companies": [
-    {
-     "name": "Lakshmi Machine Works Ltd",
-     "ticker": "NSE/BSE: LMW",
-     "exposure": "supplier",
-     "metrics": "Runs one of India's larger machine-tool casting foundries as part of its machine tool and foundry segment (₹1,205 cr FY26); supplies castings in-house and to external machine builders.",
-     "evidence": "LMW FY26 segment disclosure and Screener company description, November 2026"
-    },
-    {
-     "name": "Kirloskar Ferrous Industries Ltd",
-     "ticker": "NSE/BSE: KIRLFER",
-     "exposure": "supplier",
-     "metrics": "Pig iron and iron castings capacity at Koppal and Solapur; a plausible structural-castings source, though machine-tool share of revenue is not disclosed.",
-     "evidence": "Company disclosures; attribution to machine tools is [INFERENCE]"
-    }
-   ]
-  },
-  {
-   "id": "fabrication",
-   "name": "Welded steel fabrication — frames, enclosures, guards",
-   "level": 2,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Sheet-metal and fabricated-steel structures for enclosures, coolant trays, guards and lighter machine frames, cut on laser and plasma and formed on press brakes.",
-   "importDep": "Domestic; fabrication is not a constraint",
-   "concentration": "Highly fragmented job-shop base",
-   "companies": []
-  },
-  {
-   "id": "drive",
-   "name": "Feed drive train — screws, guides, motors, feedback",
-   "level": 1,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Converts controller commands into micron-level axis motion. Ball screw plus linear guide plus servo motor plus encoder is the accuracy stack; every element is imported into Indian machines.",
-   "importDep": "High — the core of the ~40% imported aggregate content",
-   "concentration": "Global oligopoly at every element",
-   "companies": []
-  },
-  {
-   "id": "ballscrew",
-   "name": "Precision ball screws",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Recirculating ball screw converts rotary servo motion into linear feed with low friction and high positioning accuracy; ground screws in C3–C5 classes set the accuracy grade of the machine.",
-   "importDep": "Largely imported — Japan, Taiwan, Germany; domestic capability thin",
-   "concentration": "Global oligopoly (NSK, THK, Hiwin, Bosch Rexroth); India has two small makers",
-   "companies": [
-    {
-     "name": "MTAR Technologies Ltd",
-     "ticker": "NSE/BSE: MTAR",
-     "exposure": "indirect",
-     "metrics": "Describes itself as the sole manufacturer of ball screws in India, 10–100 mm diameter and up to 7 m, serving ISRO, NPCIL, aerospace and CNC machines; ball screws are a minor line inside a precision-engineering business, so materiality to MTAR is small [INFERENCE].",
-     "evidence": "MTAR Technologies product page, accessed November 2026"
-    },
-    {
-     "name": "HMT Ltd",
-     "ticker": "NSE/BSE: HMT",
-     "exposure": "conglomerate",
-     "metrics": "HMT Machine Tools makes precision ground recirculating ball screws, 16–80 mm diameter up to 3,500 mm, under its own patented return design — capability exists inside a loss-making CPSE.",
-     "evidence": "HMT Machine Tools product literature, accessed November 2026; HMT Ltd annual report FY2025-26"
-    }
-   ]
-  },
-  {
-   "id": "guideways",
-   "name": "Linear guideways and hardened slideways",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Rolling-element linear guides or hardened-and-ground box ways carry the table and saddle; they set straightness, load capacity and the machine's ability to hold tolerance hot.",
-   "importDep": "Imported — THK, Hiwin, PMI, Bosch Rexroth dominate; domestic makers are traders and small fabricators",
-   "concentration": "Effectively three global suppliers of rolling guides; Macpower's management puts their combined share at 99% of the world market",
-   "companies": []
-  },
-  {
-   "id": "servomotor",
-   "name": "Servo motors and drives",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Brushless servo motors with matched drives and amplifiers position every axis; drive tuning and encoder resolution decide dynamic accuracy and surface finish.",
-   "importDep": "High — Fanuc, Siemens, Mitsubishi, Delta, Yaskawa dominate; Indian makers supply industrial motors, not matched servo systems at machine-tool grade",
-   "concentration": "Oligopoly of Japanese, German and Taiwanese suppliers",
-   "companies": [
-    {
-     "name": "Siemens Ltd (India)",
-     "ticker": "NSE/BSE: SIEMENS",
-     "exposure": "indirect",
-     "metrics": "Digital Industries sells SINUMERIK controls, SINAMICS drives and SIMOTICS motors into Indian machine builders; the machine-tool line is a small part of a diversified Indian electricals business [INFERENCE].",
-     "evidence": "Siemens India Digital Industries portfolio; segment revenue attribution is [INFERENCE]"
-    },
-    {
-     "name": "ABB India Ltd",
-     "ticker": "NSE/BSE: ABB",
-     "exposure": "indirect",
-     "metrics": "Motion business supplies drives and motors and the robotics line supplies machine-tending robots; machine-tool-specific revenue not disclosed.",
-     "evidence": "ABB India disclosures, FY26"
-    },
-    {
-     "name": "CG Power and Industrial Solutions Ltd",
-     "ticker": "NSE/BSE: CGPOWER",
-     "exposure": "conglomerate",
-     "metrics": "Industrial motors and drives; not a matched servo-system supplier to machine tools — a conglomerate exposure at best.",
-     "evidence": "Company product disclosures; machine-tool exposure [INFERENCE]"
-    }
-   ]
-  },
-  {
-   "id": "encoder",
-   "name": "Encoders, scales and feedback elements",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Glass scales and rotary encoders close the position loop; resolution and thermal stability cap achievable accuracy regardless of screw quality.",
-   "importDep": "Imported — Heidenhain, Renishaw, Fanuc and Mitsubishi supply essentially all of it",
-   "concentration": "Two-supplier concentration at the high end (Heidenhain, Renishaw)",
-   "companies": []
-  },
-  {
-   "id": "spindle",
-   "name": "Spindle and tooling system",
-   "level": 1,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "The spindle is the machine's accuracy and power bottleneck: bearing preload, thermal growth and stiffness set cut quality, and the tool interface sets what can be mounted.",
-   "importDep": "High — high-speed and motorised spindles largely imported; tool holders partly domestic",
-   "concentration": "Spindles: European and Japanese specialists; tool holders: Kennametal, Sandvik and Asian makers",
-   "companies": []
-  },
-  {
-   "id": "spindleunit",
-   "name": "Precision and motorised spindles",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Bearing pack, shaft, housing and drive integrated to sub-micron runout; motorised spindles add the built-in motor and cooling that high-speed machining needs.",
-   "importDep": "Imported at the high-speed end (GMN, Step-Tec, IBAG); domestic capability is small and private",
-   "concentration": "European specialists at the top; a thin private Indian layer below",
-   "companies": []
-  },
-  {
-   "id": "bearings",
-   "name": "Precision spindle bearings (P4/P2)",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Angular-contact and cylindrical roller bearings in ABEC-7/P4 and better grades carry the spindle; preload class and cleanliness decide speed and life.",
-   "importDep": "Mainstream bearings domestic; P4/P2 and large-bore precision classes largely imported",
-   "concentration": "SKF, Schaeffler, NSK, Timken and NTN globally; the Indian subsidiaries make standard ranges",
-   "companies": [
-    {
-     "name": "SKF India Ltd",
-     "ticker": "NSE/BSE: SKFINDIA",
-     "exposure": "indirect",
-     "metrics": "Broad bearing range manufactured in India; machine-tool precision grades are part of a portfolio, not a disclosed segment.",
-     "evidence": "Company disclosures, FY26; machine-tool share [INFERENCE]"
-    },
-    {
-     "name": "Schaeffler India Ltd",
-     "ticker": "NSE/BSE: SCHAEFFLER",
-     "exposure": "indirect",
-     "metrics": "Industrial bearings and linear products including precision ranges; machine-tool exposure not separately disclosed.",
-     "evidence": "Company disclosures, FY26"
-    },
-    {
-     "name": "Timken India Ltd",
-     "ticker": "NSE/BSE: TIMKEN",
-     "exposure": "indirect",
-     "metrics": "Tapered and precision bearing manufacturing in India; machine-tool spindle grades are a small part of an auto and industrial mix.",
-     "evidence": "Company disclosures, FY26"
-    },
-    {
-     "name": "NRB Bearings Ltd",
-     "ticker": "NSE/BSE: NRBBEARING",
-     "exposure": "indirect",
-     "metrics": "Needle roller and special bearings; some machine-tool and industrial applications, auto-dominated mix.",
-     "evidence": "Company disclosures, FY26"
-    }
-   ]
-  },
-  {
-   "id": "tooling",
-   "name": "Tool holders, ATC and workholding",
-   "level": 2,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "BT/HSK/Capto interfaces, pull studs, collet chucks, vices, rotary tables and the automatic tool changer that moves tools in seconds.",
-   "importDep": "Partly imported; domestic tool-holder manufacture exists at small scale (for example Chamundi Machine Tool Accessories in Bengaluru)",
-   "concentration": "Fragmented, with global brands at the high end",
-   "companies": [
-    {
-     "name": "Kennametal India Ltd",
-     "ticker": "NSE/BSE: KENNAMET",
-     "exposure": "indirect",
-     "metrics": "Tool holders and adapters sit inside its hard-metal products line (90.3% of FY26 revenue); tooling systems, not the machine-side interface, are the bulk.",
-     "evidence": "Kennametal India FY26 disclosures and Dalal & Broacha research note, October 2026"
-    }
-   ]
-  },
-  {
-   "id": "control",
-   "name": "Control and electronics",
-   "level": 1,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "The CNC, drives, panel and wiring are the machine's brain and nervous system — and the single most concentrated import in the BOM.",
-   "importDep": "Very high — CNC controllers and matched drives are imported",
-   "concentration": "Fanuc, Siemens and Mitsubishi dominate globally; Fanuc alone is the reference controller for most Indian builders",
-   "companies": []
-  },
-  {
-   "id": "cnc",
-   "name": "CNC controller and NC system",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Interprets G-code, closes position and velocity loops, runs the PLC, and increasingly carries the digital and diagnostic layer. Controller choice locks the builder into a drive and motor ecosystem.",
-   "importDep": "Imported — no Indian controller platform at commercial scale",
-   "concentration": "Three-supplier world; Fanuc is estimated to build about 40,000 controls a month globally",
-   "companies": [
-    {
-     "name": "Siemens Ltd (India)",
-     "ticker": "NSE/BSE: SIEMENS",
-     "exposure": "indirect",
-     "metrics": "Sells and supports SINUMERIK CNC systems in India; controllers are not manufactured in India at scale, and the machine-tool line is a small slice of a diversified electricals business [INFERENCE].",
-     "evidence": "Siemens India Digital Industries portfolio, accessed November 2026"
-    }
-   ]
-  },
-  {
-   "id": "panel",
-   "name": "Electrical panel, switchgear, wiring and sensors",
-   "level": 2,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Machine-mounted panels, contactors, MCBs, drives cabinets, cable harnesses, proximity and pressure sensors, and the safety circuit.",
-   "importDep": "Mixed — panel fabrication domestic; components and safety relays largely imported",
-   "concentration": "Fragmented panel builders; component supply concentrated in a few global electricals groups",
-   "companies": [
-    {
-     "name": "Siemens Ltd (India)",
-     "ticker": "NSE/BSE: SIEMENS",
-     "exposure": "supplier",
-     "metrics": "Supplies switchgear, contactors, drives and automation components to panel builders and OEMs.",
-     "evidence": "Company portfolio, accessed November 2026"
-    },
-    {
-     "name": "ABB India Ltd",
-     "ticker": "NSE/BSE: ABB",
-     "exposure": "supplier",
-     "metrics": "Electrification and motion components into machine panels and drives cabinets.",
-     "evidence": "Company portfolio, accessed November 2026"
-    }
-   ]
-  },
-  {
-   "id": "hydraulics",
-   "name": "Hydraulics, pneumatics and lubrication",
-   "level": 1,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Power packs, valves and cylinders clamp tools, counterbalance heavy heads, actuate chucks and pallet changers; lubrication and way-oil systems keep guideways from wearing.",
-   "importDep": "Largely domestic — the one aggregate where India substitutes credibly",
-   "concentration": "Yuken leads Indian machine-tool hydraulics; pneumatics split between SMC, Festo and Janatics",
-   "companies": [
-    {
-     "name": "Yuken India Ltd",
-     "ticker": "NSE/BSE: YUKEN",
-     "exposure": "direct",
-     "metrics": "Machine tools are a named core segment; builds pumps, valves, cylinders and power packs across nine plants in Karnataka, Maharashtra and Haryana, and is being used by its Japanese parent as a global manufacturing hub for selected products.",
-     "evidence": "Yuken India annual report FY2025-26 and AGM transcript, 2025–26"
-    }
-   ]
-  },
-  {
-   "id": "coolant",
-   "name": "Coolant delivery and chip management",
-   "level": 2,
-   "priority": "low",
-   "bottleneck": false,
-   "fn": "High-pressure coolant through the spindle, filtration, mist collection and chip conveyors — unglamorous but decisive for tool life and thermal stability.",
-   "importDep": "Domestic fabrication; high-pressure coolant pumps and mist collectors often imported",
-   "concentration": "Fragmented",
-   "companies": []
-  },
-  {
-   "id": "forming",
-   "name": "Metal forming — presses, press brakes, shearing",
-   "level": 1,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "The second half of the industry: mechanical and hydraulic presses, press brakes, shears and punching machines. Presses are the single largest imported machine category.",
-   "importDep": "Very high — presses were 16% of FY26 machine tool imports (₹3,400 cr class)",
-   "concentration": "Imports from China, Japan and Germany; domestic press building is thin and largely unlisted",
-   "companies": []
-  },
-  {
-   "id": "press",
-   "name": "Press structure, ram and drive",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Frames, rams, clutches, flywheels, hydraulic power units and die cushions; tonnage, stiffness and repeatability set part quality and die life.",
-   "importDep": "Imported at the high end; some domestic capability in small and medium presses",
-   "concentration": "Fragmented and import-led; no listed Indian press pure-play",
-   "companies": []
-  },
-  {
-   "id": "dies",
-   "name": "Dies and forming tooling",
-   "level": 2,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Progressive, transfer and single-station dies, press-brake tooling and punches — consumable capital that wears and is remade.",
-   "importDep": "Domestic die-making clusters (Pune, Chennai, Faridabad) with imported tool steel and standard elements",
-   "concentration": "Fragmented job-shop base",
-   "companies": []
-  },
-  {
-   "id": "automation",
-   "name": "Automation, robotics and machine tending",
-   "level": 1,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Gantries, pallet changers, bar feeders, robot cells and lights-out machining — the fastest-growing attach rate on new machines.",
-   "importDep": "Robots largely imported (Fanuc, ABB, Yaskawa, KUKA); gantries and bar feeders domestic",
-   "concentration": "Robot supply is a four-supplier global oligopoly",
-   "companies": [
-    {
-     "name": "ABB India Ltd",
-     "ticker": "NSE/BSE: ABB",
-     "exposure": "indirect",
-     "metrics": "Sells and integrates industrial robots in India; machine-tool tending is one application among many.",
-     "evidence": "Company disclosures, FY26"
-    }
-   ]
-  },
-  {
-   "id": "metrology",
-   "name": "Metrology, calibration and testing",
-   "level": 1,
-   "priority": "med",
-   "bottleneck": true,
-   "fn": "CMMs, ballbars, laser interferometers, autocollimators and roundness testers prove a machine's geometry. Without them a builder cannot certify accuracy or defend it to an aerospace or defence customer.",
-   "importDep": "Instruments imported (Zeiss, Hexagon, Renishaw); calibration and certification capacity domestic but thin",
-   "concentration": "Two-supplier concentration in CMMs; domestic certification capacity concentrated in CMTI and IMTT",
-   "companies": []
-  },
-  {
-   "id": "cmm",
-   "name": "CMMs, ballbar and laser interferometry",
-   "level": 2,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Coordinate measuring machines check parts and structures; ballbar and laser interferometry characterise the machine's own volumetric accuracy.",
-   "importDep": "Imported — no Indian CMM maker of scale",
-   "concentration": "Zeiss and Hexagon dominate globally",
-   "companies": []
-  },
-  {
-   "id": "software",
-   "name": "CAD/CAM, CNC programming and digital layer",
-   "level": 2,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "CAD/CAM writes the toolpath, simulation proves it, and the digital layer adds connectivity, remote diagnostics and predictive maintenance — where aftermarket annuity is increasingly earned.",
-   "importDep": "CAD/CAM largely imported (Dassault, Siemens, Autodesk, Mastercam); Indian capability is in engineering services, not products",
-   "concentration": "Oligopoly at the product layer; Indian firms compete in services",
-   "companies": [
-    {
-     "name": "Axiscades Technologies Ltd",
-     "ticker": "NSE/BSE: AXISCADES",
-     "exposure": "indirect",
-     "metrics": "Engineering and design services across aerospace, defence and industrial clients, including CAD/CAE work for machine and equipment builders; no machine-tool software product of its own.",
-     "evidence": "Company disclosures, FY26; attribution is [INFERENCE]"
-    }
-   ]
-  },
-  {
-   "id": "assembly",
-   "name": "Assembly, commissioning and application engineering",
-   "level": 1,
-   "priority": "high",
-   "bottleneck": true,
-   "fn": "Hand-scraping, geometric alignment, spindle fitting, laser calibration and try-outs on the customer's part. This is where a kit of imported aggregates becomes an accurate machine — and where the skill bottleneck bites.",
-   "importDep": "Domestic — labour and application engineering are local",
-   "concentration": "Skill-constrained rather than capital-constrained",
-   "companies": []
-  },
-  {
-   "id": "aftermarket",
-   "name": "Aftermarket — spares, retrofit, reconditioning",
-   "level": 1,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Spares, consumables, CNC retrofits, re-scraping and reconditioning of older machines, and end-of-life remanufacture — the annuity on a 10–20 year installed base.",
-   "importDep": "Domestic service; retrofit kits (controllers, drives) imported",
-   "concentration": "Fragmented independent reconditioners alongside OEM service arms",
-   "companies": [
-    {
-     "name": "Jyoti CNC Automation Ltd",
-     "ticker": "NSE/BSE: JYOTICNC",
-     "exposure": "direct",
-     "metrics": "Spares and service were about 4.3% of FY26 revenue — low against about 45% at Makino India, so the annuity is materially under-monetised across the Indian industry.",
-     "evidence": "SOIC research note on Indian machine tools, October 2026"
-    }
-   ]
-  },
-  {
-   "id": "consumables",
-   "name": "Consumables — cutting tools and abrasives",
-   "level": 1,
-   "priority": "high",
-   "bottleneck": false,
-   "fn": "Inserts, solid carbide tools, drills, end mills and grinding wheels are bought again for the life of every machine — the recurring-revenue half of the industry.",
-   "importDep": "Mixed — carbide inserts and advanced abrasives partly imported; India has real listed leaders",
-   "concentration": "Kennametal and Sandvik lead carbide tools; Grindwell Norton and CUMI lead abrasives",
-   "companies": []
-  },
-  {
-   "id": "cuttingtools",
-   "name": "Cutting tools — carbide inserts, round tools, PCD/CBN",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": false,
-   "fn": "The tool is the interface between machine and metal: grade, coating and geometry set cycle time and cost per part. Tungsten carbide in a cobalt matrix is the workhorse material.",
-   "importDep": "Imported at the premium end (Sandvik, Iscar, Mitsubishi); Kennametal India manufactures in Bengaluru",
-   "concentration": "Consolidated globally; Kennametal India is the listed domestic anchor",
-   "companies": [
-    {
-     "name": "Kennametal India Ltd",
-     "ticker": "NSE/BSE: KENNAMET",
-     "exposure": "direct",
-     "metrics": "FY26 (June year-end) revenue ₹1,511 cr (+29.1%), PAT ₹196 cr (+90.5%), operating margin 19.9%; hard-metal products 90.3% of revenue at about 23% segment margin; also builds special-purpose machines under WIDMA (9.7%, loss-making).",
-     "evidence": "Kennametal India FY26 results; Dalal & Broacha investment report, October 2026"
-    }
-   ]
-  },
-  {
-   "id": "abrasives",
-   "name": "Abrasives, grinding wheels and super abrasives",
-   "level": 2,
-   "priority": "high",
-   "bottleneck": false,
-   "fn": "Grinding is how hardened guideways, spindle bores and tool edges reach final tolerance; wheel grade and dressing decide surface integrity.",
-   "importDep": "Largely domestic — one of India's genuine strengths",
-   "concentration": "Two listed leaders plus multinational subsidiaries",
-   "companies": [
-    {
-     "name": "Grindwell Norton Ltd",
-     "ticker": "NSE/BSE: GRINDWELL",
-     "exposure": "direct",
-     "metrics": "FY26 standalone revenue ₹3,073 cr (+9.3%), EBIT margin 18.3%, net profit ₹417 cr, return on business assets 45.8%; abrasives plus ceramics and plastics.",
-     "evidence": "Grindwell Norton annual report FY2025-26; IMP.NEWS comparison, June 2026"
-    },
-    {
-     "name": "Carborundum Universal Ltd",
-     "ticker": "NSE/BSE: CUMI",
-     "exposure": "direct",
-     "metrics": "FY26 consolidated revenue ₹5,149 cr (+6.5%) — abrasives, super abrasives, ceramics and electrominerals; overseas subsidiaries (VAW Russia, Foskor Zirconia, Awuko) dragged consolidated profit down 27%.",
-     "evidence": "CUMI FY26 results; IMP.NEWS comparison, June 2026"
-    },
-    {
-     "name": "Wendt India Ltd",
-     "ticker": "NSE/BSE: WENDT",
-     "exposure": "direct",
-     "metrics": "Super abrasives sales ₹147.63 cr in FY26 (+5%), domestic super abrasives up 9% — a small, high-margin grinding specialist inside the Murugappa group.",
-     "evidence": "Wendt India annual report FY2025-26"
-    }
-   ]
-  },
-  {
-   "id": "carbide",
-   "name": "Tungsten carbide, diamond and CBN",
-   "level": 3,
-   "priority": "med",
-   "bottleneck": true,
-   "fn": "Tungsten carbide powder, cobalt, diamond grit and CBN crystals are the materials behind every insert and wheel; tungsten and cobalt are import- and geopolitically exposed.",
-   "importDep": "High — tungsten and cobalt concentrates imported, largely from China",
-   "concentration": "China dominates tungsten processing globally",
-   "companies": [
-    {
-     "name": "Kennametal India Ltd",
-     "ticker": "NSE/BSE: KENNAMET",
-     "exposure": "indirect",
-     "metrics": "Blends and sinters carbide in India for its own tools; upstream tungsten and cobalt are bought in.",
-     "evidence": "Company disclosures and research note, October 2026"
-    }
-   ]
-  },
-  {
-   "id": "steel",
-   "name": "Steel, alloy steel and pig iron",
-   "level": 3,
-   "priority": "med",
-   "bottleneck": false,
-   "fn": "Structure, guideway and gear-grade steels plus pig iron and scrap for the foundries; alloy cleanliness and hardenability set the ceiling on achievable accuracy.",
-   "importDep": "Domestic for mainstream grades; special grades imported",
-   "concentration": "Consolidated steel supply; fragmented foundry demand",
-   "companies": [
-    {
-     "name": "Tata Steel Ltd",
-     "ticker": "NSE/BSE: TATASTEEL",
-     "exposure": "supplier",
-     "metrics": "Supplies structural and engineering steels into capital goods; machine tools are an immaterial end-market for the company.",
-     "evidence": "Company disclosures; machine-tool attribution [INFERENCE]"
-    }
-   ]
-  },
-  {
-   "id": "testing",
-   "name": "Testing, certification and standards infrastructure",
-   "level": 2,
-   "priority": "med",
-   "bottleneck": true,
-   "fn": "ISO 230 and ISO 10791 accuracy tests, safety and EMC compliance, and independent validation of aggregates. IMTMA's own position is that India lacks a world-class facility to test and certify machine-tool aggregates.",
-   "importDep": "Domestic institutions, imported instruments",
-   "concentration": "CMTI Bengaluru, IMTT Batala and BIS are the reference points; capacity thin against demand",
-   "companies": []
-  }
- ],
- "matrix": {
-  "columns": [
-   {
-    "id": "mt",
-    "short": "Machine building"
-   },
-   {
-    "id": "cnc",
-    "short": "CNC controller"
-   },
-   {
-    "id": "servomotor",
-    "short": "Servo & drives"
-   },
-   {
-    "id": "ballscrew",
-    "short": "Ball screws"
-   },
-   {
-    "id": "guideways",
-    "short": "Guideways"
-   },
-   {
-    "id": "bearings",
-    "short": "Bearings"
-   },
-   {
-    "id": "spindleunit",
-    "short": "Spindles"
-   },
-   {
-    "id": "castings",
-    "short": "Castings"
-   },
-   {
-    "id": "cuttingtools",
-    "short": "Cutting tools"
-   },
-   {
-    "id": "abrasives",
-    "short": "Abrasives"
-   },
-   {
-    "id": "hydraulics",
-    "short": "Hydraulics"
-   }
   ],
-  "rows": [
-   {
-    "company": "Jyoti CNC Automation",
-    "cells": {
-     "mt": "D",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "India is the world's ninth-largest machine tool producer and fourth or fifth-largest consumer, but the smaller half of its own market: ₹17,387 cr of output against ₹36,419 cr of consumption in FY26. The industry builds good low-to-mid-range CNC turning and machining centres, has genuine 5-axis capability at Jyoti CNC, and is doubling capacity — while the high end (large HMCs, 5-axis, precision grinders, presses, multitasking machines) and the aggregates inside every machine still come from Japan, China, Germany and Taiwan."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "CNC controllers — a three-supplier world (Fanuc, Siemens, Mitsubishi) with a global backlog that IMTMA says is already constraining machine deliveries; some advanced controllers are not sold into India at all. Resilience YEARS.",
+        "Precision aggregates — ball screws, linear guideways, P4/P2 spindle bearings, high-speed spindles: imported, and the imported content is roughly 40% of machine value. Resilience MONTHS to YEARS.",
+        "High-end machine capability — 5-axis, large HMC, precision grinding, multitasking: capability exists in patches, application engineering and reliability do not yet match. Resilience YEARS.",
+        "Export controls and end-use screening — buyers of certain imported machines must prove they are not in defence manufacturing. STRUCTURAL.",
+        "Skills — application engineers, precision machinists and hand-scraping fitters bind tighter than steel; IMTMA has a three-year programme with Japan to close it.",
+        "No dedicated PLI for machine tools — the ₹1,207 cr Capital Goods Scheme Phase II funds shared R&D and testing, not volume; IMTMA's ₹3,000 cr technology-acquisition fund is a Budget proposal, not a notified scheme."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Machine building and integration keeps about a third of industry operating profit — and is where all six listed Indian OEMs sit. It is competitive, working-capital heavy, and priced against imports.",
+        "Cutting tools and abrasives are the annuity: inserts, drills, end mills and grinding wheels are re-bought for the life of every machine. Kennametal India, Grindwell Norton, Carborundum Universal and Wendt sit here on 16–23% margins.",
+        "The two biggest pools leak abroad. CNC controllers and drives (Fanuc, Siemens, Mitsubishi) and precision aggregates (ball screws, guides, spindles, bearings) are imported into almost every Indian machine, so the highest-margin slices of the BOM are earned in Japan, Germany and Taiwan.",
+        "Hydraulics is the one aggregate where India has a genuine, listed, import-substituting leader — Yuken India builds power packs and valves locally and is using India as a global manufacturing hub.",
+        "Aftermarket and retrofit is under-monetised: spares and service are about 4.3% of Jyoti's FY26 revenue against about 45% at Makino India — the same installed base, a tenth of the annuity.",
+        "The localisation prize is the ₹21,628 cr import bill, not the ₹17,387 cr of output. Controllers, screws, guides, spindles and presses are five separate ₹1,000–4,000 cr substitution markets."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "A machine tool is built from a stress-relieved grey-iron bed and column, hardened and ground guideways, a ballscrew-and-servo feed train, a precision spindle, a bought-in CNC controller and a sheet-metal enclosure — then scraped, aligned and laser-calibrated by hand.",
+        "The machines that make machine tools are themselves imported: large plano-millers and boring mills, guideway and thread grinders, jig borers, induction hardening lines, stress-relieving furnaces and laser interferometers.",
+        "Metrology is the gate: ISO 230 geometric accuracy, ISO 10791 machining-centre tests, ballbar and laser interferometry. CMTI Bengaluru and IMTT Batala are the domestic reference labs.",
+        "Assembly labour is not generic — hand-scraping, spindle fitting and geometric alignment are certified trades, and they set final accuracy more than the BOM does."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "FY26: consumption ₹36,419 cr (+15% nominal), production ₹17,387 cr (+19%), imports ₹21,628 cr (+16%), exports ₹2,596 cr (+76%).",
+        "Forward: ~11% value CAGR to >₹62,000 cr by FY31 [REPORTED-T2] IMTMA. Volume CAGR [UNAVAILABLE] — no public unit series.",
+        "Price vs physical: value growth is running ahead of units because the mix is shifting to CNC and to imported high-end machines; imports are 60% of value but 20–25% of units.",
+        "Demand base is diversifying but still auto-led: auto and auto components ~50%, general engineering 19%, emerging sectors 11%. IMTMA calls FY26 the first year in three decades in which every end-sector is growing at once."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "China's share of imports: 25% in FY25 to 30% in FY26 — the single cleanest indicator of whether localisation is winning.",
+        "CNC controller lead times: a global backlog already delays Indian machine deliveries; watch Fanuc's FA-division commentary and Indian order books together.",
+        "Union Budget FY28: IMTMA's ₹3,000 cr Machine Tool Technology Acquisition Fund and a PLI-like indigenisation scheme are proposals awaiting a decision.",
+        "Jyoti CNC's Huron (France) subsidiary investigation and the ~₹67 cr revenue reversal in Q4FY26 — a live accounting and governance question.",
+        "Lokesh Machines' return to normal export channels after its June 2026 removal from the US OFAC SDN list.",
+        "IMTEX 2027 (21–27 January, Bengaluru): enquiry conversion is the near-term order-flow signal."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "CNC controllers: no listed Indian pure-play. Fanuc India Pvt Ltd is unlisted (~₹2,000–2,250 cr revenue, FY26); Siemens India and Mitsubishi Electric India are the other routes, neither a controller pure-play.",
+        "Linear guideways, high-speed spindles, encoders and press/die tooling: private or foreign only — THK India, Precision Machinekraft, Bharat Machine Tools, Hiwin/PMI, and the press makers.",
+        "Ball screws: MTAR Technologies and HMT Machine Tools are the only domestic makers, both with ball screws as a minor line.",
+        "Metrology and CAD/CAM: Zeiss, Hexagon, Renishaw and the software vendors operate in India through unlisted subsidiaries."
+      ]
     }
-   },
-   {
-    "company": "Macpower CNC Machines",
-    "cells": {
-     "mt": "D",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
+  ],
+  "diagram": "graph TD\n  MT[\"Machine tools — India<br/>₹36,419 cr consumption · 59% imported\"]\n  MT --> ST[\"Structure and guideways\"]\n  MT --> DR[\"Feed drive train\"]\n  MT --> SP[\"Spindle and tooling\"]\n  MT --> CT[\"Control and electronics\"]\n  MT --> HY[\"Hydraulics, pneumatics, lube\"]\n  MT --> FM[\"Metal forming — press and die\"]\n  MT --> AU[\"Automation and peripherals\"]\n  MT --> ME[\"Metrology and testing\"]\n  MT --> AS[\"Assembly, commissioning, application engineering\"]\n  MT --> AM[\"Aftermarket, retrofit, reconditioning\"]\n  ST --> CA[\"Grey / SG iron castings\"]\n  ST --> FB[\"Welded fabrication\"]\n  DR --> BS[\"Ball screws\"]\n  DR --> LG[\"Linear guideways\"]\n  DR --> SM[\"Servo motors and drives\"]\n  DR --> EN[\"Encoders and feedback\"]\n  CT --> NC[\"CNC controller\"]\n  CT --> PN[\"Panel, switchgear, wiring\"]\n  SP --> SU[\"Precision spindles\"]\n  SP --> BR[\"Precision bearings\"]\n  SP --> TL[\"Tool holders and ATC\"]\n  FM --> PR[\"Press structure and drive\"]\n  FM --> DI[\"Dies and forming tooling\"]\n  AU --> RB[\"Robots and gantries\"]\n  ME --> CM[\"CMM, ballbar, laser interferometer\"]\n  AM --> CS[\"Cutting tools and abrasives\"]\n  CA -.->|imported high-end| NC\n  BS -.->|60% imported| DR\n  LG -.->|imported| DR\n  SU -.->|imported| SP\n  BR -.->|P4/P2 imported| SP\n  classDef gap fill:#3a1d1d,stroke:#c05252,color:#f3d7d7\n  classDef core fill:#1d2f3a,stroke:#4f8fb0,color:#d7e9f3\n  class NC,BS,LG,SU,BR,EN gap\n  class MT,DR,SP,CT core",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "Iron and steel scrap, pig iron, alloy steel bar, tungsten and cobalt powder, aluminium, copper, rare-earth magnets, sheet metal, polymers.",
+      "suppliers": "SAIL, Tata Steel, JSW Steel, Kirloskar Ferrous (pig iron and castings); tungsten and cobalt concentrates imported"
+    },
+    {
+      "tier": "Refining and melting",
+      "body": "Induction melting and foundry pouring of grey and SG iron; alloy steel making and rolling; carbide powder blending.",
+      "suppliers": "Captive and merchant foundries in Coimbatore, Rajkot, Belgaum, Batala and Bengaluru"
+    },
+    {
+      "tier": "Specialty material and semi-finished",
+      "body": "Stress-relieved castings, hardened and ground guideway bars, ballscrew blanks, bearing races, carbide inserts and rods, CBN and diamond grit.",
+      "suppliers": "Technocast, Prabhat Castings, Carbotech Metacast (castings); carbide largely imported"
+    },
+    {
+      "tier": "Aggregates and components",
+      "body": "**The decisive tier.** CNC controllers, servo motors and drives, encoders, ball screws, linear guideways, precision bearings, spindles, tool holders, hydraulics, panels.",
+      "suppliers": "Fanuc, Siemens, Mitsubishi, Heidenhain, THK, Hiwin/PMI, SKF, Schaeffler, Timken; Yuken India, MTAR, HMT MT domestically"
+    },
+    {
+      "tier": "Sub-assembly",
+      "body": "Bed-and-column sub-assemblies, feed axes, spindle cartridges, tool-change mechanisms, coolant and chip systems, hydraulic power packs, electrical panels.",
+      "suppliers": "In-house at the OEMs plus tier-2 machining shops in Bengaluru, Pune, Coimbatore and Rajkot"
+    },
+    {
+      "tier": "System — machine building",
+      "body": "CNC turning centres, VMCs, HMCs, 5-axis and multitasking machines, grinders, EDM, presses and press brakes, SPMs.",
+      "suppliers": "Jyoti CNC, Macpower CNC, LMW, Batliboi, Lokesh Machines, HMT; unlisted BFW, Ace Micromatic, Godrej & Boyce, Toshiba Machine India"
+    },
+    {
+      "tier": "Distribution and commissioning",
+      "body": "Direct sales, dealer and agency networks, application engineering, try-outs on customer parts, installation and geometric alignment.",
+      "suppliers": "OEM sales and service networks; Batliboi's agency division represents imported lines"
+    },
+    {
+      "tier": "End customer",
+      "body": "Auto and auto components ~50%, general engineering 19%, emerging sectors (electronics, semiconductor, aerospace, defence, renewables) 11%.",
+      "suppliers": "Maruti, M&M, Tata Motors and the tier-1 auto chain; HAL, BEL and the defence PSUs; EMS and semiconductor fabs"
+    },
+    {
+      "tier": "Aftermarket and circularity",
+      "body": "Spares, consumables (inserts, wheels, coolant), retrofits and CNC re-controls, reconditioning and re-scraping, machine-tool remanufacture, scrap recovery.",
+      "suppliers": "OEM service arms, independent reconditioners, Kennametal, Grindwell Norton, CUMI, Wendt"
     }
-   },
-   {
-    "company": "Lakshmi Machine Works",
-    "cells": {
-     "mt": "D",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "I",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
+  ],
+  "nodes": [
+    {
+      "id": "mt",
+      "name": "Machine tool industry — India (metal-cutting and metal-forming)",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Builds the machines that cut and form metal: turning centres, machining centres, lathes, grinders, EDM, presses and press brakes, and special-purpose machines.",
+      "importDep": "59.4% of consumption by value imported (FY26); about 60% by value but 20–25% by units",
+      "concentration": "Fragmented domestically — top seven CNC builders hold about 50% of the Indian CNC market; imports concentrated in China, Japan, Germany, Taiwan",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation Ltd",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "direct",
+          "metrics": "India's largest listed CNC pure-play and third-largest supplier with ~10% domestic CNC share. FY26 standalone revenue ₹1,949 cr (+21%), consolidated ₹2,093 cr; PAT ₹336 cr; order book ₹4,732 cr at March 2026 and ₹5,082 cr at September 2026 (2.4× revenue); 5,550 machines sold; capacity moving 6,000→16,000 machines on a ₹426 cr expansion; aerospace and defence 36–38% of the order book.",
+          "evidence": "Jyoti CNC FY26 annual report and Q4FY26 investor presentation (NSE filing, May 2026); Yes Securities initiation, October 2025; Screener peer data, November 2026"
+        },
+        {
+          "name": "Macpower CNC Machines Ltd",
+          "ticker": "NSE: MACPOWER",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹333.18 cr (+27.3%), EBITDA ₹53.90 cr (16.2%), PAT ₹33.87 cr; order book ₹406 cr at March 2026 and ₹476.7 cr at September 2026; 1,900 machines on 2,500 capacity (80% utilisation); ROCE 29.1%; defence bids ₹376 cr.",
+          "evidence": "Macpower CNC annual report FY2025-26 and Q4FY26 investor presentation (NSE, May 2026); Q2 FY27 call transcript, October 2026"
+        },
+        {
+          "name": "Lakshmi Machine Works Ltd",
+          "ticker": "NSE/BSE: LMW",
+          "exposure": "conglomerate",
+          "metrics": "Machine tool and foundry segment revenue ₹1,205 cr in FY26 (+20%, segment profit +64%) inside a ₹4,600 cr-class company where textile machinery is about 74% of revenue; 4,231 CNC machines sold; capacity 6,750; order book ₹3,400 cr at September 2026; ROCE 5.6%.",
+          "evidence": "LMW FY26 results and Screener peer comparison, November 2026; manufacturingtales segment commentary, August 2026"
+        },
+        {
+          "name": "Batliboi Ltd",
+          "ticker": "NSE/BSE: BATLIBOI",
+          "exposure": "direct",
+          "metrics": "FY26 consolidated revenue ₹440 cr (+7%), PAT ₹7 cr; machine tools order inflow ₹232 cr and backlog ₹163 cr at March 2026; 115 machines installed in FY26; also runs an agency division selling imported machine tools and Quickmill (Canada).",
+          "evidence": "Batliboi 4QFY26 press release and investor presentation (BSE, May 2026)"
+        },
+        {
+          "name": "Lokesh Machines Ltd",
+          "ticker": "NSE: LOKESHMACH",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹208.56 cr, machinery division ₹194.91 cr (+29.6%); order book ₹271 cr at August 2026 with 36% defence; removed from the US OFAC SDN list in June 2026 after a year of supply disruption.",
+          "evidence": "Lokesh Machines 42nd AGM presentation, September 2026; CARE Ratings rationale, September 2026"
+        },
+        {
+          "name": "HMT Ltd",
+          "ticker": "NSE/BSE: HMT",
+          "exposure": "conglomerate",
+          "metrics": "FY26 revenue ₹142.65 cr; subsidiary HMT Machine Tools sales ₹70.55 cr with a ₹148.46 cr net loss — a distressed CPSE, not a going-concern growth story.",
+          "evidence": "HMT Ltd annual report FY2025-26 and segment results, September 2026"
+        }
+      ]
+    },
+    {
+      "id": "structure",
+      "name": "Machine structure — bed, column, base and guideways",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The vibration-damping skeleton. Grey iron beds and columns hold geometry for the life of the machine; guideways set straightness and repeatability before any control loop acts.",
+      "importDep": "Castings domestic up to about 1,500 kg single piece; large and precision structures partly imported; hardened guideway bars and linear guides imported",
+      "concentration": "Castings fragmented across Coimbatore, Rajkot, Belgaum and Batala foundries; linear guideways an effective global oligopoly",
+      "companies": []
+    },
+    {
+      "id": "castings",
+      "name": "Grey and SG iron castings — beds, columns, saddles, headstocks",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Graphite-flake grey iron damps chatter, which is why machine structures are cast rather than welded. Stress relieving after casting decides whether the bed moves after machining.",
+      "importDep": "Domestic for mainstream sizes; very large or high-precision structures imported",
+      "concentration": "Fragmented — dozens of foundries, machine-tool work typically a tenth of each plant's output",
+      "companies": [
+        {
+          "name": "Lakshmi Machine Works Ltd",
+          "ticker": "NSE/BSE: LMW",
+          "exposure": "supplier",
+          "metrics": "Runs one of India's larger machine-tool casting foundries as part of its machine tool and foundry segment (₹1,205 cr FY26); supplies castings in-house and to external machine builders.",
+          "evidence": "LMW FY26 segment disclosure and Screener company description, November 2026"
+        },
+        {
+          "name": "Kirloskar Ferrous Industries Ltd",
+          "ticker": "NSE/BSE: KIRLFER",
+          "exposure": "supplier",
+          "metrics": "Pig iron and iron castings capacity at Koppal and Solapur; a plausible structural-castings source, though machine-tool share of revenue is not disclosed.",
+          "evidence": "Company disclosures; attribution to machine tools is [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "fabrication",
+      "name": "Welded steel fabrication — frames, enclosures, guards",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Sheet-metal and fabricated-steel structures for enclosures, coolant trays, guards and lighter machine frames, cut on laser and plasma and formed on press brakes.",
+      "importDep": "Domestic; fabrication is not a constraint",
+      "concentration": "Highly fragmented job-shop base",
+      "companies": []
+    },
+    {
+      "id": "drive",
+      "name": "Feed drive train — screws, guides, motors, feedback",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converts controller commands into micron-level axis motion. Ball screw plus linear guide plus servo motor plus encoder is the accuracy stack; every element is imported into Indian machines.",
+      "importDep": "High — the core of the ~40% imported aggregate content",
+      "concentration": "Global oligopoly at every element",
+      "companies": []
+    },
+    {
+      "id": "ballscrew",
+      "name": "Precision ball screws",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Recirculating ball screw converts rotary servo motion into linear feed with low friction and high positioning accuracy; ground screws in C3–C5 classes set the accuracy grade of the machine.",
+      "importDep": "Largely imported — Japan, Taiwan, Germany; domestic capability thin",
+      "concentration": "Global oligopoly (NSK, THK, Hiwin, Bosch Rexroth); India has two small makers",
+      "companies": [
+        {
+          "name": "MTAR Technologies Ltd",
+          "ticker": "NSE/BSE: MTAR",
+          "exposure": "indirect",
+          "metrics": "Describes itself as the sole manufacturer of ball screws in India, 10–100 mm diameter and up to 7 m, serving ISRO, NPCIL, aerospace and CNC machines; ball screws are a minor line inside a precision-engineering business, so materiality to MTAR is small [INFERENCE].",
+          "evidence": "MTAR Technologies product page, accessed November 2026"
+        },
+        {
+          "name": "HMT Ltd",
+          "ticker": "NSE/BSE: HMT",
+          "exposure": "conglomerate",
+          "metrics": "HMT Machine Tools makes precision ground recirculating ball screws, 16–80 mm diameter up to 3,500 mm, under its own patented return design — capability exists inside a loss-making CPSE.",
+          "evidence": "HMT Machine Tools product literature, accessed November 2026; HMT Ltd annual report FY2025-26"
+        }
+      ]
+    },
+    {
+      "id": "guideways",
+      "name": "Linear guideways and hardened slideways",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Rolling-element linear guides or hardened-and-ground box ways carry the table and saddle; they set straightness, load capacity and the machine's ability to hold tolerance hot.",
+      "importDep": "Imported — THK, Hiwin, PMI, Bosch Rexroth dominate; domestic makers are traders and small fabricators",
+      "concentration": "Effectively three global suppliers of rolling guides; Macpower's management puts their combined share at 99% of the world market",
+      "companies": []
+    },
+    {
+      "id": "servomotor",
+      "name": "Servo motors and drives",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Brushless servo motors with matched drives and amplifiers position every axis; drive tuning and encoder resolution decide dynamic accuracy and surface finish.",
+      "importDep": "High — Fanuc, Siemens, Mitsubishi, Delta, Yaskawa dominate; Indian makers supply industrial motors, not matched servo systems at machine-tool grade",
+      "concentration": "Oligopoly of Japanese, German and Taiwanese suppliers",
+      "companies": [
+        {
+          "name": "Siemens Ltd (India)",
+          "ticker": "NSE/BSE: SIEMENS",
+          "exposure": "indirect",
+          "metrics": "Digital Industries sells SINUMERIK controls, SINAMICS drives and SIMOTICS motors into Indian machine builders; the machine-tool line is a small part of a diversified Indian electricals business [INFERENCE].",
+          "evidence": "Siemens India Digital Industries portfolio; segment revenue attribution is [INFERENCE]"
+        },
+        {
+          "name": "ABB India Ltd",
+          "ticker": "NSE/BSE: ABB",
+          "exposure": "indirect",
+          "metrics": "Motion business supplies drives and motors and the robotics line supplies machine-tending robots; machine-tool-specific revenue not disclosed.",
+          "evidence": "ABB India disclosures, FY26"
+        },
+        {
+          "name": "CG Power and Industrial Solutions Ltd",
+          "ticker": "NSE/BSE: CGPOWER",
+          "exposure": "conglomerate",
+          "metrics": "Industrial motors and drives; not a matched servo-system supplier to machine tools — a conglomerate exposure at best.",
+          "evidence": "Company product disclosures; machine-tool exposure [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "encoder",
+      "name": "Encoders, scales and feedback elements",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Glass scales and rotary encoders close the position loop; resolution and thermal stability cap achievable accuracy regardless of screw quality.",
+      "importDep": "Imported — Heidenhain, Renishaw, Fanuc and Mitsubishi supply essentially all of it",
+      "concentration": "Two-supplier concentration at the high end (Heidenhain, Renishaw)",
+      "companies": []
+    },
+    {
+      "id": "spindle",
+      "name": "Spindle and tooling system",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The spindle is the machine's accuracy and power bottleneck: bearing preload, thermal growth and stiffness set cut quality, and the tool interface sets what can be mounted.",
+      "importDep": "High — high-speed and motorised spindles largely imported; tool holders partly domestic",
+      "concentration": "Spindles: European and Japanese specialists; tool holders: Kennametal, Sandvik and Asian makers",
+      "companies": []
+    },
+    {
+      "id": "spindleunit",
+      "name": "Precision and motorised spindles",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Bearing pack, shaft, housing and drive integrated to sub-micron runout; motorised spindles add the built-in motor and cooling that high-speed machining needs.",
+      "importDep": "Imported at the high-speed end (GMN, Step-Tec, IBAG); domestic capability is small and private",
+      "concentration": "European specialists at the top; a thin private Indian layer below",
+      "companies": []
+    },
+    {
+      "id": "bearings",
+      "name": "Precision spindle bearings (P4/P2)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Angular-contact and cylindrical roller bearings in ABEC-7/P4 and better grades carry the spindle; preload class and cleanliness decide speed and life.",
+      "importDep": "Mainstream bearings domestic; P4/P2 and large-bore precision classes largely imported",
+      "concentration": "SKF, Schaeffler, NSK, Timken and NTN globally; the Indian subsidiaries make standard ranges",
+      "companies": [
+        {
+          "name": "SKF India Ltd",
+          "ticker": "NSE/BSE: SKFINDIA",
+          "exposure": "indirect",
+          "metrics": "Broad bearing range manufactured in India; machine-tool precision grades are part of a portfolio, not a disclosed segment.",
+          "evidence": "Company disclosures, FY26; machine-tool share [INFERENCE]"
+        },
+        {
+          "name": "Schaeffler India Ltd",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "indirect",
+          "metrics": "Industrial bearings and linear products including precision ranges; machine-tool exposure not separately disclosed.",
+          "evidence": "Company disclosures, FY26"
+        },
+        {
+          "name": "Timken India Ltd",
+          "ticker": "NSE/BSE: TIMKEN",
+          "exposure": "indirect",
+          "metrics": "Tapered and precision bearing manufacturing in India; machine-tool spindle grades are a small part of an auto and industrial mix.",
+          "evidence": "Company disclosures, FY26"
+        },
+        {
+          "name": "NRB Bearings Ltd",
+          "ticker": "NSE/BSE: NRBBEARING",
+          "exposure": "indirect",
+          "metrics": "Needle roller and special bearings; some machine-tool and industrial applications, auto-dominated mix.",
+          "evidence": "Company disclosures, FY26"
+        }
+      ]
+    },
+    {
+      "id": "tooling",
+      "name": "Tool holders, ATC and workholding",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "BT/HSK/Capto interfaces, pull studs, collet chucks, vices, rotary tables and the automatic tool changer that moves tools in seconds.",
+      "importDep": "Partly imported; domestic tool-holder manufacture exists at small scale (for example Chamundi Machine Tool Accessories in Bengaluru)",
+      "concentration": "Fragmented, with global brands at the high end",
+      "companies": [
+        {
+          "name": "Kennametal India Ltd",
+          "ticker": "NSE/BSE: KENNAMET",
+          "exposure": "indirect",
+          "metrics": "Tool holders and adapters sit inside its hard-metal products line (90.3% of FY26 revenue); tooling systems, not the machine-side interface, are the bulk.",
+          "evidence": "Kennametal India FY26 disclosures and Dalal & Broacha research note, October 2026"
+        }
+      ]
+    },
+    {
+      "id": "control",
+      "name": "Control and electronics",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The CNC, drives, panel and wiring are the machine's brain and nervous system — and the single most concentrated import in the BOM.",
+      "importDep": "Very high — CNC controllers and matched drives are imported",
+      "concentration": "Fanuc, Siemens and Mitsubishi dominate globally; Fanuc alone is the reference controller for most Indian builders",
+      "companies": []
+    },
+    {
+      "id": "cnc",
+      "name": "CNC controller and NC system",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Interprets G-code, closes position and velocity loops, runs the PLC, and increasingly carries the digital and diagnostic layer. Controller choice locks the builder into a drive and motor ecosystem.",
+      "importDep": "Imported — no Indian controller platform at commercial scale",
+      "concentration": "Three-supplier world; Fanuc is estimated to build about 40,000 controls a month globally",
+      "companies": [
+        {
+          "name": "Siemens Ltd (India)",
+          "ticker": "NSE/BSE: SIEMENS",
+          "exposure": "indirect",
+          "metrics": "Sells and supports SINUMERIK CNC systems in India; controllers are not manufactured in India at scale, and the machine-tool line is a small slice of a diversified electricals business [INFERENCE].",
+          "evidence": "Siemens India Digital Industries portfolio, accessed November 2026"
+        }
+      ]
+    },
+    {
+      "id": "panel",
+      "name": "Electrical panel, switchgear, wiring and sensors",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Machine-mounted panels, contactors, MCBs, drives cabinets, cable harnesses, proximity and pressure sensors, and the safety circuit.",
+      "importDep": "Mixed — panel fabrication domestic; components and safety relays largely imported",
+      "concentration": "Fragmented panel builders; component supply concentrated in a few global electricals groups",
+      "companies": [
+        {
+          "name": "Siemens Ltd (India)",
+          "ticker": "NSE/BSE: SIEMENS",
+          "exposure": "supplier",
+          "metrics": "Supplies switchgear, contactors, drives and automation components to panel builders and OEMs.",
+          "evidence": "Company portfolio, accessed November 2026"
+        },
+        {
+          "name": "ABB India Ltd",
+          "ticker": "NSE/BSE: ABB",
+          "exposure": "supplier",
+          "metrics": "Electrification and motion components into machine panels and drives cabinets.",
+          "evidence": "Company portfolio, accessed November 2026"
+        }
+      ]
+    },
+    {
+      "id": "hydraulics",
+      "name": "Hydraulics, pneumatics and lubrication",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Power packs, valves and cylinders clamp tools, counterbalance heavy heads, actuate chucks and pallet changers; lubrication and way-oil systems keep guideways from wearing.",
+      "importDep": "Largely domestic — the one aggregate where India substitutes credibly",
+      "concentration": "Yuken leads Indian machine-tool hydraulics; pneumatics split between SMC, Festo and Janatics",
+      "companies": [
+        {
+          "name": "Yuken India Ltd",
+          "ticker": "NSE/BSE: YUKEN",
+          "exposure": "direct",
+          "metrics": "Machine tools are a named core segment; builds pumps, valves, cylinders and power packs across nine plants in Karnataka, Maharashtra and Haryana, and is being used by its Japanese parent as a global manufacturing hub for selected products.",
+          "evidence": "Yuken India annual report FY2025-26 and AGM transcript, 2025–26"
+        }
+      ]
+    },
+    {
+      "id": "coolant",
+      "name": "Coolant delivery and chip management",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "High-pressure coolant through the spindle, filtration, mist collection and chip conveyors — unglamorous but decisive for tool life and thermal stability.",
+      "importDep": "Domestic fabrication; high-pressure coolant pumps and mist collectors often imported",
+      "concentration": "Fragmented",
+      "companies": []
+    },
+    {
+      "id": "forming",
+      "name": "Metal forming — presses, press brakes, shearing",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The second half of the industry: mechanical and hydraulic presses, press brakes, shears and punching machines. Presses are the single largest imported machine category.",
+      "importDep": "Very high — presses were 16% of FY26 machine tool imports (₹3,400 cr class)",
+      "concentration": "Imports from China, Japan and Germany; domestic press building is thin and largely unlisted",
+      "companies": []
+    },
+    {
+      "id": "press",
+      "name": "Press structure, ram and drive",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Frames, rams, clutches, flywheels, hydraulic power units and die cushions; tonnage, stiffness and repeatability set part quality and die life.",
+      "importDep": "Imported at the high end; some domestic capability in small and medium presses",
+      "concentration": "Fragmented and import-led; no listed Indian press pure-play",
+      "companies": []
+    },
+    {
+      "id": "dies",
+      "name": "Dies and forming tooling",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Progressive, transfer and single-station dies, press-brake tooling and punches — consumable capital that wears and is remade.",
+      "importDep": "Domestic die-making clusters (Pune, Chennai, Faridabad) with imported tool steel and standard elements",
+      "concentration": "Fragmented job-shop base",
+      "companies": []
+    },
+    {
+      "id": "automation",
+      "name": "Automation, robotics and machine tending",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Gantries, pallet changers, bar feeders, robot cells and lights-out machining — the fastest-growing attach rate on new machines.",
+      "importDep": "Robots largely imported (Fanuc, ABB, Yaskawa, KUKA); gantries and bar feeders domestic",
+      "concentration": "Robot supply is a four-supplier global oligopoly",
+      "companies": [
+        {
+          "name": "ABB India Ltd",
+          "ticker": "NSE/BSE: ABB",
+          "exposure": "indirect",
+          "metrics": "Sells and integrates industrial robots in India; machine-tool tending is one application among many.",
+          "evidence": "Company disclosures, FY26"
+        }
+      ]
+    },
+    {
+      "id": "metrology",
+      "name": "Metrology, calibration and testing",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "CMMs, ballbars, laser interferometers, autocollimators and roundness testers prove a machine's geometry. Without them a builder cannot certify accuracy or defend it to an aerospace or defence customer.",
+      "importDep": "Instruments imported (Zeiss, Hexagon, Renishaw); calibration and certification capacity domestic but thin",
+      "concentration": "Two-supplier concentration in CMMs; domestic certification capacity concentrated in CMTI and IMTT",
+      "companies": []
+    },
+    {
+      "id": "cmm",
+      "name": "CMMs, ballbar and laser interferometry",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Coordinate measuring machines check parts and structures; ballbar and laser interferometry characterise the machine's own volumetric accuracy.",
+      "importDep": "Imported — no Indian CMM maker of scale",
+      "concentration": "Zeiss and Hexagon dominate globally",
+      "companies": []
+    },
+    {
+      "id": "software",
+      "name": "CAD/CAM, CNC programming and digital layer",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "CAD/CAM writes the toolpath, simulation proves it, and the digital layer adds connectivity, remote diagnostics and predictive maintenance — where aftermarket annuity is increasingly earned.",
+      "importDep": "CAD/CAM largely imported (Dassault, Siemens, Autodesk, Mastercam); Indian capability is in engineering services, not products",
+      "concentration": "Oligopoly at the product layer; Indian firms compete in services",
+      "companies": [
+        {
+          "name": "Axiscades Technologies Ltd",
+          "ticker": "NSE/BSE: AXISCADES",
+          "exposure": "indirect",
+          "metrics": "Engineering and design services across aerospace, defence and industrial clients, including CAD/CAE work for machine and equipment builders; no machine-tool software product of its own.",
+          "evidence": "Company disclosures, FY26; attribution is [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly, commissioning and application engineering",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Hand-scraping, geometric alignment, spindle fitting, laser calibration and try-outs on the customer's part. This is where a kit of imported aggregates becomes an accurate machine — and where the skill bottleneck bites.",
+      "importDep": "Domestic — labour and application engineering are local",
+      "concentration": "Skill-constrained rather than capital-constrained",
+      "companies": []
+    },
+    {
+      "id": "aftermarket",
+      "name": "Aftermarket — spares, retrofit, reconditioning",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Spares, consumables, CNC retrofits, re-scraping and reconditioning of older machines, and end-of-life remanufacture — the annuity on a 10–20 year installed base.",
+      "importDep": "Domestic service; retrofit kits (controllers, drives) imported",
+      "concentration": "Fragmented independent reconditioners alongside OEM service arms",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation Ltd",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "direct",
+          "metrics": "Spares and service were about 4.3% of FY26 revenue — low against about 45% at Makino India, so the annuity is materially under-monetised across the Indian industry.",
+          "evidence": "SOIC research note on Indian machine tools, October 2026"
+        }
+      ]
+    },
+    {
+      "id": "consumables",
+      "name": "Consumables — cutting tools and abrasives",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Inserts, solid carbide tools, drills, end mills and grinding wheels are bought again for the life of every machine — the recurring-revenue half of the industry.",
+      "importDep": "Mixed — carbide inserts and advanced abrasives partly imported; India has real listed leaders",
+      "concentration": "Kennametal and Sandvik lead carbide tools; Grindwell Norton and CUMI lead abrasives",
+      "companies": []
+    },
+    {
+      "id": "cuttingtools",
+      "name": "Cutting tools — carbide inserts, round tools, PCD/CBN",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The tool is the interface between machine and metal: grade, coating and geometry set cycle time and cost per part. Tungsten carbide in a cobalt matrix is the workhorse material.",
+      "importDep": "Imported at the premium end (Sandvik, Iscar, Mitsubishi); Kennametal India manufactures in Bengaluru",
+      "concentration": "Consolidated globally; Kennametal India is the listed domestic anchor",
+      "companies": [
+        {
+          "name": "Kennametal India Ltd",
+          "ticker": "NSE/BSE: KENNAMET",
+          "exposure": "direct",
+          "metrics": "FY26 (June year-end) revenue ₹1,511 cr (+29.1%), PAT ₹196 cr (+90.5%), operating margin 19.9%; hard-metal products 90.3% of revenue at about 23% segment margin; also builds special-purpose machines under WIDMA (9.7%, loss-making).",
+          "evidence": "Kennametal India FY26 results; Dalal & Broacha investment report, October 2026"
+        }
+      ]
+    },
+    {
+      "id": "abrasives",
+      "name": "Abrasives, grinding wheels and super abrasives",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Grinding is how hardened guideways, spindle bores and tool edges reach final tolerance; wheel grade and dressing decide surface integrity.",
+      "importDep": "Largely domestic — one of India's genuine strengths",
+      "concentration": "Two listed leaders plus multinational subsidiaries",
+      "companies": [
+        {
+          "name": "Grindwell Norton Ltd",
+          "ticker": "NSE/BSE: GRINDWELL",
+          "exposure": "direct",
+          "metrics": "FY26 standalone revenue ₹3,073 cr (+9.3%), EBIT margin 18.3%, net profit ₹417 cr, return on business assets 45.8%; abrasives plus ceramics and plastics.",
+          "evidence": "Grindwell Norton annual report FY2025-26; IMP.NEWS comparison, June 2026"
+        },
+        {
+          "name": "Carborundum Universal Ltd",
+          "ticker": "NSE/BSE: CUMI",
+          "exposure": "direct",
+          "metrics": "FY26 consolidated revenue ₹5,149 cr (+6.5%) — abrasives, super abrasives, ceramics and electrominerals; overseas subsidiaries (VAW Russia, Foskor Zirconia, Awuko) dragged consolidated profit down 27%.",
+          "evidence": "CUMI FY26 results; IMP.NEWS comparison, June 2026"
+        },
+        {
+          "name": "Wendt India Ltd",
+          "ticker": "NSE/BSE: WENDT",
+          "exposure": "direct",
+          "metrics": "Super abrasives sales ₹147.63 cr in FY26 (+5%), domestic super abrasives up 9% — a small, high-margin grinding specialist inside the Murugappa group.",
+          "evidence": "Wendt India annual report FY2025-26"
+        }
+      ]
+    },
+    {
+      "id": "carbide",
+      "name": "Tungsten carbide, diamond and CBN",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Tungsten carbide powder, cobalt, diamond grit and CBN crystals are the materials behind every insert and wheel; tungsten and cobalt are import- and geopolitically exposed.",
+      "importDep": "High — tungsten and cobalt concentrates imported, largely from China",
+      "concentration": "China dominates tungsten processing globally",
+      "companies": [
+        {
+          "name": "Kennametal India Ltd",
+          "ticker": "NSE/BSE: KENNAMET",
+          "exposure": "indirect",
+          "metrics": "Blends and sinters carbide in India for its own tools; upstream tungsten and cobalt are bought in.",
+          "evidence": "Company disclosures and research note, October 2026"
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "name": "Steel, alloy steel and pig iron",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Structure, guideway and gear-grade steels plus pig iron and scrap for the foundries; alloy cleanliness and hardenability set the ceiling on achievable accuracy.",
+      "importDep": "Domestic for mainstream grades; special grades imported",
+      "concentration": "Consolidated steel supply; fragmented foundry demand",
+      "companies": [
+        {
+          "name": "Tata Steel Ltd",
+          "ticker": "NSE/BSE: TATASTEEL",
+          "exposure": "supplier",
+          "metrics": "Supplies structural and engineering steels into capital goods; machine tools are an immaterial end-market for the company.",
+          "evidence": "Company disclosures; machine-tool attribution [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing, certification and standards infrastructure",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "ISO 230 and ISO 10791 accuracy tests, safety and EMC compliance, and independent validation of aggregates. IMTMA's own position is that India lacks a world-class facility to test and certify machine-tool aggregates.",
+      "importDep": "Domestic institutions, imported instruments",
+      "concentration": "CMTI Bengaluru, IMTT Batala and BIS are the reference points; capacity thin against demand",
+      "companies": []
     }
-   },
-   {
-    "company": "Batliboi",
-    "cells": {
-     "mt": "D",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "mt",
+        "short": "Machine building"
+      },
+      {
+        "id": "cnc",
+        "short": "CNC controller"
+      },
+      {
+        "id": "servomotor",
+        "short": "Servo & drives"
+      },
+      {
+        "id": "ballscrew",
+        "short": "Ball screws"
+      },
+      {
+        "id": "guideways",
+        "short": "Guideways"
+      },
+      {
+        "id": "bearings",
+        "short": "Bearings"
+      },
+      {
+        "id": "spindleunit",
+        "short": "Spindles"
+      },
+      {
+        "id": "castings",
+        "short": "Castings"
+      },
+      {
+        "id": "cuttingtools",
+        "short": "Cutting tools"
+      },
+      {
+        "id": "abrasives",
+        "short": "Abrasives"
+      },
+      {
+        "id": "hydraulics",
+        "short": "Hydraulics"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Jyoti CNC Automation",
+        "cells": {
+          "mt": "D",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Macpower CNC Machines",
+        "cells": {
+          "mt": "D",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Lakshmi Machine Works",
+        "cells": {
+          "mt": "D",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "I",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Batliboi",
+        "cells": {
+          "mt": "D",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Lokesh Machines",
+        "cells": {
+          "mt": "D",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "HMT",
+        "cells": {
+          "mt": "C",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "C",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Siemens India",
+        "cells": {
+          "mt": "-",
+          "cnc": "I",
+          "servomotor": "I",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "ABB India",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "I",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "CG Power",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "C",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "MTAR Technologies",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "I",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "SKF India",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "I",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Schaeffler India",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "I",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Timken India",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "I",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "NRB Bearings",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "I",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Lakshmi Machine Works (foundry)",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "I",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Kirloskar Ferrous",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "S",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Kennametal India",
+        "cells": {
+          "mt": "I",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "D",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Grindwell Norton",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "D",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Carborundum Universal",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "D",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Wendt India",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "D",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "company": "Yuken India",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "D"
+        }
+      },
+      {
+        "company": "Tata Steel",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "S",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "CNC controllers — a three-supplier world with a live backlog",
+      "risk": "YEARS. Controller choice locks the builder into one drive and motor ecosystem; requalification of an alternative controller is a full machine redesign plus customer re-approval, and no Indian platform exists at commercial scale. IMTMA reports a global controller backlog already delaying deliveries, and that some advanced controllers are not sold into India at all.",
+      "oppTitle": "A domestic NC platform is the single largest substitution prize",
+      "opp": "Every Indian machine carries an imported brain. A credible Indian controller-plus-drive stack — the kind the Capital Goods Scheme's industry-accelerator component and the IIT Madras AMTDC robotics accelerator are designed to seed — would sit under all six listed builders and every unlisted one. Until then the investable expression is the controller supply chain, not the controller."
+    },
+    {
+      "title": "Precision aggregates — screws, guides, bearings, spindles",
+      "risk": "MONTHS to YEARS. Ballscrews, linear guideways, P4/P2 bearings and high-speed spindles are roughly the imported 40% of machine value; guideways are an effective three-supplier world and spindles a European specialty.",
+      "oppTitle": "Five separate ₹1,000–4,000 cr substitution markets",
+      "opp": "Each aggregate is a discrete business with its own customer set: screws (MTAR, HMT capability), guides (no Indian maker), spindles (private: Precision Machinekraft, Bharat Machine Tools), bearings (SKF, Schaeffler and Timken have Indian plants and could qualify precision grades), encoders (none). IMTMA's ₹3,000 cr technology-acquisition fund proposal is aimed exactly here."
+    },
+    {
+      "title": "High-end machine capability — 5-axis, large HMC, precision grinders, multitasking",
+      "risk": "YEARS. Capability exists in patches — Jyoti sells 5-axis and multitasking machines and LMW builds grinders — but application engineering, reliability data and customer references take a decade to accumulate against DMG Mori, Mazak and Makino.",
+      "oppTitle": "The high end is where the import bill actually sits",
+      "opp": "Presses are 16% of imports, VMCs 12%, lathes 10%; the high-end machines carry the rest of the ₹21,628 cr. Each capability step by a listed builder converts import value into domestic revenue at 25%+ incremental margins — Jyoti's order book (36–38% aerospace and defence) shows the demand is already there."
+    },
+    {
+      "title": "Export controls and end-use screening",
+      "risk": "STRUCTURAL. Certain advanced controllers and machines are restricted, and buyers of some imported machines must demonstrate they are not in defence manufacturing.",
+      "oppTitle": "Sovereign capability for defence and aerospace machining",
+      "opp": "Defence indigenisation turns an export-control constraint into a procurement mandate: HAL, BEL and the ordnance factories need machines that cannot be switched off by a foreign licence decision. This is the strongest argument for a domestic controller and 5-axis programme, and the reason aerospace and defence is the fastest-growing slice of Jyoti's and Lokesh's order books."
+    },
+    {
+      "title": "Skills — application engineers, precision machinists, hand-scrapers",
+      "risk": "MONTHS to YEARS. Final accuracy is made by hand-scraping and alignment, not by the BOM; these trades cannot be bought quickly at any price and the industry's own association says skilled manpower is a binding constraint.",
+      "oppTitle": "Training capacity is a moat, not a cost",
+      "opp": "IMTMA's three-year programme with Japan and the Capital Goods Scheme's qualification packs target this. Builders with in-house application engineering (Jyoti's 5-axis try-outs, Macpower's defence bids) convert skill into order share; a listed training or metrology services business would capture the same demand more directly."
+    },
+    {
+      "title": "Capital and technology access for MSME builders",
+      "risk": "MONTHS. Machine tool development has long gestation and uncertain returns, and Indian interest rates make overseas technology acquisition expensive — IMTMA's core complaint.",
+      "oppTitle": "Consolidation and the acquisition window",
+      "opp": "With ~11% market growth and capacity doubling across the leaders, the sub-₹300 cr builders face a choice between scale and sale. Jyoti's Huron acquisition is the template; the ₹3,000 cr fund proposal (₹1,000 cr grant, ₹1,000 cr soft loan, ₹1,000 cr equity) would accelerate exactly this consolidation."
+    },
+    {
+      "title": "No dedicated PLI or volume incentive for machine tools",
+      "risk": "STRUCTURAL policy gap. The Capital Goods Scheme Phase II (₹1,207 cr, 29 projects) funds shared R&D, centres of excellence and testing — not volume. IMTMA has asked for a PLI-like indigenisation scheme and a 60% domestic-sourcing mandate for PLI beneficiaries; both are proposals, not notified policy.",
+      "oppTitle": "Policy is the swing factor, and it is dated",
+      "opp": "If a machine-tool PLI or the ₹3,000 cr fund is notified in the FY28 Budget, the beneficiaries are the listed builders with capacity already under construction — Jyoti, Macpower and LMW — plus the aggregate makers the scheme is designed to create. This is the single highest-leverage policy event to watch."
     }
-   },
-   {
-    "company": "Lokesh Machines",
-    "cells": {
-     "mt": "D",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
+  ],
+  "valuePools": [
+    {
+      "name": "Machine building and integration",
+      "share": 32,
+      "note": "Six listed OEMs plus a long unlisted tail. Jyoti earns ~25% EBITDA margin at scale; Batliboi earns ~6%. Competitive, working-capital heavy, priced against imports. [INFERENCE] on the profit share.",
+      "leaks": false
+    },
+    {
+      "name": "Cutting tools and consumables",
+      "share": 20,
+      "note": "Kennametal India (19.9% operating margin, 23% segment margin in hard metal), Sandvik and the importers. Re-bought for the life of every machine — the best structural margin in the ecosystem. [INFERENCE] on the share.",
+      "leaks": false
+    },
+    {
+      "name": "CNC controllers, drives and feedback",
+      "share": 16,
+      "note": "Fanuc, Siemens, Mitsubishi, Heidenhain. Imported into nearly every Indian machine; Fanuc's group operating margin is above 20%. The largest single leak of Indian machine-tool profit. [INFERENCE] on the share.",
+      "leaks": true
+    },
+    {
+      "name": "Precision aggregates — screws, guides, spindles, bearings",
+      "share": 13,
+      "note": "NSK, THK, Hiwin, Bosch Rexroth, GMN, SKF/Schaeffler precision grades. About 40% of machine value passes through this tier, mostly imported. [INFERENCE] on the share.",
+      "leaks": true
+    },
+    {
+      "name": "Abrasives and super abrasives",
+      "share": 9,
+      "note": "Grindwell Norton (18.3% EBIT, 45.8% return on business assets), CUMI, Wendt. Domestic and genuinely competitive. [INFERENCE] on the share.",
+      "leaks": false
+    },
+    {
+      "name": "Hydraulics and pneumatics",
+      "share": 5,
+      "note": "Yuken India leads and localises; SMC and Festo take the pneumatics. The one aggregate where India substitutes credibly. [INFERENCE] on the share.",
+      "leaks": false
+    },
+    {
+      "name": "Metrology, software and application services",
+      "share": 3,
+      "note": "Zeiss, Hexagon, Renishaw and the CAD/CAM vendors, plus domestic engineering services. Small today, growing with digital and lights-out machining. [INFERENCE] on the share.",
+      "leaks": true
+    },
+    {
+      "name": "Aftermarket, retrofit and reconditioning",
+      "share": 2,
+      "note": "About 4.3% of Jyoti's revenue against ~45% at Makino India — the annuity is structurally under-monetised across the Indian industry, which makes it an opportunity rather than a pool. [INFERENCE] on the share.",
+      "leaks": false
     }
-   },
-   {
-    "company": "HMT",
-    "cells": {
-     "mt": "C",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "C",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Listed-builder EBITDA ranges from ~25% (Jyoti FY26 standalone) to ~16% (Macpower) down to ~6% (Batliboi); ROCE 21.3% at Jyoti against 5.6% at LMW. Consumption grew 15% but imports took 59% of it, so domestic volume does not automatically convert to domestic profit — 3, not 4.",
+    "opportunity": "Consumption ₹36,419 cr growing ~15% with IMTMA guiding an 11% CAGR to >₹62,000 cr by FY31; the import bill of ₹21,628 cr is the addressable substitution pool; capacity doubling is already committed (Jyoti 6,000→16,000 machines). Growth is evidenced, execution is not yet — 4.",
+    "competitive": "Fragmented domestically (top seven ~50% of the CNC market) and structurally outgunned at the high end by DMG Mori, Mazak, Makino and the Asian volume players; pricing power exists only in low-to-mid range. 3.",
+    "value_chain": "India's position is assembly and integration; roughly 40% of machine value — controllers, drives, screws, guides, bearings, spindles — is imported, so the highest-margin tiers sit abroad. 2.",
+    "capital": "Capex is moderate (Jyoti's ₹426 cr expansion roughly triples capacity) but working capital is heavy and receivables long in a project business; ROCE spread across the listed set is 5.6% to 29%. 3.",
+    "technology": "No domestic CNC controller platform, no domestic linear guideway maker, thin high-speed spindle capability; R&D intensity is low against global leaders and IMTMA itself frames technology as the binding constraint. 2.",
+    "cycle": "FY26 production +19%, exports +76%, order books at 1.2–2.4× revenue, every end-sector growing at once for the first time in three decades, and a global controller backlog signalling demand ahead of supply. Peak-ish but genuinely strong — 4.",
+    "valuation": "Jyoti trades at ~80× earnings on a ₹24,781 cr market cap against ₹2,093 cr revenue; Macpower ~52×; LMW ~85×. The cycle is priced in — 2.",
+    "risk": "Import competition rising (China 25%→30% of imports), controller supply and export-control exposure, 50% demand concentration in auto, and a technology gap that cannot be closed quickly. Resilience is low — 2."
+  },
+  "scoreAsOf": "2026-11-30",
+  "footnote": "Method: industry figures come from IMTMA (the industry association) and are labelled [REPORTED-T2]; import share, CAGR arithmetic and value-pool shares are [CALCULATED] or [INFERENCE] as marked. Scope boundary: machine tools only — metal-cutting and metal-forming machines. Cutting tools, abrasives, hydraulics and metrology are separate markets and are never added into the ₹36,419 cr consumption figure. Listed-universe rule: only NSE/BSE-listed companies appear in the main map; Fanuc India, THK India, Precision Machinekraft, Bharat Machine Tools and the foreign press and metrology vendors are unlisted or foreign and are recorded in the coverage gaps. Materiality: all exposures shown including minor conglomerate segments; where a node has no listed exposure it is left empty rather than filled with a proxy.",
+  "derived_from": null,
+  "drill_downs": [
+    {
+      "slug": "bearings-india",
+      "label": "Bearings"
     }
-   },
-   {
-    "company": "Siemens India",
-    "cells": {
-     "mt": "-",
-     "cnc": "I",
-     "servomotor": "I",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "ABB India",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "I",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "CG Power",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "C",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "MTAR Technologies",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "I",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "SKF India",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "I",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Schaeffler India",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "I",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Timken India",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "I",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "NRB Bearings",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "I",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Lakshmi Machine Works (foundry)",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "I",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Kirloskar Ferrous",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "S",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Kennametal India",
-    "cells": {
-     "mt": "I",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "D",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Grindwell Norton",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "D",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Carborundum Universal",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "D",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Wendt India",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "D",
-     "hydraulics": "-"
-    }
-   },
-   {
-    "company": "Yuken India",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "-",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "D"
-    }
-   },
-   {
-    "company": "Tata Steel",
-    "cells": {
-     "mt": "-",
-     "cnc": "-",
-     "servomotor": "-",
-     "ballscrew": "-",
-     "guideways": "-",
-     "bearings": "-",
-     "spindleunit": "-",
-     "castings": "S",
-     "cuttingtools": "-",
-     "abrasives": "-",
-     "hydraulics": "-"
-    }
-   }
   ]
- },
- "bottlenecks": [
-  {
-   "title": "CNC controllers — a three-supplier world with a live backlog",
-   "risk": "YEARS. Controller choice locks the builder into one drive and motor ecosystem; requalification of an alternative controller is a full machine redesign plus customer re-approval, and no Indian platform exists at commercial scale. IMTMA reports a global controller backlog already delaying deliveries, and that some advanced controllers are not sold into India at all.",
-   "oppTitle": "A domestic NC platform is the single largest substitution prize",
-   "opp": "Every Indian machine carries an imported brain. A credible Indian controller-plus-drive stack — the kind the Capital Goods Scheme's industry-accelerator component and the IIT Madras AMTDC robotics accelerator are designed to seed — would sit under all six listed builders and every unlisted one. Until then the investable expression is the controller supply chain, not the controller."
-  },
-  {
-   "title": "Precision aggregates — screws, guides, bearings, spindles",
-   "risk": "MONTHS to YEARS. Ballscrews, linear guideways, P4/P2 bearings and high-speed spindles are roughly the imported 40% of machine value; guideways are an effective three-supplier world and spindles a European specialty.",
-   "oppTitle": "Five separate ₹1,000–4,000 cr substitution markets",
-   "opp": "Each aggregate is a discrete business with its own customer set: screws (MTAR, HMT capability), guides (no Indian maker), spindles (private: Precision Machinekraft, Bharat Machine Tools), bearings (SKF, Schaeffler and Timken have Indian plants and could qualify precision grades), encoders (none). IMTMA's ₹3,000 cr technology-acquisition fund proposal is aimed exactly here."
-  },
-  {
-   "title": "High-end machine capability — 5-axis, large HMC, precision grinders, multitasking",
-   "risk": "YEARS. Capability exists in patches — Jyoti sells 5-axis and multitasking machines and LMW builds grinders — but application engineering, reliability data and customer references take a decade to accumulate against DMG Mori, Mazak and Makino.",
-   "oppTitle": "The high end is where the import bill actually sits",
-   "opp": "Presses are 16% of imports, VMCs 12%, lathes 10%; the high-end machines carry the rest of the ₹21,628 cr. Each capability step by a listed builder converts import value into domestic revenue at 25%+ incremental margins — Jyoti's order book (36–38% aerospace and defence) shows the demand is already there."
-  },
-  {
-   "title": "Export controls and end-use screening",
-   "risk": "STRUCTURAL. Certain advanced controllers and machines are restricted, and buyers of some imported machines must demonstrate they are not in defence manufacturing.",
-   "oppTitle": "Sovereign capability for defence and aerospace machining",
-   "opp": "Defence indigenisation turns an export-control constraint into a procurement mandate: HAL, BEL and the ordnance factories need machines that cannot be switched off by a foreign licence decision. This is the strongest argument for a domestic controller and 5-axis programme, and the reason aerospace and defence is the fastest-growing slice of Jyoti's and Lokesh's order books."
-  },
-  {
-   "title": "Skills — application engineers, precision machinists, hand-scrapers",
-   "risk": "MONTHS to YEARS. Final accuracy is made by hand-scraping and alignment, not by the BOM; these trades cannot be bought quickly at any price and the industry's own association says skilled manpower is a binding constraint.",
-   "oppTitle": "Training capacity is a moat, not a cost",
-   "opp": "IMTMA's three-year programme with Japan and the Capital Goods Scheme's qualification packs target this. Builders with in-house application engineering (Jyoti's 5-axis try-outs, Macpower's defence bids) convert skill into order share; a listed training or metrology services business would capture the same demand more directly."
-  },
-  {
-   "title": "Capital and technology access for MSME builders",
-   "risk": "MONTHS. Machine tool development has long gestation and uncertain returns, and Indian interest rates make overseas technology acquisition expensive — IMTMA's core complaint.",
-   "oppTitle": "Consolidation and the acquisition window",
-   "opp": "With ~11% market growth and capacity doubling across the leaders, the sub-₹300 cr builders face a choice between scale and sale. Jyoti's Huron acquisition is the template; the ₹3,000 cr fund proposal (₹1,000 cr grant, ₹1,000 cr soft loan, ₹1,000 cr equity) would accelerate exactly this consolidation."
-  },
-  {
-   "title": "No dedicated PLI or volume incentive for machine tools",
-   "risk": "STRUCTURAL policy gap. The Capital Goods Scheme Phase II (₹1,207 cr, 29 projects) funds shared R&D, centres of excellence and testing — not volume. IMTMA has asked for a PLI-like indigenisation scheme and a 60% domestic-sourcing mandate for PLI beneficiaries; both are proposals, not notified policy.",
-   "oppTitle": "Policy is the swing factor, and it is dated",
-   "opp": "If a machine-tool PLI or the ₹3,000 cr fund is notified in the FY28 Budget, the beneficiaries are the listed builders with capacity already under construction — Jyoti, Macpower and LMW — plus the aggregate makers the scheme is designed to create. This is the single highest-leverage policy event to watch."
-  }
- ],
- "valuePools": [
-  {
-   "name": "Machine building and integration",
-   "share": 32,
-   "note": "Six listed OEMs plus a long unlisted tail. Jyoti earns ~25% EBITDA margin at scale; Batliboi earns ~6%. Competitive, working-capital heavy, priced against imports. [INFERENCE] on the profit share.",
-   "leaks": false
-  },
-  {
-   "name": "Cutting tools and consumables",
-   "share": 20,
-   "note": "Kennametal India (19.9% operating margin, 23% segment margin in hard metal), Sandvik and the importers. Re-bought for the life of every machine — the best structural margin in the ecosystem. [INFERENCE] on the share.",
-   "leaks": false
-  },
-  {
-   "name": "CNC controllers, drives and feedback",
-   "share": 16,
-   "note": "Fanuc, Siemens, Mitsubishi, Heidenhain. Imported into nearly every Indian machine; Fanuc's group operating margin is above 20%. The largest single leak of Indian machine-tool profit. [INFERENCE] on the share.",
-   "leaks": true
-  },
-  {
-   "name": "Precision aggregates — screws, guides, spindles, bearings",
-   "share": 13,
-   "note": "NSK, THK, Hiwin, Bosch Rexroth, GMN, SKF/Schaeffler precision grades. About 40% of machine value passes through this tier, mostly imported. [INFERENCE] on the share.",
-   "leaks": true
-  },
-  {
-   "name": "Abrasives and super abrasives",
-   "share": 9,
-   "note": "Grindwell Norton (18.3% EBIT, 45.8% return on business assets), CUMI, Wendt. Domestic and genuinely competitive. [INFERENCE] on the share.",
-   "leaks": false
-  },
-  {
-   "name": "Hydraulics and pneumatics",
-   "share": 5,
-   "note": "Yuken India leads and localises; SMC and Festo take the pneumatics. The one aggregate where India substitutes credibly. [INFERENCE] on the share.",
-   "leaks": false
-  },
-  {
-   "name": "Metrology, software and application services",
-   "share": 3,
-   "note": "Zeiss, Hexagon, Renishaw and the CAD/CAM vendors, plus domestic engineering services. Small today, growing with digital and lights-out machining. [INFERENCE] on the share.",
-   "leaks": true
-  },
-  {
-   "name": "Aftermarket, retrofit and reconditioning",
-   "share": 2,
-   "note": "About 4.3% of Jyoti's revenue against ~45% at Makino India — the annuity is structurally under-monetised across the Indian industry, which makes it an opportunity rather than a pool. [INFERENCE] on the share.",
-   "leaks": false
-  }
- ],
- "scores": {
-  "economics": 3,
-  "opportunity": 4,
-  "competitive": 3,
-  "value_chain": 2,
-  "capital": 3,
-  "technology": 2,
-  "cycle": 4,
-  "valuation": 2,
-  "risk": 2
- },
- "scoreBasis": {
-  "economics": "Listed-builder EBITDA ranges from ~25% (Jyoti FY26 standalone) to ~16% (Macpower) down to ~6% (Batliboi); ROCE 21.3% at Jyoti against 5.6% at LMW. Consumption grew 15% but imports took 59% of it, so domestic volume does not automatically convert to domestic profit — 3, not 4.",
-  "opportunity": "Consumption ₹36,419 cr growing ~15% with IMTMA guiding an 11% CAGR to >₹62,000 cr by FY31; the import bill of ₹21,628 cr is the addressable substitution pool; capacity doubling is already committed (Jyoti 6,000→16,000 machines). Growth is evidenced, execution is not yet — 4.",
-  "competitive": "Fragmented domestically (top seven ~50% of the CNC market) and structurally outgunned at the high end by DMG Mori, Mazak, Makino and the Asian volume players; pricing power exists only in low-to-mid range. 3.",
-  "value_chain": "India's position is assembly and integration; roughly 40% of machine value — controllers, drives, screws, guides, bearings, spindles — is imported, so the highest-margin tiers sit abroad. 2.",
-  "capital": "Capex is moderate (Jyoti's ₹426 cr expansion roughly triples capacity) but working capital is heavy and receivables long in a project business; ROCE spread across the listed set is 5.6% to 29%. 3.",
-  "technology": "No domestic CNC controller platform, no domestic linear guideway maker, thin high-speed spindle capability; R&D intensity is low against global leaders and IMTMA itself frames technology as the binding constraint. 2.",
-  "cycle": "FY26 production +19%, exports +76%, order books at 1.2–2.4× revenue, every end-sector growing at once for the first time in three decades, and a global controller backlog signalling demand ahead of supply. Peak-ish but genuinely strong — 4.",
-  "valuation": "Jyoti trades at ~80× earnings on a ₹24,781 cr market cap against ₹2,093 cr revenue; Macpower ~52×; LMW ~85×. The cycle is priced in — 2.",
-  "risk": "Import competition rising (China 25%→30% of imports), controller supply and export-control exposure, 50% demand concentration in auto, and a technology gap that cannot be closed quickly. Resilience is low — 2."
- },
- "scoreAsOf": "2026-11-30",
- "footnote": "Method: industry figures come from IMTMA (the industry association) and are labelled [REPORTED-T2]; import share, CAGR arithmetic and value-pool shares are [CALCULATED] or [INFERENCE] as marked. Scope boundary: machine tools only — metal-cutting and metal-forming machines. Cutting tools, abrasives, hydraulics and metrology are separate markets and are never added into the ₹36,419 cr consumption figure. Listed-universe rule: only NSE/BSE-listed companies appear in the main map; Fanuc India, THK India, Precision Machinekraft, Bharat Machine Tools and the foreign press and metrology vendors are unlisted or foreign and are recorded in the coverage gaps. Materiality: all exposures shown including minor conglomerate segments; where a node has no listed exposure it is left empty rather than filled with a proxy.",
- "derived_from": null,
- "drill_downs": []
 }

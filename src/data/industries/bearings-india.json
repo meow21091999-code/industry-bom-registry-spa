@@ -1,0 +1,895 @@
+{
+  "slug": "bearings-india",
+  "title": "Bearings — India",
+  "sector": "Precision engineering / mechanical components",
+  "scope": "India",
+  "analysis_date": "2026-12-01",
+  "universe": "NSE / BSE listed companies; context tier includes unlisted Indian and foreign-listed players",
+  "interest": "Investment research — company mapping to BOM nodes",
+  "depth": "Breadth-first Phase 1 — Levels 0–2 in full, HIGH-priority nodes expanded, drill-down menu open",
+  "summary": "India's bearing industry is a ~₹200–250 bn market that is simultaneously the most localised precision component in Indian manufacturing and its most persistent import leak: US$1.57 bn of bearings were imported in FY26 against US$813 mn exported, and China alone supplied 49%. Domestic capability is genuine in small and medium ball, needle, cylindrical and tapered bearings, where three MNC subsidiaries (Schaeffler, SKF, Timken) and two Indian houses (NRB, NBC) supply Indian OEMs at world quality. It thins out fast as you go upstream and up-size: clean bearing steel, precision balls, large-diameter wind and railway bearings, ceramic-hybrid and sensor bearings, and the grinding, superfinishing and heat-treatment machines that make any of it are all imported. Two 2025 quality-control orders now force every bearing and bearing component sold in India through BIS certification — the single largest structural change to this industry in two decades, and the reason the localisation arithmetic is about to be re-run.",
+  "metrics": [
+    {
+      "val": "₹200–250 bn",
+      "label": "INDIA BEARING MARKET · FY26 ESTIMATE",
+      "sub": "value · nominal · ex-lubricants and seals · roughly US$2.3–2.9 bn",
+      "tone": "gold",
+      "bullets": [
+        "Dolat Capital's November 2026 India bearings thematic sizes the market at ₹200–250 bn excluding lubricants and seals; ball bearings are roughly half and tapered roller bearings add ₹60–70 bn.",
+        "Scope boundary: finished bearings and mounted units sold for consumption in India. Company estimates quoted in annual reports put the market lower — Timken India cited ~US$2.4 bn for FY24 — because they cover a narrower product set. These are not interchangeable and are not averaged here.",
+        "A wider consultancy estimate of US$5.22 bn for 2025 (Ken Research) adds plain bearings, bushings, linear bearings and specialty products; treat it as a different scope, not a larger truth.",
+        "India is under 4% of global bearing demand, so almost every node here is sub-scale against global plant sizes — which is the core reason large bearings stay imported."
+      ]
+    },
+    {
+      "val": "US$1.57 bn",
+      "label": "BEARING IMPORTS · FY26",
+      "sub": "vs US$813 mn exports · China 49% of imports",
+      "tone": "high",
+      "bullets": [
+        "FY26 imports US$1.57 bn against exports US$813 mn; the deficit widened from US$709 mn in FY25 to US$755 mn in FY26 (Dolat Capital, November 2026, from customs data).",
+        "China supplied US$774 mn, up US$109 mn, taking share from 45% to 49%; imports from every other country combined fell US$4 mn. In ball bearings alone China supplied US$351 mn, 58% of India's purchases.",
+        "FY24 comparable: US$1.5–1.6 bn of HS 8482 imports, with China 45–50%, Germany 15–18% and Japan 8–10% — the mix has shifted toward China, not away.",
+        "Caveat carried by the source itself: HS codes are broad and cannot say which Indian plant could replace which import line."
+      ]
+    },
+    {
+      "val": "35–40%",
+      "label": "BEARING-STEEL IMPORT DEPENDENCE",
+      "sub": "of ~700–750 kt domestic bearing-steel demand · FY25 · JPC",
+      "tone": "high",
+      "bullets": [
+        "The Joint Plant Committee (Ministry of Steel) puts bearing steel demand at 700–750 kt in FY25 with import dependence of 35–40% — the highest of the alloy-long categories after tool and die steel.",
+        "Bearing steel was 15.5% of India's alloy special-steel import volume in FY25, and long products were 89% of that volume.",
+        "Domestic supply exists: JSW Steel's Salem works reports bearing steel sales up 20% in FY26 and a leading share of the domestic bearing-steel market; Kalyani Steels and Saarloha supply clean steels. The gap is in the cleanest grades — the ones that decide bearing life."
+      ]
+    },
+    {
+      "val": "~80% / ~60%",
+      "label": "LOCALISATION · SCHAEFFLER / SKF INDUSTRIAL",
+      "sub": "share of sales manufactured in India · FY26",
+      "tone": "default",
+      "bullets": [
+        "Schaeffler India: localisation about 80% overall, up from 60–65% three years ago; industrial portfolio 65–70%; finished-bearing imports down to 18–20% of the portfolio. About ₹1,700 cr invested over three years.",
+        "SKF India (Industrial): localisation ~60% with local procurement ~78% in FY26, plus new Pune lines for deep-groove ball bearings above 150 mm OD.",
+        "Both say the same thing about the ceiling: further localisation needs volume. Schaeffler still imports 6 MW wind bearings because one or two pieces a month cannot justify a line."
+      ]
+    },
+    {
+      "val": "42–52×",
+      "label": "SECTOR P/E · 30 NOV 2026",
+      "sub": "against 5–6% industry volume growth",
+      "tone": "default",
+      "bullets": [
+        "Trailing P/E at 30 November 2026: Schaeffler India ~44, Timken India ~51–53, SKF India ~46, SKF India (Industrial) ~45–50, NRB ~29–32, Menon ~33, Rolex Rings ~28, Harsha Engineers ~24, SNL ~13.",
+        "The MNC subsidiaries carry 44–53× on mid-teens ROE; the component makers (rings, cages) trade at 24–28×. The premium is paid for parent technology and switching costs, not for growth the industry itself is delivering.",
+        "Timken India's own annual report projects 5–6% annual industry growth over five years. A 50× multiple on 5–6% volume growth is the single most important valuation fact in this map."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "A ₹200–250 bn Indian market for rolling-element and plain bearings, ~71% met domestically and dominated in the organised segment by three MNC subsidiaries — Schaeffler India, SKF India (now split into an automotive and an industrial listed company) and Timken India — plus two Indian houses, NRB Bearings and the unlisted NBC Bearings. Demand is ~46% automotive, the rest industrial, railway, wind, cement, mining and aftermarket. It is a specification-and-qualification business, not a commodity: switching a bearing supplier means re-validating a safety-critical part, which is why 44–53× multiples survive on 5–6% volume growth."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Clean bearing steel — 35–40% of 700–750 kt demand imported (JPC FY25). Resilience MONTHS: domestic mills make the grade but not consistently the cleanliness.",
+        "Precision steel balls and rollers — largely imported, China-dominated; the new component QCO puts BIS certification on steel balls for the first time.",
+        "Large-diameter bearings — wind is ~90% import-dependent and forgings 100% (CII renewable manufacturing white paper 2025-26); 6 MW-class wind bearings stay imported until volumes justify a line.",
+        "Machines — raceway grinders, superfinishers and controlled-atmosphere furnaces are imported from Europe, Japan and the US; Grind Master's 2025 raceway superfinisher is the first credible Indian entry.",
+        "BIS QCO compliance — the Bearings QCO and Bearing Components QCO (notified June 2025, six months to implementation) gate the whole import channel, including the aftermarket."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Bearing manufacture and sale is the largest pool but the least defensible at the low end — Chinese imports set the price for standard ball bearings and cap domestic pricing.",
+        "The aftermarket is where the MNC subsidiaries earn disproportionate margin: it is specification-locked, priced off the OEM part, and SKF and Schaeffler both run it as a separate reported business (Schaeffler's Vehicle Lifetime Solutions is 12% of revenue at above-group margin).",
+        "Bearing rings and forgings are the deepest domestic pool that leaks least — Rolex Rings (45% of turnover in bearing rings) and the forging cluster supply both Indian and global bearing majors.",
+        "Cages are India's one genuinely global franchise: Harsha Engineers holds 50–60% of the domestic organised cage market and ~6.5% globally, supplying all top six bearing makers.",
+        "Two pools leak almost entirely: large/precision and ceramic-hybrid bearings, and the machinery that makes any bearing. Those are the localisation opportunities with the widest margin and the longest qualification clock."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Value: 5–6% nominal CAGR projected over five years [REPORTED-T3, Timken India annual report FY25, company estimate]; 9.69% CAGR 2025–2031 under the wider-scope consultancy series (US$5.22 bn → US$9.09 bn, Ken Research) [REPORTED-T2] — different scopes, shown side by side, not reconciled.",
+        "Last year: +7.4% value in 2025 vs 2024 on the wider series [REPORTED-T2]; FY26 actuals ran hotter — Schaeffler +18.1% H1 CY26, Timken +24.8% Q2 FY27, SKF Automotive +20.1% Q2 FY27, NRB +18.8% Q2 FY27 [REPORTED-T1, company filings].",
+        "Volume: [UNAVAILABLE] — no reliable Indian bearing unit-volume series is published; customs data is value-only and company disclosures are revenue-based.",
+        "Growth mix: mostly volume recovery plus premiumisation (larger bearings, EV-specification, railway and wind), not price — raw materials are 58–60% of bearing-maker revenue and pass through with a lag."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Process chain: clean steelmaking → forging or tube/cold-drawn rings → spheroidise anneal → soft turning → heat treatment (austenitise, quench, temper, case-carburise) → hard turning → raceway, bore, face and centreless grinding → superfinishing → wash → assembly, greasing and sealing → noise, vibration and clearance test.",
+        "Imported equipment dominates the precision end: raceway and bore grinders from Bryant, Heald and Landis (US), WMW/Mikrosa (Germany), superfinishers from Supfina and Thielenhaus (Germany), controlled-atmosphere and sealed-quench furnaces from Ipsen and Aichelin.",
+        "Indian equipment is arriving: Grind Master's BRV raceway superfinisher (developed with AMTDC-IIT Madras under a MHI project, IMTMA Design Award 2025) is in production at multiple Indian precision plants.",
+        "Metrology and metallurgy labs — roundness/contour, CMM, hardness, inclusion rating to ASTM E45/DIN 50602 — are the real quality gate and are imported almost entirely."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "BIS Bearings (Quality Control) Order 2025 and Bearing Components and Accessories QCO 2025 — notified to the WTO on 2 June 2025 (G/TBT/N/IND/363 and 364), six months to implementation for general manufacturers, nine and twelve months for small and micro. China challenged both at the WTO TBT Committee in November 2025; India said regulators would review. Status as at this analysis: notified, contested, and not yet reflected on the BIS compulsory-certification list — [LIVE], verify before acting.",
+        "Wind localisation — 90% bearing import dependence today; Schaeffler's Savli plant now makes spherical roller bearings to 720 mm OD and has produced a 1.6 m bearing, which is the first real crack in this wall.",
+        "SKF India's October 2025 demerger into SKF India (automotive, brand SKF Vertevo) and SKF India (Industrial) — the industrial entity listed in December 2025, so it carries under 18 months of listed disclosure history.",
+        "EV content — 100–150 bearings in an ICE car fall to a reduced count in a BEV, but insulated, high-speed and ceramic-hybrid bearings cost 3–5× a standard part. India registered 25.5 lakh EVs in FY26, 8.5% of vehicles, against a 30% FY30 ambition."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Ceramic and hybrid bearings (silicon nitride balls, ceramic-coated rings) — no listed Indian manufacturer; imports only.",
+        "Large-diameter wind and metro/railway axlebox bearings — partial listed exposure via Schaeffler and Timken, no pure-play.",
+        "Precision steel balls and rollers — no listed Indian pure-play; Galaxy Bearings and Menon are adjacent, not equivalent.",
+        "Grinding, superfinishing and heat-treatment equipment — Grind Master is unlisted; Ipsen, Aichelin, Supfina and Thielenhaus are foreign-listed or private.",
+        "Bearing greases and specialty lubricants — Indian Oil and Gulf Oil are conglomerate exposures, not bearing-lubricant pure-plays."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  BRG[\"Bearings — India<br/>₹200–250 bn · imports US$1.57 bn FY26 · China 49%\"]\n  BRG --> RE[\"Rolling elements\"]\n  BRG --> RING[\"Rings and races\"]\n  BRG --> CAGE[\"Cages and retainers\"]\n  BRG --> SEAL[\"Seals and shields\"]\n  BRG --> LUBE[\"Grease and lubrication\"]\n  BRG --> HOUS[\"Housings, sleeves, accessories\"]\n  BRG --> SENS[\"Sensor and instrumented bearings\"]\n  BRG --> CER[\"Ceramic and hybrid bearings\"]\n  BRG --> MFG[\"Manufacturing ecosystem\"]\n  BRG --> AFT[\"Aftermarket and distribution\"]\n  RE --> BALL[\"Steel balls — largely imported\"]\n  RE --> ROLL[\"Cylindrical, tapered, needle rollers\"]\n  RING --> FORG[\"Forged rings — Rolex Rings, cluster\"]\n  RING --> TUBE[\"Tube and cold-drawn rings\"]\n  RING --> STEEL[\"Bearing steel — 35–40% imported\"]\n  CAGE --> CAGESTEEL[\"Steel cages\"]\n  CAGE --> CAGEBRASS[\"Brass cages\"]\n  CAGE --> CAGEPOLY[\"Polyamide cages\"]\n  SEAL --> NBR[\"NBR, HNBR, FKM elastomer\"]\n  MFG --> HT[\"Heat treatment furnaces — imported\"]\n  MFG --> GRIND[\"Grinding and superfinishing — imported, Grind Master emerging\"]\n  MFG --> METRO[\"Metrology and metallurgy labs\"]\n  MFG --> QCO[\"BIS QCO certification gate\"]\n  STEEL --> MILLS[\"JSW Salem, Kalyani, Saarloha\"]\n  STEEL --> IMPST[\"Imported clean grades — Japan, Germany, China\"]\n  BALL --> IMPB[\"Imported ball plants — China\"]\n  classDef bott fill:#3b1f1f,stroke:#c0392b,color:#fff\n  classDef imp fill:#2b2b1f,stroke:#c9a227,color:#fff\n  class STEEL,GRIND,CER,SENS,HT imp\n  class BALL,IMPST,IMPB bott",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "Iron ore and steel scrap, alloying elements (chromium, manganese, molybdenum, nickel), crude-oil derivatives for base oils and polyamide, bauxite and alumina for abrasives, silicon-nitride powder, rubber compounds, brass and copper scrap.",
+      "suppliers": "SAIL, Tata Steel, JSW, NMDC for iron and steel inputs; alloying elements largely imported; base oils from Indian Oil, HPCL and imports."
+    },
+    {
+      "tier": "Refining and special steel",
+      "body": "Electric-arc or basic-oxygen steelmaking with secondary refining and vacuum degassing to hit inclusion and oxygen limits, then rolling to bar, wire rod or tube. Cleanliness — non-metallic inclusion rating to ASTM E45 / DIN 50602 — is the whole game.",
+      "suppliers": "JSW Steel (Salem), Kalyani Steels, Saarloha Advanced Materials, Sunflag, Mukand, SAIL; imported from Daido, Sanyo Special Steel and JSW Japan for the cleanest grades."
+    },
+    {
+      "tier": "Specialty material and components",
+      "body": "Forged, tube and cold-drawn rings; steel, brass and polyamide cages; precision balls and rollers; elastomer seals; bimetallic strip; grease.",
+      "suppliers": "Rolex Rings, Accurate Bearing Components and the Rajkot and Ludhiana forging clusters for rings; Harsha Engineers for cages; balls and precision rollers largely imported; seals and specialty grease mostly imported."
+    },
+    {
+      "tier": "Bearing manufacture (Tier 1)",
+      "body": "Grinding, heat treatment, superfinishing, assembly, greasing, sealing and end-of-line noise and vibration test — the step where specification, not material, decides who wins.",
+      "suppliers": "Schaeffler India, SKF India (Industrial) and SKF India (Automotive), Timken India, NRB Bearings, National Engineering Industries (NBC, unlisted), Menon Bearings, SNL Bearings, Galaxy Bearings, NBI India, TKP."
+    },
+    {
+      "tier": "OEM and industrial system integration",
+      "body": "Bearings enter vehicles, railway axleboxes and traction motors, wind turbines, electric motors, pumps, compressors, gearboxes, cement and mining equipment and machine tools — usually as a qualified part number, not a catalogue item.",
+      "suppliers": "Maruti, Tata Motors, M&M, Hyundai, Ashok Leyland, TVS, Bajaj, Hero; Indian Railways and wagon builders; Suzlon, Inox Wind, Envision; Kirloskar, Cummins, Siemens, ABB."
+    },
+    {
+      "tier": "Distribution and aftermarket",
+      "body": "Authorised distributors, industrial MRO channels and a large unorganised aftermarket that is the main entry point for imported Chinese bearings and where the QCO bites hardest.",
+      "suppliers": "Company-owned distribution (SKF, Schaeffler), authorised dealers, MRO platforms; the unorganised tier is fragmented and largely uncounted."
+    },
+    {
+      "tier": "End of life",
+      "body": "Bearing scrap and grinding sludge carry alloy value (chrome, molybdenum, nickel) and are remelted; used serviceable and refurbished bearings serve the unorganised aftermarket. No EPR regime specific to bearings exists in India.",
+      "suppliers": "Scrap traders and secondary steelmakers; formal recovery is minimal and unmeasured."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "brg",
+      "name": "Bearings — India (rolling-element and plain)",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Carries load between moving surfaces at low friction: ball, cylindrical roller, tapered roller, spherical roller, needle, thrust and plain bearings, plus mounted units and accessories.",
+      "importDep": "~29% of market by value imported; US$1.57 bn imports in FY26 against US$813 mn exports",
+      "concentration": "Organised segment is a three-player MNC oligopoly plus two Indian houses; the unorganised and aftermarket tail is fragmented",
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "Bearings & Industrial Solutions is ~35% of Q2 CY26 revenue of ₹2,681 cr; group revenue ₹5,188 cr in H1 CY26, +18.1%",
+          "evidence": "Q2 CY26 results and earnings call, July 2026: Automotive Technologies 35%, Bearings & Industrial 35%, Vehicle Lifetime Solutions 12%, exports 17%. Localisation ~80%."
+        },
+        {
+          "name": "SKF India (Industrial)",
+          "ticker": "NSE: SKFINDUS · BSE: 544572",
+          "exposure": "direct",
+          "metrics": "Pure industrial bearings and units; revenue ₹861 cr in Q3 FY26, the first full quarter post-demerger",
+          "evidence": "Demerged from SKF India with effect 1 October 2025; listed 5 December 2025. Localisation ~60%, local procurement ~78% (annual report FY26). Under 18 months of listed history — quality flag."
+        },
+        {
+          "name": "SKF India",
+          "ticker": "NSE/BSE: SKFINDIA",
+          "exposure": "direct",
+          "metrics": "Automotive bearings only post-demerger, rebranded SKF Vertevo; Q2 FY27 revenue ₹596 cr, +20.1%, EBITDA 14.5%",
+          "evidence": "Q2 FY27 press release, 3 November 2026. FY26 pre-demerger revenue ₹2,129.6 cr, +15.4% (Hindu BusinessLine, May 2026)."
+        },
+        {
+          "name": "Timken India",
+          "ticker": "NSE/BSE: TIMKEN",
+          "exposure": "direct",
+          "metrics": "Tapered roller and engineered bearings plus power transmission; Q2 FY27 revenue ₹995 cr, +24.8%, PAT ₹121 cr",
+          "evidence": "Q2 FY27 results as compiled November 2026; annual report FY25 puts India bearing market at ~US$2.4 bn with 11.9% CAGR 2017-24 and 5-6% projected."
+        },
+        {
+          "name": "NRB Bearings",
+          "ticker": "NSE/BSE: NRBBEARING",
+          "exposure": "direct",
+          "metrics": "Needle roller bushes and cages ~66% of revenue, ball and roller bearings ~23%; Q2 FY27 revenue ₹386 cr, +18.8%, EBITDA 18.2%",
+          "evidence": "Q2 FY27 earnings call transcript, 12 November 2026. Consolidates separately listed SNL Bearings."
+        }
+      ]
+    },
+    {
+      "id": "re",
+      "name": "Rolling elements — balls and rollers",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The load-carrying members between the races: steel and ceramic balls, and cylindrical, tapered, needle and spherical rollers, ground and graded to micron-level roundness and grade class.",
+      "importDep": "High — precision balls and many roller types are imported, with China the dominant ball source (US$351 mn of ball bearings from China in FY26, 58% of ball-bearing imports)",
+      "concentration": "Globally concentrated in Japan, Germany and China; India has roller capacity but thin high-grade ball capacity",
+      "companies": [
+        {
+          "name": "Galaxy Bearings",
+          "ticker": "BSE: 1356",
+          "exposure": "direct",
+          "metrics": "Tapered rollers and bearing components; FY26 revenue ₹67.5 cr, down 35%, PAT ₹3.3 cr",
+          "evidence": "Annual report FY26: revenue fall attributed to lower volumes, competition and pricing pressure, plus legal costs tied to US trade sanctions."
+        },
+        {
+          "name": "Menon Bearings",
+          "ticker": "NSE/BSE: MENONBE",
+          "exposure": "indirect",
+          "metrics": "Bushes, thrust washers and bimetal bearings rather than rolling elements; FY26 revenue ₹299.5 cr, +23.5%, EBITDA 21.5%, PAT ₹38.3 cr",
+          "evidence": "FY26 investor presentation, May 2026: Braking Systems ₹212.5 cr, Bimetal ₹72.2 cr, Alkop ₹9.1 cr."
+        }
+      ]
+    },
+    {
+      "id": "balls",
+      "name": "Precision steel and ceramic balls",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Ground and lapped spheres graded to ISO 3290 / IS 2898 classes; grade and roundness decide noise, life and speed capability.",
+      "importDep": "High — most high-grade balls imported; ceramic (silicon nitride) balls essentially all imported",
+      "concentration": "Chinese and Japanese ball plants dominate volume; Indian capacity is small and skewed to lower grades",
+      "companies": []
+    },
+    {
+      "id": "rings",
+      "name": "Rings and races",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Inner and outer rings carrying the raceways; the largest single material cost line in a bearing and the component whose heat treatment and grinding decide bearing life.",
+      "importDep": "Mixed — forged ring capacity is strong domestically; the cleanest steel and some large rings are imported",
+      "concentration": "Domestic ring supply is a mid-sized cluster; global bearing majors increasingly outsource rings because the lines are low-margin and capital-heavy",
+      "companies": [
+        {
+          "name": "Rolex Rings",
+          "ticker": "NSE/BSE: ROLEXRINGS",
+          "exposure": "direct",
+          "metrics": "Bearing rings 45% of turnover, automotive components 55%; FY25 revenue ₹1,154.8 cr, PAT ₹174 cr, 165,000 MTPA capacity",
+          "evidence": "Annual report FY24-25: exports 52-53%, customers across ICE, hybrid and EV platforms, IATF 16949 certified."
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "ticker": "NSE/BSE: RKFORGE",
+          "exposure": "indirect",
+          "metrics": "Forged and machined components including bearing races for railway and industrial applications; bearing rings are a minor segment",
+          "evidence": "Company disclosures describe railway, oil and gas and off-highway forgings; bearing-ring exposure is not separately reported — [INFERENCE] on materiality."
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "name": "Bearing steel (through-hardening and case-carburising)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "High-carbon chromium steel (SAE 52100 / 100Cr6) and case-carburising grades, vacuum-degassed and clean-rated for non-metallic inclusions — the input that sets fatigue life.",
+      "importDep": "35–40% of 700–750 kt demand imported (JPC, FY25); the cleanest grades come from Japan and Germany",
+      "concentration": "Domestic: a handful of special-steel mills. Global clean-steel supply concentrated in Daido, Sanyo and a few European mills",
+      "companies": [
+        {
+          "name": "JSW Steel",
+          "ticker": "NSE/BSE: JSWSTEEL",
+          "exposure": "supplier",
+          "metrics": "Bearing steel sales up 20% in FY26 from Salem and JJSL; alloy longs 6% of product mix; reports a leading share of the domestic bearing-steel market",
+          "evidence": "Integrated annual report FY2025-26 MD&A. Bearing steel is a small share of JSW's consolidated revenue — conglomerate-scale exposure, material to the node, immaterial to JSW."
+        },
+        {
+          "name": "Kalyani Steels",
+          "ticker": "NSE/BSE: KSL",
+          "exposure": "supplier",
+          "metrics": "Forging- and bearing-quality alloy steel from a 650,000 tpa integrated complex; clean-steel positioning built on captive iron ore and coke",
+          "evidence": "Company profile and BRSR: bearing, tractor, turbine, oil and gas and rail customers; IATF 16949 certified."
+        }
+      ]
+    },
+    {
+      "id": "cage",
+      "name": "Cages and retainers",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Separates and retains rolling elements: steel, brass and polyamide cages from 20 mm to 2,000 mm diameter.",
+      "importDep": "Low at the standard end — India is a net exporter of cages through Harsha Engineers; large and specialty cages partly imported",
+      "concentration": "Domestic organised market effectively one player at scale; global outsourcing market led by NKC (Japan) and MPT (Germany)",
+      "companies": [
+        {
+          "name": "Harsha Engineers International",
+          "ticker": "NSE/BSE: HARSHA",
+          "exposure": "direct",
+          "metrics": "50–60% of the domestic organised cage market and ~6.5% of the global organised brass/steel/polyamide cage market; FY25 revenue ₹1,407.7 cr, PAT ₹163 cr",
+          "evidence": "Annual report FY25 and CARE Ratings rationale, March 2025: supplies all top six global bearing makers; 70–80% of India's outsourced cage market; bronze bushings ₹102 cr and stampings ₹54 cr in FY25."
+        }
+      ]
+    },
+    {
+      "id": "seal",
+      "name": "Seals, shields and elastomer components",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Keep lubricant in and contamination out: NBR, HNBR and FKM lip seals, steel shields, and the rubber-bonded parts inside mounted units.",
+      "importDep": "Partial — seal compounds and high-performance FKM grades largely imported; local seal moulding is well developed",
+      "concentration": "Fragmented seal moulding domestically; specialty elastomer compounds concentrated abroad",
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "conglomerate",
+          "metrics": "Seals are produced in-house as part of the bearing and industrial portfolio rather than sold as a separate line",
+          "evidence": "Portfolio disclosures describe integrated sealing in bearings and housings; no separate seal revenue is reported."
+        }
+      ]
+    },
+    {
+      "id": "lube",
+      "name": "Grease and pre-pack lubrication",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Base oil plus thickener and additives, dosed to milligrams per bearing; grease life is often the limiting factor in sealed-for-life bearings.",
+      "importDep": "Partial — commodity lithium-complex greases are made in India; PFPE, high-temperature and specialty bearing greases are imported",
+      "concentration": "Lubricant majors plus specialty grease houses; bearing makers increasingly specify proprietary greases",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE/BSE: IOC",
+          "exposure": "conglomerate",
+          "metrics": "Greases and industrial lubricants including bearing greases; bearings are an immaterial end-segment of a refining and marketing business",
+          "evidence": "Product portfolio disclosures; no bearing-grease-specific revenue is reported."
+        },
+        {
+          "name": "Gulf Oil Lubricants India",
+          "ticker": "NSE/BSE: GULFOILLUB",
+          "exposure": "conglomerate",
+          "metrics": "Industrial and automotive greases; bearing-grade specialty grease is a small part of the portfolio",
+          "evidence": "Company product disclosures; segment-level bearing-grease revenue is not reported — [INFERENCE] on materiality."
+        }
+      ]
+    },
+    {
+      "id": "hous",
+      "name": "Housings, sleeves and accessories",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Plummer block and cast-steel housings, adapter and withdrawal sleeves, locknuts and locking devices that mount a bearing into a machine.",
+      "importDep": "Partial — standard housings are made domestically; large cast-steel housings were imported until Schaeffler localised them in 2025",
+      "concentration": "Fragmented foundry supply domestically; the bearing majors capture the accessory value through their own ranges",
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "Localised large-size cast-steel housings, adapter, withdrawal and hydraulic sleeves at Savli from August 2025, alongside spherical roller bearings to 720 mm OD",
+          "evidence": "Schaeffler India press release, 4 August 2025: Made-in-India SRBs series 222/223/230/231/240/241 for steel, cement, mining, power and pulp and paper."
+        }
+      ]
+    },
+    {
+      "id": "sensor",
+      "name": "Sensor and instrumented bearings",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Bearings with integrated speed, vibration or temperature sensing — ABS encoder rings, railway axlebox sensors, wind main-bearing condition monitoring — plus the conductive brush and insulated bearings that stop electrical erosion in EV motors.",
+      "importDep": "High — sensor bearings and encoder rings are imported; insulated bearings are partly localised for railways",
+      "concentration": "Parent technology of SKF, Schaeffler, Timken and NSK; very few independent suppliers globally",
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "Insulation-coated bearings for electric locomotives and metro traction motors, made entirely in India; TAROL axlebox bearings for metro trains",
+          "evidence": "Management commentary, September 2025 and October 2026 calls: insulation-coated traction-motor bearings are 100% local, where peers still import."
+        },
+        {
+          "name": "SKF India (Industrial)",
+          "ticker": "NSE: SKFINDUS",
+          "exposure": "direct",
+          "metrics": "Condition monitoring, sensorised bearings and the conductive-brush and ceramic-hybrid ranges on the Indian product slate",
+          "evidence": "SKF India annual report FY26 and product disclosures; conductive brush and ceramic hybrid bearings listed for the India market."
+        }
+      ]
+    },
+    {
+      "id": "cer",
+      "name": "Ceramic and hybrid bearings",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Silicon-nitride balls in steel rings, or fully ceramic bearings, for high speed, high temperature, electrical insulation and longer life in EV motors, machine-tool spindles and wind.",
+      "importDep": "Very high — silicon-nitride powder, ball grinding and finished hybrid bearings are imported",
+      "concentration": "A small number of Japanese, German and US specialists; Indian capability is at the testing and development stage",
+      "companies": [
+        {
+          "name": "SKF India (Industrial)",
+          "ticker": "NSE: SKFINDUS",
+          "exposure": "direct",
+          "metrics": "Ceramic-hybrid bearings offered in India through the parent's technology stack rather than manufactured locally",
+          "evidence": "SKF India product disclosures and FY26 annual report; localisation ~60% overall, so high-specification products remain imported."
+        },
+        {
+          "name": "NRB Bearings",
+          "ticker": "NSE/BSE: NRBBEARING",
+          "exposure": "direct",
+          "metrics": "Ceramic-ball hybrid bearings described as ready to offer, with a ceramic-coated outer ring in test",
+          "evidence": "Management commentary on the EV product slate, 2026; development-stage, not yet a revenue line."
+        }
+      ]
+    },
+    {
+      "id": "mfg",
+      "name": "Manufacturing ecosystem — heat treatment, grinding, metrology",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The process and equipment layer that turns steel into a bearing: controlled-atmosphere heat treatment, hard turning, raceway and bore grinding, superfinishing, washing, assembly and end-of-line test.",
+      "importDep": "High — precision grinders, superfinishers and controlled-atmosphere furnaces are imported; metrology is almost entirely imported",
+      "concentration": "European, Japanese and US machine builders dominate; one credible Indian superfinishing entrant",
+      "companies": [
+        {
+          "name": "Carborundum Universal",
+          "ticker": "NSE/BSE: CUMI",
+          "exposure": "supplier",
+          "metrics": "Abrasives, superfinishing stones and bonded abrasives consumed by bearing grinding and finishing lines",
+          "evidence": "Abrasives segment disclosures; bearing is one of several end-markets and is not separately reported — [INFERENCE] on materiality."
+        },
+        {
+          "name": "SKF India (Industrial)",
+          "ticker": "NSE: SKFINDUS",
+          "exposure": "conglomerate",
+          "metrics": "Operates its own grinding, heat-treatment and metrology lines at Pune, Haridwar, Bengaluru and Ahmedabad; the equipment itself is imported",
+          "evidence": "Annual report FY26: new Pune lines for deep-groove ball bearings above 150 mm OD commissioned in the year."
+        }
+      ]
+    },
+    {
+      "id": "grindmach",
+      "name": "Grinding and superfinishing machines",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Raceway, bore, face, centreless and double-disc grinders, plus superfinishing and honing machines that set roundness, surface finish and noise.",
+      "importDep": "High — raceway superfinishers and precision grinders are imported from Germany, Japan and the US; most machines in Indian plants are imported even today",
+      "concentration": "Supfina and Thielenhaus (Germany), Bryant, Heald and Landis (US), WMW and Mikrosa (Germany), Osakaseiki (Japan); Grind Master (India) is the new entrant",
+      "companies": []
+    },
+    {
+      "id": "heattreat",
+      "name": "Heat treatment furnaces and atmospheres",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Austenitising, quenching, tempering and case-carburising under controlled atmosphere or vacuum, with nitrogen, endothermic gas and methanol as the process atmosphere.",
+      "importDep": "High — sealed-quench, shaker-hearth and vacuum furnaces are imported; Indian furnace builders serve the simpler annealing duty",
+      "concentration": "Ipsen and Aichelin lead sealed-quench and atmosphere furnaces; SECO/WARWICK in vacuum; Indian builders compete at the lower end",
+      "companies": []
+    },
+    {
+      "id": "aft",
+      "name": "Aftermarket, distribution and services",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Replacement bearings, mounted units, lubrication and condition-monitoring services sold through authorised distribution and a large unorganised channel.",
+      "importDep": "High in the unorganised tier — Chinese and grey-market bearings dominate price-sensitive aftermarket demand, which is what the QCO is aimed at",
+      "concentration": "OEM-linked distribution is controlled by the bearing majors; the unorganised tier is highly fragmented",
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "Vehicle Lifetime Solutions is ~12% of revenue and grew 9.9% YoY in Q2 CY26, at above-group margin",
+          "evidence": "Q2 CY26 earnings call, July 2026, segment mix disclosure."
+        },
+        {
+          "name": "SKF India (Industrial)",
+          "ticker": "NSE: SKFINDUS",
+          "exposure": "direct",
+          "metrics": "Aftermarket and lifecycle services are a named growth pillar, with planned investment of ₹800–950 cr to 2030 including expanded distribution",
+          "evidence": "Listing announcement, December 2025, and FY26 annual report."
+        }
+      ]
+    },
+    {
+      "id": "scrap",
+      "name": "Scrap, sludge and end-of-life recovery",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Bearing scrap and grinding sludge carrying chrome, molybdenum and nickel values, remelted by secondary steelmakers; used serviceable bearings feed the unorganised aftermarket.",
+      "importDep": "Not applicable — a domestic recovery stream",
+      "concentration": "Fragmented scrap trade; no formal bearing-specific recovery industry and no EPR regime",
+      "companies": []
+    },
+    {
+      "id": "testqc",
+      "name": "Testing, certification and quality gate",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Noise and vibration test, clearance and torque measurement, life and endurance testing, metallurgical and inclusion analysis, plus BIS certification under the 2025 QCOs.",
+      "importDep": "Partial — test equipment imported; certification capacity is domestic but BIS lab queues are a real constraint",
+      "concentration": "BIS is the sole certifying authority for the QCOs; NABL-accredited labs are limited in number",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "rings",
+        "short": "Rings"
+      },
+      {
+        "id": "balls",
+        "short": "Balls"
+      },
+      {
+        "id": "steel",
+        "short": "Bearing steel"
+      },
+      {
+        "id": "cage",
+        "short": "Cages"
+      },
+      {
+        "id": "seal",
+        "short": "Seals"
+      },
+      {
+        "id": "cer",
+        "short": "Ceramic"
+      },
+      {
+        "id": "sensor",
+        "short": "Sensor"
+      },
+      {
+        "id": "grindmach",
+        "short": "Grinders"
+      },
+      {
+        "id": "aft",
+        "short": "Aftermarket"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Schaeffler India",
+        "cells": {
+          "rings": "I",
+          "balls": "I",
+          "steel": "S",
+          "cage": "S",
+          "seal": "D",
+          "cer": "D",
+          "sensor": "D",
+          "grindmach": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "name": "SKF India (Industrial)",
+        "cells": {
+          "rings": "I",
+          "balls": "I",
+          "steel": "S",
+          "cage": "S",
+          "seal": "D",
+          "cer": "D",
+          "sensor": "D",
+          "grindmach": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "name": "SKF India (Automotive)",
+        "cells": {
+          "rings": "I",
+          "balls": "I",
+          "steel": "S",
+          "cage": "S",
+          "seal": "D",
+          "cer": "D",
+          "sensor": "D",
+          "grindmach": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "name": "Timken India",
+        "cells": {
+          "rings": "I",
+          "balls": "I",
+          "steel": "S",
+          "cage": "S",
+          "seal": "I",
+          "cer": "I",
+          "sensor": "I",
+          "grindmach": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "name": "NRB Bearings",
+        "cells": {
+          "rings": "I",
+          "balls": "I",
+          "steel": "S",
+          "cage": "S",
+          "seal": "I",
+          "cer": "I",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "name": "Menon Bearings",
+        "cells": {
+          "rings": "-",
+          "balls": "-",
+          "steel": "S",
+          "cage": "-",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "name": "SNL Bearings",
+        "cells": {
+          "rings": "-",
+          "balls": "-",
+          "steel": "S",
+          "cage": "I",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "name": "Galaxy Bearings",
+        "cells": {
+          "rings": "D",
+          "balls": "D",
+          "steel": "S",
+          "cage": "-",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "name": "Rolex Rings",
+        "cells": {
+          "rings": "D",
+          "balls": "-",
+          "steel": "S",
+          "cage": "-",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "name": "Harsha Engineers",
+        "cells": {
+          "rings": "-",
+          "balls": "-",
+          "steel": "S",
+          "cage": "D",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "name": "Bimetal Bearings",
+        "cells": {
+          "rings": "-",
+          "balls": "-",
+          "steel": "S",
+          "cage": "-",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "name": "JSW Steel",
+        "cells": {
+          "rings": "S",
+          "balls": "S",
+          "steel": "D",
+          "cage": "-",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "name": "Kalyani Steels",
+        "cells": {
+          "rings": "S",
+          "balls": "S",
+          "steel": "D",
+          "cage": "-",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "name": "Carborundum Universal",
+        "cells": {
+          "rings": "S",
+          "balls": "S",
+          "steel": "-",
+          "cage": "-",
+          "seal": "-",
+          "cer": "-",
+          "sensor": "-",
+          "grindmach": "S",
+          "aft": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Clean bearing steel — 35–40% of demand imported",
+      "risk": "MONTHS. Domestic mills make the grade; they do not yet make the cleanest grades consistently, and inclusion rating is what decides bearing fatigue life. Qualification of a new steel source is a months-long metallurgical programme, not a purchase order.",
+      "oppTitle": "Opportunity: the highest-value substitution in the chain",
+      "opp": "JSW Steel (Salem and JJSL) reports bearing steel volumes up 20% in FY26 and is explicitly targeting import substitution against China; Kalyani Steels and Saarloha hold clean-steel positions with captive iron ore. Every point of the 35–40% import share transferred to a domestic mill is a full-margin steel pool retained in India — and it unlocks localisation of the rings and bearings above it."
+    },
+    {
+      "title": "Precision balls and rollers — China supplies 58% of ball-bearing imports",
+      "risk": "MONTHS. Multiple qualified suppliers exist, so a single outage is re-routeable, but the price floor and the grade mix are set abroad. The new Bearing Components QCO puts steel balls (IS 2898) and cylindrical, needle and bicycle balls under BIS certification for the first time, which will shorten the list of eligible suppliers.",
+      "oppTitle": "Opportunity: a certification-gated ball plant",
+      "opp": "Whoever gets an IS 2898 licence first, at scale, inherits the standard-bearing demand that currently arrives in containers from China. The capital is modest compared with bearing assembly; the moat is the licence and the grinding know-how. No listed Indian pure-play exists today — this is a genuine white space rather than a re-rating story."
+    },
+    {
+      "title": "Large-diameter bearings — wind is ~90% import-dependent, forgings 100%",
+      "risk": "STRUCTURAL at current volumes. India's wind main-bearing capability is real, but pitch and yaw bearings are recent and limited, and 6 MW-class bearings stay imported because a line running one or two pieces a month does not pay back. This is a volume problem, not a technology problem.",
+      "oppTitle": "Opportunity: the localisation prize that needs a demand contract",
+      "opp": "Schaeffler's Savli plant now makes spherical roller bearings to 720 mm OD and has produced a 1.6 m bearing; SKF Industrial has committed ₹800–950 cr to 2030 including a new Pune plant. What is missing is a committed order book — a wind OEM offtake agreement or a railway programme — which is exactly the kind of gap a PLI-style instrument or a PSU anchor order is designed to close."
+    },
+    {
+      "title": "Machinery — grinders, superfinishers and furnaces are imported",
+      "risk": "MONTHS to YEARS. Machines are bought, not substituted: a plant can import a Supfina or Thielenhaus superfinisher with a normal lead time, so this rarely stops production. It does mean the capital goods value and the process know-how sit abroad, and it makes every capacity expansion a forex and lead-time event.",
+      "oppTitle": "Opportunity: the deepest hidden import dependency is now being broken",
+      "opp": "Grind Master's BRV raceway superfinisher — developed with AMTDC-IIT Madras under a Ministry of Heavy Industries project, IMTMA Design Award 2025, already in production at multiple Indian precision plants — is the first credible Indian entrant in a domain held by European and Japanese builders. It is unlisted, which is why the listed market has not priced it. Furnaces and metrology are the next two openings."
+    },
+    {
+      "title": "BIS QCO 2025 — a regulatory gate that is also a market restructure",
+      "risk": "MONTHS, and contested. The Bearings QCO and Bearing Components and Accessories QCO were notified to the WTO on 2 June 2025, with six months to implementation for general manufacturers and nine to twelve months for small and micro enterprises. China challenged both at the WTO TBT Committee in November 2025; India said it would review. As at this analysis, bearings do not yet appear on BIS's compulsory-certification list — the timing is genuinely open.",
+      "oppTitle": "Opportunity: the unorganised aftermarket is the prize",
+      "opp": "If enforced as notified, every imported bearing and component — including the Chinese ball bearings that are 58% of ball-bearing imports and the grey aftermarket — needs a BIS licence. That transfers share to whoever already holds licences: the MNC subsidiaries and the larger Indian houses. The losers are traders and the unorganised tier. The risk to watch is dilution of the order under trade pressure, which would leave the incumbents with the compliance cost and none of the share gain."
+    },
+    {
+      "title": "Skills — heat-treatment metallurgists and grinding process engineers",
+      "risk": "MONTHS to YEARS, and it binds tighter than steel. CQI-9 heat-treat discipline, inclusion metallurgy and raceway grinding are learned on the line; there is no way to buy this capability at any price in the short run, and every new plant competes for the same few hundred people.",
+      "oppTitle": "Opportunity: the qualification moat that protects incumbents",
+      "opp": "This is why Schaeffler, SKF and Timken can hold 44–53× multiples on 5–6% industry growth: the qualification and process capability behind the part number is not replicable on a capex cycle. For an investor it argues for owning the qualified incumbent rather than the aspiring entrant; for a new entrant it argues for hiring a full process team before breaking ground."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Bearing manufacture and sale",
+      "share": 45,
+      "note": "The largest pool, and the least defensible at the low end: Chinese imports set the price for standard ball bearings. Margin is set by mix — Schaeffler earns 16.9% PBT margin, Timken 12.3% net, SKF Automotive 11.7% PBT. [INFERENCE] on the profit share.",
+      "leaks": false
+    },
+    {
+      "name": "Aftermarket and distribution",
+      "share": 15,
+      "note": "Specification-locked, priced off the OEM part and sold through controlled channels. Schaeffler's Vehicle Lifetime Solutions is 12% of revenue at above-group margin; SKF Industrial has named lifecycle services a growth pillar. [INFERENCE] on the profit share.",
+      "leaks": false
+    },
+    {
+      "name": "Bearing rings and forgings",
+      "share": 12,
+      "note": "The deepest domestic component pool that leaks least — Rolex Rings at 45% of turnover in bearing rings, exporting 52–53%. Global majors increasingly outsource rings because the lines are low-margin and capital-heavy, which is a structural tailwind for Indian ring makers. [INFERENCE]",
+      "leaks": false
+    },
+    {
+      "name": "Bearing steel",
+      "share": 8,
+      "note": "35–40% of 700–750 kt demand is imported (JPC FY25), so a third of this pool leaks today. JSW Salem and Kalyani are the domestic recipients; cleanest grades still come from Japan and Germany. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Cages",
+      "share": 6,
+      "note": "India's one genuinely global franchise in this chain: Harsha Engineers holds 50–60% of the domestic organised market and ~6.5% globally, supplying all top six bearing makers from plants in India, China and Romania. [INFERENCE]",
+      "leaks": false
+    },
+    {
+      "name": "Large, precision and ceramic bearings",
+      "share": 6,
+      "note": "The high-value end — 6 MW wind, metro and railway axlebox, ceramic-hybrid, sensorised — is imported. Small in revenue share, large in margin share, and the single biggest localisation opportunity. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Machinery and consumables",
+      "share": 5,
+      "note": "Grinders, superfinishers, furnaces, metrology, abrasives and coolant — the capital goods value of every capacity expansion leaves the country. Grind Master is the first crack. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Scrap, sludge and refurbishment",
+      "share": 3,
+      "note": "Alloy value in bearing scrap and grinding sludge is recovered by secondary steelmakers; used serviceable bearings feed the unorganised aftermarket. No EPR regime, no formal measurement. [INFERENCE]",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 4,
+    "value_chain": 3,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Raw materials are 58–60% of bearing-maker revenue, so gross margin is structurally thin and passes commodity moves through with a lag; what rescues the return is mix. Schaeffler earns 16.9% PBT margin and 20–21% ROE, Timken 11.9% net margin and ~15% ROE, SKF Automotive 11.7% PBT — respectable, not exceptional, and dependent on aftermarket and premium mix. 3, not 4, because working capital and steel pass-through eat the spread.",
+    "opportunity": "A ₹200–250 bn market with US$1.57 bn of imports against US$813 mn of exports (FY26) is a substitution runway, not a growth story: every point of import share transferred is incremental domestic revenue at full margin. Add the QCO restructuring the aftermarket, wind at 90% import dependence and railway modernisation. 4, not 5, because the addressable import pool is concentrated in products (large, ceramic, precision balls) where Indian volumes are structurally sub-scale.",
+    "competitive": "The organised segment is a three-player MNC oligopoly plus NRB and NBC, with 44–53× multiples reflecting switching costs that are real: requalifying a bearing means re-validating a safety-critical part, and Dolat's framing is that bearings earn returns because switching is costly, not because they are rare. 4, not 5, because Chinese imports cap pricing at the standard end and the QCO is not yet enforced.",
+    "value_chain": "Genuine strength at rings, cages, small and medium bearings, and forging; genuine weakness in clean steel (35–40% imported), precision balls, ceramic, sensorised and large bearings, and in the machines that make all of them. The country is strong in the middle of the chain and weak at both ends. 3, and it would be 2 without Harsha and Rolex.",
+    "capital": "Capex is moderate and asset turns are decent — SKF India invested ~₹1,700 cr over three years to reach 80% localisation, SKF Industrial has committed ₹800–950 cr to 2030 and SKF Automotive ₹410–510 cr, which is affordable against mid-teens ROE. But growth capex is lumpy and front-loaded against volumes that may not arrive, and debt-to-equity is near zero across the majors because the parent funds it. 3.",
+    "technology": "The technology sits with the parent companies: ceramic-hybrid, sensorised, insulated and large-diameter capability arrives in India as a transferred product, not a developed one, and the Indian subsidiaries are candid that localisation stops where volumes stop. The one genuine Indian technology story is process equipment (Grind Master) and one product story (Harsha's cage range). 3.",
+    "cycle": "Clearly in an upcycle as at November 2026: Schaeffler +18.1% in H1 CY26, Timken +24.8% and NRB +18.8% in Q2 FY27, SKF Automotive +20.1%, helped by GST rationalisation on autos and a capex-led industrial recovery. 4, not 5, because the industry's own five-year projection is 5–6%, so this is a cyclical peak on a low-trend industry.",
+    "valuation": "Trailing P/E at 30 November 2026: Schaeffler ~44, Timken ~51, SKF India ~46, SKF Industrial ~45–50, NRB ~29–32, Menon ~33, Rolex ~28, Harsha ~24, SNL ~13. Paying 44–53× for 5–6% industry volume growth and mid-teens ROE is a full price; the component makers at 24–28× are the only part of the complex not priced for perfection. 2.",
+    "risk": "Three live risks: 49% of imports come from one country and the QCO meant to address that is contested at the WTO; the EV transition removes bearings from the powertrain before it adds higher-value ones (net value roughly neutral, but a specification step-change domestic players are not all ready for); and the MNC subsidiaries' margins depend on parent technology transfer and royalty arrangements. Offsets: near-zero debt, strong parent balance sheets, and a demand base that is 46% automotive plus diversified industrial. 3."
+  },
+  "scoreAsOf": "2026-11-30",
+  "footnote": "Method: industry-level figures come from the JPC/Ministry of Steel specialty-steel study, customs-based trade data as compiled by Dolat Capital (November 2026), CII's renewable-manufacturing white paper 2025-26, and company filings for node-level detail; company figures are [REPORTED-T1] from filings and are never summed into an industry total. Market size is shown as a range with its scope because estimates differ by product coverage (₹200–250 bn ex-lubricants and seals vs US$5.22 bn on a wider definition) — they are listed side by side and never averaged. Sector P/E and market caps are as at 30 November 2026. Scope boundary: finished bearings, components and mounted units; gears, seals and lubricants are separate markets and are excluded from the market-size figures. Analysis date 2026-12-01. Lineage: linked to machine-tools-india, where \"Precision spindle bearings (P4/P2)\" sits as a level-2 node — the link records that node relationship, not analytical parentage.",
+  "derived_from": {
+    "slug": "machine-tools-india",
+    "label": "Machine tools — India"
+  },
+  "drill_downs": []
+}
