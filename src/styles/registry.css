@@ -698,7 +698,7 @@ table.data thead th:first-child { background: var(--surface-recessed); z-index: 
   line-height: 1.5;
 }
 .banner strong { color: var(--text); }
-.banner__links { display: flex; gap: 8px; flex-wrap: wrap; }
+.banner__links { display: flex; gap: 8px; flex-wrap: wrap; min-width: 0; max-width: 100%; }
 .banner__link {
   font-family: var(--font-mono);
   font-size: 11px;
@@ -708,7 +708,11 @@ table.data thead th:first-child { background: var(--surface-recessed); z-index: 
   border-radius: 6px;
   padding: 5px 11px;
   background: var(--surface);
-  white-space: nowrap;
+  /* drill-down labels carry the child's full name and can run long: wrap
+     rather than stretch the banner past the viewport */
+  white-space: normal;
+  max-width: 100%;
+  text-align: left;
 }
 .banner__link:hover { background: var(--gold); color: var(--bg); text-decoration: none; }
 

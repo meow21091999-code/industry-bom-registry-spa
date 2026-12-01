@@ -38,6 +38,12 @@ for (const file of files) {
   for (const key of ['title', 'scope', 'sector', 'analysis_date', 'summary']) {
     if (!data[key]) errors.push(at(`missing "${key}"`))
   }
+  // scope is the geography + lens ("INDIA"), not a description — a long one
+  // becomes the page's H1 alongside the title and swamps the masthead
+  if (typeof data.scope === 'string' && data.scope.length > 60) {
+    warnings.push(at(`"scope" is ${data.scope.length} chars — keep it to the geography/lens (e.g. "INDIA"); the description belongs in "summary"`))
+  }
+
   if (!Array.isArray(data.metrics) || data.metrics.length === 0) errors.push(at('"metrics" must be a non-empty array'))
   if (!Array.isArray(data.nodes) || data.nodes.length === 0) errors.push(at('"nodes" must be a non-empty array'))
 
