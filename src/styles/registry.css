@@ -698,8 +698,10 @@ table.data thead th:first-child { background: var(--surface-recessed); z-index: 
   line-height: 1.5;
 }
 .banner strong { color: var(--text); }
-.banner__links { display: flex; gap: 8px; flex-wrap: wrap; min-width: 0; max-width: 100%; }
+.banner__links { display: flex; gap: 8px; flex-wrap: wrap; min-width: 0; max-width: 100%; flex: 1 1 100%; }
 .banner__link {
+  flex: 1 1 0;
+  min-width: 0;
   font-family: var(--font-mono);
   font-size: 11px;
   font-weight: 600;
@@ -711,7 +713,10 @@ table.data thead th:first-child { background: var(--surface-recessed); z-index: 
   /* drill-down labels carry the child's full name and can run long: wrap
      rather than stretch the banner past the viewport */
   white-space: normal;
-  max-width: 100%;
+  /* both lineage buttons share the row width, capped so they stay buttons on a
+     wide screen instead of stretching the full container */
+  width: 100%;
+  max-width: min(100%, 420px);
   text-align: left;
 }
 .banner__link:hover { background: var(--gold); color: var(--bg); text-decoration: none; }
