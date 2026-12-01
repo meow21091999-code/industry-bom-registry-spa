@@ -1,0 +1,1465 @@
+{
+  "slug": "solar-pv-india",
+  "title": "Solar PV — Manufacturing to Generation",
+  "sector": "Renewable energy & electronics",
+  "scope": "India — full PV chain: polysilicon, ingot-wafer, cells, modules, BOM components, inverters, trackers, storage, EPC, generation and recycling",
+  "analysis_date": "2026-12-01",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research — company mapping to listed players",
+  "depth": "Breadth-first Phase 1 (full chain), drill-downs available",
+  "summary": "India has built the world's second-largest solar module base — 272 GW of nameplate capacity, 228 GW of it ALMM-listed — on top of a cell layer that only reached 57 GW in 2026, a wafer layer of 2-8 GW and no polysilicon production at all, against annual demand of 65-70 GW. Policy sequencing, not manufacturing capability, sets the economics: ALMM List-II made domestic cells mandatory from 1 June 2026 and manufactured a 70-75% DCR price premium and 90% cell utilisation, while the module stage that was protected first now runs at 35-54% utilisation with margins compressing. The value pools follow that split — cells, solar glass and metallisation paste earn 30% operating margins while module assembly fights over 18% — and the next policy-made market is the 15 GW of ALMM List-III wafer capacity required from 1 June 2028, backed by a proposed polysilicon PLI.",
+  "metrics": [
+    {
+      "val": "65-70 GW",
+      "label": "INDIA ANNUAL SOLAR DEMAND · FY26",
+      "tone": "gold",
+      "sub": "volume · module-equivalent, against 228 GW of ALMM-listed module capacity",
+      "bullets": [
+        "India Ratings puts the annual module requirement at 65-70 GW in FY27 against 228 GW of ALMM module capacity - more than three times demand.",
+        "IEEFA/JMK use about 65 GW of domestic demand for FY26, rising to about 80 GW by FY2030 under confirmed-investment scenarios.",
+        "Actual deployment: 36.6 GW installed in CY2025 (Mercom, +43% on 25.6 GW in 2024); JMK puts CY2025 solar additions at 37.9 GW and PIB reports 135.81 GW cumulative at December 2025 - different scopes, never averaged. [REPORTED-T1/T2]"
+      ]
+    },
+    {
+      "val": "272 GW",
+      "label": "MODULE CAPACITY · SEP 2026",
+      "tone": "high",
+      "sub": "228.2 GW ALMM-listed · cell 57 GW (36.9 GW listed) · wafer 8.12 GW · polysilicon 0",
+      "bullets": [
+        "JMK Research: 272 GW total module capacity with 39 GW added in Q3 2026 alone - about 3.5x annual demand; 228.17 GW is ALMM-enlisted.",
+        "Cell capacity reached 57 GW (36.86 GW ALMM-listed) and wafer-ingot 8.12 GW, unchanged in the quarter. MNRE told Parliament in August 2026 that ingot-wafer capacity was about 2 GW and that there is no commercial polysilicon production.",
+        "Capacity is not output: IEEFA estimates 35-40% utilisation across the module base against the 50-65% needed for viable operations. [REPORTED-T1/T2]"
+      ]
+    },
+    {
+      "val": "~54%",
+      "label": "MODULE UTILISATION · Q3 2026",
+      "tone": "high",
+      "sub": "leading listed manufacturers · cell utilisation ~90% in the same quarter",
+      "bullets": [
+        "JMK Research: average module utilisation at leading makers fell to about 54% in Q3 2026 (Websol 68%, Premier 55%, Waaree 45%) while cell lines ran near 90% (Premier 99%, Websol 91%, Waaree 81%).",
+        "The gap is the whole story: modules are the abundant stage, cells are the scarce one, and ALMM List-II converted that scarcity into price.",
+        "IEEFA's economy-wide estimate is lower still at 35-40%, because it includes the long tail of sub-1 GW units that never report utilisation. [REPORTED-T2]"
+      ]
+    },
+    {
+      "val": "~70%",
+      "label": "DCR MODULE PREMIUM · 2026",
+      "tone": "high",
+      "sub": "DCR TOPCon Rs 22-26.5/Wp vs non-DCR Rs 14.2/Wp · the policy-made margin",
+      "bullets": [
+        "JMK's April 2026 tracker: non-DCR TOPCon Rs 14.2/Wp, Mono PERC Rs 13.8/Wp, DCR TOPCon Rs 22.3/Wp. OPIS heard DCR at Rs 24.60-26.50/Wp in June 2026, a premium above 75%; SMM put the September premium near 70%, down from an 86% January peak.",
+        "The premium is the return on a domestic cell line: it exists only because ALMM List-II makes domestic cells mandatory for most projects from 1 June 2026, with net-metering and open-access exempt until 31 December 2026.",
+        "Mercom found DCR-compliant configurations carried 37-38% higher total system cost than imported-module projects in Q4 2025. [REPORTED-T2]"
+      ]
+    },
+    {
+      "val": "38.8%",
+      "label": "SOLAR CAPACITY GROWTH · CY2025",
+      "tone": "default",
+      "sub": "volume (GW) · value per watt fell over the same period",
+      "bullets": [
+        "Installed solar rose from 97.86 GW to 135.81 GW in 2025, +38.8%; cumulative reached about 163 GW by August 2026 and 35.2 GW was added in the first nine months of 2026. [REPORTED-T1, CALCULATED]",
+        "Additions: 25.6 GW (CY2024) to 36.6 GW (CY2025) = +43%; utility-scale 28.6 GW (+54.6%) and rooftop 7.9 GW (+72%), the latter driven by PM Surya Ghar's 26 lakh households and Rs 14,771 cr of central assistance. [REPORTED-T2]",
+        "Value does not track volume: non-DCR TOPCon module prices fell from about Rs 17.5/Wp in December 2025 to Rs 14.2/Wp in April 2026 and were flat through September - roughly -19% in four months. A five-year nominal value CAGR for the industry is [UNAVAILABLE]: no consistent revenue series exists across manufacturing, EPC and generation. [CALCULATED]"
+      ]
+    },
+    {
+      "val": "Rs 500-700 cr",
+      "label": "CELL CAPEX PER GW",
+      "tone": "default",
+      "sub": "vs Rs 150-170 cr/GW for modules · ingot-wafer Rs 700-1,000 cr/GW",
+      "bullets": [
+        "IEEFA: module lines cost Rs 150-170 cr/GW and commission in 8-15 months; cell lines Rs 500-700 cr/GW; integrated ingot-wafer upwards of Rs 700-1,000 cr/GW with 18-24 month build-outs.",
+        "CEEW puts Indian TOPCon cell capex near US$70 mn/GW against about US$33.5 mn/GW in China - almost double - because of smaller line sizes, imported equipment and costlier infrastructure.",
+        "That ratio is the structural reason capital flowed to modules first, and why the glut is at the module stage. [REPORTED-T2]"
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "India has built the world's second-largest solar module base - 272 GW nameplate, 228 GW ALMM-listed - on top of a cell layer that only reached 57 GW in 2026 and a wafer layer of about 2-8 GW with no polysilicon at all. Demand is 65-70 GW a year. The industry's economics are therefore set by policy sequencing, not by manufacturing skill: ALMM List-II made domestic cells scarce and profitable, while the module stage that was protected first is now the most crowded and least profitable part of the chain."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Polysilicon and wafers: zero polysilicon, 2-8 GW of wafers against 272 GW of modules, about 38 GW of wafers imported from China in FY26. Resilience: YEARS to STRUCTURAL - ALMM List-III only bites from 1 June 2028.",
+        "Domestic cells: 36.9 GW ALMM-listed against 228 GW of modules, running at about 90% utilisation and earning a 70% DCR premium. Resilience: MONTHS - capacity is arriving fast and Mercom already flags cell oversupply risk.",
+        "Metallisation paste: at least 20% of TOPCon cell cost ex-wafer, 100% imported and dominated by DKEM. Resilience: MONTHS to requalify, YEARS to localise.",
+        "Solar glass: 20 GW domestic against about 71.5 GW of module-equivalent demand; China 66% and Malaysia 22% of imports. Resilience: MONTHS to YEARS - a furnace is an 18-24 month build.",
+        "Cell-line equipment and consumables: no Indian OEM at scale; quartzware, dopants, screens and process gases all imported. Resilience: YEARS.",
+        "Inverters: Sungrow, TBEA and Sineng hold 65% of shipments and 87% of the central-inverter segment, with no ALMM-equivalent rule. Resilience: MONTHS for assembly, YEARS for IGBT/SiC.",
+        "Module overcapacity: 3.5x demand at 35-54% utilisation, with the US export door closing - Waaree deemed 3 GW of US orders cancelled under Section 232."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Cell fabrication now captures the largest share of industry operating profit - roughly a quarter - because ALMM List-II manufactured scarcity: Premier ran cells at 99% utilisation on a 30.5% operating margin while module lines ran at 55%.",
+        "Module assembly keeps about a fifth of profit and is the pool most at risk: 272 GW of capacity, new entrants adding 38% of Q3 2026 additions, and Waaree's operating margin falling from 23.2% to 17.8% year on year.",
+        "Generation and IPP returns take about a sixth and are the most durable - FDRE and RTC tariffs of Rs 5.25-6.28/kWh pay for firmness, not just electrons.",
+        "The BOM layer (glass, encapsulant, frame, ribbon, junction box) keeps about an eighth and is the best-hidden opportunity: Borosil earned a 30.5% operating margin on glass while module makers fought over 18%, and domestic capacity still covers only 28-90% of demand by component.",
+        "Inverters (about 9%), storage integration (about 4%) and imported paste leak offshore - the three clearest localisation prizes still unclaimed.",
+        "EPC (7%), O&M (5%) and recycling (2%) are thin but recurring, and recycling is the only pool that grows with the installed base rather than with new-build."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Cell line, in process order: wet texturing, POCl3/BBr3 diffusion, rear etch and glass removal, LPCVD or PECVD tunnel oxide and doped poly-Si, ALD AlOx and PECVD SiNx passivation, laser doping/edge isolation/LECO, front and rear screen printing, co-firing, LID/light-soaking regeneration, IV test and sorting, EL inspection.",
+        "Module line: laser cell cutting, stringing, layup and bussing, EL before and after lamination, lamination, edge trim, framing, junction-box fixing and potting, curing, sun-simulator IV test, hi-pot.",
+        "Every one of those tools is imported. Indian firms (NMTronics with about 2 GW of installed equipment, Four-C-Tron, IMC, JRST) sell, install and service foreign lines rather than build them - the deepest unaddressed import dependency in the chain.",
+        "Utilities that gate a cell line: DI water plant, bulk gases (silane, ammonia, N2O, TMA, argon, nitrogen), acid exhaust scrubbing, VOC abatement on the firing furnace, and cleanroom-grade HVAC on the passivation tools."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Volume: installed solar 135.81 GW at December 2025 (+38.8% in the year) and about 163 GW by August 2026; 36.6 GW added in CY2025 versus 25.6 GW in CY2024 (+43%).",
+        "Demand: 65-70 GW a year now, about 80 GW by FY2030 on confirmed investment; data centres, green hydrogen and exports could add 17-22 GW a year beyond conventional deployment.",
+        "Value: nominal module prices fell from about Rs 17.5/Wp (December 2025) to Rs 14.2/Wp (April 2026) and stayed flat - volume growth is running ahead of value growth, and the DCR premium is the only material price support.",
+        "A five-year value CAGR for the industry is [UNAVAILABLE] - the published series cover capacity and units, not a consistent revenue base across manufacturing, EPC and generation."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "1 June 2028: ALMM List-III for ingots and wafers takes effect, and List-I modules must then use List-II cells that use List-III wafers. The list is only issued once three independent units offer 15 GW combined.",
+        "31 December 2026: the ALMM List-II exemption for net-metering and open-access projects expires - the last date on which imported cells can be used in that segment.",
+        "August 2026 MNRE proposal for a polysilicon PLI worth about 10 GW of capacity; details not yet notified.",
+        "Cell oversupply: Mercom flagged in November 2026 that cell capacity may be following modules into surplus, which would compress the DCR premium that currently funds the whole chain's profit.",
+        "US trade: Section 232 and CVD/ADC actions have already closed most of the export window - watch whether the domestic market can absorb the redirected volume."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "No listed Indian company makes metallisation paste, PV ribbon, junction boxes, encapsulant film, cell-line equipment or quartzware - five high-priority nodes with zero NSE/BSE coverage.",
+        "Vishakha Renewables (glass, frames, encapsulant, backsheet at Mundra) was entering the capital market in 2026; listing not confirmed at the time of writing, so it is excluded from the mapped universe.",
+        "Storage is covered only through IPP and EPC exposure: there is no listed Indian LFP cell or pack maker of scale.",
+        "Recycling has no listed player; Attero and Lohum are unlisted."
+      ]
+    }
+  ],
+  "diagram": "graph LR\n  L0[\"Solar PV power - India<br/>272 GW modules | 57 GW cells | 8 GW wafers | 0 polysilicon\"]\n  L0 --> S1[\"Feedstock & wafer\"]\n  L0 --> S2[\"Cell fabrication\"]\n  L0 --> S3[\"Module assembly\"]\n  L0 --> S4[\"Balance of system\"]\n  L0 --> S5[\"Storage\"]\n  L0 --> S6[\"EPC & generation\"]\n  L0 --> S7[\"Ecosystem\"]\n\n  S1 --> P1[\"Polysilicon - 0 GW<br/>China 93% of world\"]\n  S1 --> P2[\"Ingot & wafer - 2-8 GW<br/>China 97% of world\"]\n  S2 --> P3[\"Cells - 57 GW / 36.9 listed<br/>90% utilisation\"]\n  S2 --> P4[\"Metallisation paste<br/>100% imported\"]\n  S3 --> P5[\"Glass - 20 GW vs 71.5 GW demand\"]\n  S3 --> P6[\"Encapsulant 49.5 GW<br/>Frame 66 GW | Ribbon 54 GW | JB 153 GW\"]\n  S4 --> P7[\"Inverters - Sungrow 30%<br/>TBEA 19% | Sineng 16%\"]\n  S4 --> P8[\"Trackers - GameChange 57%\"]\n  S4 --> P9[\"Cables, switchgear, transformers\"]\n  S5 --> P10[\"BESS - LFP cells imported<br/>US$61-66/kWh landed\"]\n  S6 --> P11[\"EPC - fragmented, thin margin\"]\n  S6 --> P12[\"IPP & O&M - FDRE Rs 5.25-6.28/kWh\"]\n  S7 --> P13[\"Cell & module line equipment<br/>100% imported\"]\n  S7 --> P14[\"Consumables, gases, quartzware\"]\n  S7 --> P15[\"BIS QCO + ALMM I/II/III\"]\n  S7 --> P16[\"Recycling - nascent\"]\n\n  classDef hot fill:#7f1d1d,stroke:#fca5a5,color:#fff;\n  classDef warm fill:#78350f,stroke:#fcd34d,color:#fff;\n  class P1,P2,P4,P7,P13 hot;\n  class P3,P5,P10 warm;\n",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Metallurgical-grade silicon, high-purity quartz, silver, aluminium, copper, tin, low-iron silica sand, soda ash, limestone, dolomite, petrochemicals for EVA/POE and backsheet film, argon and hydrogen.** India holds quartz reserves (Rajasthan 55%, Telangana 28%) but no solar-grade silicon output; silver, tin and most speciality inputs are imported."
+    },
+    {
+      "tier": "Refining & specialty material",
+      "body": "**Solar-grade polysilicon (9N+), monocrystalline ingots and wafers, silver and aluminium paste, EVA/POE resin and film, solar glass, aluminium billet and extrusion, solder-coated copper ribbon.** India's position: 0 polysilicon, 2-8 GW of ingot-wafer, 20 GW of glass, 49.5 GW of encapsulant, 66 GW of frames, 54 GW of ribbon, no paste. This is the widest part of the gap."
+    },
+    {
+      "tier": "Component",
+      "suppliers": "**Cells (57 GW, 36.9 GW ALMM-listed), junction boxes, trackers and drives, inverters and IGBT modules, BESS cells and packs, DC cabling, switchgear.** Cells are now domestic and scarce; inverters and storage cells are imported.",
+      "body": ""
+    },
+    {
+      "tier": "Sub-assembly",
+      "suppliers": "**Stringed cell circuits, laminated laminates, framed modules, string combiner boxes, inverter stations, tracker rows, BESS containers.** Assembly is domestic; the semiconductor and cell content inside is not.",
+      "body": ""
+    },
+    {
+      "tier": "System",
+      "body": "**A complete solar plant: module array on trackers or fixed structure, inverter stations, SCADA and plant controller, evacuation to the ISTS or state grid, and increasingly a co-located BESS.** Integration skill is domestic and improving; the equipment mix is roughly half imported by value."
+    },
+    {
+      "tier": "Final product",
+      "body": "**Firm, dispatchable renewable electricity - plain solar at sub-Rs 3/kWh, FDRE and RTC at Rs 5.25-6.28/kWh, plus behind-the-meter rooftop power under PM Surya Ghar.** Sold to discoms under 25-year PPAs, to C&I buyers under open access, or to households as capex."
+    },
+    {
+      "tier": "Distribution & channel",
+      "body": "**Utility procurement through SECI, NTPC, SJVN and state agencies; C&I through open access and third-party sale; rooftop through a dealer and installer network of thousands of small EPCs; module sale through ALMM-listed makers and, increasingly, retail brand channels (Waaree's retail was 46% of Q2 FY27 revenue).**"
+    },
+    {
+      "tier": "Aftermarket",
+      "body": "**O&M contracts, inverter replacement and spares, module cleaning, tracker servicing, performance guarantees, repowering and module recycling.** Recurring and growing with the 135-163 GW installed base; inverters are the first major replacement wave, at year 10-12."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "module",
+      "name": "Solar module assembly",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Laminates cells between glass and encapsulant, frames and tests them. The most overbuilt stage in India: 272 GW nameplate against 65-70 GW of annual demand.",
+      "importDep": "Low on the line itself; high on cells, glass, paste and equipment inside it",
+      "concentration": "Fragmented - 190 ALMM List-I units across 19 states, new entrants were 38% of Q3 2026 additions",
+      "companies": [
+        {
+          "name": "Waaree Energies Ltd",
+          "ticker": "NSE/BSE: WAAREEENER",
+          "exposure": "direct",
+          "metrics": "26 GW module and 5.4 GW cell capacity; Q2 FY27 revenue Rs 7,518 cr, operating EBITDA 17.8%, PAT Rs 754 cr; order book Rs 59,200 cr / 25.6 GW",
+          "evidence": "Waaree Q2 & H1 FY27 earnings press release and investor presentation, 27-28 October 2026"
+        },
+        {
+          "name": "Vikram Solar Ltd",
+          "ticker": "NSE/BSE: VIKRAMSOLR",
+          "exposure": "direct",
+          "metrics": "9.5 GW module capacity after commissioning the 5 GW Vallam plant; IPO August 2025 at Rs 332, trading near half that level in late 2026",
+          "evidence": "Vikram Solar FY2025-26 annual report; SaurEnergy solar IPO report card, 22 September 2026"
+        },
+        {
+          "name": "Emmvee Photovoltaic Power Ltd",
+          "ticker": "NSE/BSE: EMMVEE",
+          "exposure": "direct",
+          "metrics": "10.3 GW module and 2.94 GW TOPCon cell capacity at 30 September 2026, rising to 16.3 GW / 8.9 GW by early FY28; 9 GW ingot-wafer planned FY29-30 at Rs 5,000-5,500 cr",
+          "evidence": "Emmvee board-meeting outcome filed with NSE, 14 October 2026"
+        },
+        {
+          "name": "Premier Energies Ltd",
+          "ticker": "NSE/BSE: PREMIERENE",
+          "exposure": "direct",
+          "metrics": "10.6 GW cell capacity after the 7 GW Naidupeta TOPCon line (Rs 3,293 cr capex); India's largest cell maker; Q2 FY26 operating EBITDA margin 30.5%",
+          "evidence": "Premier Energies exchange filing 21 September 2026; Q2 FY26 investor presentation 28 October 2025"
+        },
+        {
+          "name": "Saatvik Green Energy Ltd",
+          "ticker": "NSE/BSE: SAATVIKGL",
+          "exposure": "direct",
+          "metrics": "Module maker (Ambala) building an integrated cell and module plant in Odisha; won a Rs 1,041.6 cr SECI order for 600 MWp of domestic modules",
+          "evidence": "Saatvik Green listing record 26 September 2025; SaurEnergy, 22 September 2026"
+        },
+        {
+          "name": "Websol Energy System Ltd",
+          "ticker": "NSE/BSE: WEBELSOLAR",
+          "exposure": "direct",
+          "metrics": "Cell and module maker; cell utilisation 91% and module utilisation 68% in Q3 2026, among the sharpest module declines tracked",
+          "evidence": "JMK Research Q3 2026 RE Update, November 2026"
+        },
+        {
+          "name": "Alpex Solar Ltd",
+          "ticker": "NSE: ALPEXSOLAR",
+          "exposure": "direct",
+          "metrics": "2.2 GW TOPCon cell line in production from November 2026, about 6.9% of ALMM List-II cell capacity; 80-85% of output for captive module lines",
+          "evidence": "Alpex Solar exchange filing, 28 November 2026, via list.solar"
+        },
+        {
+          "name": "Solex Energy Ltd",
+          "ticker": "NSE/BSE: SOLEX",
+          "exposure": "direct",
+          "metrics": "Module manufacturing, small-cap ALMM-listed maker",
+          "evidence": "Exchange listing and ALMM List-I participation (secondary trackers; segment detail thin)"
+        },
+        {
+          "name": "Surana Solar Ltd",
+          "ticker": "NSE/BSE: SURANASOL",
+          "exposure": "direct",
+          "metrics": "Module and solar product manufacturing, small-cap",
+          "evidence": "Exchange listing and ALMM List-I participation (secondary trackers; segment detail thin)"
+        },
+        {
+          "name": "Adani Enterprises Ltd (Adani Solar)",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell and module plus about 2 GW ingot-wafer at Mundra, targeting 10 GW cell by FY27; polysilicon commercial production guided 2028; ancillaries (glass, EVA, backsheet, frames, junction boxes) co-located",
+          "evidence": "Adani Solar business page; Mint, 17 February 2026; ThePrint, 20 August 2026"
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "10 GW HJT cell line commissioned at Jamnagar (January 2026), 1.24 GW HJT listed in ALMM April 2026, wafer pilot plant completed July 2026; sand-to-module integration announced",
+          "evidence": "SBI Securities renewables sector report, April 2026; JRST ingot-wafer tracker, October 2026"
+        },
+        {
+          "name": "Tata Power Company Ltd (Tata Power Solar)",
+          "ticker": "NSE/BSE: TATAPOWER",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell capacity; Tirunelveli ran 2.8 GW of cells and 2.9 GW of modules in December 2025; 10 GW ingot-wafer plant announced, site reported variously as Nellore or Gopalpur with a January 2028 target",
+          "evidence": "SBI Securities renewables report, April 2026; JRST ingot-wafer tracker, October 2026 (site unconfirmed)"
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "name": "Solar cell fabrication",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Turns wafers into cells - texturing, diffusion, passivation (TOPCon/HJT), metallisation, firing, sorting. The node that ALMM List-II made scarce and therefore the most profitable stage in India today.",
+      "importDep": "High - wafers, silver paste and most line equipment are imported; cell capacity itself is domestic",
+      "concentration": "Concentrating - 57 GW total and 36.9 GW ALMM-enlisted; top five (Premier 10.6, Adani 10, Reliance 10, Waaree 5.4, Emmvee 2.9) hold roughly two-thirds",
+      "companies": [
+        {
+          "name": "Premier Energies Ltd",
+          "ticker": "NSE/BSE: PREMIERENE",
+          "exposure": "direct",
+          "metrics": "10.6 GW cell capacity after the 7 GW Naidupeta TOPCon line (Rs 3,293 cr capex); India's largest cell maker; Q2 FY26 operating EBITDA margin 30.5%",
+          "evidence": "Premier Energies exchange filing 21 September 2026; Q2 FY26 investor presentation 28 October 2025"
+        },
+        {
+          "name": "Waaree Energies Ltd",
+          "ticker": "NSE/BSE: WAAREEENER",
+          "exposure": "direct",
+          "metrics": "26 GW module and 5.4 GW cell capacity; Q2 FY27 revenue Rs 7,518 cr, operating EBITDA 17.8%, PAT Rs 754 cr; order book Rs 59,200 cr / 25.6 GW",
+          "evidence": "Waaree Q2 & H1 FY27 earnings press release and investor presentation, 27-28 October 2026"
+        },
+        {
+          "name": "Emmvee Photovoltaic Power Ltd",
+          "ticker": "NSE/BSE: EMMVEE",
+          "exposure": "direct",
+          "metrics": "10.3 GW module and 2.94 GW TOPCon cell capacity at 30 September 2026, rising to 16.3 GW / 8.9 GW by early FY28; 9 GW ingot-wafer planned FY29-30 at Rs 5,000-5,500 cr",
+          "evidence": "Emmvee board-meeting outcome filed with NSE, 14 October 2026"
+        },
+        {
+          "name": "Adani Enterprises Ltd (Adani Solar)",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell and module plus about 2 GW ingot-wafer at Mundra, targeting 10 GW cell by FY27; polysilicon commercial production guided 2028; ancillaries (glass, EVA, backsheet, frames, junction boxes) co-located",
+          "evidence": "Adani Solar business page; Mint, 17 February 2026; ThePrint, 20 August 2026"
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "10 GW HJT cell line commissioned at Jamnagar (January 2026), 1.24 GW HJT listed in ALMM April 2026, wafer pilot plant completed July 2026; sand-to-module integration announced",
+          "evidence": "SBI Securities renewables sector report, April 2026; JRST ingot-wafer tracker, October 2026"
+        },
+        {
+          "name": "Tata Power Company Ltd (Tata Power Solar)",
+          "ticker": "NSE/BSE: TATAPOWER",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell capacity; Tirunelveli ran 2.8 GW of cells and 2.9 GW of modules in December 2025; 10 GW ingot-wafer plant announced, site reported variously as Nellore or Gopalpur with a January 2028 target",
+          "evidence": "SBI Securities renewables report, April 2026; JRST ingot-wafer tracker, October 2026 (site unconfirmed)"
+        },
+        {
+          "name": "Websol Energy System Ltd",
+          "ticker": "NSE/BSE: WEBELSOLAR",
+          "exposure": "direct",
+          "metrics": "Cell and module maker; cell utilisation 91% and module utilisation 68% in Q3 2026, among the sharpest module declines tracked",
+          "evidence": "JMK Research Q3 2026 RE Update, November 2026"
+        },
+        {
+          "name": "Alpex Solar Ltd",
+          "ticker": "NSE: ALPEXSOLAR",
+          "exposure": "direct",
+          "metrics": "2.2 GW TOPCon cell line in production from November 2026, about 6.9% of ALMM List-II cell capacity; 80-85% of output for captive module lines",
+          "evidence": "Alpex Solar exchange filing, 28 November 2026, via list.solar"
+        },
+        {
+          "name": "Vikram Solar Ltd",
+          "ticker": "NSE/BSE: VIKRAMSOLR",
+          "exposure": "direct",
+          "metrics": "9.5 GW module capacity after commissioning the 5 GW Vallam plant; IPO August 2025 at Rs 332, trading near half that level in late 2026",
+          "evidence": "Vikram Solar FY2025-26 annual report; SaurEnergy solar IPO report card, 22 September 2026"
+        },
+        {
+          "name": "Saatvik Green Energy Ltd",
+          "ticker": "NSE/BSE: SAATVIKGL",
+          "exposure": "direct",
+          "metrics": "Module maker (Ambala) building an integrated cell and module plant in Odisha; won a Rs 1,041.6 cr SECI order for 600 MWp of domestic modules",
+          "evidence": "Saatvik Green listing record 26 September 2025; SaurEnergy, 22 September 2026"
+        }
+      ]
+    },
+    {
+      "id": "wafer",
+      "name": "Ingot & wafer",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Pulls monocrystalline ingots from molten polysilicon and slices them into wafers - the stage India has barely started, and the one ALMM List-III makes mandatory from 1 June 2028.",
+      "importDep": "Very high - about 38 GW of wafers imported from China in FY2025-26, US$388.5 mn",
+      "concentration": "Near-absent domestically: 2 GW operating (CSE, April 2026) to 8.12 GW (JMK, September 2026) against 272 GW of module capacity; China holds about 97% of world wafer capacity",
+      "companies": [
+        {
+          "name": "Adani Enterprises Ltd (Adani Solar)",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell and module plus about 2 GW ingot-wafer at Mundra, targeting 10 GW cell by FY27; polysilicon commercial production guided 2028; ancillaries (glass, EVA, backsheet, frames, junction boxes) co-located",
+          "evidence": "Adani Solar business page; Mint, 17 February 2026; ThePrint, 20 August 2026"
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "10 GW HJT cell line commissioned at Jamnagar (January 2026), 1.24 GW HJT listed in ALMM April 2026, wafer pilot plant completed July 2026; sand-to-module integration announced",
+          "evidence": "SBI Securities renewables sector report, April 2026; JRST ingot-wafer tracker, October 2026"
+        },
+        {
+          "name": "Tata Power Company Ltd (Tata Power Solar)",
+          "ticker": "NSE/BSE: TATAPOWER",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell capacity; Tirunelveli ran 2.8 GW of cells and 2.9 GW of modules in December 2025; 10 GW ingot-wafer plant announced, site reported variously as Nellore or Gopalpur with a January 2028 target",
+          "evidence": "SBI Securities renewables report, April 2026; JRST ingot-wafer tracker, October 2026 (site unconfirmed)"
+        },
+        {
+          "name": "Emmvee Photovoltaic Power Ltd",
+          "ticker": "NSE/BSE: EMMVEE",
+          "exposure": "direct",
+          "metrics": "10.3 GW module and 2.94 GW TOPCon cell capacity at 30 September 2026, rising to 16.3 GW / 8.9 GW by early FY28; 9 GW ingot-wafer planned FY29-30 at Rs 5,000-5,500 cr",
+          "evidence": "Emmvee board-meeting outcome filed with NSE, 14 October 2026"
+        },
+        {
+          "name": "Vikram Solar Ltd",
+          "ticker": "NSE/BSE: VIKRAMSOLR",
+          "exposure": "direct",
+          "metrics": "9.5 GW module capacity after commissioning the 5 GW Vallam plant; IPO August 2025 at Rs 332, trading near half that level in late 2026",
+          "evidence": "Vikram Solar FY2025-26 annual report; SaurEnergy solar IPO report card, 22 September 2026"
+        }
+      ]
+    },
+    {
+      "id": "poly",
+      "name": "Polysilicon / silicon feedstock",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Purifies metallurgical silicon to solar-grade (9N+) polysilicon via trichlorosilane and Siemens or FBR reactors - the true head of the chain.",
+      "importDep": "Total - no commercial production in India at all",
+      "concentration": "Global oligopoly: China about 93% of world polysilicon capacity; India has announced about 30-40 GW-equivalent with no commercial output",
+      "companies": [
+        {
+          "name": "Adani Enterprises Ltd (Adani Solar)",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell and module plus about 2 GW ingot-wafer at Mundra, targeting 10 GW cell by FY27; polysilicon commercial production guided 2028; ancillaries (glass, EVA, backsheet, frames, junction boxes) co-located",
+          "evidence": "Adani Solar business page; Mint, 17 February 2026; ThePrint, 20 August 2026"
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "10 GW HJT cell line commissioned at Jamnagar (January 2026), 1.24 GW HJT listed in ALMM April 2026, wafer pilot plant completed July 2026; sand-to-module integration announced",
+          "evidence": "SBI Securities renewables sector report, April 2026; JRST ingot-wafer tracker, October 2026"
+        },
+        {
+          "name": "Tata Power Company Ltd (Tata Power Solar)",
+          "ticker": "NSE/BSE: TATAPOWER",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell capacity; Tirunelveli ran 2.8 GW of cells and 2.9 GW of modules in December 2025; 10 GW ingot-wafer plant announced, site reported variously as Nellore or Gopalpur with a January 2028 target",
+          "evidence": "SBI Securities renewables report, April 2026; JRST ingot-wafer tracker, October 2026 (site unconfirmed)"
+        }
+      ]
+    },
+    {
+      "id": "glass",
+      "name": "Solar glass",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Low-iron tempered front glass with anti-reflective coating - 0.0292 US$/Wp, the single largest BOM line after the cell.",
+      "importDep": "High - domestic capacity 20 GW (2,600 TPD) against about 71.5 GW of module-equivalent demand; China 66% and Malaysia 22% of glass imports in FY26",
+      "concentration": "Domestic duopoly-plus: Borosil Renewables and Vishakha are the scale players, Gold Plus and Triveni smaller",
+      "companies": [
+        {
+          "name": "Borosil Renewables Ltd",
+          "ticker": "NSE/BSE: BORORENEW",
+          "exposure": "direct",
+          "metrics": "1,000 TPD solar glass (about 6.5 GW module equivalent), expanding to 1,600 TPD at Rs 950 cr; FY26 operating EBITDA margin 30.5%, net working capital 46 days",
+          "evidence": "Borosil Renewables FY2025-26 annual report and September 2026 corporate presentation"
+        },
+        {
+          "name": "Adani Enterprises Ltd (Adani Solar)",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell and module plus about 2 GW ingot-wafer at Mundra, targeting 10 GW cell by FY27; polysilicon commercial production guided 2028; ancillaries (glass, EVA, backsheet, frames, junction boxes) co-located",
+          "evidence": "Adani Solar business page; Mint, 17 February 2026; ThePrint, 20 August 2026"
+        }
+      ]
+    },
+    {
+      "id": "encap",
+      "name": "Encapsulant & backsheet",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "EVA/POE/EPE sheets that pot the cell stack, and backsheets for monofacial modules. Encapsulant is 0.0103 US$/Wp.",
+      "importDep": "Mixed - 49.5 GW of encapsulant and 28 GW of backsheet capacity, but EVA/POE resin is imported; Vietnam and Thailand were 34% and 31% of encapsulant imports in FY26",
+      "concentration": "Fragmented domestically; RenewSys, Vishakha and Lushan-linked lines lead",
+      "companies": [
+        {
+          "name": "Adani Enterprises Ltd (Adani Solar)",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell and module plus about 2 GW ingot-wafer at Mundra, targeting 10 GW cell by FY27; polysilicon commercial production guided 2028; ancillaries (glass, EVA, backsheet, frames, junction boxes) co-located",
+          "evidence": "Adani Solar business page; Mint, 17 February 2026; ThePrint, 20 August 2026"
+        }
+      ]
+    },
+    {
+      "id": "frame",
+      "name": "Aluminium frame",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Extruded and anodised aluminium perimeter frame - 0.0236 US$/Wp, the second-largest BOM line.",
+      "importDep": "Falling - 66 GW of domestic frame capacity, but China still 70% of frame imports in FY26",
+      "concentration": "Fragmented extrusion base; Vishakha the largest disclosed dedicated capacity at 14,508 TPA",
+      "companies": [
+        {
+          "name": "Hindalco Industries Ltd",
+          "ticker": "NSE/BSE: HINDALCO",
+          "exposure": "supplier",
+          "metrics": "Aluminium ingot, billet and rolled product supplier to frame extruders; frames are 0.0236 US$/Wp of module BOM",
+          "evidence": "CEEW/SAMA BOM cost study, November 2026; supply relationship is an upstream-material inference [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "ribbon",
+      "name": "PV ribbon & busbar",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Solder-coated copper ribbon that interconnects cells - 0.0096 US$/Wp.",
+      "importDep": "Mixed - 54.25 GW domestic ribbon capacity; copper and solder coating partly imported",
+      "concentration": "Fragmented; no listed pure-play in India",
+      "companies": []
+    },
+    {
+      "id": "jbox",
+      "name": "Junction box & bypass diodes",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Houses the bypass diodes and output cables - 0.0029 US$/Wp. The best-covered BOM item domestically at 153 GW.",
+      "importDep": "Low on the box; diodes and copper wire imported",
+      "concentration": "Fragmented; no listed pure-play",
+      "companies": []
+    },
+    {
+      "id": "paste",
+      "name": "Metallisation paste (silver / aluminium)",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Screen-printed silver front and rear paste and aluminium paste form the cell's contacts; at least 20% of TOPCon cell cost excluding the wafer.",
+      "importDep": "Total - no Indian paste formulator at scale; DK Electronic Materials, DuPont, Heraeus, Monocrystal and Giga Solar supply the market",
+      "concentration": "Global oligopoly; DKEM is the world's largest and is embedded with Adani, Premier, Waaree, Tata, Emmvee and Saatvik",
+      "companies": []
+    },
+    {
+      "id": "inverter",
+      "name": "Inverter & power electronics",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converts DC to AC, does MPPT and grid-forming control - the electronic brain of the plant, and the one major node with no ALMM-equivalent domestic-content rule.",
+      "importDep": "High - about 45 GW of assembly capacity but mostly final assembly of imported IGBT platforms; central inverters above 1 MW almost entirely imported",
+      "concentration": "Foreign-dominated: Sungrow 30%, TBEA 19%, Sineng 16% of Q3 2026 shipments; central inverters 87% held by the top three",
+      "companies": [
+        {
+          "name": "Waaree Energies Ltd",
+          "ticker": "NSE/BSE: WAAREEENER",
+          "exposure": "direct",
+          "metrics": "26 GW module and 5.4 GW cell capacity; Q2 FY27 revenue Rs 7,518 cr, operating EBITDA 17.8%, PAT Rs 754 cr; order book Rs 59,200 cr / 25.6 GW",
+          "evidence": "Waaree Q2 & H1 FY27 earnings press release and investor presentation, 27-28 October 2026"
+        },
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE/BSE: POWERINDIA",
+          "exposure": "direct",
+          "metrics": "About 1.5 GW of India inverter manufacturing capacity reported, alongside grid and power-quality equipment",
+          "evidence": "Earth Energy Log inverter manufacturing review, May 2026 [REPORTED-T3]"
+        },
+        {
+          "name": "Servotech Renewable Power System Ltd",
+          "ticker": "NSE/BSE: SERVOTECH",
+          "exposure": "direct",
+          "metrics": "About 1 GW of inverter assembly capacity reported; EV charging and solar BOS business",
+          "evidence": "Earth Energy Log inverter manufacturing review, May 2026 [REPORTED-T3]"
+        },
+        {
+          "name": "Polycab India Ltd",
+          "ticker": "NSE/BSE: POLYCAB",
+          "exposure": "indirect",
+          "metrics": "6.1% of India string-inverter shipments FY2025 and 2.9% consolidated; cables and wires supplier to solar plants",
+          "evidence": "JMK Research Annual India Solar Report Card FY2025"
+        }
+      ]
+    },
+    {
+      "id": "tracker",
+      "name": "Tracker & mounting structure",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Single-axis trackers and module mounting structures - 15-25% yield gain over fixed tilt and now a default on utility-scale plants.",
+      "importDep": "Mixed - 60-70% of structural BOM is domestic steel fabrication; slew drives, bearings and controllers imported",
+      "concentration": "GameChange 57%, Sunchaser 23%, Arctech 17% of 2025 shipments; Nextracker has 10 GW/yr contracted local capacity",
+      "companies": [
+        {
+          "name": "Salasar Techno Engineering Ltd",
+          "ticker": "NSE/BSE: SALASAR",
+          "exposure": "indirect",
+          "metrics": "Steel fabrication for transmission towers and solar mounting structures",
+          "evidence": "Company disclosures; solar MMS revenue not separately disclosed [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "cables",
+      "name": "DC/AC cabling, switchgear & transformers",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Solar DC cables, string combiner boxes, LT/HT switchgear, inverter-duty transformers and evacuation equipment.",
+      "importDep": "Low - cables and transformers are well localised",
+      "concentration": "Competitive domestic cable and switchgear industry",
+      "companies": [
+        {
+          "name": "Polycab India Ltd",
+          "ticker": "NSE/BSE: POLYCAB",
+          "exposure": "indirect",
+          "metrics": "6.1% of India string-inverter shipments FY2025 and 2.9% consolidated; cables and wires supplier to solar plants",
+          "evidence": "JMK Research Annual India Solar Report Card FY2025"
+        },
+        {
+          "name": "KEI Industries Ltd",
+          "ticker": "NSE/BSE: KEI",
+          "exposure": "supplier",
+          "metrics": "Solar DC/AC cabling and EPC-side wires",
+          "evidence": "Company disclosures; solar share of revenue not separately disclosed [INFERENCE]"
+        },
+        {
+          "name": "Hitachi Energy India Ltd",
+          "ticker": "NSE/BSE: POWERINDIA",
+          "exposure": "direct",
+          "metrics": "About 1.5 GW of India inverter manufacturing capacity reported, alongside grid and power-quality equipment",
+          "evidence": "Earth Energy Log inverter manufacturing review, May 2026 [REPORTED-T3]"
+        }
+      ]
+    },
+    {
+      "id": "bess",
+      "name": "Battery energy storage",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Mandatory in FDRE, RTC and peak-supply tenders - 0.5 MW / 4 MWh of storage per MW of solar in SECI FDRE-VII; turns a variable generator into firm capacity.",
+      "importDep": "Very high - LFP cells landed at US$61-66/kWh in August 2026, all imported; Indian value is pack assembly, PCS and integration",
+      "concentration": "Cell supply Chinese; integration contested among Indian EPC and IPP players",
+      "companies": [
+        {
+          "name": "NTPC Green Energy Ltd",
+          "ticker": "NSE/BSE: NTPCGREEN",
+          "exposure": "direct",
+          "metrics": "Listed November 2024 at Rs 108; central PSU renewable IPP; won 500 MW in SECI's 1,500 MW FDRE auction at Rs 6.00/kWh and 200 MW of standalone BESS at Rs 4.35 lakh/MW/month",
+          "evidence": "JMK Research / IEEFA energy storage update, September 2026; SaurEnergy IPO report card"
+        },
+        {
+          "name": "JSW Energy Ltd",
+          "ticker": "NSE/BSE: JSWENERGY",
+          "exposure": "direct",
+          "metrics": "Renewable IPP with a large under-construction solar and wind pipeline; Q2 FY27 generation growth cited against module makers' utilisation pressure",
+          "evidence": "ETEnergyworld Q2 FY27 results review, 29 October 2026"
+        },
+        {
+          "name": "ACME Solar Holdings Ltd",
+          "ticker": "NSE/BSE: ACMESOLAR",
+          "exposure": "direct",
+          "metrics": "Listed November 2024 at Rs 289; won 301 MW of SECI FDRE-VII at Rs 6.28/kWh and 750 MW in the August 2026 FDRE round at Rs 6.00/kWh",
+          "evidence": "CERC order in Petition 172/AT/2026, 26 October 2026; JMK Research storage update, September 2026"
+        },
+        {
+          "name": "Adani Green Energy Ltd",
+          "ticker": "NSE/BSE: ADANIGREEN",
+          "exposure": "direct",
+          "metrics": "India's largest solar IPP by operating capacity; utility-scale and hybrid pipeline",
+          "evidence": "Company disclosures and JMK Research Q4 2025 RE Report"
+        },
+        {
+          "name": "Waaree Energies Ltd",
+          "ticker": "NSE/BSE: WAAREEENER",
+          "exposure": "direct",
+          "metrics": "26 GW module and 5.4 GW cell capacity; Q2 FY27 revenue Rs 7,518 cr, operating EBITDA 17.8%, PAT Rs 754 cr; order book Rs 59,200 cr / 25.6 GW",
+          "evidence": "Waaree Q2 & H1 FY27 earnings press release and investor presentation, 27-28 October 2026"
+        }
+      ]
+    },
+    {
+      "id": "epc",
+      "name": "EPC & project construction",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Design, procurement, civil, mounting, wiring, commissioning - the layer that absorbs module price swings and carries the working capital.",
+      "importDep": "Low - services are domestic; the equipment inside is not",
+      "concentration": "Fragmented, with a handful of listed specialists and the EPC arms of module makers",
+      "companies": [
+        {
+          "name": "Waaree Renewable Technologies Ltd",
+          "ticker": "NSE/BSE: WAAREERTL",
+          "exposure": "direct",
+          "metrics": "Solar EPC arm of the Waaree group; EPC, O&M and T&D is about 5.6% of the parent's Rs 59,200 cr order book",
+          "evidence": "Waaree Energies Q2 FY27 investor presentation, 28 October 2026"
+        },
+        {
+          "name": "Sterling & Wilson Renewable Energy Ltd",
+          "ticker": "NSE/BSE: SWSOLAR",
+          "exposure": "direct",
+          "metrics": "Utility-scale solar EPC and O&M contractor; order book and execution are the disclosed operating metrics",
+          "evidence": "Company exchange filings (segment revenue not separately broken out by technology)"
+        },
+        {
+          "name": "Larsen & Toubro Ltd",
+          "ticker": "NSE/BSE: LT",
+          "exposure": "conglomerate",
+          "metrics": "Solar EPC and transmission within a diversified infrastructure order book; solar is a minor segment",
+          "evidence": "Company disclosures; segment attribution estimated [INFERENCE]"
+        },
+        {
+          "name": "Saatvik Green Energy Ltd",
+          "ticker": "NSE/BSE: SAATVIKGL",
+          "exposure": "direct",
+          "metrics": "Module maker (Ambala) building an integrated cell and module plant in Odisha; won a Rs 1,041.6 cr SECI order for 600 MWp of domestic modules",
+          "evidence": "Saatvik Green listing record 26 September 2025; SaurEnergy, 22 September 2026"
+        },
+        {
+          "name": "Vikram Solar Ltd",
+          "ticker": "NSE/BSE: VIKRAMSOLR",
+          "exposure": "direct",
+          "metrics": "9.5 GW module capacity after commissioning the 5 GW Vallam plant; IPO August 2025 at Rs 332, trading near half that level in late 2026",
+          "evidence": "Vikram Solar FY2025-26 annual report; SaurEnergy solar IPO report card, 22 September 2026"
+        },
+        {
+          "name": "Tata Power Company Ltd (Tata Power Solar)",
+          "ticker": "NSE/BSE: TATAPOWER",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell capacity; Tirunelveli ran 2.8 GW of cells and 2.9 GW of modules in December 2025; 10 GW ingot-wafer plant announced, site reported variously as Nellore or Gopalpur with a January 2028 target",
+          "evidence": "SBI Securities renewables report, April 2026; JRST ingot-wafer tracker, October 2026 (site unconfirmed)"
+        }
+      ]
+    },
+    {
+      "id": "ipp",
+      "name": "Generation, PPA & O&M",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Owns the asset and sells electricity under 25-year PPAs; O&M keeps availability up. This is where the operating base and the aftermarket live.",
+      "importDep": "Not applicable to the service; spares and inverters are imported",
+      "concentration": "Consolidating around large IPPs and PSUs; FDRE tariffs Rs 5.25-6.28/kWh against sub-Rs 3/kWh plain solar",
+      "companies": [
+        {
+          "name": "Adani Green Energy Ltd",
+          "ticker": "NSE/BSE: ADANIGREEN",
+          "exposure": "direct",
+          "metrics": "India's largest solar IPP by operating capacity; utility-scale and hybrid pipeline",
+          "evidence": "Company disclosures and JMK Research Q4 2025 RE Report"
+        },
+        {
+          "name": "NTPC Green Energy Ltd",
+          "ticker": "NSE/BSE: NTPCGREEN",
+          "exposure": "direct",
+          "metrics": "Listed November 2024 at Rs 108; central PSU renewable IPP; won 500 MW in SECI's 1,500 MW FDRE auction at Rs 6.00/kWh and 200 MW of standalone BESS at Rs 4.35 lakh/MW/month",
+          "evidence": "JMK Research / IEEFA energy storage update, September 2026; SaurEnergy IPO report card"
+        },
+        {
+          "name": "Tata Power Company Ltd (Tata Power Solar)",
+          "ticker": "NSE/BSE: TATAPOWER",
+          "exposure": "conglomerate",
+          "metrics": "4 GW cell capacity; Tirunelveli ran 2.8 GW of cells and 2.9 GW of modules in December 2025; 10 GW ingot-wafer plant announced, site reported variously as Nellore or Gopalpur with a January 2028 target",
+          "evidence": "SBI Securities renewables report, April 2026; JRST ingot-wafer tracker, October 2026 (site unconfirmed)"
+        },
+        {
+          "name": "JSW Energy Ltd",
+          "ticker": "NSE/BSE: JSWENERGY",
+          "exposure": "direct",
+          "metrics": "Renewable IPP with a large under-construction solar and wind pipeline; Q2 FY27 generation growth cited against module makers' utilisation pressure",
+          "evidence": "ETEnergyworld Q2 FY27 results review, 29 October 2026"
+        },
+        {
+          "name": "ACME Solar Holdings Ltd",
+          "ticker": "NSE/BSE: ACMESOLAR",
+          "exposure": "direct",
+          "metrics": "Listed November 2024 at Rs 289; won 301 MW of SECI FDRE-VII at Rs 6.28/kWh and 750 MW in the August 2026 FDRE round at Rs 6.00/kWh",
+          "evidence": "CERC order in Petition 172/AT/2026, 26 October 2026; JMK Research storage update, September 2026"
+        }
+      ]
+    },
+    {
+      "id": "equip",
+      "name": "Cell, module and wafer line equipment",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Turnkey cell lines (texturing, diffusion, LPCVD, PECVD, ALD, laser, screen printers, co-firing, sorters) and module lines (stringers, layup, laminators, sun simulators, hi-pot).",
+      "importDep": "Total - no Indian OEM at scale; Chinese and European lines dominate, with Indian agents providing installation and spares",
+      "concentration": "Global oligopoly of Chinese turnkey suppliers plus Centrotherm, Applied Materials and Meyer Burger; Indian presence is agency and service (NMTronics, Four-C-Tron, IMC, JRST)",
+      "companies": []
+    },
+    {
+      "id": "consum",
+      "name": "Cell-line consumables, gases & chemicals",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Quartz tubes and boats, graphite and SiC furniture, screen-printing screens, POCl3/BBr3 dopants, silane, ammonia, N2O, TMA, HF/HNO3/KOH, DI water resins, silver and aluminium paste.",
+      "importDep": "Very high - virtually all of it imported, including quartzware and dopant sources",
+      "concentration": "Supplied through import agents and trading houses; no domestic quartzware or dopant-source maker at scale",
+      "companies": []
+    },
+    {
+      "id": "cert",
+      "name": "Testing, BIS certification & ALMM listing",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "IS 14286 / IS-IEC 61730 testing under the Solar Systems, Devices and Components Goods Order 2025, BIS registration, then ALMM List-I/II/III enlistment - the gate every module and cell must pass to be sellable to government-linked projects.",
+      "importDep": "Domestic - NISE and NABL-accredited private labs",
+      "concentration": "A small number of accredited labs; the 12-module sample requirement and BOM-change retesting make it a scheduling bottleneck",
+      "companies": []
+    },
+    {
+      "id": "recycle",
+      "name": "Module recycling & end-of-life",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Recovers glass, aluminium, copper, silver and silicon from end-of-life and manufacturing scrap modules; e-waste rules make it an obligation before it becomes a market.",
+      "importDep": "Not applicable",
+      "concentration": "Nascent and fragmented; capacity is small relative to the 135 GW installed base and its 25-year life",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "module",
+        "short": "Module"
+      },
+      {
+        "id": "cell",
+        "short": "Cell"
+      },
+      {
+        "id": "wafer",
+        "short": "Wafer"
+      },
+      {
+        "id": "glass",
+        "short": "Glass"
+      },
+      {
+        "id": "paste",
+        "short": "Paste"
+      },
+      {
+        "id": "inverter",
+        "short": "Inverter"
+      },
+      {
+        "id": "tracker",
+        "short": "Structure"
+      },
+      {
+        "id": "cables",
+        "short": "Cables"
+      },
+      {
+        "id": "epc",
+        "short": "EPC"
+      },
+      {
+        "id": "ipp",
+        "short": "IPP"
+      },
+      {
+        "id": "bess",
+        "short": "Storage"
+      },
+      {
+        "id": "equip",
+        "short": "Equipment"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Waaree Energies",
+        "ticker": "WAAREEENER",
+        "cells": {
+          "module": "D",
+          "cell": "D",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "D",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "I",
+          "ipp": "I",
+          "bess": "I",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Premier Energies",
+        "ticker": "PREMIERENE",
+        "cells": {
+          "module": "D",
+          "cell": "D",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "I",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Emmvee Photovoltaic",
+        "ticker": "EMMVEE",
+        "cells": {
+          "module": "D",
+          "cell": "D",
+          "wafer": "I",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Adani Enterprises (Adani Solar)",
+        "ticker": "ADANIENT",
+        "cells": {
+          "module": "C",
+          "cell": "C",
+          "wafer": "C",
+          "glass": "C",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Reliance Industries",
+        "ticker": "RELIANCE",
+        "cells": {
+          "module": "C",
+          "cell": "C",
+          "wafer": "C",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Tata Power",
+        "ticker": "TATAPOWER",
+        "cells": {
+          "module": "C",
+          "cell": "C",
+          "wafer": "C",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "C",
+          "ipp": "D",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Vikram Solar",
+        "ticker": "VIKRAMSOLR",
+        "cells": {
+          "module": "D",
+          "cell": "I",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "I",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Saatvik Green Energy",
+        "ticker": "SAATVIKGL",
+        "cells": {
+          "module": "D",
+          "cell": "I",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "D",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Websol Energy System",
+        "ticker": "WEBELSOLAR",
+        "cells": {
+          "module": "D",
+          "cell": "D",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Alpex Solar",
+        "ticker": "ALPEXSOLAR",
+        "cells": {
+          "module": "D",
+          "cell": "D",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Solex Energy",
+        "ticker": "SOLEX",
+        "cells": {
+          "module": "D",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Surana Solar",
+        "ticker": "SURANASOL",
+        "cells": {
+          "module": "D",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Borosil Renewables",
+        "ticker": "BORORENEW",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "D",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Adani Green Energy",
+        "ticker": "ADANIGREEN",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "D",
+          "bess": "I",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "NTPC Green Energy",
+        "ticker": "NTPCGREEN",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "D",
+          "bess": "I",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "JSW Energy",
+        "ticker": "JSWENERGY",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "D",
+          "bess": "I",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "ACME Solar Holdings",
+        "ticker": "ACMESOLAR",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "D",
+          "bess": "I",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Waaree Renewable Technologies",
+        "ticker": "WAAREERTL",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "D",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Sterling & Wilson Renewable",
+        "ticker": "SWSOLAR",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "D",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Larsen & Toubro",
+        "ticker": "LT",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "I",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Hitachi Energy India",
+        "ticker": "POWERINDIA",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "D",
+          "tracker": "-",
+          "cables": "D",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Polycab India",
+        "ticker": "POLYCAB",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "I",
+          "tracker": "-",
+          "cables": "S",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "KEI Industries",
+        "ticker": "KEI",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "S",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Salasar Techno Engineering",
+        "ticker": "SALASAR",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "I",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Servotech Renewable Power",
+        "ticker": "SERVOTECH",
+        "cells": {
+          "module": "-",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "D",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      },
+      {
+        "company": "Hindalco Industries",
+        "ticker": "HINDALCO",
+        "cells": {
+          "module": "S",
+          "cell": "-",
+          "wafer": "-",
+          "glass": "-",
+          "paste": "-",
+          "inverter": "-",
+          "tracker": "-",
+          "cables": "-",
+          "epc": "-",
+          "ipp": "-",
+          "bess": "-",
+          "equip": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Polysilicon and wafers — 0 GW polysilicon, 2-8 GW of wafers against 272 GW of modules",
+      "risk": "Every Indian cell line, and therefore every DCR module, rests on imported wafers: about 38 GW of wafers worth US$388.5 mn came from China in FY2025-26, and China holds about 97% of world wafer and 93% of polysilicon capacity. There is no alternate qualified source at scale and no domestic production to fall back on. Resilience class: STRUCTURAL today, YEARS for the first commercial polysilicon (Adani guides 2028, Reliance is at wafer-pilot stage, Tata targets 2028).",
+      "oppTitle": "A guaranteed 15 GW market from 2028",
+      "opp": "ALMM List-III does not merely permit localisation, it manufactures the demand: from 1 June 2028 List-I modules must use List-II cells made with List-III wafers, and the list is only issued once three independent units offer 15 GW combined. That converts the hardest node in the chain into a protected 15-30 GW market. The MNRE polysilicon PLI (about 10 GW, proposed August 2026) subsidises the head of the chain. The companies positioned to capture it are the three that have already committed capital - Adani (2 GW ingot-wafer running, polysilicon 2028), Reliance (wafer pilot July 2026, 10 GW HJT cells) and Tata Power (10 GW announced) - plus Emmvee, whose 9 GW ingot-wafer plan at Rs 5,000-5,500 cr is explicitly conditional on ALMM-III clarity."
+    },
+    {
+      "title": "Domestic cells — 36.9 GW listed against 228 GW of modules, 70% DCR premium",
+      "risk": "ALMM List-II made domestic cells mandatory for most projects from 1 June 2026, but only 36.9 GW is listed against 228 GW of modules and about 65 GW of annual demand. The result is a 70-75% price premium on DCR modules, 90% cell utilisation, and a 37-38% higher system cost that lands on developers and discoms. Cell supply is now the binding constraint on the entire Indian market - and the premium is the single largest policy-created margin in the chain. Resilience class: MONTHS - the shortage is real but temporary.",
+      "oppTitle": "The most profitable node, with a visible expiry date",
+      "opp": "The cell layer is where the money currently is: Premier ran cells at 99% utilisation on a 30.5% operating margin while module lines ran at 55%, and every large module maker is racing to integrate backwards - Emmvee 2.94 to 8.9 GW, Waaree 5.4 GW, Adani to 10 GW, Reliance 10 GW, Vikram and Saatvik building first lines. Cell capacity went from 32 GW to 57 GW in nine months and Mercom warned in November 2026 that cells may follow modules into oversupply. The opportunity is real but dated: the DCR premium is a 2026-28 window, and the winners will be those who qualify a TOPCon or HJT line before it closes."
+    },
+    {
+      "title": "Metallisation paste — at least 20% of TOPCon cell cost, 100% imported",
+      "risk": "Silver front and rear paste and aluminium paste form every cell contact, and no Indian formulator exists at scale: DK Electronic Materials, DuPont, Heraeus, Monocrystal and Giga Solar supply the market, with DKEM embedded across Adani, Premier, Waaree, Tata, Emmvee, Saatvik and Alpex. Indian lines also consume more silver per cell (85-100 mg) than Chinese lines (70-80 mg), so the cost penalty is both price and yield. Resilience class: MONTHS to requalify a paste on a qualified line, YEARS to build domestic formulation.",
+      "oppTitle": "A formulation business, not a fab",
+      "opp": "Paste is a chemistry and qualification business with a fraction of the capex of a cell line and a captive, growing customer base: cell capacity is heading from 57 GW toward 100 GW, and every GW consumes paste worth roughly Rs 40-60 cr. The routes in are a technology JV with a paste house (DKEM is already hiring India R&D and looking for local manufacturing), or a silver-reduction play - low-silver and silver-coated-copper pastes, which cut the bill of materials rather than the import line. This is the highest-value node in the chain with no listed Indian exposure at all."
+    },
+    {
+      "title": "Solar glass — 20 GW domestic against about 71.5 GW of module-equivalent demand",
+      "risk": "Glass is 0.0292 US$/Wp, the largest BOM line after the cell, and India covers roughly a third of its need: 2,600 TPD of domestic capacity against 11,000 TPD of demand, a 8,400 TPD gap. China was 66% and Malaysia 22% of FY26 glass imports. A solar glass furnace is an 18-24 month, high-thermal-capital build that cannot be switched on to meet a demand spike. Resilience class: MONTHS for a price spike, YEARS for capacity.",
+      "oppTitle": "The best-margin BOM node in India",
+      "opp": "Borosil Renewables earned a 30.5% operating margin on 46 days of net working capital in FY26 while module makers earned 17-18% - a component maker out-earning its customers. Its 600 TPD expansion (Rs 950 cr) takes capacity to 1,600 TPD or about 10.5 GW of module equivalent, and the domestic base is forecast to reach 7,900 TPD (50 GW) by March 2027 and 70 GW-equivalent by March 2028 - still short of demand. Vishakha Renewables is scaling four components at Mundra and Gold Plus and Triveni are adding glass. The gap is structural, the tariff wall exists, and this is the one BOM node with a listed, profitable pure-play."
+    },
+    {
+      "title": "Cell-line equipment and consumables — no Indian OEM, no Indian quartzware",
+      "risk": "Every diffusion furnace, LPCVD, PECVD, ALD, screen printer, co-firing furnace and sorter in an Indian cell line is imported, mostly from Chinese turnkey suppliers, with European options (Centrotherm, Applied Materials, Meyer Burger) at a premium. Quartz tubes and boats, graphite and SiC furniture, dopant sources (POCl3, BBr3), process gases and printing screens are imported too. CEEW puts Indian cell capex at almost double China's largely because of this. Resilience class: YEARS - equipment supply is a technology-transfer problem, not a financing one.",
+      "oppTitle": "Service, spares and retrofit is the realistic entry",
+      "opp": "Building a diffusion furnace OEM from scratch is not a five-year project; servicing 57 GW of installed lines is. Indian agents and integrators - NMTronics (about 2 GW of module-line equipment installed), Four-C-Tron, IMC and JRST - already earn the installation, spares and consumables annuity on imported tools, and the recurring consumable basket (quartzware, screens, graphite, dopants) is the most addressable slice. The strategic prize is a domestic quartzware and graphite hot-zone supplier serving both solar and semiconductor lines, which no Indian company currently does at scale."
+    },
+    {
+      "title": "Inverters — Sungrow, TBEA and Sineng hold 65% of shipments, no ALMM equivalent",
+      "risk": "About 45 GW of nominal inverter capacity sits in India but it is largely final assembly of imported IGBT platforms; central inverters above 1 MW, grid-forming units and SiC-based high-density platforms are almost entirely imported. The top three foreign suppliers held 65% of Q3 2026 shipments and 87% of the central-inverter segment, and because ALMM has no inverter list, procurement defaults to price and origin. A 20% basic customs duty is the only lever. Resilience class: MONTHS to shift assembly, YEARS to localise the power semiconductor.",
+      "oppTitle": "The next policy-created market, before the rule arrives",
+      "opp": "India is reported to be considering local-content rules for inverters - the single largest un-priced policy catalyst in the chain, because it would replicate for inverters what ALMM did for modules. Waaree has opened a 3.05 GW inverter plant in Gujarat (4.15 GW planned), Hitachi Energy India and Servotech hold about 1.5 GW and 1 GW, and Polycab already ships 6% of string inverters. The company that gets qualified capacity in place before a domestic-content rule is notified captures the same margin step-change module makers saw in 2021-23. The deeper prize is IGBT and SiC module packaging, where India has no presence."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Cell fabrication (domestic, DCR-compliant)",
+      "share": 26,
+      "leaks": false,
+      "note": "The largest pool in 2026 because ALMM List-II manufactured scarcity: 36.9 GW listed against 228 GW of modules, about 90% utilisation, and a 70-75% DCR premium. Premier's 30.5% operating margin is the marker. Imported wafers and paste take a large slice of the gross value, so the domestic value-add is narrower than the revenue suggests - and the pool has a visible expiry as cell capacity scales toward 100 GW."
+    },
+    {
+      "name": "Module assembly & integration",
+      "share": 18,
+      "leaks": false,
+      "note": "About a fifth of profit on by far the largest revenue base, but the pool most at risk: 272 GW of capacity against 65-70 GW of demand, 54% utilisation at the leaders and 35-40% across the base, and operating margins already compressing (Waaree 23.2% to 17.8% year on year). New entrants without captive cells are the most exposed."
+    },
+    {
+      "name": "Power generation, PPA & O&M equity returns",
+      "share": 16,
+      "leaks": false,
+      "note": "The most durable pool - 25-year PPAs, and FDRE/RTC tariffs of Rs 5.25-6.28/kWh that pay for firmness rather than electrons. Captured by IPPs and PSUs, not by manufacturers, and it grows with the installed base rather than with new-build."
+    },
+    {
+      "name": "BOM components — glass, encapsulant, frame, ribbon, junction box",
+      "share": 13,
+      "leaks": true,
+      "note": "The best-margin manufacturing pool in India: Borosil earns about 30.5% operating margin on glass while its customers earn 17-18% on modules. Junction boxes (153 GW), frames (66 GW) and ribbon (54 GW) are largely localised; glass (20 GW) and encapsulant resin still leak to China, Malaysia, Vietnam and Thailand. Total domestic BOM market about US$3.6 bn, forecast US$7.8 bn by March 2028."
+    },
+    {
+      "name": "Inverters & power electronics",
+      "share": 9,
+      "leaks": true,
+      "note": "Captured offshore by Sungrow, TBEA and Sineng - 65% of shipments, 87% of central inverters. Indian assembly is thin-margin and import-dependent, and the IGBT/SiC content leaves the country entirely. The clearest unclaimed localisation pool in the chain."
+    },
+    {
+      "name": "EPC & construction",
+      "share": 7,
+      "leaks": false,
+      "note": "Domestic and competitive, with thin margins and heavy working capital. The pool absorbs module price swings and is the layer that actually converts policy into steel in the ground."
+    },
+    {
+      "name": "O&M, spares & aftermarket services",
+      "share": 5,
+      "leaks": false,
+      "note": "Recurring and growing with a 135-163 GW installed base; inverter replacement at year 10-12 is the next large wave. Formal service contracts are displacing ad-hoc maintenance, but the inverter and module spares themselves are imported."
+    },
+    {
+      "name": "Battery energy storage integration",
+      "share": 4,
+      "leaks": true,
+      "note": "Growing fast because FDRE, RTC and peak-supply tenders make storage mandatory, but the value sits in imported LFP cells at US$61-66/kWh landed; Indian capture is pack assembly, PCS, controls and integration. No listed Indian cell maker at scale."
+    },
+    {
+      "name": "Recycling & end-of-life recovery",
+      "share": 2,
+      "leaks": false,
+      "note": "The smallest pool today and the only one that grows with the installed base rather than with new-build. Glass, aluminium and copper recovery is commercial; silver and silicon recovery is not yet. No listed player."
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 3,
+    "competitive": 2,
+    "value_chain": 2,
+    "capital": 2,
+    "technology": 2,
+    "cycle": 3,
+    "valuation": 3,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Operating margins are strongly bifurcated by node - Premier 30.5% on cells, Borosil 30.5% on glass, Waaree 17.8% and falling on modules, EPC thin - and the best margins are policy-created rather than structural. Industry-wide, 35-40% utilisation (IEEFA) means most installed capital earns nothing. 3, not 4: returns exist but they are concentrated in one node with a visible expiry, and the value added is capped by imported wafers, paste and equipment.",
+    "opportunity": "Demand is real and large - 65-70 GW a year against 135-163 GW installed, growing to about 80 GW by FY2030, with 17-22 GW a year of additional upside from data centres, green hydrogen and exports. But 272 GW of module capacity means volume growth does not translate into value growth, and nominal module prices fell about 19% between December 2025 and April 2026. 3: the growth is certain, the value capture is not.",
+    "competitive": "The module stage has no moat at all - 190 ALMM units, 38% of Q3 2026 additions from new entrants, no switching cost and standardised equipment. Moats exist only where policy or process creates them: cell concentration (top five about two-thirds of 57 GW), a domestic glass duopoly, DKEM in paste, and three foreign inverter suppliers at 65%. 2: most of the industry competes on a protected price rather than on capability.",
+    "value_chain": "India holds module assembly (overbuilt), cell fabrication (scaling) and EPC, and holds almost nothing above them: zero polysilicon, 2-8 GW of wafers, no paste, no cell-line equipment, thin inverter content. About 38 GW of wafers and the entire metallisation and equipment basket are imported. 2, not 1, because the cell and BOM layers are genuinely moving onshore and ALMM List-III creates a dated market for wafers.",
+    "capital": "Module lines need only Rs 150-170 cr/GW and commission in 8-15 months, which is exactly why the glut happened; cell lines need Rs 500-700 cr/GW and Indian capex runs near double China's (CEEW). PLI commits Rs 24,000 cr and 48,337 MW of awards, and the leaders carry net cash (Waaree -0.2x net debt to equity, ROCE 28.7%), but working capital and stranded-asset risk are rising. 2: capital is available, the return on it is not.",
+    "technology": "The industry has largely finished the PERC-to-TOPCon migration and is beginning HJT (Reliance 10 GW, 1.24 GW ALMM-listed), but the process know-how, the tools and the consumables are all bought in. Indian R&D is thin, efficiency leadership sits in China, and CEEW documents a persistent cost gap on capex and consumables. 2: capable adopters, not technology creators.",
+    "cycle": "Two cycles running in opposite directions inside one industry: the module stage is at a cyclical trough (54% utilisation at the leaders, 35-40% across the base, margins compressing) while the cell stage is at a policy-driven peak (90% utilisation, 70% DCR premium). Mercom's November 2026 warning that cells may follow modules into surplus argues the cell peak is late-cycle. 3: mixed, and the spread between the two stages is the trade.",
+    "valuation": "The 2026 de-rating has been severe and uneven: Vikram Solar trades near half its Rs 332 IPO price, Solarworld about -60%, Saatvik about -12%, while Waaree at about Rs 2,432 is still roughly +60% on its Rs 1,503 IPO and Premier about double its issue price. The market is separating integrated, cash-generative manufacturers from assemblers. 3: the glut is partly priced, but the DCR premium that funds current earnings is a policy variable, so normalised multiples are not obviously cheap.",
+    "risk": "Resilience is low. The industry's profitability rests on three policy settings (ALMM List-II, DCR, the DCR premium), its inputs rest on one country (China for wafers, paste, glass, equipment, storage cells), it is overbuilt by 3.5x at the module stage, and its export valve has been closing (US Section 232, CVD/ADC - Waaree deemed 3 GW of orders cancelled). Add 31 December 2026 and 1 June 2028 as dated regulatory cliffs. 2: a policy-dependent, import-dependent, overcapacity industry."
+  },
+  "scoreAsOf": "2026-12-01",
+  "footnote": "Phase 1 of a phased dissection. Industry-level figures come from industry and official sources (MNRE parliamentary answers, PIB, CEA, JMK Research, Mercom, IEEFA, CEEW, CSE, SAMA, CRISIL, India Ratings, SBI Securities, OPIS) and are dated in the metric bullets; company figures are as reported in the latest filings (Q2 FY27 for Waaree, Q2 FY26 for Premier where noted) and are labelled in the evidence lines. Capacity figures are nameplate and are not output: announced, commissioned and operating capacity are different things and are distinguished wherever the source allows. Where sources conflict (module capacity 213-272 GW depending on ALMM versus total basis; wafer capacity 2 GW per CSE/MNRE versus 8.12 GW per JMK; CY2025 additions 36.6 GW Mercom versus 37.9 GW JMK) the range is shown and never averaged. Data labels: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market research and commentary, [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [UNAVAILABLE], [CONFLICTING DATA]. Coverage is 9 of 9 categories. Company mapping universe: NSE/BSE only, all exposures including minor conglomerate segments, foreign and private players noted as context in the digest but excluded from the mapped universe. Related entry (owner-requested cross-link): Power Transmission (Grid) — India, which covers the evacuation, transformer and switchgear layer this industry connects into; no parent/child lineage applies, so neither derived_from nor drill_downs is used.",
+  "derived_from": null,
+  "drill_downs": []
+}
