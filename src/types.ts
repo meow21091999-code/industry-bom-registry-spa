@@ -72,7 +72,9 @@ export interface MatrixColumn {
 export type MatrixCell = 'D' | 'I' | 'S' | 'C' | '-'
 
 export interface MatrixRow {
-  company: string
+  /** the entries have used both spellings; the component accepts either */
+  company?: string
+  name?: string
   ticker?: string
   cells: Record<string, MatrixCell>
 }

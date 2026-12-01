@@ -81,6 +81,9 @@ for (const file of files) {
       if (!nodeIds.has(col.id)) errors.push(at(`matrix column "${col.id}" is not a node id`))
     }
     for (const row of data.matrix.rows ?? []) {
+      if (!row.company && !row.name) {
+        errors.push(at(`matrix row has neither "company" nor "name" — it would render blank`))
+      }
       for (const [k, v] of Object.entries(row.cells ?? {})) {
         if (!['D', 'I', 'S', 'C', '-'].includes(v)) errors.push(at(`matrix cell ${row.company}/${k} = "${v}" is invalid`))
       }

@@ -11,7 +11,10 @@ const CELL_CLASS: Record<MatrixCell, string> = {
 export default function Matrix({
   matrix,
 }: {
-  matrix: { columns: { id: string; short: string; name?: string }[]; rows: { company: string; ticker?: string; cells: Record<string, MatrixCell> }[] }
+  matrix: {
+    columns: { id: string; short: string; name?: string }[]
+    rows: { company?: string; name?: string; ticker?: string; cells: Record<string, MatrixCell> }[]
+  }
 }) {
   if (!matrix?.columns?.length) return null
   return (
@@ -29,10 +32,10 @@ export default function Matrix({
             </tr>
           </thead>
           <tbody>
-            {matrix.rows.map((r) => (
-              <tr key={r.company}>
+            {matrix.rows.map((r, i) => (
+              <tr key={`${r.company ?? r.name ?? 'row'}-${i}`}>
                 <td>
-                  {r.company}
+                  {r.company ?? r.name ?? '—'}
                   {r.ticker ? (
                     <>
                       {' '}
