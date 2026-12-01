@@ -117,7 +117,7 @@
         "EPR target step-ups on 1 April each year: 20% from FY27, 40% from FY29, 50% from FY31 — each step is a cost event for every producer of base oil or lubricating oil.",
         "Two-wheeler EV share, 6.2% of new sales in 2025 — the single fastest-moving threat to the largest volume pool.",
         "Base oil price direction: a fall helps consumers and hurts inventory-holding traders; Savita's PBT fell from ₹267 cr to ₹166 cr in FY25 on exactly this.",
-        "Additive localisation — Lubrizol's expanded Turbhe plant and a new Chhatrapati Sambhaji Nagar facility aimed at India, Middle East and Africa."
+        "Additive localisation — Lubrizol has secured additional capacity at Turbhe and suspended its ~$200 mn Chhatrapati Sambhaji Nagar plant in August 2026, so the localisation is incremental, not greenfield."
       ]
     }
   ],
@@ -1287,7 +1287,7 @@
       "title": "Additive DI packages — a four-firm global oligopoly",
       "risk": "Lubrizol, Infineum, Chevron Oronite and Afton hold over 80% of world additive capacity across 31 plants. India imported ₹2,871 cr of HS 38112100 in FY26 (76,426 t, +12.4%), 42.4% of it from Singapore. Requalification of a substitute package against an OEM specification takes months to years, so there is no short-run substitute. Resilience: YEARS.",
       "oppTitle": "The localisation prize is the chemistry, not the blending",
-      "opp": "Two plants of scale exist — Indian Additives Ltd (CPCL/Chevron Oronite, Manali) and Lubrizol India — and both run on foreign technology licences with 55–60% of raw material imported. Every incremental tonne made here substitutes a $4.4/kg import. Lubrizol's expanded Turbhe plant plus a new Chhatrapati Sambhaji Nagar facility aimed at India, the Middle East and Africa show the licensors themselves expect Indian demand to justify local capacity. The investable gap is stark: no additive maker is separately listed, so the listed universe can only reach this node through CPCL's 50% JV stake."
+      "opp": "Two plants of scale exist — Indian Additives Ltd (CPCL/Chevron Oronite, Manali) and Lubrizol India — and both run on foreign technology licences with 55–60% of raw material imported. Every incremental tonne made here substitutes a $4.4/kg import. Lubrizol has invested about $350 mn in India since 2023 and expanded Turbhe, though it suspended the ~$200 mn Chhatrapati Sambhaji Nagar plant in August 2026 — the licensors expect Indian demand to justify local capacity, but they are adding it in debottlenecking steps rather than greenfield ones. The investable gap is stark: no additive maker is separately listed, so the listed universe can only reach this node through CPCL's 50% JV stake."
     },
     {
       "title": "Base oil — record demand against flat domestic output",
@@ -1387,5 +1387,16 @@
     "risk": "Four live exposures: 100% dependence on imported additive technology, over 3 MMT of base oil imports, a legislated EPR cost curve stepping to 50% by FY31, and two- and three-wheeler electrification already at 6.2% of new sales in the largest volume pool. Balanced against that, over 90% of the 2030 vehicle parc will still contain an ICE and industrial oils carry no EV exposure. Score 2 — below average resilience, not distressed."
   },
   "scoreAsOf": "2026-12-01",
-  "footnote": "Method: recursive BOM decomposition of the Indian lubricants industry, breadth-first Phase 1, with the India localisation lens ON. Industry-level figures come from industry sources first — Ministry of Petroleum & Natural Gas consumption data, DGCI&S trade data, FICCI–RECEIC–Deloitte, ICIS, Kpler/GTT and Argus — with company filings used only for company-level facts and for figures the company frames as industry estimates. Scope boundaries are stated beside every market-size figure: the 4.80 MMT consumption series includes process oils, while the 3.01 billion litre and USD 6,445 Mn series cover finished lubricants only, so they are shown side by side and never added. Data labels: [REPORTED] directly reported by a named source and date; [CALCULATED] arithmetic shown; [DERIVED] logically derived; [INFERENCE] analytical inference; [UNAVAILABLE] no reliable figure. Company-node exposures are [REPORTED] where a filing discloses the segment and [INFERENCE] where the attribution is estimated; every company in the map is listed on NSE or BSE as of 1 December 2026. Materiality threshold: a node counts as direct or indirect exposure where it is at least ~5% of the listed entity's revenue or where a material committed capacity is disclosed; below that the company is marked conglomerate. Nothing here is investment advice."
+  "footnote": "Method: recursive BOM decomposition of the Indian lubricants industry, breadth-first Phase 1, with the India localisation lens ON. Industry-level figures come from industry sources first — Ministry of Petroleum & Natural Gas consumption data, DGCI&S trade data, FICCI–RECEIC–Deloitte, ICIS, Kpler/GTT and Argus — with company filings used only for company-level facts and for figures the company frames as industry estimates. Scope boundaries are stated beside every market-size figure: the 4.80 MMT consumption series includes process oils, while the 3.01 billion litre and USD 6,445 Mn series cover finished lubricants only, so they are shown side by side and never added. Data labels: [REPORTED] directly reported by a named source and date; [CALCULATED] arithmetic shown; [DERIVED] logically derived; [INFERENCE] analytical inference; [UNAVAILABLE] no reliable figure. Company-node exposures are [REPORTED] where a filing discloses the segment and [INFERENCE] where the attribution is estimated; every company in the map is listed on NSE or BSE as of 1 December 2026. Materiality threshold: a node counts as direct or indirect exposure where it is at least ~5% of the listed entity's revenue or where a material committed capacity is disclosed; below that the company is marked conglomerate. Nothing here is investment advice.",
+  "derived_from": null,
+  "drill_downs": [
+    {
+      "slug": "re-refining-india",
+      "label": "Used-Oil Re-Refining, RRBO & EPR — India"
+    },
+    {
+      "slug": "lubricant-additives-india",
+      "label": "Lubricant Additive Packages — India"
+    }
+  ]
 }

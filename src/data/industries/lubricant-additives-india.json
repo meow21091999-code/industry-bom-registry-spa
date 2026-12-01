@@ -1,0 +1,618 @@
+{
+  "slug": "lubricant-additives-india",
+  "title": "Lubricant Additive Packages — India",
+  "sector": "Specialty Chemicals",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-01",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research — India universe (NSE/BSE company map)",
+  "depth": "DEPTH-FIRST — full recursive decomposition of the additive node promoted from lubricants-india",
+  "summary": "Lubricant additives are the smallest and most valuable thing in a lubricant: about a tenth of the mass and roughly a third of the material cost, and the entire performance specification sits inside them. Globally the business is a four-firm oligopoly — Lubrizol, Infineum, Chevron Oronite and Afton — holding over 80% of capacity across 31 plants. India imports 76,426 tonnes of prepared additive a year worth ₹2,871 crore, growing 9.1% a year in volume, and manufactures only through two plants: Indian Additives Ltd at Manali, a 50:50 CPCL–Chevron Oronite joint venture running at 85% utilisation, and Lubrizol India at Turbhe, a 37-acre site making more than 150 products. Both run on licensed technology and import the majority of their own raw material. The investable gap is stark — no additive maker is separately listed on NSE or BSE, and the only listed pure-play exposure in the whole chain is a polyisobutylene supplier feeding the dispersant chemistry.",
+  "metrics": [
+    {
+      "val": "₹2,871 cr",
+      "label": "Additive import bill, FY26",
+      "sub": "76,426 t · +12.4% YoY · volume up 9.1% a year since FY21",
+      "tone": "gold",
+      "bullets": [
+        "Import value of HS 38112100 — prepared additives for oil lubricants containing petroleum oil — CIF, financial year 2025-26.",
+        "Source: DGCI&S Export Import Data Bank, published 14 November 2026. Import volume rose from 49,350 t in FY21 to 76,426 t in FY26.",
+        "Concentration is extreme: Singapore supplies 42.4% of the bill, the USA 21.5% and Belgium 9.3%.",
+        "Unit value around $4.4/kg against base oil near $1.1/kg — the price of chemistry against the price of a hydrocarbon."
+      ]
+    },
+    {
+      "val": ">80%",
+      "label": "World capacity held by four firms",
+      "sub": "Lubrizol · Infineum · Chevron Oronite · Afton · 31 plants",
+      "tone": "high",
+      "bullets": [
+        "Share of global lubricant additive capacity held by the big four, per S&P Global Commodity Insights, December 2024.",
+        "Plant count from Kline's 2022 ranking: Lubrizol 9, Afton 8, Infineum 8, Oronite 6 — 31 in total, with over 20 smaller component suppliers behind them.",
+        "All four have plants in Singapore, which is why Singapore is India's largest additive source.",
+        "Three of the four are headquartered in the United States, making the US a large net exporter of additives."
+      ]
+    },
+    {
+      "val": "57,000 MTPA",
+      "label": "Indian Additives installed capacity",
+      "sub": "85% utilisation in H1 FY25 · up from 55,000 MTPA in FY24",
+      "tone": "default",
+      "bullets": [
+        "Installed blending capacity of Indian Additives Ltd at Manali, Chennai, raised from 55,000 MTPA in FY24 to 57,000 MTPA in H1 FY25.",
+        "Utilisation was 68–77% across the three years to FY24, then 77% in FY24 and about 85% in H1 FY25 — capacity is now tight.",
+        "A proposed expansion within the existing 23.6-acre Manali site is on file at ₹274.4 crore, applied for 14 May 2025; as of 24 November 2026 it sits at initial checks.",
+        "TNPCB consents the site for 60,000 MT/year of lubricating oil packages — the headroom above installed blending capacity."
+      ]
+    },
+    {
+      "val": "55–60%",
+      "label": "Share of raw material that IAL imports",
+      "sub": "technology licensed in, feedstock bought in, price fixed by tender",
+      "tone": "high",
+      "bullets": [
+        "Proportion of raw material requirement imported by Indian Additives, per CARE Ratings, February 2025.",
+        "Gross margin ranged 17–28% and PBILDT 3–12% over the five years to FY24, driven by crude-linked input volatility.",
+        "About 32% of FY24 sales went to government-owned entities on 9–15 month fixed-price tenders, so cost increases cannot be passed through within the contract.",
+        "The company does not hedge its foreign-exchange exposure."
+      ]
+    },
+    {
+      "val": "~10% / ~33%",
+      "label": "Additive share of mass vs material cost",
+      "sub": "a tenth of the volume carries a third of the cost — and all of the specification",
+      "tone": "default",
+      "bullets": [
+        "Typical treat rate for an engine-oil DI package is around 10% of finished mass.",
+        "At the HS 381121 import unit value of ~$4.4/kg against base oil near $1.1/kg, additives work out at roughly 29–34% of material cost [CALCULATED].",
+        "The package, not the base oil, determines whether the product meets API SP, ACEA C-series or a specific OEM specification.",
+        "That mismatch between mass share and value share is the whole reason this node captures disproportionate profit."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "bullets": [
+        "Additives are the chemistry that turns base oil into a specified lubricant — detergents, dispersants, anti-wear, friction modifiers, VI improvers, pour-point depressants and inhibitors, sold as a single tested DI package.",
+        "Globally a four-firm oligopoly with over 80% of capacity; in India, two plants of scale, both on foreign licences — Indian Additives at Manali (CPCL/Chevron Oronite) and Lubrizol India at Turbhe.",
+        "India imports ₹2,871 crore of prepared additive a year and manufactures a minority of what it consumes, so the highest-value node in the lubricant chain is also the most import-dependent."
+      ]
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Technology — the chemistry is licensed, not developed, in India. Resilience: STRUCTURAL for the domestic industry.",
+        "Raw material — IAL imports 55–60% of its feedstock; intermediates like polyisobutylene derivatives and speciality alkyl phenols are only partly available locally. Resilience: MONTHS.",
+        "Engine bench testing — approving a new package requires fired-engine sequence tests, most of which are run outside India. Resilience: MONTHS to YEARS.",
+        "Capacity — IAL is at ~85% utilisation with its expansion still at initial-checks stage, and Lubrizol has secured extra Turbhe capacity instead of building the planned Aurangabad plant. Resilience: MONTHS.",
+        "Customer concentration — IAL's ten-to-twelve customers are the entire Indian lubricants industry, and its top five are the majority of sales. Resilience: MONTHS."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "The DI package is the richest pool in the chain — roughly a third of a lubricant's material cost from a tenth of its mass, at margins the blending layer cannot earn.",
+        "That pool is earned almost entirely offshore: four firms capture it, three of them US-headquartered, and Singapore alone takes 42% of India's spend.",
+        "The domestic manufacturing pool is small and structurally subordinate — IAL earns 3–12% PBILDT while its licensor earns the technology rent.",
+        "Component chemistry is the one place an Indian company can own something: polyisobutylene, made by a listed Indian supplier, is the backbone of the dispersant that every package needs.",
+        "Localisation is happening but slowly and from the licensors' side — Lubrizol has invested about $350 million in India since 2023 and expanded Turbhe, which is capacity for the region rather than a transfer of technology.",
+        "The pool nobody has claimed: no Indian company manufactures a DI package independently of a foreign licence, so the specification rent leaves the country with every tonne."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Import volume grew from 49,350 t in FY21 to 76,426 t in FY26 — a 9.1% annual CAGR [CALCULATED from DGCI&S series], well ahead of the 2–4% volume growth of the lubricants market itself.",
+        "Value grew faster still: ₹1,380 cr in FY21 to ₹2,871 cr in FY26, a 15.8% CAGR [CALCULATED], reflecting both volume and the shift to higher-specification packages.",
+        "Last year alone: volume +12.4% and value +12.1% [CALCULATED from the FY25 and FY26 figures].",
+        "Additives outgrow lubricants because treat rates rise with specification — BS-VI, longer drains and thinner viscosities all need more chemistry per litre.",
+        "All figures nominal; no deflator exists for additive packages, so real growth is [UNAVAILABLE]."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "Indian Additives' ₹274.4 crore Manali expansion — filed May 2025, still at initial checks in November 2026; approval is the trigger for domestic capacity to rise.",
+        "Lubrizol's Aurangabad plant: announced July 2024 at ~$200 million on 120 acres, then suspended in August 2026 with capacity instead secured at Turbhe — a live fact that reverses the earlier localisation narrative.",
+        "The step-up in Indian base-oil quality (Group II/III from Haldia, Koyali, Mumbai) which changes which packages blenders need.",
+        "Two-wheeler electrification, which eventually shrinks the largest single package category.",
+        "Any move by an Indian chemical company into polyisobutylene derivatives or alkyl phenols, which would be the first genuine backward step."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  L0[\"Lubricant additive packages — India<br/>₹2,871 cr imports, FY26\"]\n  L0 --> DI[\"DI packages\"]\n  L0 --> CP[\"Additive components\"]\n  L0 --> CH[\"Specialty chemicals & intermediates\"]\n  L0 --> PL[\"Indian additive plants\"]\n  L0 --> RD[\"Formulation R&D & bench testing\"]\n  DI --> DI1[\"Passenger car packages\"]\n  DI --> DI2[\"Heavy-duty diesel packages\"]\n  DI --> DI3[\"Two-wheeler / JASO packages\"]\n  DI --> DI4[\"Industrial & marine packages\"]\n  CP --> CP1[\"Detergents — sulfonate, phenate, salicylate\"]\n  CP --> CP2[\"Dispersants — PIBSA / PIB amine\"]\n  CP --> CP3[\"ZDDP anti-wear\"]\n  CP --> CP4[\"VI improvers — OCP, PMA\"]\n  CP --> CP5[\"Pour-point depressants, antifoam, inhibitors\"]\n  CH --> CH1[\"Polyisobutylene\"]\n  CH --> CH2[\"Alkyl phenols, calcium hydroxide\"]\n  CH --> CH3[\"Phosphorus pentasulphide, sulphur\"]\n  CH --> CH4[\"Molybdenum & boron chemistry\"]\n  PL --> PL1[\"Indian Additives, Manali — 57,000 MTPA\"]\n  PL --> PL2[\"Lubrizol India, Turbhe — 150+ products\"]\n  RD --> RD1[\"Engine sequence tests — mostly abroad\"]\n  RD --> RD2[\"Blend testing centre, Turbhe\"]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Base chemicals** — polyisobutylene, alkyl phenols, calcium hydroxide, sulphur, phosphorus pentasulphide, molybdenum compounds, boron sources, and the base oil that carries them. Some are made in India; most high-value intermediates are not.",
+      "suppliers": "Kothari Petrochemicals (PIB, 48,000 MTPA) is the notable Indian supplier; the rest is imported."
+    },
+    {
+      "tier": "Component synthesis",
+      "body": "**Individual chemistries** — sulphonation for detergents, Mannich and alkylation for phenates and salicylates, PIBSA formation for dispersants, phosphosulphurisation for ZDDP, polymerisation for VI improvers.",
+      "suppliers": "The big four make most components captively; over 20 smaller component suppliers serve the rest."
+    },
+    {
+      "tier": "Package formulation",
+      "body": "**The DI package** — components blended and balanced into a single product tuned to a specification. This is the IP layer: the ratio, the interactions and the approval history.",
+      "suppliers": "Lubrizol, Infineum, Chevron Oronite, Afton — over 80% of world capacity."
+    },
+    {
+      "tier": "Approval",
+      "body": "**Specification and OEM sign-off** — API, ACEA and JASO categories plus each vehicle maker's own engine and field tests. An unapproved package cannot be sold into a warranty-protected vehicle.",
+      "suppliers": "Standards bodies and OEM technical centres; bench testing concentrated in a few laboratories worldwide."
+    },
+    {
+      "tier": "Indian manufacture",
+      "body": "**Local blending under licence** — Indian Additives at Manali and Lubrizol India at Turbhe make packages for the Indian market using licensed technology and largely imported feedstock.",
+      "suppliers": "CPCL/Chevron Oronite 50:50; IOCL/Lubrizol 50:50."
+    },
+    {
+      "tier": "Customer",
+      "body": "**Lubricant blenders** — the entire Indian lubricants industry, from Castrol and Gulf to the three OMCs, buying packages and adding base oil.",
+      "suppliers": "Castrol, Gulf, Veedol, GP Petroleums, Savita, Apar, IOCL (Servo), BPCL (MAK), HPCL (HP)."
+    },
+    {
+      "tier": "Aftermarket",
+      "body": "**Requalification and reformulation** — every specification change or base-oil grade change forces a package re-approval, which is the recurring revenue that keeps the licensor in the relationship.",
+      "suppliers": "The big four, through their technology and testing services."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "additives",
+      "name": "Lubricant additive packages (India)",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The chemistry that gives a lubricant its specification — performance, protection, drain interval and emissions compliance — supplied to Indian blenders as tested DI packages.",
+      "importDep": "High — ₹2,871 cr imported in FY26",
+      "concentration": "Four-firm global oligopoly; two domestic plants",
+      "companies": []
+    },
+    {
+      "id": "di",
+      "name": "DI packages — detergent-inhibitor blends",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The formulated product a blender actually buys. Owning the package means owning the specification; buying it means the blender is a mixer with a brand.",
+      "importDep": "Total at the technology level",
+      "concentration": "Four firms, over 80% of world capacity",
+      "companies": []
+    },
+    {
+      "id": "pcmo_pkg",
+      "name": "Passenger car and light-duty packages",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The premium automotive package — tuned for thinner 0W/5W grades, turbo protection and longer drains under API SP and ILSAC GF-6.",
+      "importDep": "High",
+      "concentration": "Big four",
+      "companies": []
+    },
+    {
+      "id": "hddo_pkg",
+      "name": "Heavy-duty diesel and tractor packages",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "High-treat-rate packages for BS-VI diesel engines — the largest single category by volume in India, where diesel engine oils are still about 43% of the market.",
+      "importDep": "High",
+      "concentration": "Big four",
+      "companies": []
+    },
+    {
+      "id": "moto_pkg",
+      "name": "Two-wheeler and JASO MA2 packages",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Motorcycle packages with the friction characteristics JASO MA2 requires for a wet clutch — the largest volume pool in India and the most exposed to electrification.",
+      "importDep": "High",
+      "concentration": "Big four",
+      "companies": []
+    },
+    {
+      "id": "ind_pkg",
+      "name": "Industrial, marine and railroad packages",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Hydraulic, turbine, compressor, gear and metalworking packages — lower treat rates, longer qualification cycles, and the segment Indian Additives explicitly consents for.",
+      "importDep": "Partial — some made domestically",
+      "concentration": "Big four plus specialist suppliers",
+      "companies": []
+    },
+    {
+      "id": "comp",
+      "name": "Additive components — detergents, dispersants, ZDDP, VI improvers",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The individual chemistries inside a package. Some are made in India; the high-value ones are not, and the split between them is where localisation actually stands.",
+      "importDep": "High",
+      "concentration": "Big four captively, plus over 20 merchant suppliers",
+      "companies": []
+    },
+    {
+      "id": "detergent",
+      "name": "Metallic detergents — sulfonates, phenates, salicylates",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Neutralises acids and keeps the engine clean. Overbased calcium sulphonate and sulphurised calcium phenate are the workhorses, and Indian Additives makes both at Manali.",
+      "importDep": "Partial — some Indian manufacture",
+      "concentration": "Big four and a few specialists",
+      "companies": [
+        {
+          "name": "Chennai Petroleum Corporation",
+          "ticker": "NSE: CHENNPETRO",
+          "exposure": "conglomerate",
+          "metrics": "Through its 50% stake in Indian Additives, which manufactures overbased sulphurised calcium phenate and calcium salts of Mannich alkyl phenol at Manali",
+          "evidence": "Indian Additives tax filings describing its manufactured products; CARE Ratings rationale, February 2025."
+        }
+      ]
+    },
+    {
+      "id": "dispersant",
+      "name": "Ashless dispersants — PIBSA and PIB amine",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Keeps soot and sludge suspended in the oil. The largest single component by treat rate in a diesel package, and built on polyisobutylene.",
+      "importDep": "Partial — PIB is made in India, derivatives largely imported",
+      "concentration": "Big four; PIB supply more open",
+      "companies": [
+        {
+          "name": "Kothari Petrochemicals",
+          "ticker": "NSE: KOTHARIPET",
+          "exposure": "supplier",
+          "metrics": "48,000 MTPA of polyisobutylene at Manali, Chennai, described as a key domestic supplier to lubricant additive manufacturers and oil marketing companies; evaluating expansion into value-added PIB derivatives",
+          "evidence": "Kothari Petrochemicals management discussion, FY25."
+        }
+      ]
+    },
+    {
+      "id": "zddp",
+      "name": "ZDDP and anti-wear chemistry",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Zinc dialkyldithiophosphate — the classic anti-wear and antioxidant. Under pressure from phosphorus limits because it poisons catalytic converters, so the chemistry is being re-engineered.",
+      "importDep": "Partial",
+      "concentration": "Big four plus specialists",
+      "companies": []
+    },
+    {
+      "id": "vi",
+      "name": "VI improvers and pour-point depressants",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Polymers that hold viscosity steady as temperature rises, and wax modifiers that keep oil pourable in winter. Olefin copolymer and polymethacrylate are the main families.",
+      "importDep": "High — polymer chemistry largely imported",
+      "concentration": "Big four plus polymer specialists",
+      "companies": []
+    },
+    {
+      "id": "fm",
+      "name": "Friction modifiers and fuel-economy additives",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Molybdenum and organic friction modifiers that deliver the fuel-economy claims modern specifications demand — the fastest-growing functional category as efficiency rules tighten.",
+      "importDep": "High",
+      "concentration": "Big four",
+      "companies": []
+    },
+    {
+      "id": "chem",
+      "name": "Specialty chemicals and intermediates",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The feedstock beneath the components — polyisobutylene, alkyl phenols, calcium hydroxide, phosphorus pentasulphide, sulphur, molybdenum compounds, boron sources.",
+      "importDep": "High — the single biggest reason IAL imports 55–60% of its raw material",
+      "concentration": "Mixed; PIB has Indian supply, the rest largely does not",
+      "companies": [
+        {
+          "name": "Kothari Petrochemicals",
+          "ticker": "NSE: KOTHARIPET",
+          "exposure": "supplier",
+          "metrics": "48,000 MTPA PIB capacity at Manali; the only listed Indian supplier into this node",
+          "evidence": "Kothari Petrochemicals management discussion, FY25."
+        }
+      ]
+    },
+    {
+      "id": "plants",
+      "name": "Indian additive manufacturing plants",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Two sites of scale: Indian Additives at Manali, Chennai and Lubrizol India at Turbhe, Navi Mumbai. Together they meet a minority of Indian demand.",
+      "importDep": "Partial — local blending of imported technology and feedstock",
+      "concentration": "Two-player domestic market",
+      "companies": [
+        {
+          "name": "Chennai Petroleum Corporation",
+          "ticker": "NSE: CHENNPETRO",
+          "exposure": "conglomerate",
+          "metrics": "50% of Indian Additives Ltd — 57,000 MTPA installed, 85% utilisation in H1 FY25, ₹274.4 cr expansion proposed at Manali; IAL is not consolidated as a disclosed segment",
+          "evidence": "CARE Ratings rationale, 10 February 2025; state environmental clearance filing, 14 May 2025."
+        },
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "conglomerate",
+          "metrics": "50% of Lubrizol India, whose Turbhe site runs 37 acres, more than 150 products, 60,000 MT/yr of consented additive capacity and ₹352.9 cr of capital investment after a 2024 expansion",
+          "evidence": "MPCB consent amendment, 25 July 2024; Lubrizol India corporate disclosures."
+        }
+      ]
+    },
+    {
+      "id": "turbhe",
+      "name": "Lubrizol Turbhe — 37 acres, 150+ products",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Lubrizol's first Indian plant, operating since 1966, now the site carrying the company's Indian additive expansion after the Aurangabad project was suspended.",
+      "importDep": "Partial",
+      "concentration": "Single site, single owner",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "conglomerate",
+          "metrics": "50% JV partner in Lubrizol India; the site added storage and filtration capability for localised blends and a Blend Testing Centre",
+          "evidence": "Lubrizol India site disclosures, 2026; MPCB consent amendment, July 2024."
+        }
+      ]
+    },
+    {
+      "id": "rnd",
+      "name": "Formulation R&D and bench testing",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Where a package is designed and proved. India's bench capacity is thin, so approvals are usually obtained abroad and travel with the imported package.",
+      "importDep": "High — most engine sequence testing offshore",
+      "concentration": "Concentrated at the licensors",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "indirect",
+          "metrics": "Access to Lubrizol's Indian technical capability, including a new technology centre in Mumbai and a grease laboratory in Navi Mumbai",
+          "evidence": "Lubrizol IMEA disclosures, 2026."
+        }
+      ]
+    },
+    {
+      "id": "spec",
+      "name": "Specifications, approvals and OEM sign-off",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "API, ACEA and JASO categories plus each OEM's own tests. The approval is the product; without it the chemistry is unsellable into a warranted vehicle.",
+      "importDep": "None — but the standards are set abroad",
+      "concentration": "Standards bodies and OEM technical centres",
+      "companies": []
+    },
+    {
+      "id": "utilities",
+      "name": "Industrial gases, utilities and effluent treatment",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Nitrogen for blanketing, hydrogen for some hydrogenation steps, steam, cooling and a red-category effluent plant — additive synthesis is a chemical plant, not a blending shed.",
+      "importDep": "Low — gases supplied domestically",
+      "concentration": "Industrial gas majors",
+      "companies": []
+    },
+    {
+      "id": "packaging",
+      "name": "Drums, IBCs and bulk logistics",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Additives move in 200L drums, IBCs and ISO tanks, often across borders, which is why Singapore's plant cluster serves all of Asia.",
+      "importDep": "Partial",
+      "concentration": "Fragmented",
+      "companies": []
+    },
+    {
+      "id": "eol",
+      "name": "Chemical regulatory compliance and by-product handling",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Hazardous-waste authorisation, hydrochloric acid by-product handling and the emerging chemical-regulatory regime — a real gate on any new plant.",
+      "importDep": "None",
+      "concentration": "Regulator",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "di",
+        "short": "DI packages"
+      },
+      {
+        "id": "detergent",
+        "short": "Detergents"
+      },
+      {
+        "id": "dispersant",
+        "short": "Dispersants"
+      },
+      {
+        "id": "zddp",
+        "short": "ZDDP"
+      },
+      {
+        "id": "vi",
+        "short": "VI improvers"
+      },
+      {
+        "id": "chem",
+        "short": "Intermediates"
+      },
+      {
+        "id": "plants",
+        "short": "Indian plants"
+      },
+      {
+        "id": "rnd",
+        "short": "R&D / bench"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Chennai Petroleum Corporation",
+        "ticker": "NSE: CHENNPETRO",
+        "cells": {
+          "di": "C",
+          "detergent": "C",
+          "dispersant": "C",
+          "zddp": "C",
+          "vi": "C",
+          "chem": "-",
+          "plants": "C",
+          "rnd": "C"
+        }
+      },
+      {
+        "name": "Indian Oil Corporation",
+        "ticker": "NSE: IOC",
+        "cells": {
+          "di": "C",
+          "detergent": "C",
+          "dispersant": "C",
+          "zddp": "C",
+          "vi": "C",
+          "chem": "-",
+          "plants": "C",
+          "rnd": "I"
+        }
+      },
+      {
+        "name": "Kothari Petrochemicals",
+        "ticker": "NSE: KOTHARIPET",
+        "cells": {
+          "di": "-",
+          "detergent": "-",
+          "dispersant": "S",
+          "zddp": "-",
+          "vi": "-",
+          "chem": "S",
+          "plants": "-",
+          "rnd": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "The technology is licensed, not owned, in India",
+      "risk": "Every additive tonne made in India is made under a foreign licence — Indian Additives under Chevron Oronite's technology and brand, Lubrizol India under its parent's. The licensor sets the formulation, supplies key raw materials from its own Asian subsidiaries and trains the engineers. An Indian plant without a licence cannot make a sellable package at all. Resilience: STRUCTURAL for the domestic industry.",
+      "oppTitle": "Component chemistry is the only layer India can enter without a package licence",
+      "opp": "A company does not need a DI package licence to make polyisobutylene, alkyl phenols or a single performance component — and the big four buy components from over 20 merchant suppliers worldwide. Kothari Petrochemicals already makes 48,000 MTPA of PIB at Manali and is evaluating value-added PIB derivatives, which is precisely the backward step that would capture dispersant chemistry value domestically. That is the realistic entry point: sell chemistry into the majors' supply chains rather than compete with their packages."
+    },
+    {
+      "title": "₹2,871 crore of high-margin chemistry imported every year",
+      "risk": "India imported 76,426 tonnes of prepared additive in FY26 worth ₹2,871 crore, up 12.4% in volume on the year and 9.1% a year since FY21. Singapore alone supplies 42.4%, the USA 21.5% and Belgium 9.3%. Import growth is running three to four times faster than lubricant volume growth, because specification upgrades raise treat rates. Resilience: MONTHS for logistics, but YEARS for substitution.",
+      "oppTitle": "Imports growing at three times the rate of the market they serve",
+      "opp": "Additive demand compounds with specification, not with litres: BS-VI, longer drains and thinner viscosities all increase chemistry per tonne of oil. That makes this the fastest-growing import line in the entire lubricants chain and the most valuable substitution target — each tonne localised replaces about $4.4/kg of import at chemistry margins rather than blending margins. The constraint is not demand, it is who holds the formulation."
+    },
+    {
+      "title": "Capacity is tight and the expansion has stalled",
+      "risk": "Indian Additives is running at about 85% utilisation with a ₹274.4 crore expansion filed in May 2025 still at initial-checks stage in November 2026. Lubrizol's answer was different: it suspended the ~$200 million, 120-acre Aurangabad plant in August 2026 and instead secured additional capacity at Turbhe. Both responses say the same thing — Indian additive capacity is being added in small increments, not in a step change. Resilience: MONTHS.",
+      "oppTitle": "Tight capacity plus rising treat rates is a pricing opportunity for whoever adds tonnes",
+      "opp": "With IAL at 85% utilisation and Lubrizol choosing debottlenecking over greenfield, incremental Indian capacity has scarcity value. Lubrizol's own commitment — about $350 million invested in India since 2023, a new Mumbai technology centre and a Navi Mumbai grease laboratory — shows the demand case is accepted by the incumbents even where the capex case was not. Any new entrant with a licensed package and a customer commitment steps into a supply-constrained market."
+    },
+    {
+      "title": "Raw material and forex exposure with no pass-through",
+      "risk": "IAL imports 55–60% of its raw material, does not hedge its foreign-exchange exposure, and sells about 32% of its output to government-owned customers on 9–15 month fixed-price tenders. Crude-linked input costs can move well inside a contract term, which is why gross margin has ranged 17–28% and PBILDT 3–12% over five years. Resilience: WEEKS — the exposure is continuous.",
+      "oppTitle": "Private-sector customers price quarterly, which is where the margin is",
+      "opp": "IAL's own disclosure shows the answer: prices to private customers are reviewed quarterly against input costs, while PSU contracts are fixed for 9–15 months. Every point of shift from tender business to private and export customers reduces volatility without changing the plant. That is a mix decision available to any Indian additive producer, and it explains why IAL is deliberately rebalancing toward private customers."
+    },
+    {
+      "title": "Bench testing and approvals sit outside India",
+      "risk": "Approving a package requires fired-engine sequence tests and OEM field trials. India has limited bench capacity, so approvals are bought abroad along with the package — which reinforces the licensor's hold and adds months to any attempt at independent formulation. Resilience: YEARS.",
+      "oppTitle": "A domestic bench would unlock independent formulation",
+      "opp": "Lubrizol's Turbhe Blend Testing Centre and its new Mumbai technology centre show that technical capability is being localised ahead of manufacturing. A shared Indian engine-bench facility — the kind of pre-competitive infrastructure a industry body or a PLI-style scheme could fund — would let Indian formulators qualify their own packages instead of importing approvals. That is the single highest-leverage intervention in this node."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "DI package formulation and specification rent",
+      "share": 38,
+      "note": "The richest pool in the lubricant chain — a third of material cost from a tenth of the mass, earned by four firms on formulation IP and approval history. Almost entirely captured offshore.",
+      "leaks": true
+    },
+    {
+      "name": "Individual additive components",
+      "share": 24,
+      "note": "Detergents, dispersants, ZDDP, VI improvers and friction modifiers. The big four make most captively, but over 20 merchant suppliers worldwide sell into them — the one opening for a new entrant.",
+      "leaks": true
+    },
+    {
+      "name": "Specialty chemical intermediates",
+      "share": 16,
+      "note": "Polyisobutylene, alkyl phenols, phosphorus and molybdenum chemistry. Mostly imported into India, with PIB the single domestic bright spot through a listed supplier.",
+      "leaks": true
+    },
+    {
+      "name": "Technology licensing and royalties",
+      "share": 9,
+      "note": "The rent the licensor earns for letting an Indian plant exist — technology fees, raw-material supply and brand use, all invisible in the trade data but real in the P&L.",
+      "leaks": true
+    },
+    {
+      "name": "Indian manufacturing margin",
+      "share": 8,
+      "note": "What actually stays: IAL's 3–12% PBILDT and Lubrizol India's local blending margin. Thin, volatile, and hostage to fixed-price tenders.",
+      "leaks": false
+    },
+    {
+      "name": "Testing, approval and technical services",
+      "share": 5,
+      "note": "Bench testing, OEM trials, condition monitoring and formulation support — small in revenue, decisive in lock-in, and being localised by Lubrizol through its Mumbai technology centre.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 4,
+    "value_chain": 4,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 3,
+    "valuation": null,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "The global additive business is high-margin; the Indian additive business is not. IAL's gross margin ranged 17–28% and PBILDT 3–12% over five years to FY24, with about 32% of sales on 9–15 month fixed-price PSU tenders. Score 3 — the value exists but the Indian participant captures a thin slice of it.",
+    "opportunity": "Import volume grew from 49,350 t (FY21) to 76,426 t (FY26), a 9.1% CAGR [CALCULATED from DGCI&S], and value grew at 15.8% — three to four times the growth of the lubricants market itself, because treat rates rise with every specification upgrade. Score 4, not 5, because the growth accrues mainly to importers rather than to Indian capacity.",
+    "competitive": "Genuinely strong barriers: four global firms hold over 80% of capacity across 31 plants, entry needs licensed technology plus a global raw-material network plus R&D spending most Indian firms cannot fund, and only two plants of scale exist domestically. Score 4 — the structure is excellent; the question is whether an Indian entrant can ever be inside it.",
+    "value_chain": "The most valuable node in the lubricant chain and the one closest to the specification. India holds a minority share of it, but the node itself is upstream, defensible and specification-setting — a 4 rather than a 5 because Indian participation is licence-dependent and therefore structurally subordinate.",
+    "capital": "Moderate. IAL funds capex from internal accruals at ₹15–25 crore a year for routine and maintenance, took no term debt, and spent about ₹30 crore on a backward-integration project in FY23; its proposed expansion is ₹274.4 crore. Lubrizol India's consented capital investment at Turbhe is ₹352.9 crore. Score 3 — meaningful but not refinery-scale.",
+    "technology": "The defining weakness. The chemistry is licensed from the parent or partner, R&D sits with the licensor, and engine bench testing is largely offshore. India operates the plants but does not own the science. Score 2.",
+    "cycle": "Steady rather than cyclical: additive demand follows lubricant specification and volume, and import growth has been positive every year in the series. The volatility is in raw material and forex, not in demand. Score 3 — stable demand, volatile input.",
+    "valuation": "Not scoreable. No additive manufacturer is separately listed on NSE or BSE — Indian Additives is an unlisted CPCL joint venture and Lubrizol India an unlisted IOCL joint venture. CPCL and IOCL trade on refining economics that swamp a 50% stake in an additive business. Leaving this null rather than imputing a multiple.",
+    "risk": "Four live exposures: technology licensed from a competitor, 55–60% of raw material imported, foreign-exchange exposure that IAL explicitly does not hedge, and fixed-price PSU tenders that prevent pass-through. Add long-run EV displacement of the largest package category. Score 2 — below average resilience."
+  },
+  "scoreAsOf": "2026-12-01",
+  "footnote": "Method: depth-first decomposition of the lubricant additive node promoted out of lubricants-india, inheriting that entry's India scope and NSE/BSE universe. Primary sources: DGCI&S Export Import Data Bank for HS 38112100 import volume and value (published 14 November 2026); UN Comtrade and ITC Trade Map for calendar-2025 partner shares and unit values; S&P Global Commodity Insights (December 2024) and Kline's 2022 ranking for global concentration and plant counts; CARE Ratings rationale on Indian Additives Ltd (10 February 2025) for capacity, utilisation, margin range and raw-material import share; TNPCB and MPCB consent documents for consented capacities and capital investment; Lubrizol corporate disclosures, the ET Manufacturing interview of 6 January 2026 and the Lokmat report of 24 August 2026 for the Turbhe expansion and the suspension of the Aurangabad project. Live-fact note: the Aurangabad plant announced in July 2024 at ~$200 million was suspended in August 2026, with capacity instead secured at Turbhe — this reverses the localisation narrative carried in the parent entry and the parent has been corrected accordingly. Data labels: [REPORTED] named source and date; [CALCULATED] arithmetic shown; [DERIVED] logically derived; [INFERENCE] analytical inference; [UNAVAILABLE] no reliable figure. Company exposures are [REPORTED] where a filing or consent discloses them and [INFERENCE] where attribution is estimated; all companies are listed on NSE or BSE as of 1 December 2026. Materiality threshold: ~5% of listed-entity revenue for direct or indirect exposure; below that, conglomerate. Nothing here is investment advice.",
+  "derived_from": {
+    "slug": "lubricants-india",
+    "label": "Lubricants & Lubricant Base Oils — India"
+  },
+  "drill_downs": []
+}
