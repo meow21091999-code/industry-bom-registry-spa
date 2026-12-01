@@ -899,5 +899,10 @@
     "slug": "semiconductor-components-india",
     "label": "Semiconductors & Electronic Components — India (parent, full chain)"
   },
-  "drill_downs": []
+  "drill_downs": [
+    {
+      "slug": "display-manufacturing-india",
+      "label": "Display Manufacturing — India (module assembly, cover glass, DDIC)"
+    }
+  ]
 }
