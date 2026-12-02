@@ -68,6 +68,10 @@ export default function Industry() {
     () => (summary?.drill_downs ?? []).map((d) => ({ ...d, exists: BY_SLUG.has(d.slug) })),
     [summary],
   )
+  const related = useMemo(
+    () => (summary?.related ?? []).map((d) => ({ ...d, exists: BY_SLUG.has(d.slug) })),
+    [summary],
+  )
   const sectorPeers = useMemo(
     () => INDUSTRIES.filter((i) => i.sector === summary?.sector && i.slug !== summary?.slug).slice(0, 4),
     [summary],
@@ -117,6 +121,30 @@ export default function Industry() {
           </span>
           <span className="banner__links">
             {drills.map((d) =>
+              d.exists ? (
+                <Link className="banner__link" to={`/industry/${d.slug}`} key={d.slug}>
+                  {d.label} →
+                </Link>
+              ) : (
+                <span className="banner__link" key={d.slug} style={{ opacity: 0.55 }} title="Entry not written yet">
+                  {d.label} (pending)
+                </span>
+              ),
+            )}
+          </span>
+        </div>
+      ) : null}
+
+      {related.length ? (
+        <div className="banner">
+          <span>
+            <strong>Related →</strong>{' '}
+            <span style={{ color: 'var(--text-dim)' }}>
+              Adjacent entries on the same supply chain — related, not parent or child.
+            </span>
+          </span>
+          <span className="banner__links">
+            {related.map((d) =>
               d.exists ? (
                 <Link className="banner__link" to={`/industry/${d.slug}`} key={d.slug}>
                   {d.label} →

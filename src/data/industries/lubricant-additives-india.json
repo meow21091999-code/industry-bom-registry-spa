@@ -594,7 +594,7 @@
     "capital": 3,
     "technology": 2,
     "cycle": 3,
-    "valuation": null,
+    "valuation": 3,
     "risk": 2
   },
   "scoreBasis": {
@@ -605,7 +605,7 @@
     "capital": "Moderate. IAL funds capex from internal accruals at ₹15–25 crore a year for routine and maintenance, took no term debt, and spent about ₹30 crore on a backward-integration project in FY23; its proposed expansion is ₹274.4 crore. Lubrizol India's consented capital investment at Turbhe is ₹352.9 crore. Score 3 — meaningful but not refinery-scale.",
     "technology": "The defining weakness. The chemistry is licensed from the parent or partner, R&D sits with the licensor, and engine bench testing is largely offshore. India operates the plants but does not own the science. Score 2.",
     "cycle": "Steady rather than cyclical: additive demand follows lubricant specification and volume, and import growth has been positive every year in the series. The volatility is in raw material and forex, not in demand. Score 3 — stable demand, volatile input.",
-    "valuation": "Not scoreable. No additive manufacturer is separately listed on NSE or BSE — Indian Additives is an unlisted CPCL joint venture and Lubrizol India an unlisted IOCL joint venture. CPCL and IOCL trade on refining economics that swamp a 50% stake in an additive business. Leaving this null rather than imputing a multiple.",
+    "valuation": "Valuation 3 (mixed, proxy-anchored). No additive manufacturer is separately listed on NSE or BSE - Indian Additives is an unlisted CPCL joint venture and Lubrizol India an unlisted IOCL joint venture - so no Indian multiple exists to price. The global listed pure-play, NewMarket/Afton Chemical (NYSE: NEU), trades at 14.5-17.4x trailing P/E and ~11.2-11.6x EV/EBITDA against a specialty-chemistry peer median of ~20.5x P/E (stockwatch.report, FactorsToday, MarketBeat, Oct-Nov 2026): a discount, but one earned by declining volumes, with Q3 2026 petroleum-additive shipments down 7.7% and the nine-month down 6.1%. Indian listed proxies are blenders, not additive makers - Castrol India ~18x, Gulf Oil ~13x, Savita Oil ~6.5x (Screener, 1 Dec 2026). A real discount offsets a real volume decline, so 3 not 4; the Indian exposure is not purchasable at that multiple. Proxy mapping is inference, not reported segment data.",
     "risk": "Four live exposures: technology licensed from a competitor, 55–60% of raw material imported, foreign-exchange exposure that IAL explicitly does not hedge, and fixed-price PSU tenders that prevent pass-through. Add long-run EV displacement of the largest package category. Score 2 — below average resilience."
   },
   "scoreAsOf": "2026-12-01",

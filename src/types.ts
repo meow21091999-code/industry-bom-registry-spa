@@ -108,6 +108,8 @@ export interface Industry {
   summary: string
   derived_from?: DrillLink | null
   drill_downs?: DrillLink[]
+  /** Relaxed, non-hierarchical cross-links — adjacent entries, not parent/child */
+  related?: DrillLink[]
   metrics: Metric[]
   digest: DigestItem[]
   /** Mermaid flowchart source for the system-overview diagram */
@@ -183,6 +185,8 @@ export interface IndustrySummary {
   summary: string
   derived_from?: DrillLink | null
   drill_downs?: DrillLink[]
+  /** Relaxed, non-hierarchical cross-links — adjacent entries, not parent/child */
+  related?: DrillLink[]
   scores: Record<string, number | null>
   scoreBasis?: Record<string, string>
   scoreAsOf?: string

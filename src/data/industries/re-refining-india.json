@@ -660,7 +660,7 @@
     "capital": 2,
     "technology": 3,
     "cycle": 4,
-    "valuation": null,
+    "valuation": 3,
     "risk": 3
   },
   "scoreBasis": {
@@ -671,7 +671,7 @@
     "capital": "Capital-hungry relative to revenue: a 100,000 MTPA greenfield re-refinery is a real industrial investment, and a retrofit with hydrofinishing is not small either. Feedstock working capital is heavy because used oil must be bought and held before it can be processed. Score 2.",
     "technology": "The core process — dehydration, vacuum distillation, clay polishing — is well established and available. What is not available domestically is hydroprocessing to Group II, hydrogen supply at small scale, and the catalyst. Technology is licensed in, which caps the return. Score 3.",
     "cycle": "Unusually, the cycle is regulatory rather than economic: obligations step up on fixed dates regardless of crude or GDP, and the certificate price has a regulated floor and ceiling. The RRBO spread over virgin base oil still cycles. Score 4 — policy-driven demand is the best kind of demand, but a price ceiling caps the upside.",
-    "valuation": "Not scoreable. No NSE or BSE-listed company operates a re-refinery, so there is no listed multiple to assess. The active players — Bharat Oil, IFP Petro, Fluxon, BIOCIL and the state-authorised MSME base — are all private. Leaving this null rather than imputing a multiple from an adjacent sector.",
+    "valuation": "Valuation 3 (mixed, proxy-anchored). No NSE- or BSE-listed company operates a re-refinery - Bharat Oil, IFP Petro, Fluxon and BIOCIL are private - so there is no Indian listed multiple. The nearest listed comparable is Clean Harbors (NYSE: CLH), whose Safety-Kleen segment does used-oil collection and re-refining: ~29.6x trailing P/E and ~13.5x EV/EBITDA, at the 54th and 61st percentile of its own five-year range (StockResearch, stockanalysis, 1 Dec 2026). Demand is mandated rather than cyclical - EPR recycling targets rise to 50% by FY31 and require 600-700 kt of new advanced capacity at Rs 400-900 crore per 50 ktpa (FICCI/IMARC 2025-26) - which supports multiples, but RRBO still sells 5-10% above virgin base oil, so unit economics are unproven without the mandate. Mixed, hence 3. Proxy mapping is inference, not reported segment data.",
     "risk": "Real but bounded. Feedstock access is the dominant risk (35–45% informal), technology and equipment are imported, and the certificate price is capped. Against that, the obligation is statutory and steps up on published dates, so demand risk is close to zero. Score 3 — the risks are execution risks, not demand risks."
   },
   "scoreAsOf": "2026-12-01",

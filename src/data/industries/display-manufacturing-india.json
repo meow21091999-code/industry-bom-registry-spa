@@ -2,12 +2,12 @@
   "slug": "display-manufacturing-india",
   "title": "Display Manufacturing — India",
   "sector": "Electronics hardware · displays & optoelectronics",
-  "scope": "India — full stack from materials to module assembly, with device assembly as the demand engine",
+  "scope": "INDIA",
   "analysis_date": "2026-12-01",
   "universe": "NSE / BSE listed (India). Foreign and unlisted players shown only as context. Materiality floor: all exposures, including minor conglomerate segments.",
   "interest": "Investment research — node-by-node company mapping",
   "depth": "Breadth-first Phase 1 — Levels 0–2 complete, HIGH-priority nodes taken one level deeper; drill-downs on request",
-  "summary": "India consumes roughly US$6–10bn of displays a year and makes none of the panel itself: every open cell, OLED panel and display driver chip is imported, and domestic activity stops at module assembly — bonding a driver chip and an FPCA to an imported cell, adding a backlight and a frame, and testing. The binding constraint is not demand but the missing middle: no TFT-array or OLED fab has ever been approved, substrate glass and polariser film are entirely imported, and the DDIC OSAT at Jewar does not open until 2028. What changed in 2026 is policy structure — a 20% duty on finished panels against 5% on open cells, and ECMS approvals that put real money (about ₹2,000 crore of disclosed commitments) behind module sub-assembly for the first time, with Dixon, Samsung Display Noida, Bhagwati and Minda building lines. The investable question is therefore narrow and honest: which listed Indian companies capture the 15–25% of module value that assembly adds, and who is exposed if the incentive structure shifts again.",
+  "summary": "India consumes roughly US$6–10bn of displays a year and makes none of the panel itself: every open cell, OLED panel and display driver chip is imported, and domestic activity stops at module assembly — bonding a driver chip and an FPCA to an imported cell, adding a backlight and a frame, and testing. The binding constraint is not demand but the missing middle: no TFT-array or OLED fab has ever been approved, substrate glass and polariser film are entirely imported, and the DDIC OSAT at Jewar does not open until 2028. What changed in 2026 is policy structure — a 20% duty on finished panels against 5% on open cells, and ECMS approvals that put real money (about ₹2,000 crore of disclosed commitments) behind module sub-assembly for the first time, with Dixon, Samsung Display Noida, Bhagwati and Minda building lines. The investable question is therefore narrow and honest: which listed Indian companies capture the 15–25% of module value that assembly adds, and who is exposed if the incentive structure shifts again. Scope of this entry: full stack from materials to module assembly, with device assembly as the demand engine.",
   "metrics": [
     {
       "val": "~100%",
@@ -670,5 +670,11 @@
     "slug": "semiconductor-components-india",
     "label": "Semiconductors & Electronic Components — India (parent: display modules sit inside its component node)"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "semiconductor-manufacturing-india",
+      "label": "Semiconductor Manufacturing — India (fabs, OSAT, and the wafers, chemicals, gases and equipment that feed them)"
+    }
+  ]
 }

@@ -2,12 +2,12 @@
   "slug": "semiconductor-manufacturing-india",
   "title": "Semiconductor Manufacturing — Fabs, OSAT & Supply Chain",
   "sector": "Electronics & semiconductors",
-  "scope": "India — front-end and back-end chip manufacturing only: silicon and compound fabs, OSAT/ATMP, advanced packaging, and the wafers, photoresist, wet chemicals, CMP materials, specialty gases and capital equipment that feed them. IC design services, EMS/component assembly, PCB and distribution sit in the parent entry.",
+  "scope": "INDIA",
   "analysis_date": "2026-11-30",
   "universe": "INDIA — NSE / BSE listed",
   "interest": "Investment research — company mapping to listed players",
   "depth": "Breadth-first Phase 1 — Levels 0-2 in full, HIGH-priority nodes expanded",
-  "summary": "India is building the physical chip-making layer from a standing start. Twelve India Semiconductor Mission projects worth Rs 1.64 lakh crore are approved, but five are in production and all five are assembly-and-test plants — Micron Sanand (Feb 2026), Kaynes Semicon (Mar 2026), CG Semi (Jul 2026), CDIL Mohali and Suchi Semicon (Sep 2026). Those five hold 21% of approved capital; the two Tata Electronics projects holding 72% — the Rs 91,000 crore Dholera 300mm fab and the Rs 27,000 crore Jagiroad OSAT — are still under construction, with the first Dholera wafer now guided to mid-2028. Everything a fab or OSAT consumes is imported: process tools, photoresist, CMP slurry, 46 specialty gases, substrates, leadframes and bond wire. Semicon 2.0 (Rs 1,27,500 crore, six pillars, Pillar 2/3/4 portal open since 6 November 2026) is explicitly aimed at that gap, with a stated success test of three large equipment makers and five chemicals-and-gases companies landing in India. The listed exposure is thin and mostly pre-revenue: OSAT sits inside CG Power and Kaynes as small segments, SiC inside Archean Chemical as a subsidiary, photoresist chemicals inside Acutaas at 1.8 kilolitre scale, and gases inside Linde India's invest-ahead-of-demand Dholera build. Value capture today is a subsidy transfer, not an operating return.",
+  "summary": "India is building the physical chip-making layer from a standing start. Twelve India Semiconductor Mission projects worth Rs 1.64 lakh crore are approved, but five are in production and all five are assembly-and-test plants — Micron Sanand (Feb 2026), Kaynes Semicon (Mar 2026), CG Semi (Jul 2026), CDIL Mohali and Suchi Semicon (Sep 2026). Those five hold 21% of approved capital; the two Tata Electronics projects holding 72% — the Rs 91,000 crore Dholera 300mm fab and the Rs 27,000 crore Jagiroad OSAT — are still under construction, with the first Dholera wafer now guided to mid-2028. Everything a fab or OSAT consumes is imported: process tools, photoresist, CMP slurry, 46 specialty gases, substrates, leadframes and bond wire. Semicon 2.0 (Rs 1,27,500 crore, six pillars, Pillar 2/3/4 portal open since 6 November 2026) is explicitly aimed at that gap, with a stated success test of three large equipment makers and five chemicals-and-gases companies landing in India. The listed exposure is thin and mostly pre-revenue: OSAT sits inside CG Power and Kaynes as small segments, SiC inside Archean Chemical as a subsidiary, photoresist chemicals inside Acutaas at 1.8 kilolitre scale, and gases inside Linde India's invest-ahead-of-demand Dholera build. Value capture today is a subsidy transfer, not an operating return. Scope of this entry: front-end and back-end chip manufacturing only: silicon and compound fabs, OSAT/ATMP, advanced packaging, and the wafers, photoresist, wet chemicals, CMP materials, specialty gases and capital equipment that feed them. IC design services, EMS/component assembly, PCB and distribution sit in the parent entry.",
   "metrics": [
     {
       "val": "5 of 12",
@@ -899,7 +899,8 @@
     "slug": "semiconductor-components-india",
     "label": "Semiconductors & Electronic Components — India (parent, full chain)"
   },
-  "drill_downs": [
+  "drill_downs": [],
+  "related": [
     {
       "slug": "display-manufacturing-india",
       "label": "Display Manufacturing — India (module assembly, cover glass, DDIC)"

@@ -104,6 +104,11 @@ for (const ind of industries) {
   for (const d of ind.drill_downs ?? []) {
     if (!slugs.has(d.slug)) warnings.push(`${ind.slug}: drill-down "${d.slug}" not written yet`)
   }
+  // `related` is relaxed: it need not be reciprocated, and it is not a parent link.
+  // It still must not point at a slug that will never exist.
+  for (const r of ind.related ?? []) {
+    if (!slugs.has(r.slug)) warnings.push(`${ind.slug}: related "${r.slug}" not written yet`)
+  }
 }
 
 console.log(`checked ${files.length} industries · ${slugs.size} slugs`)

@@ -96,8 +96,16 @@ Minimum viable entry:
 }
 ```
 
-Optional keys: `universe`, `interest`, `depth`, `derived_from`, `drill_downs`, `diagram`
-(mermaid flowchart source), `scoreAsOf`.
+Optional keys: `universe`, `interest`, `depth`, `derived_from`, `drill_downs`, `related`,
+`diagram` (mermaid flowchart source), `scoreAsOf`.
+
+Three link types, deliberately distinct:
+
+| Field | Shape | Meaning |
+| --- | --- | --- |
+| `derived_from` | `{slug, label}` | **Strict.** This entry was carved out of that node. One parent, and the parent must list this entry in `drill_downs`. |
+| `drill_downs` | `[{slug, label}]` | **Strict.** Children promoted out of this entry. Each child must name this entry in `derived_from`. |
+| `related` | `[{slug, label}]` | **Relaxed.** Adjacent entries on the same supply chain, with no parent/child claim. Need not be reciprocated. |
 
 Rules the validator enforces:
 
@@ -108,6 +116,7 @@ Rules the validator enforces:
 - `matrix.columns[].id` must be a node id; cells are `D | I | S | C | -`
 - scores are integers 1–5 or `null`; unknown category ids are rejected
 - `derived_from.slug` and `drill_downs[].slug` must point at real entries (drill-downs only warn, so a page can be listed before it is written)
+- `related[].slug` must point at a real entry (warning only — a related entry may be written later)
 
 ## How the derived numbers work
 

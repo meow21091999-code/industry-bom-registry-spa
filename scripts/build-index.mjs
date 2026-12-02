@@ -42,6 +42,7 @@ const industries = entries.map((i) => ({
   summary: i.summary,
   derived_from: i.derived_from ?? null,
   drill_downs: i.drill_downs ?? [],
+  related: i.related ?? [],
   scores: i.scores ?? {},
   scoreBasis: i.scoreBasis,
   scoreAsOf: i.scoreAsOf,

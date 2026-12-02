@@ -1106,7 +1106,7 @@
     "capital": 3,
     "technology": 3,
     "cycle": 2,
-    "valuation": null,
+    "valuation": 2,
     "risk": 3
   },
   "scoreBasis": {
@@ -1117,7 +1117,7 @@
     "capital": "Moderate, not heavy. Anup reached ~20,000 tpa and ~₹1,200 cr of revenue potential on a Kheda expansion of ₹50 cr per phase, with working capital at 3.6 turns; KRN funds growth from a ₹342 cr IPO. But working capital is the real burden — United Heat Transfer had to carry higher safety stock through the 2026 raw-material disruption, and margin fell to 15.7% from 18.6% on a 9.1% revenue rise. Score 3.",
     "technology": "Mature metallurgy and welding, with the frontier (microchannel, printed-circuit, plate-pack pressing, CDU integration) outside India. KRN is developing microchannel for end-FY27 and CDU plate packs for FY28; United Heat Transfer is developing CDUs for Vertiv. No Indian player is at the technology frontier. Score 3 because the mature technology is genuinely well-executed and export-competitive.",
     "cycle": "Weak current position. Room-AC volumes fell 10–15% in FY26 to 11.0–11.5 mn units after a record 12.5–13 mn in FY25, with the BEE transition pulling Q3 FY26 sales forward; HPCL's capex falls 16% as Rajasthan refinery completes; steel and aluminium prices were volatile enough that Anup is deliberately bidding selectively. Score 2 — the demand mix is rotating, not compounding, this year.",
-    "valuation": null,
+    "valuation": "Valuation 2 (expensive). The listed thermal-equipment pure-plays trade well above the engineering sector: KRN Heat Exchanger at ~53-55x trailing P/E and ~40x EV/EBITDA (Screener and stockanalysis, 30 Nov-1 Dec 2026), The Anup Engineering at ~57-59x, HLE Glascoat at ~71-80x, against an engineering industry P/E of ~34x and a sector P/E of ~22.5x (Screener, livemint, 1 Dec 2026). Only Subros, an automotive-OEM supplier rather than a merchant heat-exchanger maker, sits at ~24x. A peer median near 56x is roughly 1.6-2.5x the sector, so the demand cycle is already in the price - hence 2, not 3.",
     "risk": "Moderate. No single catastrophic input: steel, aluminium and copper are all tradeable, and code stamps protect the process end. But there are four live exposures — 37% of exchanger imports from China, ~80% copper-tube import dependence, customer concentration (Daikin 36.5% of KRN's sales, top-10 customers 37% of Banco's), and order-book concentration in refining (71% of Anup's FY25 order book). Score 3, not 4, because three of those four are single-country or single-customer risks."
   },
   "scoreAsOf": "2026-12-01",
