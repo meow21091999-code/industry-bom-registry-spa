@@ -6,6 +6,13 @@ import type { CompanyRollup } from '../types'
 
 type SortKey = 'name' | 'industriesCount' | 'directCount' | 'nodesCount'
 
+/** A pure-play is mapped to one industry only and never as a conglomerate
+ *  segment — the registry's own way of saying "this is the business", not a
+ *  diversified company that happens to touch the chain. */
+const isPurePlay = (c: CompanyRollup) =>
+  c.industriesCount === 1 &&
+  !c.industries.some((ind) => ind.positions.some((p) => p.exposure === 'conglomerate'))
+
 export default function Companies() {
   useTitle('Company master list — Industry BOM Registry')
   const [query, setQuery] = useState('')
@@ -21,21 +28,32 @@ export default function Companies() {
     return () => window.removeEventListener('keydown', onKey)
   }, [active])
 
-  const rows = useMemo(() => {
-    const list = COMPANIES.filter((c) =>
-      matches(
-        query,
-        c.name,
-        c.ticker,
-        ...c.industries.map((i) => i.title),
-        ...c.industries.flatMap((i) => i.positions.flatMap((p) => p.nodes)),
+  const filtered = useMemo(
+    () =>
+      COMPANIES.filter((c) =>
+        matches(
+          query,
+          c.name,
+          c.ticker,
+          ...c.industries.map((i) => i.title),
+          ...c.industries.flatMap((i) => i.positions.flatMap((p) => p.nodes)),
+        ),
       ),
-    )
-    return [...list].sort((a, b) => {
+    [query],
+  )
+
+  const sorted = useMemo(() => {
+    const cmp = (a: CompanyRollup, b: CompanyRollup) => {
       if (sort.key === 'name') return a.name.localeCompare(b.name) * sort.dir
       return (a[sort.key] - b[sort.key]) * sort.dir || a.name.localeCompare(b.name)
-    })
-  }, [query, sort])
+    }
+    return {
+      pure: [...filtered.filter(isPurePlay)].sort(cmp),
+      all: [...filtered].sort(cmp),
+    }
+  }, [filtered, sort])
+
+  const pureTotal = useMemo(() => COMPANIES.filter(isPurePlay).length, [])
 
   const toggleSort = (key: SortKey) =>
     setSort((s) => ({ key, dir: s.key === key && s.dir === -1 ? 1 : -1 }))
@@ -51,6 +69,59 @@ export default function Companies() {
     </th>
   )
 
+  const table = (rows: CompanyRollup[]) => (
+    <div className="table-wrap">
+      <div className="table-scroll">
+        <table className="data">
+          <thead>
+            <tr>
+              <th className="c">#</th>
+              <Th k="name" label="Company" />
+              <th>Ticker</th>
+              <Th k="industriesCount" label="Industries" className="c" />
+              <Th k="directCount" label="Direct in" className="c" />
+              <Th k="nodesCount" label="Nodes" className="c" />
+              <th>Industries &amp; position</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((c, i) => (
+              <Fragment key={c.name}>
+                <tr onClick={() => setActive(c)} style={{ cursor: 'pointer' }} aria-haspopup="dialog">
+                  <td className="c num">{i + 1}</td>
+                  <td style={{ fontWeight: 600 }}>
+                    <span className="chev" style={{ display: 'inline-block', marginRight: 6 }}>
+                      ›
+                    </span>
+                    {c.name}
+                  </td>
+                  <td>
+                    <small>{c.ticker ?? '—'}</small>
+                  </td>
+                  <td className="c num">{c.industriesCount}</td>
+                  <td className="c num">{c.directCount}</td>
+                  <td className="c num">{c.nodesCount}</td>
+                  <td>
+                    <div className="row__meta">
+                      {c.industries.slice(0, 2).map((ind) => (
+                        <span className="chip" key={ind.slug}>
+                          {ind.title}
+                        </span>
+                      ))}
+                      {c.industries.length > 2 ? (
+                        <span className="chip chip--gold">+{c.industries.length - 2}</span>
+                      ) : null}
+                    </div>
+                  </td>
+                </tr>
+              </Fragment>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  )
+
   return (
     <>
       <div className="masthead">
@@ -63,8 +134,9 @@ export default function Companies() {
         </div>
         <div className="scope-bar">
           <span className="chip chip--gold">{DATA_STATS.companies} companies</span>
-          <span className="chip">{DATA_STATS.mappings} node mappings</span>
+          <span className="chip">{pureTotal} pure-plays</span>
           <span className="chip">{DATA_STATS.multiIndustry} in more than one industry</span>
+          <span className="chip">{DATA_STATS.mappings} node mappings</span>
           <span className="chip">{DATA_STATS.industries} industries</span>
         </div>
       </div>
@@ -79,7 +151,7 @@ export default function Companies() {
           aria-label="Filter companies"
         />
         <span className="filter-count" aria-live="polite">
-          {rows.length} of {COMPANIES.length}
+          {sorted.pure.length} pure-plays · {sorted.all.length} of {COMPANIES.length} shown
         </span>
       </div>
 
@@ -87,60 +159,23 @@ export default function Companies() {
         <span className="legend-item">D direct · I indirect · S supplier · C conglomerate</span>
       </div>
 
-      <div className="table-wrap">
-        <div className="table-scroll">
-          <table className="data">
-            <thead>
-              <tr>
-                <th className="c">#</th>
-                <Th k="name" label="Company" />
-                <th>Ticker</th>
-                <Th k="industriesCount" label="Industries" className="c" />
-                <Th k="directCount" label="Direct in" className="c" />
-                <Th k="nodesCount" label="Nodes" className="c" />
-                <th>Industries &amp; position</th>
-              </tr>
-            </thead>
-            <tbody>
-              {rows.map((c, i) => {
-                return (
-                  <Fragment key={c.name}>
-                    <tr onClick={() => setActive(c)} style={{ cursor: 'pointer' }} aria-haspopup="dialog">
-                      <td className="c num">{i + 1}</td>
-                      <td style={{ fontWeight: 600 }}>
-                        <span className="chev" style={{ display: 'inline-block', marginRight: 6 }}>
-                          ›
-                        </span>
-                        {c.name}
-                      </td>
-                      <td>
-                        <small>{c.ticker ?? '—'}</small>
-                      </td>
-                      <td className="c num">{c.industriesCount}</td>
-                      <td className="c num">{c.directCount}</td>
-                      <td className="c num">{c.nodesCount}</td>
-                      <td>
-                        <div className="row__meta">
-                          {c.industries.slice(0, 2).map((ind) => (
-                            <span className="chip" key={ind.slug}>
-                              {ind.title}
-                            </span>
-                          ))}
-                          {c.industries.length > 2 ? (
-                            <span className="chip chip--gold">+{c.industries.length - 2}</span>
-                          ) : null}
-                        </div>
-                      </td>
-                    </tr>
-                  </Fragment>
-                )
-              })}
-            </tbody>
-          </table>
-        </div>
+      <div className="sec-head">
+        <span className="sec-num">01</span>
+        <h2 className="sec-title">Pure-plays</h2>
+        <span className="sec-note">one industry only, never a conglomerate segment</span>
       </div>
+      {sorted.pure.length ? (
+        table(sorted.pure)
+      ) : (
+        <div className="empty">No pure-play matches “{query}”.</div>
+      )}
 
-      {rows.length === 0 ? <div className="empty">No company matches “{query}”.</div> : null}
+      <div className="sec-head" style={{ marginTop: 30 }}>
+        <span className="sec-num">02</span>
+        <h2 className="sec-title">All companies</h2>
+        <span className="sec-note">pure-plays plus diversified and conglomerate exposure</span>
+      </div>
+      {sorted.all.length ? table(sorted.all) : <div className="empty">No company matches “{query}”.</div>}
 
       {active ? (
         <div className="modal" role="dialog" aria-modal="true" aria-label={`${active.name} — positions`}>
