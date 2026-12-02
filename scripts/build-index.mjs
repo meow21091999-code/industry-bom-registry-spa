@@ -52,11 +52,49 @@ const industries = entries.map((i) => ({
 /* Rolled up from every entry's nodes — the same rule the app used to apply in
    the browser, now computed once at build time. */
 
+/* Company identity. Entries are written at different times, so the same listed
+   company arrives as "Adani Enterprises", "Adani Enterprises Ltd" and
+   "Adani Enterprises Limited". Keying on the raw string listed it two or three
+   times in the master list, so the key is a normalised name: lowercased,
+   punctuation dropped, corporate suffixes removed. Parenthetical qualifiers
+   are deliberately kept — "SKF India (Industrial)" and "SKF India
+   (Automotive)" are different positions, not one company. */
+const SUFFIX = /\b(ltd|limited|inc|incorporated|plc|pvt|private|corp|corporation|co|company|llp)\b/g
+function nameKey(name) {
+  return String(name ?? '')
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]+/g, ' ')
+    .replace(SUFFIX, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+}
+
+/* The same listed entity can also arrive under a qualified name —
+   "Adani Enterprises Ltd (Adani Solar)" is still ADANIENT. The ticker is the
+   identity when there is one, so a symbol match merges; a different symbol
+   keeps the rows apart ("SKF India Ltd" SKFINDIA and "SKF India (Industrial)"
+   SKFINDUS are two separate listed companies). */
+const EXCHANGE = new Set(['NSE', 'BSE', 'NSEBSE', 'MCX', 'NASDAQ', 'NYSE', 'NSE/BSE'])
+function tickerSymbol(t) {
+  if (!t) return ''
+  for (const tok of String(t).toUpperCase().split(/[^A-Z0-9&]+/).filter(Boolean)) {
+    if (EXCHANGE.has(tok)) continue
+    if (/^\d+$/.test(tok)) continue // BSE scrip codes are numbers, not symbols
+    if (tok.length < 2) continue
+    return tok
+  }
+  return ''
+}
+
 const map = new Map()
+const bySymbol = new Map()
 for (const industry of entries) {
   for (const node of industry.nodes ?? []) {
     for (const c of node.companies ?? []) {
-      let row = map.get(c.name)
+      const sym = tickerSymbol(c.ticker)
+      const key = (sym && bySymbol.get(sym)) || nameKey(c.name) || c.name
+      if (sym && !bySymbol.has(sym)) bySymbol.set(sym, key)
+      let row = map.get(key)
       if (!row) {
         row = {
           name: c.name,
@@ -66,9 +104,18 @@ for (const industry of entries) {
           nodesCount: 0,
           industries: [],
         }
-        map.set(c.name, row)
+        map.set(key, row)
+      } else {
+        // prefer the plain legal name over a parenthetically qualified one,
+        // otherwise keep the fuller variant
+        const cur = row.name ?? ''
+        const plain = !String(c.name ?? '').includes('(')
+        const curPlain = !cur.includes('(')
+        if ((plain && !curPlain) || (plain === curPlain && (c.name ?? '').length > cur.length)) {
+          row.name = c.name
+        }
       }
-      if (!row.ticker && c.ticker) row.ticker = c.ticker
+      if ((c.ticker ?? '').length > (row.ticker ?? '').length) row.ticker = c.ticker
       let ind = row.industries.find((x) => x.slug === industry.slug)
       if (!ind) {
         ind = { slug: industry.slug, title: industry.title, sector: industry.sector, positions: [] }
