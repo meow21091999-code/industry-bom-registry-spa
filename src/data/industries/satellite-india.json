@@ -5,8 +5,8 @@
   "scope": "INDIA",
   "analysis_date": "2026-11-29",
   "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research — company mapping to listed players",
-  "depth": "Breadth-first Phase 1 (full chain)",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
   "summary": "India's space industry is a ~USD 9 billion ecosystem (August 2026) that is deep in engineering and shallow in electronics: the country designs and flies its own launch vehicles and satellites, yet roughly 50-55% of a satellite's content by value is imported and electronic, electrical and electromechanical parts alone are about 50% of satellite cost. Launch is the most expensive per kilogram in the world at a modelled USD 13,302/kg against USD 3,225/kg in the United States, on a cadence of four orbital launches in 2025. Value in the listed universe therefore sits in qualified subsystem suppliers - RF and microwave, optics, precision mechanics, titanium alloys, space-grade solar panels - where space is usually a single-digit slice of a defence-led book. There is no listed Indian space prime: Skyroot, Agnikul, Pixxel, Digantara, Dhruva and Ananth Technologies are all unlisted. The 2026 regime change is demand-side: the Pixxel-led 12-satellite Earth-observation PPP worth Rs 1,200 crore, Jio's 1,600-satellite LEO plan and the pending satcom spectrum decision could, for the first time, turn a project-based single-buyer industry into one with serial production. Scope of this entry: whole space value chain: launch vehicles, satellite buses, payloads, ground segment, satcom, Earth observation, upstream EEE and materials.",
   "metrics": [
     {

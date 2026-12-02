@@ -5,8 +5,8 @@
   "scope": "INDIA",
   "analysis_date": "2026-12-01",
   "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research — India universe (NSE/BSE company map)",
-  "depth": "DEPTH-FIRST — full recursive decomposition of the re-refining node promoted from lubricants-india",
+  "interest": "Investment research",
+  "depth": "Depth-first drill-down",
   "summary": "India's used-oil re-refining industry is a market created by a regulation rather than by demand. Every producer of base oil or lubricating oil in the country is now legally obliged, under the Hazardous and Other Wastes Second Amendment Rules 2023, to buy EPR certificates from registered re-refiners on a rising schedule — 5% of prior-year volume in FY25, 20% from FY27, 40% from FY29, 50% from FY31. Against that obligation stands an industry of roughly 565 authorised facilities with about 2,600 KT of aggregate capacity, mostly MSME units under 10 KT a year, of which fewer than a quarter can produce re-refined base oil that meets BIS 18722. The demand curve is written into law; the supply base barely exists. That gap — and the certificate price the regulator is now setting — is the whole investment case, and it is a case no NSE or BSE-listed company is positioned to capture today.",
   "metrics": [
     {

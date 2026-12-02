@@ -2,12 +2,12 @@
   "slug": "mobile-phones-india",
   "title": "Mobile Phones — India",
   "sector": "Electronics hardware · mobile devices & EMS",
-  "scope": "INDIA — NSE / BSE listed",
+  "scope": "INDIA",
   "analysis_date": "2026-12-01",
-  "universe": "NSE / BSE listed (India). Foreign and unlisted players shown only as context. Materiality floor: all exposures, including minor conglomerate segments.",
-  "interest": "Investment research — node-by-node company mapping",
-  "depth": "Breadth-first Phase 1 — Levels 0–2 complete, HIGH-priority nodes one level deeper; drill-downs on request",
-  "summary": "India is the world's second-largest mobile phone manufacturer by volume and, in FY2025-26, mobile phones became the country's single largest exported commodity: ₹6.27 lakh crore of production and ₹2.60 lakh crore of exports, of which about ₹2 lakh crore is Apple. Almost none of the value is Indian. Domestic value addition sits near 23%, the processor, memory, panel, image sensor and almost every passive component are imported, and the industry's own association data shows memory and storage at 0% localisation. What changed in 2026 is the policy architecture: PLI-LSEM closed on 31 March 2026 and was replaced by the ₹62,500 crore Mobile Phone Manufacturing Scheme, whose additional incentive is weighted by component — 0.50% for enclosures, 0.30% each for display and camera modules, 0.20% each for batteries and USB cables — sitting on top of a ₹40,000 crore Electronics Component Manufacturing Scheme with 106 approved projects. The binding constraint has also changed: it is no longer demand or assembly capacity but memory, where AI data-centre demand pushed DRAM and NAND prices roughly fourfold by mid-2026 and lifted memory from 10–15% to 30–40% of a smartphone bill of materials, driving the first annual decline in Indian smartphone volumes in a decade.",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India is the world's second-largest mobile phone manufacturer by volume and, in FY2025-26, mobile phones became the country's single largest exported commodity: ₹6.27 lakh crore of production and ₹2.60 lakh crore of exports, of which about ₹2 lakh crore is Apple. Almost none of the value is Indian. Domestic value addition sits near 23%, the processor, memory, panel, image sensor and almost every passive component are imported, and the industry's own association data shows memory and storage at 0% localisation. What changed in 2026 is the policy architecture: PLI-LSEM closed on 31 March 2026 and was replaced by the ₹62,500 crore Mobile Phone Manufacturing Scheme, whose additional incentive is weighted by component — 0.50% for enclosures, 0.30% each for display and camera modules, 0.20% each for batteries and USB cables — sitting on top of a ₹40,000 crore Electronics Component Manufacturing Scheme with 106 approved projects. The binding constraint has also changed: it is no longer demand or assembly capacity but memory, where AI data-centre demand pushed DRAM and NAND prices roughly fourfold by mid-2026 and lifted memory from 10–15% to 30–40% of a smartphone bill of materials, driving the first annual decline in Indian smartphone volumes in a decade. Foreign and unlisted players appear only in a context tier; the materiality floor takes in minor conglomerate segments.",
   "metrics": [
     {
       "val": "₹6.27 lakh cr",

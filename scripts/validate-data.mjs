@@ -43,6 +43,13 @@ for (const file of files) {
   if (typeof data.scope === 'string' && data.scope.length > 60) {
     warnings.push(at(`"scope" is ${data.scope.length} chars — keep it to the geography/lens (e.g. "INDIA"); the description belongs in "summary"`))
   }
+  // universe / interest / depth are short controlled labels as well — same failure mode,
+  // same rule: a sentence here renders as a label and crowds out the content beside it
+  for (const key of ['universe', 'interest', 'depth']) {
+    if (typeof data[key] === 'string' && data[key].length > 40) {
+      warnings.push(at(`"${key}" is ${data[key].length} chars — keep it to a short controlled value; the qualifier belongs in "summary"`))
+    }
+  }
 
   if (!Array.isArray(data.metrics) || data.metrics.length === 0) errors.push(at('"metrics" must be a non-empty array'))
   if (!Array.isArray(data.nodes) || data.nodes.length === 0) errors.push(at('"nodes" must be a non-empty array'))

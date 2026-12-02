@@ -5,8 +5,8 @@
   "scope": "INDIA",
   "analysis_date": "2026-11-29",
   "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research — company mapping to listed players",
-  "depth": "Breadth-first Phase 1 (full chain)",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
   "summary": "India's LED lighting industry is an assembly-and-branding business sitting on an imported core: about 41% of a 9W LED lamp's bill of materials by value is imported, 65-70% of LED chips and roughly 80% of phosphor come from China, and finished luminaire imports (HS 9405) reached about Rs 4,109 crore in FY26 against exports of about Rs 2,787 crore. Domestic value sits in luminaire design, driver and MCPCB assembly, brand, channel and increasingly in street-lighting service contracts; the PLI White Goods scheme (Rs 716 crore committed in LED components in round one, Rs 442 crore more in round three) is the main lever pushing the package, driver and magnetic-component layers onshore. Value is deflating faster than volume grows - every large listed player reported industry-wide price erosion in FY25 - so growth accrues to mix (professional, smart, outdoor) rather than to bulb volumes. Scope of this entry: full chain: lamps, luminaires, LED packages, drivers, upstream chips.",
   "metrics": [
     {

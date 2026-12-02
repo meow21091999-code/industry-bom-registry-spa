@@ -5,8 +5,8 @@
   "scope": "INDIA",
   "analysis_date": "2026-12-01",
   "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research — India universe (NSE/BSE company map)",
-  "depth": "BREADTH-FIRST — Phase 1 whole-industry map (Levels 0–2 full, HIGH-priority nodes deeper) + drill-down menu",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
   "summary": "India is the world's third-largest and fastest-growing major lubricants market — 4.80 million tonnes of lubricant and grease demand in 2025, up 8% to a record. The industry is a two-input business: base oil and an additive package. India is structurally short on both. Domestic base oil output has been flat since 2021 while imports exceed 3 million tonnes a year, and lubricant additive packages are supplied by a global big four (Lubrizol, Infineum, Chevron Oronite, Afton) that hold over 80% of world capacity and against which India ran a ₹2,871 crore additive import bill in FY26. What India does own is the least defensible rung: blending, branding and distribution. That is why the listed universe is rich in brand-led blenders earning 25–55% ROE on an asset-light base, and empty in the two layers that actually set the technology and the cost.",
   "metrics": [
     {

@@ -99,6 +99,12 @@ Minimum viable entry:
 Optional keys: `universe`, `interest`, `depth`, `derived_from`, `drill_downs`, `related`,
 `diagram` (mermaid flowchart source), `scoreAsOf`.
 
+`universe`, `interest` and `depth` are short **controlled values**, not prose — they render as
+labels beside the title. Use `INDIA — NSE / BSE listed`, `Investment research`, and
+`Breadth-first Phase 1` or `Depth-first drill-down`. Any qualifier (NSE Emerge SME inclusion,
+the materiality floor, a foreign/unlisted context tier, how deep the expansion went) belongs
+in `summary`.
+
 Three link types, deliberately distinct:
 
 | Field | Shape | Meaning |
@@ -117,6 +123,7 @@ Rules the validator enforces:
 - scores are integers 1–5 or `null`; unknown category ids are rejected
 - `derived_from.slug` and `drill_downs[].slug` must point at real entries (drill-downs only warn, so a page can be listed before it is written)
 - `related[].slug` must point at a real entry (warning only — a related entry may be written later)
+- `scope`, `universe`, `interest` and `depth` are length-warned: they render as labels, so a description there is a warning, not an error
 
 ## How the derived numbers work
 

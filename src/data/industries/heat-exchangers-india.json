@@ -4,10 +4,10 @@
   "sector": "Industrial Equipment & Thermal Management",
   "scope": "INDIA",
   "analysis_date": "2026-12-01",
-  "universe": "INDIA — NSE / BSE listed (incl. NSE Emerge SME)",
-  "interest": "Investment research — India universe (NSE/BSE company map)",
-  "depth": "BREADTH-FIRST — Phase 1 whole-industry map (Levels 0–2 full, HIGH-priority nodes deeper) + drill-down menu",
-  "summary": "Heat exchangers are the component every industrial plant, air-conditioner, vehicle and now every AI data centre needs to move heat from one fluid to another. India's market is small but structurally deep: roughly USD 1.45–1.65 bn in 2025 growing 9–10% a year, dominated by shell & tube (53% of revenue) and finned-tube coils (21%), sold into chemicals, oil & gas, HVAC and power. India is already a net exporter of engineered exchangers (USD 337 mn out against USD 256 mn in, 2024) and hosts genuinely world-class code-stamped fabrication — but it imports 80% of its copper tube, all of its pressed plate-pack, and most of its fin stock, so the domestic industry captures fabrication margin while the metallurgy and the compact-exchanger frontier leak abroad. Three demand curves now bend at once: refinery and petrochemical capex (BPCL Bina, HPCL Rajasthan), a record-then-cooling room-AC cycle (12.5–13 mn units in FY25, −10–15% in FY26), and data-centre cooling growing 34.5% a year from a small base.",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "Heat exchangers are the component every industrial plant, air-conditioner, vehicle and now every AI data centre needs to move heat from one fluid to another. India's market is small but structurally deep: roughly USD 1.45–1.65 bn in 2025 growing 9–10% a year, dominated by shell & tube (53% of revenue) and finned-tube coils (21%), sold into chemicals, oil & gas, HVAC and power. India is already a net exporter of engineered exchangers (USD 337 mn out against USD 256 mn in, 2024) and hosts genuinely world-class code-stamped fabrication — but it imports 80% of its copper tube, all of its pressed plate-pack, and most of its fin stock, so the domestic industry captures fabrication margin while the metallurgy and the compact-exchanger frontier leak abroad. Three demand curves now bend at once: refinery and petrochemical capex (BPCL Bina, HPCL Rajasthan), a record-then-cooling room-AC cycle (12.5–13 mn units in FY25, −10–15% in FY26), and data-centre cooling growing 34.5% a year from a small base. The listed universe includes NSE Emerge SME companies.",
   "metrics": [
     {
       "val": "USD 1.45 bn",

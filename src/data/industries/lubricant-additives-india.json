@@ -5,8 +5,8 @@
   "scope": "INDIA",
   "analysis_date": "2026-12-01",
   "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research — India universe (NSE/BSE company map)",
-  "depth": "DEPTH-FIRST — full recursive decomposition of the additive node promoted from lubricants-india",
+  "interest": "Investment research",
+  "depth": "Depth-first drill-down",
   "summary": "Lubricant additives are the smallest and most valuable thing in a lubricant: about a tenth of the mass and roughly a third of the material cost, and the entire performance specification sits inside them. Globally the business is a four-firm oligopoly — Lubrizol, Infineum, Chevron Oronite and Afton — holding over 80% of capacity across 31 plants. India imports 76,426 tonnes of prepared additive a year worth ₹2,871 crore, growing 9.1% a year in volume, and manufactures only through two plants: Indian Additives Ltd at Manali, a 50:50 CPCL–Chevron Oronite joint venture running at 85% utilisation, and Lubrizol India at Turbhe, a 37-acre site making more than 150 products. Both run on licensed technology and import the majority of their own raw material. The investable gap is stark — no additive maker is separately listed on NSE or BSE, and the only listed pure-play exposure in the whole chain is a polyisobutylene supplier feeding the dispersant chemistry.",
   "metrics": [
     {

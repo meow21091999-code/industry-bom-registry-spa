@@ -4,10 +4,10 @@
   "sector": "Telecom & digital infrastructure",
   "scope": "INDIA",
   "analysis_date": "2026-11-30",
-  "universe": "INDIA - NSE / BSE listed",
-  "interest": "Investment research - company mapping to listed players",
-  "depth": "Breadth-first Phase 1 (whole stack)",
-  "summary": "6G in India is a standard being written and a research programme being funded, not yet a product being sold. 3GPP's first normative 6G release freezes in December 2028 and ITU's IMT-2030 process completes in 2030, so the addressable market today is the adjacent one: a USD 25 billion Indian telecom equipment market growing ~10% a year. India's position is strong in optical fibre and cable, credible in RAN software and defence-grade RF, and close to absent in baseband silicon, sub-THz test, advanced packaging and standard-essential IPR - which is where most of the profit sits. Scope of this entry: whole 6G stack: RAN and radio, core and network software, optical transport, devices and chipsets, RF and baseband semiconductors, spectrum and standardisation, test and metrology, non-terrestrial networks, AI-native infrastructure, manufacturing and aftermarket.",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "6G in India is a standard being written and a research programme being funded, not yet a product being sold. 3GPP's first normative 6G release freezes in December 2028 and ITU's IMT-2030 process completes in 2030, so the addressable market today is the adjacent one: a USD 25 billion Indian telecom equipment market growing ~10% a year. India's position is strong in optical fibre and cable, credible in RAN software and defence-grade RF, and close to absent in baseband silicon, sub-THz test, advanced packaging and standard-essential IPR - which is where most of the profit sits. Scope of this entry: whole 6G stack: RAN and radio, core and network software, optical transport, devices and chipsets, RF and baseband semiconductors, spectrum and standardisation, test and metrology, non-terrestrial networks, AI-native infrastructure, manufacturing and aftermarket. The entry covers the whole 6G stack.",
   "metrics": [
     {
       "val": "USD 25 → 50 bn",

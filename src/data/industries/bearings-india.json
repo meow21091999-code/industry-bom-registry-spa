@@ -2,12 +2,12 @@
   "slug": "bearings-india",
   "title": "Bearings — India",
   "sector": "Precision engineering / mechanical components",
-  "scope": "India",
+  "scope": "INDIA",
   "analysis_date": "2026-12-01",
-  "universe": "NSE / BSE listed companies; context tier includes unlisted Indian and foreign-listed players",
-  "interest": "Investment research — company mapping to BOM nodes",
-  "depth": "Breadth-first Phase 1 — Levels 0–2 in full, HIGH-priority nodes expanded, drill-down menu open",
-  "summary": "India's bearing industry is a ~₹200–250 bn market that is simultaneously the most localised precision component in Indian manufacturing and its most persistent import leak: US$1.57 bn of bearings were imported in FY26 against US$813 mn exported, and China alone supplied 49%. Domestic capability is genuine in small and medium ball, needle, cylindrical and tapered bearings, where three MNC subsidiaries (Schaeffler, SKF, Timken) and two Indian houses (NRB, NBC) supply Indian OEMs at world quality. It thins out fast as you go upstream and up-size: clean bearing steel, precision balls, large-diameter wind and railway bearings, ceramic-hybrid and sensor bearings, and the grinding, superfinishing and heat-treatment machines that make any of it are all imported. Two 2025 quality-control orders now force every bearing and bearing component sold in India through BIS certification — the single largest structural change to this industry in two decades, and the reason the localisation arithmetic is about to be re-run.",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India's bearing industry is a ~₹200–250 bn market that is simultaneously the most localised precision component in Indian manufacturing and its most persistent import leak: US$1.57 bn of bearings were imported in FY26 against US$813 mn exported, and China alone supplied 49%. Domestic capability is genuine in small and medium ball, needle, cylindrical and tapered bearings, where three MNC subsidiaries (Schaeffler, SKF, Timken) and two Indian houses (NRB, NBC) supply Indian OEMs at world quality. It thins out fast as you go upstream and up-size: clean bearing steel, precision balls, large-diameter wind and railway bearings, ceramic-hybrid and sensor bearings, and the grinding, superfinishing and heat-treatment machines that make any of it are all imported. Two 2025 quality-control orders now force every bearing and bearing component sold in India through BIS certification — the single largest structural change to this industry in two decades, and the reason the localisation arithmetic is about to be re-run. Foreign-listed and unlisted players appear only in a context tier.",
   "metrics": [
     {
       "val": "₹200–250 bn",

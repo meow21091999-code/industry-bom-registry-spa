@@ -5,8 +5,8 @@
   "scope": "INDIA",
   "analysis_date": "2026-12-01",
   "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research — company mapping to listed players",
-  "depth": "Breadth-first Phase 1 (full chain), drill-downs available",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
   "summary": "India has built the world's second-largest solar module base — 272 GW of nameplate capacity, 228 GW of it ALMM-listed — on top of a cell layer that only reached 57 GW in 2026, a wafer layer of 2-8 GW and no polysilicon production at all, against annual demand of 65-70 GW. Policy sequencing, not manufacturing capability, sets the economics: ALMM List-II made domestic cells mandatory from 1 June 2026 and manufactured a 70-75% DCR price premium and 90% cell utilisation, while the module stage that was protected first now runs at 35-54% utilisation with margins compressing. The value pools follow that split — cells, solar glass and metallisation paste earn 30% operating margins while module assembly fights over 18% — and the next policy-made market is the 15 GW of ALMM List-III wafer capacity required from 1 June 2028, backed by a proposed polysilicon PLI. Scope of this entry: full PV chain: polysilicon, ingot-wafer, cells, modules, BOM components, inverters, trackers, storage, EPC, generation and recycling.",
   "metrics": [
     {
