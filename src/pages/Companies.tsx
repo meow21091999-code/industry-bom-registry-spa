@@ -1,7 +1,8 @@
-import { Fragment, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { COMPANIES, DATA_STATS, EXPOSURE_LABEL, matches } from '../data'
 import { useTitle } from '../lib/text'
+import type { CompanyRollup } from '../types'
 
 type SortKey = 'name' | 'industriesCount' | 'directCount' | 'nodesCount'
 
@@ -9,7 +10,14 @@ export default function Companies() {
   useTitle('Company master list — Industry BOM Registry')
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: 'industriesCount', dir: -1 })
-  const [expanded, setExpanded] = useState<Set<string>>(new Set())
+  const [active, setActive] = useState<CompanyRollup | null>(null)
+
+  useEffect(() => {
+    if (!active) return
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setActive(null)
+    window.addEventListener('keydown', onKey)
+    return () => window.removeEventListener('keydown', onKey)
+  }, [active])
 
   const rows = useMemo(() => {
     const list = COMPANIES.filter((c) =>
@@ -29,13 +37,6 @@ export default function Companies() {
 
   const toggleSort = (key: SortKey) =>
     setSort((s) => ({ key, dir: s.key === key && s.dir === -1 ? 1 : -1 }))
-
-  const toggleRow = (name: string) =>
-    setExpanded((prev) => {
-      const next = new Set(prev)
-      next.has(name) ? next.delete(name) : next.add(name)
-      return next
-    })
 
   const Th = ({ k, label, className = '' }: { k: SortKey; label: string; className?: string }) => (
     <th
@@ -100,14 +101,13 @@ export default function Companies() {
             </thead>
             <tbody>
               {rows.map((c, i) => {
-                const isOpen = expanded.has(c.name)
                 return (
                   <Fragment key={c.name}>
-                    <tr onClick={() => toggleRow(c.name)} style={{ cursor: 'pointer' }}>
+                    <tr onClick={() => setActive(c)} style={{ cursor: 'pointer' }} aria-haspopup="dialog">
                       <td className="c num">{i + 1}</td>
                       <td style={{ fontWeight: 600 }}>
                         <span className="chev" style={{ display: 'inline-block', marginRight: 6 }}>
-                          {isOpen ? '▾' : '▸'}
+                          ›
                         </span>
                         {c.name}
                       </td>
@@ -130,31 +130,6 @@ export default function Companies() {
                         </div>
                       </td>
                     </tr>
-                    {isOpen ? (
-                      <tr>
-                        <td />
-                        <td colSpan={6}>
-                          <div style={{ padding: '4px 0 10px' }}>
-                            {c.industries.map((ind) => (
-                              <div key={ind.slug} style={{ marginBottom: 10 }}>
-                                <div style={{ fontSize: 12.5, fontWeight: 600, marginBottom: 3 }}>
-                                  <Link to={`/industry/${ind.slug}`}>{ind.title}</Link>{' '}
-                                  <small>{ind.sector}</small>
-                                </div>
-                                {ind.positions.map((p) => (
-                                  <div className="map-panel__row" key={p.exposure}>
-                                    <span>
-                                      {p.nodes.length} {EXPOSURE_LABEL[p.exposure].toLowerCase()}
-                                    </span>
-                                    <span>{p.nodes.join(' · ')}</span>
-                                  </div>
-                                ))}
-                              </div>
-                            ))}
-                          </div>
-                        </td>
-                      </tr>
-                    ) : null}
                   </Fragment>
                 )
               })}
@@ -164,6 +139,42 @@ export default function Companies() {
       </div>
 
       {rows.length === 0 ? <div className="empty">No company matches “{query}”.</div> : null}
+
+      {active ? (
+        <div className="modal" role="dialog" aria-modal="true" aria-label={`${active.name} — positions`}>
+          <button className="modal__backdrop" onClick={() => setActive(null)} aria-label="Close" />
+          <div className="modal__panel">
+            <button className="modal__close" onClick={() => setActive(null)} aria-label="Close">
+              ✕
+            </button>
+            <div className="modal__kicker">Company</div>
+            <div className="co-name">{active.name}</div>
+            <div className="modal__label">
+              {active.ticker ? <>{active.ticker} · </> : null}
+              {active.industriesCount} {active.industriesCount === 1 ? 'industry' : 'industries'} ·{' '}
+              {active.directCount} direct · {active.nodesCount} node mappings
+            </div>
+            {active.industries.map((ind) => (
+              <div className="co-block" key={ind.slug}>
+                <div className="co-block__head">
+                  <Link to={`/industry/${ind.slug}`} onClick={() => setActive(null)}>
+                    {ind.title}
+                  </Link>
+                  <small>{ind.sector}</small>
+                </div>
+                {ind.positions.map((p) => (
+                  <div className="map-panel__row" key={p.exposure}>
+                    <span>
+                      {p.nodes.length} {EXPOSURE_LABEL[p.exposure].toLowerCase()}
+                    </span>
+                    <span>{p.nodes.join(' · ')}</span>
+                  </div>
+                ))}
+              </div>
+            ))}
+          </div>
+        </div>
+      ) : null}
     </>
   )
 }
