@@ -1,13 +1,23 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import type { Metric } from '../types'
 
 /** Metric strip. Each card opens its evidence bullets in a modal — the same
  *  click-through the registry uses, so no headline number is unsourced. */
 export default function MetricCards({ metrics }: { metrics: Metric[] }) {
   const [active, setActive] = useState<number | null>(null)
+  const panel = useRef<HTMLDivElement>(null)
+  const trigger = useRef<HTMLElement | null>(null)
 
   useEffect(() => {
-    if (active === null) return
+    if (active === null) {
+      // give focus back to the card that opened it
+      trigger.current?.focus?.()
+      return
+    }
+    // move focus off the trigger: a clicked button keeps :focus while the
+    // dialog is open, which leaves it looking highlighted behind the backdrop
+    trigger.current = document.activeElement as HTMLElement | null
+    panel.current?.focus()
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setActive(null)
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -38,7 +48,7 @@ export default function MetricCards({ metrics }: { metrics: Metric[] }) {
       {m ? (
         <div className="modal" role="dialog" aria-modal="true" aria-label={m.label}>
           <button className="modal__backdrop" onClick={() => setActive(null)} aria-label="Close" />
-          <div className="modal__panel">
+          <div className="modal__panel" ref={panel} tabIndex={-1}>
             <button className="modal__close" onClick={() => setActive(null)} aria-label="Close">
               ✕
             </button>

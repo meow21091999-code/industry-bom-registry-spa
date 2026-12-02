@@ -1,4 +1,4 @@
-import { Fragment, useEffect, useMemo, useState } from 'react'
+import { Fragment, useEffect, useMemo, useRef, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { COMPANIES, DATA_STATS, EXPOSURE_LABEL, matches } from '../data'
 import { useTitle } from '../lib/text'
@@ -11,9 +11,11 @@ export default function Companies() {
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: 'industriesCount', dir: -1 })
   const [active, setActive] = useState<CompanyRollup | null>(null)
+  const panel = useRef<HTMLDivElement>(null)
 
   useEffect(() => {
     if (!active) return
+    panel.current?.focus() // take focus off the row that opened the popup
     const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setActive(null)
     window.addEventListener('keydown', onKey)
     return () => window.removeEventListener('keydown', onKey)
@@ -143,7 +145,7 @@ export default function Companies() {
       {active ? (
         <div className="modal" role="dialog" aria-modal="true" aria-label={`${active.name} — positions`}>
           <button className="modal__backdrop" onClick={() => setActive(null)} aria-label="Close" />
-          <div className="modal__panel">
+          <div className="modal__panel" ref={panel} tabIndex={-1}>
             <button className="modal__close" onClick={() => setActive(null)} aria-label="Close">
               ✕
             </button>
