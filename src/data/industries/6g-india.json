@@ -1187,6 +1187,9 @@
   },
   "scoreAsOf": "2026-11-30",
   "footnote": "Phase 1 of a phased dissection. Scope: India, India/localisation lens on, breadth-first. Listed universe NSE/BSE; foreign and private players appear only as coverage context. Nine-category scores are industry-level and rest on industry sources (DoT, PIB, ITU, 3GPP, KPMG in India) with company disclosures used as corroboration, never as the industry figure. Data labels: REPORTED-T1/T2, CALCULATED, DERIVED, INFERENCE, UNAVAILABLE, CONFLICTING DATA. All market sizes are scope-matched: the USD 25 bn figure is India telecom and network equipment demand, not 6G revenue, which is approximately zero before 2030. Global 6G forecasts are not reconciled - they are shown as a range because their scopes differ.",
-  "derived_from": null,
+  "derived_from": {
+    "slug": "networking-connectivity-gear-india",
+    "label": "Networking & Connectivity Gear — India"
+  },
   "drill_downs": []
 }

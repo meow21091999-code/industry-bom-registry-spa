@@ -686,6 +686,9 @@
   },
   "scoreAsOf": "2026-11-29",
   "footnote": "Phase 1 of a phased dissection. Scope note: there is no separately traded Indian preform market, so market size is measured at the downstream cable level and every figure is scope-labelled. Conflicting market sizes (USD 0.55 bn, 0.62 bn, 0.365-0.39 bn for 2025) differ by scope and vintage and are shown side by side rather than averaged. Two of the largest preform-relevant players - Birla Furukawa Fibre Optics and the equipment OEMs - are unlisted and appear only as context. Data labels follow [REPORTED-T1/T2/T3], [CALCULATED], [DERIVED], [INFERENCE], [UNAVAILABLE] and [CONFLICTING DATA]; the fibre-to-preform conversion of 33,000-37,000 fkm per tonne is calculated from 125 micron fibre geometry at 2.2 g/cc silica density and ignores draw yield loss.",
-  "derived_from": null,
+  "derived_from": {
+    "slug": "networking-connectivity-gear-india",
+    "label": "Networking & Connectivity Gear — India"
+  },
   "drill_downs": []
 }
