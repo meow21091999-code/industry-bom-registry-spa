@@ -1307,6 +1307,10 @@
     {
       "slug": "bearings-india",
       "label": "Bearings"
+    },
+    {
+      "slug": "cnc-machine-india",
+      "label": "CNC machines"
     }
   ]
 }
