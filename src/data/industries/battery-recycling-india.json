@@ -1,0 +1,424 @@
+{
+  "slug": "battery-recycling-india",
+  "title": "Battery & Magnet Recycling",
+  "sector": "Critical minerals recovery",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-03",
+  "universe": "INDIA - NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Depth-first Phase 2",
+  "summary": "India has built more black-mass refining capacity than it has end-of-life batteries to feed it - about 75,500 t/yr against 36,000 t of lithium-ion batteries retiring in 2025 - and can make only industrial-grade salts from most of what it processes: roughly 10% of the salts recovered in 2025 were pure enough for a battery. On 10 November 2026 the government moved lithium-ion black mass from freely exportable to prohibited, which converts a capacity surplus into a captive feedstock. This is the only supply chain in the materials map that needs no mine, no ore body and no geological luck - just hydrometallurgical purity.",
+  "metrics": [
+    {
+      "val": "75,500 t",
+      "label": "BLACK-MASS REFINING CAPACITY vs 36,000 t END-OF-LIFE",
+      "sub": "Roughly twice the 2025 retirement volume · Lohum 25,000 t · Attero 16,500 t scaling to 60,000 t · Recyclekaro 10,000 t",
+      "tone": "gold",
+      "bullets": [
+        "India has around 75,500 t/yr of black-mass refining capacity against roughly 36,000 t of lithium-ion batteries that reached end of life in 2025, according to government and NITI Aayog data cited by IEEFA. [REPORTED-T2] Financial Express, 15 Nov 2026.",
+        "The operators: Lohum runs 25,000 t/yr at 70-75% utilisation, Attero 16,500 t/yr of black-mass refining scaling to about 60,000 t over four years, and Recyclekaro 10,000 t/yr of hydrometallurgical capacity at more than 80% utilisation. [REPORTED-T2] Financial Express 15 Nov 2026; ET Waste Management 26 Nov 2026.",
+        "End-of-life volumes are forecast to rise from about 19,000 t in 2023 to more than 230,000 t by 2035, and NITI Aayog projects 128 GWh of recyclable capacity by 2030. [REPORTED-T2] Recyclekaro via Financial Express, Nov 2026; IMPRI summary of NITI Aayog projections, Aug 2026."
+      ]
+    },
+    {
+      "val": "10%",
+      "label": "RECOVERED SALTS PURE ENOUGH FOR A BATTERY · 2025",
+      "sub": "The rest exported as lower-grade industrial salts · hydrometallurgy is the gap, not shredding",
+      "tone": "high",
+      "bullets": [
+        "Only about 10% of salts recovered from recycled black mass in 2025 were pure enough for battery making; most of the remainder was exported as lower-grade industrial salts. [REPORTED-T2] Financial Express, 15 Nov 2026, citing IEEFA.",
+        "India's mechanical recyclers can produce roughly 35 kt of black mass a year, but hydrometallurgical capacity that extracts refined salts is concentrated in two major commercial players - the country can shred and cannot yet refine. [REPORTED-T2] ICEA-Accenture, Charging Ahead report, 2025.",
+        "Mechanical capacity is projected to reach about 105 kt by 2030 and hydrometallurgical capacity about 109 kt, a sevenfold increase that would still need 125 kt of mechanical capacity to meet the rules' requirements. [REPORTED-T2] same report."
+      ]
+    },
+    {
+      "val": "10 Nov 2026",
+      "label": "BLACK-MASS EXPORT BAN",
+      "sub": "DGFT moved lithium-ion black mass from free to prohibited · EPR recovery to 90% for EV batteries by 2026-27 · recycled-content mandates from FY2027-28",
+      "tone": "default",
+      "bullets": [
+        "The Directorate General of Foreign Trade changed the export classification of lithium-ion battery black mass from free to prohibited with immediate effect on 10 November 2026, until further orders. [REPORTED-T1] DGFT notification, 10 Nov 2026, reported by Financial Express.",
+        "Under the Battery Waste Management Rules 2022, minimum material recovery rises to 90% for EV and portable batteries by 2026-27, and the 2024 amendment mandates minimum recycled content in new batteries from FY2027-28. [REPORTED-T1] CPCB rules and amendments; [REPORTED-T2] IMPRI summary, Aug 2026.",
+        "The Rs 1,500 crore incentive scheme for recycling capacity had its guidelines issued on 2 October 2025 and is aimed at separation and production of critical minerals from secondary sources. [REPORTED-T1] Ministry of Mines, Lok Sabha, 22 Jul 2026."
+      ]
+    },
+    {
+      "val": "0",
+      "label": "MAGNET RECYCLING AT INDUSTRIAL SCALE",
+      "sub": "End-of-life magnets are India's only non-mined dysprosium and terbium · IREL's Bhopal theme park facility is the state effort",
+      "tone": "default",
+      "bullets": [
+        "India has no industrial-scale magnet recycling. IREL has created a facility at its Bhopal Rare Earth and Titanium Theme Park to recover rare earths from end-of-life magnets, and mini plants for lanthanum, cerium and neodymium metals. [REPORTED-T1] Department of Atomic Energy, Rajya Sabha, 23 Jul 2026.",
+        "Swarf from magnet grinding sells to recyclers at 20-40% of contained rare-earth value, and end-of-life magnets carry dysprosium and terbium that India cannot separate from ore. [REPORTED-T3] MFG Calcs costing guide, Jul 2026.",
+        "The same Rs 1,500 crore scheme that funds battery recycling is the funding route, which makes magnet recovery a policy-adjacent business rather than a separate one. [DERIVED]"
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "The only materials chain where India has more capacity than feedstock - about 75,500 t/yr of black-mass refining against 36,000 t of end-of-life batteries in 2025 - and where the binding constraint is purity rather than capital. Roughly 10% of recovered salts were battery-grade in 2025; the rest left as industrial salts. The 10 November 2026 export ban on black mass changes the feedstock economics in the industry's favour, and the Rs 1,500 crore recycling scheme plus the Battery Waste Management Rules supply both the capital and the mandated demand. Magnet recycling, which would give India non-mined dysprosium, does not exist at industrial scale."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Hydrometallurgical purity - 10% of recovered salts are battery-grade; the shredding capacity exists and the refining does not. Resilience: MONTHS to YEARS.",
+        "Feedstock quality - collection is informal and mixed-chemistry, so a refiner's input varies batch to batch. Resilience: MONTHS.",
+        "Chemistry mix - LFP cells carry no cobalt or nickel, so a refiner built for NMC economics earns less per tonne as the fleet shifts to LFP. Resilience: STRUCTURAL.",
+        "Scale versus export parity - Chinese and Korean refiners outbid Indian processors, which is why the export ban was needed. Resilience: WEEKS to MONTHS.",
+        "Magnet recycling is at zero industrial scale, so India's only non-mined Dy/Tb route is unbuilt."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Battery-grade salt recovery is the pool that matters and the one India mostly fails at - only about 10% of recovered salts qualified in 2025, so the value leaves as industrial salts.",
+        "EPR certificates are a policy-created revenue stream: producers must meet collection and recycling targets or pay environmental compensation, and recyclers sell the certificates.",
+        "The black-mass export ban converts an export pool into a domestic one - feedstock that used to leave for China and Korea must now be processed in India or not at all.",
+        "Magnet recycling is the only route to non-mined dysprosium and terbium, and sits on the same incentive scheme as battery recycling.",
+        "Collection and logistics is the unglamorous pool that gates everything else, and it is still largely informal."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[Battery &amp; magnet recycling<br/>75,500 t capacity vs 36,000 t feedstock] --> B[Collection &amp; logistics<br/>largely informal]\n  A --> C[Discharge, dismantling &amp; shredding<br/>~35 kt black mass capacity]\n  A --> D[Hydrometallurgy<br/>the purity gap]\n  C --> C1[Black mass<br/>Li, Ni, Co, Mn, graphite]\n  D --> D1[Leach &amp; solvent extraction]\n  D --> D2[Salt crystallisation<br/>Li2CO3, NiSO4, CoSO4]\n  D --> D3[Battery-grade vs industrial grade<br/>only ~10% qualifies]\n  A --> E[EPR certificates &amp; recycled content<br/>BWMR 2022, mandates from FY28]\n  A --> F[End-of-life magnets<br/>Dy / Tb - not industrial in India]\n  C -.-> G[Export ban on black mass<br/>10 Nov 2026]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**End-of-life batteries, cell scrap, e-waste and end-of-life magnets.** About 36,000 t of lithium-ion batteries reached end of life in 2025, forecast above 230,000 t by 2035. Collection is largely informal, and the chemistry mix is shifting toward LFP, which carries no cobalt or nickel.",
+      "suppliers": "Informal collectors; OEM take-back; importers under EPR"
+    },
+    {
+      "tier": "Refining & recovery",
+      "body": "**Shredding to black mass, then hydrometallurgy to salts.** Mechanical capacity is about 35 kt of black mass a year; hydrometallurgical capacity that produces battery-grade salts is concentrated in a handful of players, and only about 10% of 2025 output qualified for battery use.",
+      "suppliers": "Lohum, Attero, Recyclekaro, Rubamin (all unlisted)"
+    },
+    {
+      "tier": "Specialty material",
+      "body": "**Lithium carbonate, nickel and cobalt sulphate, manganese sulphate, recovered graphite.** These are the salts that substitute for imports, and the grade - battery or industrial - decides the price.",
+      "suppliers": "Indian recyclers at small scale; imported salts dominate"
+    },
+    {
+      "tier": "Component & system",
+      "body": "**New cells and packs, and new magnets.** Recycled content mandates from FY2027-28 force producers to buy recovered material, which is what turns recycling from a waste business into a supply business.",
+      "suppliers": "Cell makers and magnet makers under recycled-content obligations"
+    },
+    {
+      "tier": "Equipment & aftercare",
+      "body": "**Shredders, discharge systems, leach and solvent-extraction trains, crystallisers and analytical labs.** The refining equipment and the ppb-grade analysis are imported; the lab is what separates a battery-grade salt from an industrial one.",
+      "suppliers": "Imported hydrometallurgical equipment; imported analytical instruments"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "rec",
+      "name": "Recovered battery-grade salts",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Lithium carbonate, nickel and cobalt sulphate and manganese sulphate recovered from black mass at battery grade - the product that substitutes for imports and the one India mostly cannot yet make.",
+      "importDep": "Substitutes imports",
+      "concentration": "Fragmented; a handful of formal refiners",
+      "companies": [
+        {
+          "name": "Tata Chemicals",
+          "ticker": "NSE/BSE: TATCHEM",
+          "exposure": "conglomerate",
+          "metrics": "Named among large conglomerates that have shown interest in critical battery mineral processing; no committed recycling capacity disclosed",
+          "evidence": "[REPORTED-T2] ICEA-Accenture, Charging Ahead, 2025 (interest, not capacity). Conglomerate: no attributable segment today [INFERENCE]."
+        }
+      ]
+    },
+    {
+      "id": "collect",
+      "name": "Collection and reverse logistics",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Getting end-of-life batteries from informal collectors, OEM take-back and importers into a registered recycler. The gate on every downstream tonne, and still largely informal.",
+      "importDep": "Domestic",
+      "concentration": "Informal sector plus registered aggregators",
+      "companies": []
+    },
+    {
+      "id": "shred",
+      "name": "Discharge, dismantling and shredding",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Batteries are discharged, dismantled and shredded to black mass; India's mechanical recyclers can produce roughly 35 kt of black mass a year, and this is the part of the chain that already works.",
+      "importDep": "Domestic",
+      "concentration": "Fragmented mechanical recyclers",
+      "companies": []
+    },
+    {
+      "id": "hydromet",
+      "name": "Hydrometallurgical refining to battery-grade salts",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Leaching, solvent extraction and crystallisation to battery-grade lithium, nickel, cobalt and manganese salts. Only about 10% of 2025 output reached battery grade - the single most important gap in the chain.",
+      "importDep": "Capability gap, not a trade gap",
+      "concentration": "Two major commercial players; Chinese and Korean refiners set the standard",
+      "companies": []
+    },
+    {
+      "id": "graphite",
+      "name": "Recovered graphite",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Anode graphite recovered from black mass re-enters as lower-grade material; purification to battery grade is not established in India.",
+      "importDep": "Domestic at low grade",
+      "concentration": "Fragmented",
+      "companies": []
+    },
+    {
+      "id": "epr",
+      "name": "EPR certificates and recycled-content mandates",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Producers must meet collection and recycling targets or pay environmental compensation, and recycled content becomes mandatory from FY2027-28. The certificate market is a revenue stream for recyclers and the demand signal for capacity.",
+      "importDep": "Regulatory",
+      "concentration": "CPCB",
+      "companies": []
+    },
+    {
+      "id": "magnet",
+      "name": "End-of-life magnet recovery (Dy, Tb)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Hydrogen-decrepitated scrap and end-of-life magnets are India's only non-mined source of dysprosium and terbium. IREL's Bhopal facility is the state effort; there is no industrial-scale private capacity.",
+      "importDep": "Substitutes imports",
+      "concentration": "Not industrial in India",
+      "companies": []
+    },
+    {
+      "id": "lab",
+      "name": "Analytical qualification of recovered salts",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Battery-grade means impurity limits at ppm or below; without the analysis and the customer qualification, recovered salts sell as industrial grade at a fraction of the price.",
+      "importDep": "Imported instruments",
+      "concentration": "Thin Indian accredited capacity",
+      "companies": []
+    },
+    {
+      "id": "chem",
+      "name": "Chemistry mix (LFP vs NMC)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "LFP cells contain no cobalt or nickel, so the revenue per tonne of black mass falls as the fleet shifts to LFP - the structural change that decides whether a recycler built on NMC economics survives.",
+      "importDep": "Structural",
+      "concentration": "Not applicable",
+      "companies": []
+    },
+    {
+      "id": "policy",
+      "name": "Recycling incentive scheme (Rs 1,500 crore)",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Guidelines issued 2 October 2025 for capacity to separate and produce critical minerals from secondary sources, including recovery from overburden, tailings, fly ash and red mud.",
+      "importDep": "Regulatory",
+      "concentration": "Ministry of Mines",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "rec",
+        "short": "Salts"
+      },
+      {
+        "id": "collect",
+        "short": "Collect"
+      },
+      {
+        "id": "hydromet",
+        "short": "Hydromet"
+      },
+      {
+        "id": "epr",
+        "short": "EPR"
+      },
+      {
+        "id": "magnet",
+        "short": "Magnets"
+      },
+      {
+        "id": "chem",
+        "short": "Chemistry"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Tata Chemicals",
+        "cells": {
+          "rec": "C",
+          "collect": "-",
+          "hydromet": "-",
+          "epr": "-",
+          "magnet": "-",
+          "chem": "-"
+        }
+      },
+      {
+        "name": "Hindustan Zinc",
+        "cells": {
+          "rec": "I",
+          "collect": "-",
+          "hydromet": "I",
+          "epr": "-",
+          "magnet": "-",
+          "chem": "-"
+        }
+      },
+      {
+        "name": "Vedanta",
+        "cells": {
+          "rec": "I",
+          "collect": "-",
+          "hydromet": "I",
+          "epr": "-",
+          "magnet": "-",
+          "chem": "-"
+        }
+      },
+      {
+        "name": "Exide Industries",
+        "cells": {
+          "rec": "-",
+          "collect": "I",
+          "hydromet": "-",
+          "epr": "D",
+          "magnet": "-",
+          "chem": "-"
+        }
+      },
+      {
+        "name": "Amara Raja Energy & Mobility",
+        "cells": {
+          "rec": "-",
+          "collect": "I",
+          "hydromet": "-",
+          "epr": "D",
+          "magnet": "-",
+          "chem": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Hydrometallurgical purity - the 10% problem",
+      "risk": "India can shred and cannot refine: only about 10% of the salts recovered from black mass in 2025 were pure enough for battery making, and the rest was sold as industrial salts or exported. Capacity of 75,500 t/yr is therefore not 75,500 t/yr of battery-grade output. Resilience: MONTHS to YEARS, because the fix is process and analysis rather than more shredders.",
+      "oppTitle": "Purity is the moat, and the export ban just handed it a captive feedstock",
+      "opp": "With black mass no longer exportable from 10 November 2026, the feedstock that used to leave for China and Korea must be refined in India or not at all. A refiner that qualifies battery-grade lithium and nickel salts captures both the salt premium and the EPR certificate, and the qualification data becomes the barrier that keeps the next entrant out."
+    },
+    {
+      "title": "The chemistry is shifting away from the economics the plants were built for",
+      "risk": "NMC black mass carries cobalt and nickel, which pay for the process; LFP carries neither, so revenue per tonne falls as the Indian fleet shifts to LFP - which is exactly the chemistry India is building cell capacity around. A recycler built on NMC economics faces a structurally lower-value feedstock. Resilience: STRUCTURAL.",
+      "oppTitle": "LFP recycling is an unclaimed position, and India is going all-in on LFP",
+      "opp": "India's cell plans are LFP-dominant, so the black mass of 2030 will be LFP. A process built for LFP from the start - lithium recovery at high yield, iron phosphate credit, graphite recovery - addresses the feedstock that will actually exist, while the incumbents' NMC economics degrade. The recycled-content mandate from FY2027-28 guarantees a buyer for whatever qualifies."
+    },
+    {
+      "title": "Collection is informal and the feedstock is inconsistent",
+      "risk": "Batteries reach recyclers through informal collectors, mixed chemistries and mixed states of charge, so a refiner's input varies batch to batch and its recovery rate moves with it. The formal EPR chain is still being built, and CPCB's certificate market is young. Resilience: MONTHS.",
+      "oppTitle": "Reverse logistics is a business in its own right",
+      "opp": "The producer responsibility rules make OEMs and importers legally liable for collection, and most of them will buy that service rather than build it. A collection network with traceability - QR codes on packs are now mandatory - is the asset that feeds every refiner, and it is cheaper to build than a plant."
+    },
+    {
+      "title": "Magnet recycling does not exist, and it is India's only non-mined Dy/Tb",
+      "risk": "India has no industrial-scale magnet recycling while importing 100% of its dysprosium and terbium. IREL's Bhopal facility is a state pilot, and the swarf that Indian magnet plants will generate from 2027 has no qualified domestic buyer. Resilience: YEARS.",
+      "oppTitle": "The magnet plants being built now will generate the feedstock for a recycling business",
+      "opp": "Four magnet awardees plus a fifth slot will generate grinding swarf from the first day of production, and swarf trades at 20-40% of contained rare-earth value. A recycler that can return dysprosium and terbium to those plants - under the same Rs 1,500 crore scheme that funds battery recycling - sells the one input no Indian producer can otherwise source."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Battery-grade salt recovery (Li, Ni, Co, Mn)",
+      "share": 34,
+      "note": "The pool that substitutes for imports and the one India mostly fails at - only about 10% of 2025 recovered salts qualified. Whoever qualifies battery grade captures the salt premium rather than the industrial-salt discount.",
+      "leaks": true
+    },
+    {
+      "name": "EPR certificates and recycled-content compliance",
+      "share": 22,
+      "note": "A policy-created revenue stream: producers must meet collection and recycling targets or pay compensation, and recycled content becomes mandatory from FY2027-28.",
+      "leaks": false
+    },
+    {
+      "name": "Black-mass processing and toll refining",
+      "share": 18,
+      "note": "The export ban of 10 November 2026 converted an export pool into a domestic one - feedstock must now be processed in India, which is a captive market for whoever has the refining capacity.",
+      "leaks": false
+    },
+    {
+      "name": "Collection and reverse logistics",
+      "share": 14,
+      "note": "The unglamorous gate on everything else. Producer responsibility makes OEMs liable for collection and most will buy the service; QR traceability is now mandatory.",
+      "leaks": false
+    },
+    {
+      "name": "Magnet and rare-earth recovery (Dy, Tb)",
+      "share": 12,
+      "note": "India's only non-mined source of heavy rare earths, at zero industrial scale today, funded by the same scheme as battery recycling.",
+      "leaks": true
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 2,
+    "value_chain": 4,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 5,
+    "valuation": null,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Feedstock is cheap and increasingly captive, and the salt premium is real - but only about 10% of recovered salts reach battery grade, so most of the value leaves as industrial salts. 3, not 4: the margin depends entirely on a purity step Indian refiners have not yet mastered.",
+    "opportunity": "End-of-life volumes rise from about 36,000 t in 2025 to more than 230,000 t by 2035, recycled content becomes mandatory from FY2027-28, and the black-mass export ban creates a captive domestic market. 4, not 5: the feedstock is still small relative to installed capacity, so near-term utilisation is the constraint.",
+    "competitive": "Fragmented and sub-scale: 75,500 t of capacity against 36,000 t of feedstock, with two major hydrometallurgical players and a long tail of shredders. 2, not 3: overcapacity in mechanical processing and no pricing power in industrial salts.",
+    "value_chain": "The only chain in the materials map where India holds both the feedstock and the processing route, and needs no mine, no ore body and no import licence. 4, not 5: the battery-grade step and the magnet route are both unbuilt.",
+    "capital": "Shredding is cheap and hydrometallurgy is not; a credible refining train plus an analytical lab is a mid-size industrial investment, and the Rs 1,500 crore scheme pays part of it. 3, not 2: capital intensity is moderate relative to a mine or a fab.",
+    "technology": "The chemistry is well understood globally and the Indian gap is process discipline, impurity control and analysis rather than novel science. 2, not 3: there is little proprietary technology in the Indian industry today.",
+    "cycle": "Three dated events in a single quarter: the black-mass export ban on 10 November 2026, the 90% recovery requirement for EV batteries from 2026-27, and recycled-content mandates from FY2027-28. 5, not 4: the regulatory cycle has just turned decisively in the industry's favour.",
+    "valuation": "There is no listed pure-play: Lohum, Attero, Recyclekaro and Rubamin are all unlisted, and the listed exposures are conglomerate interest rather than capacity. Coverage is absent rather than unfavourable.",
+    "risk": "A purity gap, inconsistent informal feedstock, an LFP shift that lowers revenue per tonne, and no magnet recycling at all. 3, not 2: the feedstock is domestic, the policy is now supportive and the capital at risk is modest."
+  },
+  "scoreAsOf": "2026-12-03",
+  "footnote": "Phase 2 drill-down of the 'Recovery & recycling' system in the Advanced Materials & Critical Minerals entry, covering battery and magnet recycling. Scope INDIA, NSE/BSE universe, investment research, depth-first. Capacity figures are drawn from a Financial Express report citing government and NITI Aayog data via IEEFA, and from company statements; they are not an audited industry census, and utilisation varies widely between operators. The 10% battery-grade figure is an IEEFA estimate for 2025. No listed Indian pure-play exists in this node, so the company map is mostly a coverage gap by construction. Data labels: [REPORTED-T1], [REPORTED-T2], [REPORTED-T3], [CALCULATED], [DERIVED], [INFERENCE].",
+  "derived_from": {
+    "slug": "advanced-materials-critical-minerals-india",
+    "label": "Advanced Materials & Critical Minerals - India (parent, full breadth)"
+  },
+  "related": [
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals - India (parent entry)"
+    },
+    {
+      "slug": "lfp-cathode-material-india",
+      "label": "LFP Cathode Active Material - India (the chemistry that decides recycling economics)"
+    },
+    {
+      "slug": "graphite-anode-india",
+      "label": "Graphite Anode Material - India (recovered graphite as a secondary source)"
+    },
+    {
+      "slug": "ndfeb-magnets-india",
+      "label": "Sintered NdFeB Magnets - India (the swarf and end-of-life feedstock for magnet recycling)"
+    },
+    {
+      "slug": "bess-india",
+      "label": "Battery Energy Storage Systems - India (the largest future source of end-of-life cells)"
+    }
+  ]
+}

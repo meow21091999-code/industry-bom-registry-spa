@@ -1,0 +1,463 @@
+{
+  "slug": "ndfeb-magnets-india",
+  "title": "Sintered NdFeB Magnets",
+  "sector": "Rare-earth magnets",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-03",
+  "universe": "INDIA - NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Depth-first Phase 2",
+  "summary": "India awarded 4,800 of a planned 6,000 MTPA of sintered NdFeB magnet capacity on 19 November 2026, and one 500-tonne plant is physically standing. Everything else about the chain is imported: the NdPr oxide, the dysprosium and terbium that give a magnet its high-temperature coercivity, and the jet mill, aligning press and grain-boundary-diffusion line that convert powder into a magnet. The product is a rare-earth pass-through business - 30% of the magnet by weight is rare earth, 50-70% of its cost - so the magnet maker's margin is a conversion fee on an input it does not control. First commercial sales are a January 2027 event at 500 t/yr against an 8,220 t requirement in 2030.",
+  "metrics": [
+    {
+      "val": "4,800 MTPA",
+      "label": "AWARDED OF 6,000 MTPA · 19 NOV 2026",
+      "sub": "Four letters of intent at Rs 243-505 per kg · 20 bidders · fifth slot held up on a technical issue",
+      "tone": "gold",
+      "bullets": [
+        "Coal India, Prozeal Green Energy, ReNew and Midwest Energy received LoIs on 19 November 2026 under the Rs 7,280 crore scheme; the scheme pays Rs 6,450 crore of sales-linked incentive over five years plus Rs 750 crore of capital subsidy. [REPORTED-T2] ET 19 Nov 2026; Energetica India 25 Nov 2026.",
+        "Award is not capacity. Midwest's 500 t/yr Bollaram plant was commissioned in November 2026 for Rs 250 crore with commercial sales targeted for January 2027; Prozeal's 600 MTPA Surat plant is targeted for end-2028. [REPORTED-T1] BSE filing 19 Nov 2026; [REPORTED-T2] Business Standard 29 Nov 2026.",
+        "A fifth beneficiary is still to be selected, so 1,200 MTPA of the target has no awardee at all. [REPORTED-T2] Energetica India 25 Nov 2026."
+      ]
+    },
+    {
+      "val": "50-70%",
+      "label": "RARE EARTH SHARE OF MAGNET COST",
+      "sub": "30% of the magnet by weight · NdPr 25-32% of weight and 50-65% of material cost · Dy/Tb 0.5-5% of weight but 10-30% of cost",
+      "tone": "default",
+      "bullets": [
+        "Sintered NdFeB is about 30% rare earth, 69% iron and 1% boron; at a $60/kg block magnet the rare-earth inputs are 50-70% of cost, conversion 20-30%, and coating adds $3-8/kg. Standard grades sell at $40-90/kg; high-coercivity grades clear $150/kg. [REPORTED-T3] MFG Calcs costing guide, Jul 2026; Radial Magnets pricing note. Structural composition is [REPORTED-T1].",
+        "Each 1% of dysprosium adds roughly $3.80/kg of alloy at $380/kg Dy metal, which is why a 150-200 degrees C specification carries a surcharge that has nothing to do with the magnet line. [REPORTED-T3] MFG Calcs, Jul 2026.",
+        "Alloy-to-finished yield is about 68%, so $26 of contained rare earth becomes $38 per shipped kilogram, partly recovered as a swarf credit at 20-40% of contained value. [REPORTED-T3] same source."
+      ]
+    },
+    {
+      "val": ">24 months",
+      "label": "EQUIPMENT LEAD TIME vs 2-YEAR GESTATION",
+      "sub": "ULVAC standard delivery on sintered-magnet machines · Chinese turnkey lines quote 6-12 months in peak season",
+      "tone": "high",
+      "bullets": [
+        "ULVAC Korea's standard delivery timeline for sintered-magnet production machines is more than 24 months from order placement, disclosed in a May 2026 purchase order for thirteen machines. [REPORTED-T1] Evolution Metals purchase-order announcement, 14 May 2026.",
+        "The scheme gives each beneficiary a two-year gestation period from award before sales-linked incentives begin. An equipment order placed in 2026 therefore lands at or beyond the end of the gestation clock. [DERIVED] from PIB scheme terms and the ULVAC delivery disclosure.",
+        "Chinese turnkey sintered-magnet lines quote 6-12 months in peak season and 1-3 months off season, at $10,000-$5,000,000 depending on scope. [REPORTED-T3] supplier listing, Made-in-China, 2026."
+      ]
+    },
+    {
+      "val": "8,220 t",
+      "label": "2030 DEMAND vs 500 t COMMISSIONED",
+      "sub": "EVs 3,250 t · wind 1,800 t · BLDC fans 980 t · phones/PCs 600 t · industrial motors 500 t",
+      "tone": "default",
+      "bullets": [
+        "Government demand assessment (IREL, DMRL, BARC) tabled 21 July 2026: 8,220 MTPA required in 2030, with EVs and wind accounting for 5,050 t of it. [REPORTED-T1] PIB, 21 Jul 2026.",
+        "Current consumption is contested across scopes - about 4,000 t (Ministry of Heavy Industries, 26 Nov 2026), 4,000-5,000 t (Livemint, 26 Jun 2026) and about 7,000 t (BBC, 16 Jan 2026). [CONFLICTING DATA]",
+        "At 500 t of commissioned capacity, India covers roughly 6-12% of today's demand and under 6% of 2030 demand even if nothing else is built. [CALCULATED]"
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "A policy success and an industrial pre-start at the same time. Four companies hold letters of intent for 4,800 MTPA, one 500-tonne plant is commissioned, and the first commercial magnet sale is expected in January 2027. The chain above and below the magnet is imported: NdPr oxide from IREL (400-500 t/yr against ~2,000 t needed), Dy and Tb from China and Myanmar, and the jet mill, press and diffusion line from Japan, China and Europe. The magnet itself is 30% rare earth by weight and 50-70% rare earth by cost, so the business is a conversion fee on a pass-through input."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Dysprosium and terbium - no Indian heavy-rare-earth separation, and both are required for any 150 degrees C-plus grade. Resilience: STRUCTURAL without imports.",
+        "NdPr oxide - IREL's 400-500 t/yr supports 1,200-1,500 t of magnets against a 6,000 t scheme. Resilience: YEARS.",
+        "Equipment - ULVAC quotes over 24 months, longer than the scheme's own gestation window. Resilience: MONTHS for furnaces (now built in India), YEARS for jet mill, press and diffusion line.",
+        "Qualification - four sample stages over 1.5-2 years before an OEM releases a part; a magnet plant can be commissioned and unsold. Resilience: MONTHS to YEARS.",
+        "Price - Chinese magnets are cheaper, and the first Indian output is expected to cost 20-25% more. Resilience: STRUCTURAL until scale."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Magnet conversion is where Indian capacity is being built and where the thinnest margin sits: 20-30% of a magnet's cost is conversion, and it is competed on yield and furnace utilisation.",
+        "The rare-earth pass-through is the largest single line in the product and leaks entirely - NdPr, Dy and Tb are bought at an offshore price that runs 8-17x Chinese domestic for the heavy elements.",
+        "Incentive capture is real cash for five years: Rs 243-505 per kg of sales, which on 1,200 MTPA is roughly Rs 29-61 crore a year, plus up to Rs 150 crore of capital subsidy.",
+        "Machining and coating are the domestic add-on pools - grinding cells and coating at $3-8/kg, mostly outsourced today.",
+        "Recycling of swarf and end-of-life magnets is the only route to non-mined Dy/Tb and is not yet industrial in India."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[Sintered NdFeB magnets<br/>4,800 of 6,000 MTPA awarded] --> B[Feedstock: NdPr oxide<br/>IREL 400-500 t/yr]\n  A --> C[Heavy rare earths<br/>Dy / Tb - all imported]\n  A --> D[Magnet line<br/>the conversion step]\n  D --> D1[Vacuum induction melt &amp; strip cast]\n  D --> D2[Hydrogen decrement]\n  D --> D3[Jet mill to 3-4 um]\n  D --> D4[Align &amp; press in &gt;20,000 gauss]\n  D --> D5[Vacuum sinter 1,000-1,200 C]\n  D --> D6[Grain-boundary diffusion of Dy/Tb]\n  D --> D7[Grind, coat, magnetise, inspect]\n  A --> E[End use<br/>EV traction, wind, BLDC fans, defence]\n  B --> F[Monazite - IREL only]\n  C -.-> G[China licensing<br/>7 heavy REs since Apr 2025]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**NdPr oxide, dysprosium oxide, terbium oxide, electrolytic iron, ferroboron.** India separates 400-500 t/yr of NdPr oxide and no Dy or Tb; iron and boron are commodity inputs. Oxide prices on 2 December 2026 were $98,243/t for NdPr, $208.86/kg for Dy oxide and $881/kg for Tb oxide on the Chinese domestic basis, against $3,400-4,200/kg Dy and $7,520-8,350/kg Tb offshore.",
+      "suppliers": "IREL (unlisted); imported Dy/Tb; commodity iron and boron"
+    },
+    {
+      "tier": "Metal & alloy",
+      "body": "**Oxide to metal by molten-salt electrolysis or calciothermic reduction, then strip casting to flake.** NFTDC's molten-salt electrolysis route is the indigenous technology being transferred to Midwest; others license abroad. Strip casting fixes the alloy's oxygen content and the Nd-rich grain boundary that later carries coercivity.",
+      "suppliers": "NFTDC technology; Chinese and Japanese alloy producers"
+    },
+    {
+      "tier": "Magnet",
+      "body": "**Jet mill, align and press, vacuum sinter, grain-boundary diffuse, grind, coat, magnetise.** The conversion fee is 20-30% of cost. Yield discipline matters more than labour: alloy-to-finished yield of ~68% and a swarf credit at 20-40% of contained value decide whether a plant is profitable at Chinese prices.",
+      "suppliers": "Midwest Energy, Prozeal (announced), Coal India, ReNew"
+    },
+    {
+      "tier": "Component & system",
+      "body": "**Motors, generators, fans, actuators, loudspeakers, sensors.** India's downstream is the reason the scheme exists: 3,250 t for EVs, 1,800 t for wind, 980 t for BLDC fans by 2030. A magnet imported at the top shows up as a motor cost at the bottom.",
+      "suppliers": "EV, wind and appliance OEMs"
+    },
+    {
+      "tier": "Equipment & aftermarket",
+      "body": "**Strip casters and sintering furnaces are now built in India; jet mills, presses and diffusion lines are imported.** Aftermarket is swarf and end-of-life magnet recovery, which returns Dy and Tb to a country that cannot mine them.",
+      "suppliers": "Lakshmi Vacuum, MAGTRANS, Hosokawa, ULVAC; recyclers unlisted"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "repm",
+      "name": "Sintered NdFeB magnet",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The product: a rare-earth-iron-boron magnet with the highest energy density of any commercial material, sold by grade (N35-N52, SH/UH/EH for temperature) into motors and generators.",
+      "importDep": "Total - 100% of sintered NdFeB imported before 2027",
+      "concentration": "China 92-94% of magnet manufacturing",
+      "companies": [
+        {
+          "name": "Midwest Energy",
+          "ticker": "BSE: 544587",
+          "exposure": "direct",
+          "metrics": "1,200 MTPA LOI at Rs 505.05/kg; 500 t/yr Bollaram commissioned Nov 2026; targeting 5,500 t/yr by 2029",
+          "evidence": "[REPORTED-T1] BSE filing 19 Nov 2026; [REPORTED-T2] Business Standard 29 Nov 2026. Quality flags: listed Oct 2025 (under 18 months); LOI not yet Letter of Award; ~65% debt on phases 1-2."
+        },
+        {
+          "name": "Coal India",
+          "ticker": "NSE/BSE: COALINDIA",
+          "exposure": "conglomerate",
+          "metrics": "LOI holder, the only awardee that sought no incentive",
+          "evidence": "[REPORTED-T2] ET 19 Nov 2026. Non-core adjacency for a coal miner."
+        }
+      ]
+    },
+    {
+      "id": "alloy",
+      "name": "Alloy strip casting and hydrogen decrement",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Rare-earth metal is melted with iron and boron and cast onto a chilled wheel into flake, then embrittled with hydrogen into coarse powder. Fixes composition and the Nd-rich grain boundary.",
+      "importDep": "Imported equipment; alloy imported by non-integrated entrants",
+      "concentration": "Integrated Chinese and Japanese producers",
+      "companies": [
+        {
+          "name": "Midwest Energy",
+          "ticker": "BSE: 544587",
+          "exposure": "direct",
+          "metrics": "Integrated oxide-to-magnet route on NFTDC molten-salt electrolysis metallisation",
+          "evidence": "[REPORTED-T1] PIB 30 May 2024 (TDB sanction and NFTDC technology transfer)."
+        }
+      ]
+    },
+    {
+      "id": "jetmill",
+      "name": "Jet mill to 3-4 micron powder",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Nitrogen jets grind the decrepitated alloy to a d50 of 3-4 microns; finer and steeper distributions raise remanence and coercivity, and oxidation control decides the rest.",
+      "importDep": "Imported - Hosokawa's AFG-R is the reference unit",
+      "concentration": "Very few suppliers worldwide",
+      "companies": []
+    },
+    {
+      "id": "press",
+      "name": "Aligning press and isostatic compaction",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Powder is compacted in a magnetic field of at least 20,000 gauss so the easy axes align; transverse, bidirectional and cold isostatic presses cover different part geometries.",
+      "importDep": "Imported",
+      "concentration": "Japanese, Chinese and European suppliers",
+      "companies": []
+    },
+    {
+      "id": "sinter",
+      "name": "Vacuum sintering and multi-stage anneal",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Densification at 1,000-1,200 degrees C for 14-18 hours, then a staged anneal that builds coercivity. Furnace hours are the plant's real capacity constraint.",
+      "importDep": "Partially domestic - vacuum sintering furnaces are built in India",
+      "concentration": "Chinese and Japanese furnace makers; Indian builders at lower specification",
+      "companies": []
+    },
+    {
+      "id": "gbd",
+      "name": "Grain-boundary diffusion of Dy / Tb",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Heavy rare earth is diffused into the grain boundaries of a finished magnet rather than alloyed through the bulk, cutting Dy/Tb use by 50-70% for the same coercivity. The step that decides whether an Indian magnet can serve an EV or wind customer.",
+      "importDep": "Imported equipment and imported Dy/Tb",
+      "concentration": "No Indian capability; process know-how concentrated in Japan and China",
+      "companies": []
+    },
+    {
+      "id": "finish",
+      "name": "Grinding, coating and magnetisation",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Sintered magnets shrink anisotropically and are brittle, so diamond grinding to micron tolerance is a real cost line; Ni-Cu-Ni, epoxy or phosphate coating at $3-8/kg; pulse magnetisation with 100% flux inspection.",
+      "importDep": "Domestic machining capability exists; coating largely outsourced",
+      "concentration": "Fragmented job shops",
+      "companies": []
+    },
+    {
+      "id": "ndpr",
+      "name": "NdPr oxide feedstock",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The dominant input by cost. IREL produces 400-500 t/yr and holds about 500 t of inventory, enough for 1,200-1,500 t of magnets against a 6,000 t scheme target.",
+      "importDep": "Partial - domestic separation exists but is capacity-capped",
+      "concentration": "IREL monopoly on monazite; China ~91% of global separation",
+      "companies": []
+    },
+    {
+      "id": "dytb",
+      "name": "Dysprosium and terbium",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "0.5-5% of magnet weight and 10-30% of cost, and unavailable domestically. China licenses seven medium and heavy rare earths to every destination and the October 2025 package is suspended only to 10 January 2027.",
+      "importDep": "Total",
+      "concentration": "China and Myanmar; offshore price 8-17x Chinese domestic",
+      "companies": []
+    },
+    {
+      "id": "line",
+      "name": "Turnkey magnet line and process technology",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The integrated offer - melt-spin, mill, press, sinter, diffuse - bought as one package with process recipes. ULVAC's standard delivery exceeds 24 months.",
+      "importDep": "Imported",
+      "concentration": "ULVAC, Chinese turnkey suppliers, European integrators",
+      "companies": []
+    },
+    {
+      "id": "qual",
+      "name": "OEM qualification and magnetic testing",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Four sample stages (A-D) over 1.5-2 years, BH tracing, high-temperature irreversible-loss testing and customer audits before a part is released.",
+      "importDep": "Equipment imported; few accredited Indian labs",
+      "concentration": "OEM-specific qualification lists",
+      "companies": []
+    },
+    {
+      "id": "recycle",
+      "name": "Swarf and end-of-life magnet recovery",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Grinding swarf sells to recyclers at 20-40% of contained rare-earth value; end-of-life magnets are the only non-mined source of Dy and Tb available to India.",
+      "importDep": "Substitutes imports",
+      "concentration": "Early-stage; IREL's Bhopal theme park facility is the state effort",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "repm",
+        "short": "Magnet"
+      },
+      {
+        "id": "alloy",
+        "short": "Alloy"
+      },
+      {
+        "id": "sinter",
+        "short": "Sinter"
+      },
+      {
+        "id": "gbd",
+        "short": "Dy/Tb"
+      },
+      {
+        "id": "ndpr",
+        "short": "NdPr"
+      },
+      {
+        "id": "line",
+        "short": "Line"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Midwest Energy",
+        "cells": {
+          "repm": "D",
+          "alloy": "D",
+          "sinter": "D",
+          "gbd": "-",
+          "ndpr": "-",
+          "line": "-"
+        }
+      },
+      {
+        "name": "Coal India",
+        "cells": {
+          "repm": "C",
+          "alloy": "-",
+          "sinter": "-",
+          "gbd": "-",
+          "ndpr": "-",
+          "line": "-"
+        }
+      },
+      {
+        "name": "Vedanta",
+        "cells": {
+          "repm": "-",
+          "alloy": "-",
+          "sinter": "-",
+          "gbd": "-",
+          "ndpr": "I",
+          "line": "-"
+        }
+      },
+      {
+        "name": "NALCO",
+        "cells": {
+          "repm": "-",
+          "alloy": "-",
+          "sinter": "-",
+          "gbd": "-",
+          "ndpr": "I",
+          "line": "-"
+        }
+      },
+      {
+        "name": "Larsen & Toubro",
+        "cells": {
+          "repm": "-",
+          "alloy": "-",
+          "sinter": "-",
+          "gbd": "-",
+          "ndpr": "-",
+          "line": "S"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Dysprosium and terbium - the grade that decides the customer",
+      "risk": "A magnet without Dy or Tb serves a room-temperature application; an EV traction motor, a wind generator and a defence actuator all need coercivity at 150-200 degrees C. India has no commercial heavy-rare-earth separation and imports both. Offshore prices are 8-17x Chinese domestic: Dy oxide $3,400-4,200/kg and Tb oxide $7,520-8,350/kg on a Rotterdam basis against $208.86/kg and $881/kg in China on 2 December 2026. Resilience: STRUCTURAL without imports, YEARS even with a recycling route.",
+      "oppTitle": "Grain-boundary diffusion plus recycling is a defensible niche that needs no mine",
+      "opp": "Two technologies remove most of the heavy-rare-earth requirement: grain-boundary diffusion, which cuts Dy/Tb use by 50-70% at the same coercivity, and magnet-to-magnet recycling, which recovers Dy and Tb from swarf and end-of-life magnets. Both are cheaper than a separation train, both are eligible under the Rs 1,500 crore recycling scheme, and a supplier that can offer a diffused or recycled-heavy-RE magnet to an Indian EV or wind OEM is selling the one input no competitor can source."
+    },
+    {
+      "title": "NdPr oxide - 400-500 tonnes against a 6,000 tonne scheme",
+      "risk": "IREL's NdPr output supports roughly 1,200-1,500 t of magnets. The scheme's own RFP calls the assured supply from IREL indicative and non-binding, and IREL's February 2026 EOI sought 1,000 t of NdPr oxide, 300 t Dy, 200 t Tb and 5,000 t of monazite from outside suppliers. Every awardee is therefore short of feedstock before it is short of customers. Resilience: YEARS.",
+      "oppTitle": "A 2,000 t/yr separation train is the highest-return project in the chain",
+      "opp": "Six thousand tonnes of magnet capacity has been awarded and the oxide to feed it has not. A 2,000 t/yr NdPr train sells into a captive, policy-protected buyer at an offshore price, and the Rs 2,814 crore processing capex scheme and the NCMM's four processing parks are the funding routes. It is smaller in capital than a magnet line and it is the only node where India can set a price rather than take one."
+    },
+    {
+      "title": "Equipment lead time longer than the subsidy clock",
+      "risk": "ULVAC quotes more than 24 months for standard sintered-magnet machines, and the scheme allows a two-year gestation before sales-linked incentives begin. An order placed at award lands at or beyond the end of that window, so the incentive period is partly consumed by waiting for equipment. Resilience: MONTHS for the two furnace systems now built in India; YEARS for jet mill, press and diffusion line.",
+      "oppTitle": "The two domestic furnace systems are the beachhead for an equipment business",
+      "opp": "Lakshmi Vacuum already builds strip-casting and vacuum-sintering furnaces in Bengaluru, and MAGTRANS integrates lines from Hyderabad. The next two units worth localising are the jet mill and the grain-boundary-diffusion line, and every one of the four awardees plus the fifth slot is a captive first customer. Semicon 2.0's equipment pillar (30% capex) is aimed at semiconductors, not at this chain, which leaves it without an equipment-specific incentive."
+    },
+    {
+      "title": "Qualification - a plant can be commissioned and unsold",
+      "risk": "Magnet samples move through four validation stages over 1.5-2 years before an OEM releases a part, and automotive and wind customers requalify a supplier rather than a grade. A beneficiary that commissions in 2027 may have revenue in 2029. Resilience: MONTHS to YEARS, and it cannot be bought.",
+      "oppTitle": "Whoever starts sampling now owns the 2029 order book",
+      "opp": "Midwest's decision to run a 500 t commercial plant as a sampling facility - rather than waiting for the 1,200 t line - is the template: it starts the qualification clock two years before the capacity arrives. Any Indian magnet maker that begins A-B-C-D sampling in 2026 is the only qualified domestic source when the EV programmes lock their bills of material."
+    },
+    {
+      "title": "Price - the first Indian magnet costs 20-25% more",
+      "risk": "Chinese magnets are cheaper at every grade, and Midwest has said its first output will cost 20-25% more. Without the sales-linked incentive or a domestic-content rule, an Indian magnet is a resilience purchase, not a cost purchase. Resilience: STRUCTURAL until scale.",
+      "oppTitle": "The incentive, not the market, pays for the first five years",
+      "opp": "Rs 6,450 crore of sales-linked incentive at Rs 243-505/kg converts a 20-25% cost gap into a viable business for exactly the five years the scheme runs - and for a buyer in the US or Europe facing Chinese licensing, a qualified non-Chinese magnet carries a premium of its own. The export opportunity may arrive before the domestic one."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Magnet conversion (milling, pressing, sintering, diffusion)",
+      "share": 34,
+      "note": "20-30% of the product's cost and the only part of the chain India is building. Value capture depends on yield and furnace utilisation, not on price, because the rare earth passes through at cost.",
+      "leaks": true
+    },
+    {
+      "name": "Rare-earth pass-through (NdPr, Dy, Tb)",
+      "share": 30,
+      "note": "The largest line in the product and the one that leaves the country: 50-70% of magnet cost, with offshore Dy and Tb at 8-17x Chinese domestic. No Indian participant captures it today.",
+      "leaks": true
+    },
+    {
+      "name": "Incentive capture (Rs 6,450 crore sales-linked, Rs 750 crore capex)",
+      "share": 15,
+      "note": "For five years a material share of industry cash flow is a government transfer at Rs 243-505/kg, accruing to whoever commissions and sells first.",
+      "leaks": false
+    },
+    {
+      "name": "Machining, coating and magnetisation",
+      "share": 11,
+      "note": "Grinding to micron tolerance and coating at $3-8/kg are real domestic add-on pools, mostly outsourced to job shops today.",
+      "leaks": false
+    },
+    {
+      "name": "Swarf and end-of-life recovery",
+      "share": 10,
+      "note": "Swarf trades at 20-40% of contained rare-earth value and end-of-life magnets are India's only non-mined Dy/Tb. Pre-revenue.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 5,
+    "competitive": 3,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 5,
+    "valuation": 2,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "A conversion business with a thin, defensible margin: 20-30% of a $60/kg magnet is conversion, and yield (68% alloy-to-finished) plus furnace hours decide profitability. 3, not 4: 50-70% of the cost is a rare-earth pass-through priced offshore, so revenue is volatile and margin is a fee.",
+    "opportunity": "Demand is measured at 8,220 t by 2030 against 500 t commissioned, and 100% of sintered NdFeB is imported today. 5, not 4: this is the only node in the Indian materials map where a policy-created market, a funded incentive and a dated award all exist at once.",
+    "competitive": "Four awardees plus a pending fifth for a 6,000 t market, against Chinese producers at 92-94% of world capacity and a cost base 20-25% below India's. 3, not 2: the awardees are protected by the incentive and by a domestic-content pull from Indian OEMs.",
+    "value_chain": "The magnet is the middle of a chain whose two ends are both imported - NdPr oxide is capped at 400-500 t and Dy/Tb are absent entirely. 2, not 3: an Indian magnet plant is a value-add on imported inputs, not an integrated position.",
+    "capital": "Rs 250 crore for 500 t/yr, with roughly 65% debt on the first two phases of the leading project and a two-year revenue gap while qualification runs. 3, not 2: capital intensity per tonne is high but the absolute ticket is within reach of a mid-cap.",
+    "technology": "The process is licensed, not owned: turnkey lines from ULVAC or Chinese suppliers, with process recipes as part of the package. 2, not 3: the only genuinely indigenous technology in the chain is NFTDC's metallisation route, and grain-boundary diffusion is not localised at all.",
+    "cycle": "The cycle is at a dated peak: four LoIs on 19 November 2026, a fifth slot pending, first commercial sales in January 2027, and Chinese licensing deadlines on 10 and 27 January 2027 that make a non-Chinese magnet more valuable. 5, not 4: the policy and price events are both imminent and dated.",
+    "valuation": "The listed exposure is a single October-2025 listing being valued on a 5,500 t/yr plan while it commissions 500 t, and the adjacent materials names trade at 30x-plus. 2, not 3: theme pricing leaves little room for a commissioning slip. Data point only, not a recommendation.",
+    "risk": "Feedstock capped by a state monopoly, heavy rare earths imported, equipment lead times longer than the subsidy window, a 1.5-2 year qualification clock and a 20-25% cost gap. 2, not 1: the ore exists, the scheme is funded and one plant is already commissioned."
+  },
+  "scoreAsOf": "2026-12-03",
+  "footnote": "Phase 2 drill-down of the 'Rare-earth permanent magnets' system in the Advanced Materials & Critical Minerals entry. Scope INDIA, NSE/BSE universe, investment research, depth-first. Prices are the SMM assessments of 2 December 2026 and move daily; the magnet cost structure is [REPORTED-T3] from costing guides and should be treated as indicative, not as a filed cost sheet. Magnet import volumes quoted elsewhere in the parent entry are HS-8505 totals and include ferrite - they are not NdFeB numbers. Data labels: [REPORTED-T1] regulatory and exchange filings, [REPORTED-T2] established media and research houses, [REPORTED-T3] trade and supplier commentary, [CALCULATED], [DERIVED], [CONFLICTING DATA] where marked.",
+  "derived_from": {
+    "slug": "advanced-materials-critical-minerals-india",
+    "label": "Advanced Materials & Critical Minerals - India (parent, full breadth)"
+  },
+  "related": [
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals - India (parent entry)"
+    },
+    {
+      "slug": "rare-earth-separation-india",
+      "label": "Rare Earth Separation & Oxide Refining - India (the feedstock this chain runs on)"
+    },
+    {
+      "slug": "magnet-line-equipment-india",
+      "label": "Magnet & Materials Process Equipment - India (the line this plant is built from)"
+    },
+    {
+      "slug": "drones-india",
+      "label": "Drones - India (a downstream consumer of NdFeB magnets in every brushless motor)"
+    }
+  ]
+}

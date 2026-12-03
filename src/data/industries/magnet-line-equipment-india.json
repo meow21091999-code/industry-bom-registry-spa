@@ -1,0 +1,446 @@
+{
+  "slug": "magnet-line-equipment-india",
+  "title": "Magnet & Materials Process Equipment",
+  "sector": "Process equipment",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-03",
+  "universe": "INDIA - NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Depth-first Phase 2",
+  "summary": "Every materials plant in this registry is, at bottom, a set of imported machines. A sintered-magnet line needs a strip caster, hydrogen decrement furnace, jet mill, aligning press, vacuum sintering furnace, grain-boundary-diffusion line, grinder and coater; ULVAC's standard delivery for the magnet machines is more than 24 months, which is longer than the two-year gestation the REPM scheme allows. India's position is better than it looks: Lakshmi Vacuum builds strip-casting and vacuum-sintering furnaces in Bengaluru, MAGTRANS integrates complete lines from Hyderabad, and the equipment bands are Rs 10-150 crore per unit - large enough to be a business and small enough for an Indian mid-cap.",
+  "metrics": [
+    {
+      "val": ">24 months",
+      "label": "ULVAC DELIVERY vs 2-YEAR SCHEME GESTATION",
+      "sub": "Chinese turnkey lines quote 6-12 months in peak season · 1-3 months off season · $10,000-$5,000,000 per line",
+      "tone": "gold",
+      "bullets": [
+        "ULVAC Korea's standard delivery timeline for sintered-magnet production machines is more than 24 months from order placement, disclosed in a May 2026 purchase order for thirteen machines. [REPORTED-T1] Evolution Metals purchase-order announcement, 14 May 2026.",
+        "The REPM scheme allows a two-year gestation period from award before sales-linked incentives begin, so an order placed at award lands at or beyond the end of the clock. [DERIVED] from PIB scheme terms and the ULVAC disclosure.",
+        "Chinese turnkey sintered-magnet lines quote 6-12 months in peak season and 1-3 months off season. [REPORTED-T3] supplier listing, Made-in-China, 2026."
+      ]
+    },
+    {
+      "val": "Rs 10-150 cr",
+      "label": "PER-UNIT EQUIPMENT BAND",
+      "sub": "Strip caster Rs 10-90 cr · HD furnace Rs 5-40 cr · jet mill Rs 8-70 cr · aligning press Rs 10-90 cr · sintering furnace Rs 15-150 cr",
+      "tone": "default",
+      "bullets": [
+        "Indicative equipment costs for a mid-sized integrated magnet plant: strip-casting furnace Rs 10-90 crore, hydrogen decrepitation Rs 5-40 crore, jet mill Rs 8-70 crore, aligned press Rs 10-90 crore and vacuum sintering furnace Rs 15-150 crore. [REPORTED-T3] IMARC plant-setup estimate, 2026 - indicative bands, not quotations.",
+        "A complete 500 t/yr magnet plant cost Rs 250 crore in practice (Midwest, Bollaram), which sits inside the sum of those bands once utilities, buildings and working capital are included. [REPORTED-T1] BSE filing 19 Nov 2026.",
+        "The jet mill is the highest-precision item: Hosokawa's AFG-R fluidised-bed opposed jet mill is the reference unit for NdFeB, reaching d50 below 3-5 microns with throughput up to 250 kg/h. [REPORTED-T3] Hosokawa technical note."
+      ]
+    },
+    {
+      "val": "2 of 8",
+      "label": "MAGNET-LINE UNITS BUILT IN INDIA",
+      "sub": "Lakshmi Vacuum (Bengaluru) builds strip casting and vacuum sintering furnaces · MAGTRANS (Hyderabad) integrates complete lines · jet mill, press and diffusion line still imported",
+      "tone": "default",
+      "bullets": [
+        "Lakshmi Vacuum designs and manufactures vacuum strip-casting furnaces and high-temperature vacuum sintering furnaces in Bengaluru, with installation, commissioning and spares from the same team - the two core systems of the alloy-to-magnet chain. [REPORTED-T3] supplier disclosure, Nov 2026 - vendor-published.",
+        "MAGTRANS Systems, Hyderabad, provides turnkey NdFeB line integration - equipment selection, layout, utilities, installation and commissioning - using imported furnace units including Xiamen Dexing sintering furnaces. [REPORTED-T3] supplier disclosure, Nov 2026.",
+        "The jet mill, magnetic-field press, grain-boundary-diffusion line, grinder and coater have no identified Indian manufacturer. [DERIVED] from the supplier landscape reviewed for this entry; flagged as a standing gap rather than a verified absence."
+      ]
+    },
+    {
+      "val": "30% capex",
+      "label": "SEMICON 2.0 EQUIPMENT PILLAR",
+      "sub": "Rs 300 crore minimum investment for equipment R&D and manufacturing · Rs 50 crore for raw materials · no equivalent scheme for magnet or battery-material equipment",
+      "tone": "high",
+      "bullets": [
+        "Semicon 2.0's equipment pillar pays 30% of capex on a minimum investment of Rs 300 crore for equipment R&D and manufacturing, and the raw-materials pillar applies from Rs 50 crore. [REPORTED-T2] EY, Semicon India 2.0, Sep 2026.",
+        "There is no equipment-specific incentive for magnet, cathode, anode or graphitisation machinery - the REPM scheme funds the magnet producer's capital subsidy, not an equipment maker's. [DERIVED] from the scheme terms.",
+        "The Rs 300 crore threshold is far above the Rs 10-150 crore per-unit band for materials equipment, which means the existing equipment incentive is poorly shaped for this industry. [DERIVED]"
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "The node that gates every other node. A magnet line is eight machines, a cathode line is kilns and mills, an anode line is a graphitisation furnace, a fab is gas cabinets and abatement - and almost all of it is imported, with ULVAC quoting over 24 months for magnet machines against a two-year subsidy clock. India's position is not zero: Lakshmi Vacuum builds the two core magnet furnaces in Bengaluru and MAGTRANS integrates lines from Hyderabad. But the jet mill, aligning press, diffusion line, graphitisation furnace and gas cabinet are imported, and there is no equipment incentive shaped for a Rs 10-150 crore machine."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Lead time - more than 24 months from ULVAC for magnet machines, longer than the scheme's gestation period. Resilience: MONTHS to YEARS.",
+        "Precision - jet milling to 3-4 microns and vacuum sintering at 1,200 degrees C with tight uniformity are process-critical, and a machine that misses specification produces unsaleable magnets. Resilience: YEARS.",
+        "No incentive shape - Semicon 2.0's equipment pillar starts at Rs 300 crore, above the per-unit band for materials equipment. Resilience: MONTHS, because it is a policy choice.",
+        "Process know-how travels with the machine - a turnkey line arrives with recipes, so buying imported equipment also means licensing the process.",
+        "Service and spares - NALCO's gallium plant slipped a month or two on imported spares, the same dependency in miniature."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "The equipment package is a large share of a plant's capex - Rs 250 crore for a 500 t magnet plant - and almost all of it leaves the country.",
+        "The two furnace systems are already Indian and are the beachhead: strip casting and vacuum sintering are the highest-value units in the magnet line.",
+        "Integration and commissioning is a real pool in its own right and the lowest-capital way in - MAGTRANS sells engineering and turnkey delivery rather than machines.",
+        "Service, spares and refurbishment is a recurring pool that imports also capture today, and it is the reason a domestic OEM's total value is larger than its order book.",
+        "The policy pool is mispriced: an equipment incentive at a Rs 300 crore threshold does not reach a Rs 10-150 crore machine, so the subsidy available to this node is close to zero."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[Magnet &amp; materials process equipment<br/>the node that gates every other node] --> B[Magnet line]\n  A --> C[Battery materials line]\n  A --> D[Semiconductor materials plant]\n  B --> B1[Strip casting furnace<br/>built in India]\n  B --> B2[Hydrogen decrement furnace<br/>imported]\n  B --> B3[Jet mill to 3-4 um<br/>imported - Hosokawa reference]\n  B --> B4[Aligning press<br/>imported]\n  B --> B5[Vacuum sintering furnace<br/>built in India]\n  B --> B6[Grain-boundary diffusion line<br/>imported]\n  C --> C1[Calcination kiln]\n  C --> C2[Graphitisation furnace<br/>2,800-3,000 C]\n  D --> D1[Air separation unit]\n  D --> D2[Gas cabinets &amp; abatement]\n  A --> E[Line integration &amp; commissioning<br/>MAGTRANS, Hyderabad]\n  B3 -.-> F[ULVAC &gt;24 months<br/>Chinese lines 6-12 months]",
+  "ladder": [
+    {
+      "tier": "Design & process",
+      "body": "**Process recipes, furnace design, control systems and yield engineering.** A turnkey line arrives with the process, which is why buying imported equipment also means licensing someone else's know-how. This is the layer where the real barrier sits, not in fabrication.",
+      "suppliers": "ULVAC, Chinese turnkey suppliers, European integrators, Hosokawa"
+    },
+    {
+      "tier": "Machine manufacture",
+      "body": "**Vacuum furnaces, jet mills, presses, kilns, graphitisation furnaces, gas cabinets.** Per-unit bands of Rs 10-150 crore; India builds the two magnet furnace systems (Lakshmi Vacuum) and integrates lines (MAGTRANS) but not the jet mill, press or diffusion line.",
+      "suppliers": "Lakshmi Vacuum (furnaces); imported jet mills, presses, diffusion lines and ASUs"
+    },
+    {
+      "tier": "Component supply",
+      "body": "**Vacuum pumps, power supplies, induction coils, refractory hot zones, graphite elements, PLC and instrumentation, mass-flow controllers.** Almost entirely imported, and the reason a domestic OEM's local content is lower than its nameplate suggests.",
+      "suppliers": "Global component suppliers; Indian fabrication for frames, tanks and structures"
+    },
+    {
+      "tier": "Integration & installation",
+      "body": "**Layout, utilities, chillers, nitrogen and hydrogen systems, commissioning, validation and operator training.** The lowest-capital entry point into the node and already an Indian business.",
+      "suppliers": "MAGTRANS Systems; EPC contractors including L&T"
+    },
+    {
+      "tier": "Service & aftercare",
+      "body": "**Spares, refractory replacement, hot-zone refurbishment, calibration and upgrades.** A recurring pool that imports capture today; spares dependence is already visible in NALCO's gallium plant slipping on imported consumables.",
+      "suppliers": "Original equipment makers; Indian service providers"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "eq",
+      "name": "Materials process equipment",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The machines that convert minerals into materials: vacuum furnaces, jet mills, presses, kilns, graphitisers, gas cabinets and the integration that connects them. Sold as units or turnkey lines, with process recipes attached.",
+      "importDep": "Very high - effectively all high-precision units imported",
+      "concentration": "A small number of global OEMs per machine type",
+      "companies": [
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE/BSE: LT",
+          "exposure": "supplier",
+          "metrics": "EPC and plant construction for materials facilities; bid for a REPM slot in Aug 2026 and was not among the four awardees",
+          "evidence": "[REPORTED-T2] Fortune India 13 Aug 2026; ET 19 Nov 2026. Mapped as a construction supplier, not an equipment OEM."
+        }
+      ]
+    },
+    {
+      "id": "stripcast",
+      "name": "Vacuum strip-casting furnace",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Induction melting under vacuum with rapid solidification on a cooled wheel, producing the fine-grain flake that high-coercivity NdFeB needs. Rs 10-90 crore per unit.",
+      "importDep": "Built in India by Lakshmi Vacuum",
+      "concentration": "Few global suppliers; Indian capability new",
+      "companies": []
+    },
+    {
+      "id": "sinter_f",
+      "name": "Vacuum sintering furnace",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Sintering and multi-stage annealing at 1,000-1,200 degrees C under high vacuum, with tight temperature uniformity across a 300-600 kg load. Rs 15-150 crore per unit.",
+      "importDep": "Built in India by Lakshmi Vacuum",
+      "concentration": "Chinese, Japanese and German makers; Indian builders at lower specification",
+      "companies": []
+    },
+    {
+      "id": "jetmill",
+      "name": "Jet mill (3-4 micron)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Fluidised-bed opposed jet milling under nitrogen to a d50 below 3-5 microns, with a steep distribution that raises remanence and coercivity. Hosokawa's AFG-R is the reference unit.",
+      "importDep": "Imported",
+      "concentration": "Very few suppliers worldwide",
+      "companies": []
+    },
+    {
+      "id": "press",
+      "name": "Magnetic-field aligning press",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Compaction in a field of at least 20,000 gauss so the easy axes align, with transverse, bidirectional and cold isostatic variants.",
+      "importDep": "Imported",
+      "concentration": "Japanese, Chinese and European suppliers",
+      "companies": []
+    },
+    {
+      "id": "gbd",
+      "name": "Grain-boundary diffusion line",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Deposits and diffuses dysprosium or terbium into the grain boundaries of a finished magnet, cutting heavy-rare-earth use by 50-70%. No Indian manufacturer and little published equipment specification.",
+      "importDep": "Imported",
+      "concentration": "Concentrated in Japan and China",
+      "companies": []
+    },
+    {
+      "id": "graphit",
+      "name": "Graphitisation furnace",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "2,800-3,000 degrees C for 48-72 hours at 5-7 kWh/kg - the anode plant's capital core and throughput limit. No Indian OEM at battery specification.",
+      "importDep": "Imported",
+      "concentration": "Chinese furnace makers",
+      "companies": []
+    },
+    {
+      "id": "kiln",
+      "name": "Calcination kiln and spray dryer",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Roller-hearth or rotary kilns at 700-800 degrees C with atmosphere control for cathode, plus spray dryers upstream. Imported, with Indian industrial kiln makers at lower specification.",
+      "importDep": "Partially domestic",
+      "concentration": "Chinese, Japanese and European kiln makers",
+      "companies": []
+    },
+    {
+      "id": "asu",
+      "name": "Air separation unit and gas cabinets",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Cryogenic separation for UHP nitrogen, oxygen and argon, plus the cabinets, manifolds and abatement that connect gas to a tool.",
+      "importDep": "Imported",
+      "concentration": "Linde, Air Liquide, Air Products and specialist fabricators",
+      "companies": []
+    },
+    {
+      "id": "integ",
+      "name": "Line integration, utilities and commissioning",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Layout, chillers, vacuum, nitrogen and hydrogen systems, installation, validation and operator training - the lowest-capital way into the node and already an Indian business.",
+      "importDep": "Domestic",
+      "concentration": "MAGTRANS and EPC contractors",
+      "companies": []
+    },
+    {
+      "id": "components",
+      "name": "Vacuum pumps, hot zones, graphite elements, PLCs",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The component layer that decides local content: pumps, induction power supplies, refractory hot zones, graphite heating elements, mass-flow controllers and control systems, almost all imported.",
+      "importDep": "Very high",
+      "concentration": "Global component suppliers",
+      "companies": []
+    },
+    {
+      "id": "policy",
+      "name": "Equipment incentive shape",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Semicon 2.0 pays 30% of capex on equipment from a Rs 300 crore minimum investment - far above the Rs 10-150 crore per-unit band for materials equipment, and there is no magnet, cathode or anode equipment scheme.",
+      "importDep": "Regulatory",
+      "concentration": "MeitY; Ministry of Heavy Industries for magnets",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "stripcast",
+        "short": "Strip cast"
+      },
+      {
+        "id": "sinter_f",
+        "short": "Sinter"
+      },
+      {
+        "id": "jetmill",
+        "short": "Jet mill"
+      },
+      {
+        "id": "gbd",
+        "short": "Diffusion"
+      },
+      {
+        "id": "graphit",
+        "short": "Graphitiser"
+      },
+      {
+        "id": "integ",
+        "short": "Integrate"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Larsen & Toubro",
+        "cells": {
+          "stripcast": "-",
+          "sinter_f": "-",
+          "jetmill": "-",
+          "gbd": "-",
+          "graphit": "-",
+          "integ": "S"
+        }
+      },
+      {
+        "name": "Midwest Energy",
+        "cells": {
+          "stripcast": "-",
+          "sinter_f": "-",
+          "jetmill": "-",
+          "gbd": "-",
+          "graphit": "-",
+          "integ": "-"
+        }
+      },
+      {
+        "name": "Himadri Speciality Chemical",
+        "cells": {
+          "stripcast": "-",
+          "sinter_f": "-",
+          "jetmill": "-",
+          "gbd": "-",
+          "graphit": "-",
+          "integ": "-"
+        }
+      },
+      {
+        "name": "Linde India",
+        "cells": {
+          "stripcast": "-",
+          "sinter_f": "-",
+          "jetmill": "-",
+          "gbd": "-",
+          "graphit": "-",
+          "integ": "-"
+        }
+      },
+      {
+        "name": "Bharat Heavy Electricals",
+        "cells": {
+          "stripcast": "-",
+          "sinter_f": "-",
+          "jetmill": "-",
+          "gbd": "-",
+          "graphit": "-",
+          "integ": "S"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Lead time longer than the subsidy clock",
+      "risk": "ULVAC quotes more than 24 months for sintered-magnet machines while the REPM scheme allows a two-year gestation before sales-linked incentives begin. Every month of delay is a month of incentive lost, and the same asymmetry applies to graphitisation and kiln equipment. Resilience: MONTHS for Indian-built furnaces, YEARS for imported precision units.",
+      "oppTitle": "Domestic manufacture is a schedule advantage before it is a cost advantage",
+      "opp": "Lakshmi Vacuum's pitch is that it builds in Bengaluru with no import lead time. For a producer racing a subsidy clock, six months saved is worth more than a price discount - which means an Indian equipment maker can win on delivery rather than on cost, and can price accordingly."
+    },
+    {
+      "title": "Precision, not fabrication, is the barrier",
+      "risk": "A jet mill that misses the particle-size distribution or a sintering furnace that misses temperature uniformity produces magnets that fail specification, and the buyer discovers it after the plant is built. The barrier is design and process know-how, which travels with the imported machine. Resilience: YEARS.",
+      "oppTitle": "The two furnace systems are the beachhead, and they are already Indian",
+      "opp": "Strip casting and vacuum sintering are the highest-value units in a magnet line and India already builds both. The next steps - the jet mill and the grain-boundary-diffusion line - are precision engineering problems with a captive first customer in every REPM awardee, and a domestic supplier can iterate with that customer in weeks rather than shipping a machine back to Japan."
+    },
+    {
+      "title": "The equipment incentive is shaped for a different industry",
+      "risk": "Semicon 2.0 pays 30% of capex on equipment only from a Rs 300 crore minimum investment, and there is no equipment scheme for magnets, cathode, anode or graphitisation. A Rs 10-150 crore machine business is below every threshold, so the node with the longest lead times has the least support. Resilience: MONTHS, because it is a policy choice rather than a physical constraint.",
+      "oppTitle": "A materials-equipment scheme is the missing policy instrument, and it is cheap",
+      "opp": "The whole gap is a threshold: lowering the equipment floor to Rs 25-50 crore and extending it to magnet, battery-material and graphitisation machinery would cost a fraction of the REPM outlay and would localise the capital that every awardee is currently exporting. The five magnet beneficiaries alone represent several hundred crore of equipment orders in the next three years."
+    },
+    {
+      "title": "Components decide local content, and they are all imported",
+      "risk": "Even an Indian-built furnace carries imported vacuum pumps, induction power supplies, refractory hot zones, graphite elements, mass-flow controllers and PLCs, so nameplate Indian manufacture understates the true import content - and spares dependence is already visible in NALCO's gallium plant slipping on imported consumables. Resilience: MONTHS to YEARS.",
+      "oppTitle": "The component layer is where a second Indian supplier can enter",
+      "opp": "Hot zones, graphite elements, vacuum subsystems and control retrofits are consumables and replacements rather than capital equipment, which means a smaller ticket, a recurring order book and a customer who already owns the machine. It is the least glamorous and most repeatable position in the node."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Equipment package (machines and lines)",
+      "share": 42,
+      "note": "A 500 t magnet plant costs Rs 250 crore and most of it is machines; per-unit bands run Rs 10-150 crore. Almost all of it leaves the country today.",
+      "leaks": true
+    },
+    {
+      "name": "Integration, installation and commissioning",
+      "share": 20,
+      "note": "The lowest-capital entry and already an Indian business - MAGTRANS and EPC contractors sell engineering and turnkey delivery rather than machines.",
+      "leaks": false
+    },
+    {
+      "name": "Components (pumps, hot zones, graphite elements, PLCs)",
+      "share": 18,
+      "note": "The layer that decides true local content, and the most repeatable position: consumables and retrofits on machines the customer already owns.",
+      "leaks": true
+    },
+    {
+      "name": "Service, spares and refurbishment",
+      "share": 12,
+      "note": "A recurring pool captured by the original equipment maker today; refractory and hot-zone replacement is a permanent annuity on every installed furnace.",
+      "leaks": true
+    },
+    {
+      "name": "Incentive capture (Semicon 2.0 equipment pillar)",
+      "share": 8,
+      "note": "30% of capex from a Rs 300 crore threshold - above the per-unit band for materials equipment, so the available subsidy to this node is close to zero.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 3,
+    "competitive": 2,
+    "value_chain": 3,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 3,
+    "valuation": null,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Machine-building margins are reasonable and the customer is captive, but the precision units are dominated by a handful of global OEMs and the Indian capability is two furnace types. 3, not 4: no pricing power on the units that matter most.",
+    "opportunity": "Five magnet awardees, a cathode programme, two anode plants and a fab cluster all need machines in the next three years, and ULVAC's 24-month lead time creates a schedule gap. 3, not 4: the addressable order book is small in absolute terms and concentrated in a few projects.",
+    "competitive": "ULVAC, Hosokawa, Chinese turnkey suppliers and European integrators hold the specifications; Indian entrants are two furnace builders and one integrator. 2, not 3: no Indian competitor for the jet mill, press or diffusion line.",
+    "value_chain": "India has design-adjacent capability in vacuum furnaces and integration and none in the precision units or the components. 3, not 2: two of the eight magnet-line units are genuinely Indian, which is more than most nodes here.",
+    "capital": "A furnace business is a mid-size industrial investment rather than a fab-scale one, and the per-unit bands of Rs 10-150 crore define a market that a mid-cap can address. 3, not 2: capital intensity is moderate and the order book is visible.",
+    "technology": "The Indian capability is real but narrow - vacuum furnace design and line integration - while jet milling, magnetic-field pressing and diffusion are process know-how held abroad. 2, not 3: the precision layer is not Indian.",
+    "cycle": "The demand is dated and visible - four magnet LoIs in November 2026, a fifth pending, cathode and anode plants under construction - but the equipment incentive is mispriced and no new scheme is proposed. 3, not 4: strong demand, weak policy support.",
+    "valuation": "No listed pure-play: Lakshmi Vacuum and MAGTRANS are unlisted, and the listed exposures are EPC contractors for whom materials equipment is a rounding error. Coverage is absent rather than unfavourable.",
+    "risk": "Precision barriers, imported components, a 24-month incumbent lead time that cuts both ways, and an incentive threshold set above the industry's unit size. 3, not 2: the customer base is domestic, visible and growing, and two units are already localised."
+  },
+  "scoreAsOf": "2026-12-03",
+  "footnote": "Phase 2 drill-down of the 'Materials-processing equipment & turnkey lines' system in the Advanced Materials & Critical Minerals entry. Scope INDIA, NSE/BSE universe, investment research, depth-first. Per-unit cost bands are [REPORTED-T3] consultancy estimates for planning, not quotations; the Indian manufacturing claims for strip-casting and sintering furnaces and for line integration rest on vendor-published disclosures that have not been independently audited. The claim that no Indian manufacturer exists for the jet mill, press or diffusion line is a standing inference from the supplier landscape reviewed - it is flagged as a gap, not as a verified absence, and a single OEM disclosure would settle it. Data labels: [REPORTED-T1], [REPORTED-T2], [REPORTED-T3], [DERIVED], [INFERENCE].",
+  "derived_from": {
+    "slug": "advanced-materials-critical-minerals-india",
+    "label": "Advanced Materials & Critical Minerals - India (parent, full breadth)"
+  },
+  "related": [
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals - India (parent entry)"
+    },
+    {
+      "slug": "ndfeb-magnets-india",
+      "label": "Sintered NdFeB Magnets - India (the line this equipment constitutes)"
+    },
+    {
+      "slug": "graphite-anode-india",
+      "label": "Graphite Anode Material - India (the graphitisation furnace this node would supply)"
+    },
+    {
+      "slug": "machine-tools-india",
+      "label": "Machine Tools - India (the precision machining base an equipment industry would draw on)"
+    },
+    {
+      "slug": "cnc-machine-india",
+      "label": "CNC Machines - India (grinding and machining cells for magnet and materials lines)"
+    }
+  ]
+}

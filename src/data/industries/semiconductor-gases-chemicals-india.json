@@ -1,0 +1,442 @@
+{
+  "slug": "semiconductor-gases-chemicals-india",
+  "title": "Semiconductor Gases & Wet Chemicals",
+  "sector": "Electronic materials",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-03",
+  "universe": "INDIA - NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Depth-first Phase 2",
+  "summary": "A fab consumes 40-50 gases and a similar list of chemicals at parts-per-billion purity, and India makes almost none of them: over 90% is imported, INOX Air Products produces about 12 of the required gases and says roughly 25 will remain import-only even after its expansion. What has changed is that the customer now exists - Tata Electronics' Dholera fab and the OSATs at Sanand and Jagiroad - and with it a queue of suppliers: INOX's Rs 500 crore gas hub, Linde's air separation unit and 8-acre Sanand site, Fujifilm's Rs 800 crore materials plant. The Indian question is not whether the materials arrive but whether any of them arrive from an Indian balance sheet.",
+  "metrics": [
+    {
+      "val": "12 of 40-50",
+      "label": "GASES MADE IN INDIA · ~25 STILL IMPORT-ONLY",
+      "sub": "INOX Air Products makes about 12 and is adding 10 · over 90% of gases and chemicals imported · ppb purity vs domestic ppm",
+      "tone": "gold",
+      "bullets": [
+        "INOX Air Products makes about 12 of the gases a fab needs, is adding 10 more, and its head of strategy says around 25 will still rely solely on imports even after that expansion. [REPORTED-T2] Business Standard, 18 Sep 2026.",
+        "A fab needs more than 50 highly pure gases including nitrogen, helium, hydrogen, NF3 and silane; Indian chemicals are typically produced at parts-per-million purity against the parts-per-billion a device requires. [REPORTED-T2] Business Standard, 18 Sep 2026; [REPORTED-T2] EY, Semicon India 2.0, Sep 2026.",
+        "Semicon 2.0, approved in July 2026, for the first time extends incentives to materials, chemicals and gases - 30% of capex on a Rs 50 crore minimum investment for raw materials, plus a PLI of 2-10% of BoM value sourced domestically for five years from FY2028-29. [REPORTED-T2] EY, Sep 2026; ISM portal."
+      ]
+    },
+    {
+      "val": "Rs 500 cr",
+      "label": "INOX DHOLERA GAS HUB · 200 tpd ASU",
+      "sub": "UHP nitrogen commissioning within months · electronic gas fulfilment centre around mid-2027 · no public supply agreement with any fab",
+      "tone": "default",
+      "bullets": [
+        "INOX Air Products began construction in October 2025 on an electronic specialty gas hub at Dholera at about Rs 500 crore, including a 200 tonnes-per-day air separation unit; the ultra-high-purity nitrogen facility is expected within a few months and the fulfilment centre around mid-2027. [REPORTED-T2] ET, 24 Nov 2026; Dholera record, Aug 2026.",
+        "No supply agreement between INOX and Tata Electronics is in the public domain - tenure, volume commitment, take-or-pay floor and indexation are all undisclosed, so the hub is a position taken ahead of contracted offtake. [REPORTED-T2] Dholera record, verified Jul 2026.",
+        "INOX is adding 5,235 tonnes per day of industrial gas capacity by March 2027 across 12 sites, of which electronics and semiconductors account for 2.5% of the new on-site capacity - steel takes 84%. [REPORTED-T1] INOX Air Products draft red herring prospectus, reported Nov 2026."
+      ]
+    },
+    {
+      "val": "Rs 800 cr",
+      "label": "FUJIFILM MATERIALS PLANT · DHOLERA",
+      "sub": "Photoresist, CMP slurry, high-purity process chemicals · MoU with Tata Electronics 17 Sep 2026 · phased investment",
+      "tone": "default",
+      "bullets": [
+        "Fujifilm signed a memorandum with Tata Electronics in September 2026 and will invest about Rs 800 crore in a semiconductor materials plant at Dholera in phases, covering photoresists, photolithography materials, CMP slurries, post-CMP cleaners and high-purity process chemicals. [REPORTED-T1] Fujifilm press release, 17 Sep 2026.",
+        "The partnership also commits Fujifilm to support Indian chemical manufacturers with technology, quality assurance and process know-how for high-purity chemicals - a technology-transfer channel as well as a plant. [REPORTED-T1] same release.",
+        "Linde has taken about 8 acres at Sanand for a semiconductor gas facility alongside its Dholera air separation unit serving Tata's fab, and is discussing requirements with packaging and test customers. [REPORTED-T2] Global Flow Control, 2 Oct 2026."
+      ]
+    },
+    {
+      "val": "18-30 months",
+      "label": "QUALIFICATION TIME FOR A FAB MATERIAL",
+      "sub": "Sputtering targets: 100% imported, no Indian producer, Rs 15-50 crore entry capital · photoresist chemicals: two of ten materials qualified at Acutaas's Korean JV",
+      "tone": "high",
+      "bullets": [
+        "No semiconductor-grade sputtering targets are produced in India as of August 2026; qualification takes 18-30 months and credible entry capital is Rs 15-50 crore, which makes it an MSME-scale opportunity rather than a fab-scale one. [REPORTED-T3] Nitisagar advisory record, reviewed 28 Aug 2026.",
+        "Acutaas Chemicals' Korean joint venture Indichem - 75% owned by Acutaas, about Rs 200 crore invested - makes photoresist chemicals at ppb purity from Indian feedstock; ten materials are with customers, two have cleared qualification and moved to pilot-line orders, and material revenue is expected from FY28. [REPORTED-T2] CNBC-TV18, 4 Sep 2026; Electronics For You, 28 Aug 2026.",
+        "Linde Advanced Material Technologies is evaluating a sputtering-target plant in Karnataka, with the state examining land, power, water and ESDM incentives. [REPORTED-T2] ET Manufacturing, 20 Nov 2026."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "The materials layer under India's fab build-out, and the thinnest of the three chains. Over 90% of gases and chemicals are imported; INOX makes about 12 of the 40-50 gases required and roughly 25 will remain import-only after its expansion. The change in 2026 is demand: Tata's Dholera fab and the Sanand and Jagiroad OSATs give suppliers a reason to build. INOX has a Rs 500 crore hub, Linde an ASU plus 8 acres at Sanand, Fujifilm Rs 800 crore for photoresist and CMP slurry. Almost all of that capital is foreign or private - the listed Indian exposure is gas supply and one specialty-chemical JV in Korea."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Purity - domestic chemicals are made at ppm, devices need ppb, and the gap is purification, analysis and audit readiness rather than synthesis. Resilience: YEARS.",
+        "Qualification - 18-30 months for a fab material, with customer audits that no subsidy shortens. Resilience: YEARS.",
+        "No contracted offtake - no public supply agreement exists between any gas company and Tata Electronics, so the hubs are speculative positions. Resilience: MONTHS to YEARS.",
+        "Roughly 25 of the 40-50 required gases have no Indian supplier even after announced expansions. Resilience: YEARS.",
+        "Sputtering targets, SiC substrates and photoresist formulations have no Indian producer at all."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Bulk ultra-high-purity gases are a transport-economics business - cheap to make, expensive to move - which is why a plant beside the fab is the only viable configuration and why the first mover in a cluster holds it.",
+        "Specialty gases and wet chemicals are the higher-margin layer, governed by purity, handling and qualification rather than by logistics, and roughly 25 of them remain import-only.",
+        "Photoresist, CMP slurry and high-purity chemicals are the deepest technology pool and are arriving through foreign investment (Fujifilm) rather than Indian firms.",
+        "Sputtering targets are the most accessible Indian entry: a metallurgy problem with Rs 15-50 crore of capital, 18-30 months of qualification and no domestic competitor.",
+        "Incentive capture is material at this scale - 30% of capex from a Rs 50 crore threshold, plus a 2-10% BoM-linked PLI from FY29 - and is the reason a plant can be built before its customer signs."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[Semiconductor gases &amp; wet chemicals<br/>&gt;90% imported] --> B[Bulk UHP gases<br/>N2, O2, Ar, H2]\n  A --> C[Specialty process gases<br/>NF3, silane, BCl3, SF6, WF6]\n  A --> D[Wet chemicals<br/>IPA, acetone, TMAH, acids]\n  A --> E[Photoresist &amp; developers]\n  A --> F[CMP slurry]\n  A --> G[Sputtering targets<br/>Cu, W, Ti, Al at 5N+]\n  B --> B1[Air separation unit<br/>200 tpd at Dholera]\n  B --> B2[Purification to ppb]\n  C --> C1[Synthesis &amp; cryogenic distillation]\n  C --> C2[Cylinder filling &amp; packaging]\n  A --> H[Analytical lab<br/>APIMS, GC-DID, FTIR]\n  A --> I[Customer: Tata Dholera fab<br/>OSATs at Sanand, Jagiroad]\n  G -.-> J[No Indian producer<br/>18-30 months to qualify]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Air, anhydrous HF, ammonium bifluoride, tungsten and copper metal, electronic-grade solvents, photoactive polymers.** Bulk gases are separated from air; specialty gases are synthesised from fluorochemicals and metal powders; photoresist is a formulated chemistry, not a single compound.",
+      "suppliers": "Air (for bulk gases); imported fluorochemicals and metal powders; Indian fine-chemical base for solvents"
+    },
+    {
+      "tier": "Refining & purification",
+      "body": "**Purification to parts-per-billion and packaging without contamination.** The step that separates an Indian chemical plant from a fab supplier: domestic output is typically ppm-grade, and the gap is purification, trace analysis and audit readiness.",
+      "suppliers": "INOX Air Products, Linde India, Air Liquide; imported specialty gas majors"
+    },
+    {
+      "tier": "Specialty material",
+      "body": "**UHP bulk gas, specialty process gas, wet chemical, photoresist, CMP slurry and sputtering target.** Over 90% imported; roughly 25 of the 40-50 required gases have no Indian supplier even after announced expansions.",
+      "suppliers": "INOX, Linde, Fujifilm (announced), Acutaas/Indichem (photoresist chemicals, in Korea)"
+    },
+    {
+      "tier": "Component & system",
+      "body": "**Fabs and OSATs.** Twelve India Semiconductor Mission projects worth Rs 1.64 lakh crore are approved, of which five OSATs are in production and the two Tata projects holding 72% of approved capital are under construction.",
+      "suppliers": "Tata Electronics, Micron, Kaynes, CG Semi, CDIL, Suchi"
+    },
+    {
+      "tier": "Equipment & aftercare",
+      "body": "**Air separation units, cryogenic distillation, gas cabinets, cylinder treatment and APIMS/GDMS analytical instruments.** Almost entirely imported; the analytical lab is the qualification gate for every product on this list.",
+      "suppliers": "Imported ASU and gas-cabinet suppliers; imported analytical instruments"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "mat",
+      "name": "Semiconductor gases and wet chemicals",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The consumable layer of a fab: bulk and specialty gases, wet chemicals, photoresist, CMP slurry and targets, all at parts-per-billion purity and all consumed continuously once a line runs.",
+      "importDep": "Very high - over 90% imported",
+      "concentration": "Linde, Air Liquide, Air Products, Fujifilm, Entegris, JSR and Chinese suppliers",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Air separation unit at Dholera for Tata's fab, about 8 acres at Sanand for semiconductor gases, and packaged-gas operations at Dahej and Ahmedabad",
+          "evidence": "[REPORTED-T2] Global Flow Control 2 Oct 2026; company disclosures. Volumes and contract values not disclosed [UNAVAILABLE]. Mapped as supplier."
+        },
+        {
+          "name": "Acutaas Chemicals",
+          "ticker": "NSE/BSE: ACUTAAS",
+          "exposure": "direct",
+          "metrics": "Photoresist chemicals at ppb purity through its 75%-owned Korean JV Indichem (about Rs 200 crore invested); ten materials in customer evaluation, two qualified; electrolyte additives VC and FEC also in the battery vertical",
+          "evidence": "[REPORTED-T1] Acutaas FY26 sustainability report (verticals and JV ownership); [REPORTED-T2] CNBC-TV18 4 Sep 2026. Revenue contribution immaterial until FY28 per management."
+        }
+      ]
+    },
+    {
+      "id": "bulk",
+      "name": "Bulk ultra-high-purity gases (N2, O2, Ar, H2)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Very large volumes, cheap to make, expensive to move - so the plant must sit beside the fab. INOX's Dholera hub includes a 200 tpd air separation unit with UHP nitrogen expected within months.",
+      "importDep": "Being localised now",
+      "concentration": "INOX, Linde, Air Liquide",
+      "companies": []
+    },
+    {
+      "id": "spec",
+      "name": "Specialty process gases (NF3, silane, BCl3, SF6, WF6)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Synthesised gases used in deposition, etch and doping, consumed in small volumes and often toxic, pyrophoric or corrosive. Roughly 25 of the 40-50 required gases have no Indian supplier.",
+      "importDep": "Very high",
+      "concentration": "Air Liquide, Linde, Air Products, Taiyo Nippon Sanso; Chinese suppliers for fluorinated gases",
+      "companies": []
+    },
+    {
+      "id": "wet",
+      "name": "Wet chemicals (IPA, acetone, TMAH, acids)",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "CMOS-grade solvents and etchants. Indian fine-chemical capacity exists at industrial grade; the gap is the ppb specification and the customer qualification.",
+      "importDep": "High",
+      "concentration": "BASF, Entegris and Chinese suppliers",
+      "companies": []
+    },
+    {
+      "id": "resist",
+      "name": "Photoresist and developers",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The light-sensitive polymer system applied before exposure - the most technology-gated chemical in the fab. Fujifilm's Rs 800 crore Dholera plant and Acutaas's Korean JV are the two Indian-linked routes.",
+      "importDep": "Total until the announced plants start",
+      "concentration": "JSR, Tokyo Ohka, Shin-Etsu, Fujifilm",
+      "companies": []
+    },
+    {
+      "id": "slurry",
+      "name": "CMP slurry and post-CMP cleaners",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Abrasive slurry used in chemical-mechanical polishing, plus the cleaners that follow. Fujifilm's Dholera plant covers both.",
+      "importDep": "Total",
+      "concentration": "Fujimi, Cabot, Entegris, Fujifilm",
+      "companies": []
+    },
+    {
+      "id": "targets",
+      "name": "Sputtering targets (Cu, W, Ti, Al)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "High-purity metal discs consumed by PVD tools, requiring 5N+ purity, controlled grain size and a diffusion bond to a backing plate. No Indian producer; Linde Advanced Material Technologies is evaluating Karnataka.",
+      "importDep": "Total",
+      "concentration": "Japanese, German and US refiners",
+      "companies": []
+    },
+    {
+      "id": "lab",
+      "name": "Analytical and qualification lab (APIMS, GC-DID, FTIR)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Sub-ppb impurity detection is what turns a chemical into a fab material; an APIMS-grade lab is a capital item in its own right and the gate every product must pass.",
+      "importDep": "Imported instruments",
+      "concentration": "Imported instruments; thin Indian accredited capacity",
+      "companies": []
+    },
+    {
+      "id": "asu",
+      "name": "Air separation unit and gas delivery",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The cryogenic plant and the distribution system - gas cabinets, manifolds, purity monitoring - that connect a gas plant to a fab tool.",
+      "importDep": "Imported equipment",
+      "concentration": "Linde, Air Liquide, Air Products; imported ASU fabricators",
+      "companies": []
+    },
+    {
+      "id": "customer",
+      "name": "Fab and OSAT demand",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Twelve ISM projects worth Rs 1.64 lakh crore approved; five OSATs in production; the two Tata projects holding 72% of approved capital still under construction. Demand is real but concentrated in one customer cluster.",
+      "importDep": "Domestic demand creation",
+      "concentration": "Tata Electronics anchors Dholera",
+      "companies": []
+    },
+    {
+      "id": "policy",
+      "name": "Semicon 2.0 materials incentives",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "30% of capex on a Rs 50 crore minimum for raw-material plants, plus a 2-10% BoM-linked PLI from FY2028-29, capped at 50% of eligible capex - the first Indian scheme aimed at materials rather than fabs.",
+      "importDep": "Regulatory",
+      "concentration": "MeitY and ISM",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "bulk",
+        "short": "Bulk gas"
+      },
+      {
+        "id": "spec",
+        "short": "Spec gas"
+      },
+      {
+        "id": "wet",
+        "short": "Wet chem"
+      },
+      {
+        "id": "resist",
+        "short": "Photoresist"
+      },
+      {
+        "id": "targets",
+        "short": "Targets"
+      },
+      {
+        "id": "lab",
+        "short": "Analysis"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Linde India",
+        "cells": {
+          "bulk": "D",
+          "spec": "D",
+          "wet": "-",
+          "resist": "-",
+          "targets": "-",
+          "lab": "S"
+        }
+      },
+      {
+        "name": "Acutaas Chemicals",
+        "cells": {
+          "bulk": "-",
+          "spec": "-",
+          "wet": "I",
+          "resist": "D",
+          "targets": "-",
+          "lab": "-"
+        }
+      },
+      {
+        "name": "Tata Chemicals",
+        "cells": {
+          "bulk": "-",
+          "spec": "-",
+          "wet": "I",
+          "resist": "-",
+          "targets": "-",
+          "lab": "-"
+        }
+      },
+      {
+        "name": "Deepak Nitrite",
+        "cells": {
+          "bulk": "-",
+          "spec": "-",
+          "wet": "S",
+          "resist": "-",
+          "targets": "-",
+          "lab": "-"
+        }
+      },
+      {
+        "name": "Larsen & Toubro",
+        "cells": {
+          "bulk": "-",
+          "spec": "-",
+          "wet": "-",
+          "resist": "-",
+          "targets": "-",
+          "lab": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Purity, not synthesis, is the wall",
+      "risk": "Indian chemical plants make these molecules at industrial grade and parts-per-million purity; a fab needs parts-per-billion plus trace analysis, audit readiness and uninterrupted supply. The gap is purification and quality systems, which take years to build and cannot be bought as a licence alone. Resilience: YEARS.",
+      "oppTitle": "A purification and analysis business is cheaper than a synthesis business",
+      "opp": "The scarce capability is the back end - purification trains, APIMS-grade analysis, audit systems and safe handling of toxic and pyrophoric gases - not the reactor. A plant that buys industrial-grade material and purifies it, with a certified lab attached, needs a fraction of the capital of a synthesis plant and qualifies faster because the analytical evidence is what the customer actually audits."
+    },
+    {
+      "title": "No contracted offtake under the new hubs",
+      "risk": "No supply agreement between INOX Air Products and Tata Electronics is in the public domain; tenure, volume, take-or-pay floor and indexation are all undisclosed. The hubs are positions taken ahead of the customer, and two identical-looking sites can carry completely different risk. Resilience: MONTHS to YEARS.",
+      "oppTitle": "Binding offtake is the differentiator, and the customer needs it too",
+      "opp": "INOX's own management says suppliers will hesitate without long-term contracts, and the fab needs uninterrupted supply. A supplier that signs a take-or-pay agreement with the anchor fab converts a speculative hub into an infrastructure asset - and that contract, not the plant, is what a later entrant cannot replicate."
+    },
+    {
+      "title": "Roughly 25 gases have no Indian supplier at any price",
+      "risk": "Even after INOX adds 10 gases to its current 12, about 25 of the 40-50 a fab requires will rely solely on imports. Each one is a licence application and a lead time, and the fluorinated specialty gases are the same category China has been licensing. Resilience: YEARS.",
+      "oppTitle": "The unserved list is a target list, not a gap",
+      "opp": "Twenty-five named gases with a known Indian customer, a Rs 50 crore incentive threshold and 30% capex support is an unusually well-specified opportunity. The customer concentration that makes the market risky is the same thing that makes it winnable - one fab, one qualification, one contract."
+    },
+    {
+      "title": "Sputtering targets: no Indian producer, and the entry is small",
+      "risk": "India produces no semiconductor-grade sputtering targets, qualification takes 18-30 months, and the specification - 5N+ purity with controlled grain size and a diffusion bond - is unforgiving. Linde Advanced Material Technologies is evaluating a Karnataka plant, which would take the first-mover position. Resilience: MONTHS to YEARS.",
+      "oppTitle": "A metallurgy problem with MSME-scale capital",
+      "opp": "Rs 15-50 crore of entry capital and 18-30 months to qualify is within reach of an Indian mid-cap metals or specialty-chemical firm, and the capability required - vacuum melting, controlled forming and bonding, purity analytics - is closer to India's existing metallurgy base than photoresist is to its chemistry base. It is the single most accessible entry on this list."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Bulk UHP gases (transport-economics business)",
+      "share": 26,
+      "note": "Cheap to make and expensive to move, so a plant beside the fab is the only viable configuration and the first mover in a cluster holds it. INOX's 200 tpd ASU and Linde's Dholera unit are both positioning for the same anchor customer.",
+      "leaks": false
+    },
+    {
+      "name": "Specialty gases (NF3, silane, BCl3, WF6)",
+      "share": 24,
+      "note": "Higher margin, governed by purity and handling rather than logistics; roughly 25 of the 40-50 required gases have no Indian supplier, so this is the least contested pool on the list.",
+      "leaks": true
+    },
+    {
+      "name": "Photoresist, CMP slurry and high-purity chemicals",
+      "share": 22,
+      "note": "The deepest technology pool, and it is arriving through foreign capital - Fujifilm's Rs 800 crore Dholera plant and Acutaas's Korean JV - rather than through Indian firms.",
+      "leaks": true
+    },
+    {
+      "name": "Sputtering targets and high-purity metals",
+      "share": 14,
+      "note": "100% imported, no Indian producer, Rs 15-50 crore of entry capital and 18-30 months to qualify - the most accessible Indian entry in the chain.",
+      "leaks": true
+    },
+    {
+      "name": "Incentive capture (Semicon 2.0: 30% capex, 2-10% BoM PLI)",
+      "share": 14,
+      "note": "The first Indian scheme aimed at materials rather than fabs, from a Rs 50 crore investment threshold, capped at 50% of eligible capex - which is what makes building ahead of contracted offtake financeable.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 3,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 4,
+    "valuation": null,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Bulk gases are a solid utility-style return and specialty gases carry real margin, but the Indian plant is built ahead of contracted offtake and the customer base is one cluster. 3, not 4: no public supply agreement exists between the anchor gas hub and the anchor fab.",
+    "opportunity": "Twelve ISM projects worth Rs 1.64 lakh crore, over 90% of materials imported, and roughly 25 gases with no Indian supplier at any price. 4, not 5: demand is concentrated in a handful of fabs and OSATs, so one customer's delay is the whole market's delay.",
+    "competitive": "Three global gas majors plus Fujifilm are arriving with capital and technology, and Indian entrants are either joint ventures or suppliers. 3, not 2: the incumbents are strong but the cluster is new enough that position is still contestable.",
+    "value_chain": "India has the customer and almost none of the supply chain behind it - no photoresist formulation, no targets, no fab-grade purification at scale. 3, not 2: the demand anchor is domestic, which is more than most nodes here can claim.",
+    "capital": "A specialty gas plant of about 1,000 t/yr is roughly Rs 130 crore on an indicative basis, and an ASU-based hub Rs 500 crore - large but not fab-scale. 3, not 2: within reach of a mid-cap with an anchor contract.",
+    "technology": "The molecules are known; the ppb purification, trace analysis, handling and audit systems are not Indian. 2, not 3: this is the one materials chain where India has essentially no process technology of its own.",
+    "cycle": "Semicon 2.0 was approved in July 2026 and its materials pillar portal opened in November 2026, the first fabs are commissioning and three suppliers have announced plants within a year. 4, not 5: no materials scheme disbursement has happened yet.",
+    "valuation": "The listed exposures are a gas supplier inside a global major and a specialty-chemical company whose semiconductor revenue is immaterial until FY28; no clean multiple can be attributed to this node. Coverage is absent rather than unfavourable.",
+    "risk": "Purity and qualification gaps, no contracted offtake under the announced hubs, one anchor customer, imported analytical instruments and a technology base that is not Indian. 2, not 3: the demand is real but almost every risk sits with the supplier."
+  },
+  "scoreAsOf": "2026-12-03",
+  "footnote": "Phase 2 drill-down of the 'Semiconductor & electronics materials' system in the Advanced Materials & Critical Minerals entry, covering gases and wet chemicals specifically. Scope INDIA, NSE/BSE universe, investment research, depth-first. The Rs 130 crore cost for a 1,000 t/yr NF3/WF6 plant is a [REPORTED-T3] consultancy estimate used as a planning anchor, not a quotation; the Rs 500 crore Dholera hub and the Rs 800 crore Fujifilm investment are company and press-reported figures. No supply agreement between any gas supplier and Tata Electronics is public, and this entry does not assume one. Data labels: [REPORTED-T1], [REPORTED-T2], [REPORTED-T3], [CALCULATED], [DERIVED], [UNAVAILABLE], [INFERENCE].",
+  "derived_from": {
+    "slug": "advanced-materials-critical-minerals-india",
+    "label": "Advanced Materials & Critical Minerals - India (parent, full breadth)"
+  },
+  "related": [
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals - India (parent entry)"
+    },
+    {
+      "slug": "semiconductor-manufacturing-india",
+      "label": "Semiconductor Manufacturing - India (the fabs and OSATs that consume these materials)"
+    },
+    {
+      "slug": "semiconductor-components-india",
+      "label": "Semiconductor Components - India (wafer fabrication, photoresist and SiC substrates seen from the device end)"
+    },
+    {
+      "slug": "gallium-germanium-india",
+      "label": "Gallium & Germanium Recovery - India (two of the metals this chain consumes)"
+    },
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases - India (the bulk gas industry these fabs draw on)"
+    }
+  ]
+}

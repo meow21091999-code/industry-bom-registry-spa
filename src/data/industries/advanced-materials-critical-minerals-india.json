@@ -162,7 +162,11 @@
           "metrics": "LOI holder under the REPM scheme and the only beneficiary that sought no incentive; a diversification for a coal miner, immaterial to consolidated revenue",
           "evidence": "[REPORTED-T2] ET 19 Nov 2026; News Minimalist summary 20 Nov 2026. Mapped as conglomerate: the project is a non-core adjacency, not an earnings driver."
         }
-      ]
+      ],
+      "drill": {
+        "slug": "ndfeb-magnets-india",
+        "label": "Rare-earth permanent magnets (sintered NdFeB)"
+      }
     },
     {
       "id": "repm_alloy",
@@ -247,7 +251,11 @@
           "metrics": "KABIL shareholder; exposure is to overseas exploration optionality, not to a domestic rare-earth flow",
           "evidence": "[REPORTED-T1] Ministry of Mines, Lok Sabha 22 Jul 2026."
         }
-      ]
+      ],
+      "drill": {
+        "slug": "rare-earth-separation-india",
+        "label": "Rare-earth feedstock: oxide, metal, alloy"
+      }
     },
     {
       "id": "monazite",
@@ -317,7 +325,11 @@
       "fn": "The single largest cost line in a cell and the one that decides chemistry. LFP dominates Indian plans because it is cheaper and safer; NMC is the energy-dense alternative. China holds 98% of LFP CAM production.",
       "importDep": "Very high - domestic capacity 7.98 ktpa against 283-472 ktpa needed by 2032",
       "concentration": "China ~98% of LFP CAM",
-      "companies": []
+      "companies": [],
+      "drill": {
+        "slug": "lfp-cathode-material-india",
+        "label": "Cathode active material (LFP / NMC)"
+      }
     },
     {
       "id": "aam",
@@ -328,7 +340,11 @@
       "fn": "Graphite anode, made from natural flake or synthetic needle coke and pitch, graphitised above 2,800 degrees C. Domestic capacity 0.8 ktpa against 236 ktpa needed by 2032; China licenses anode technology and graphite exports.",
       "importDep": "Very high - and the node most exposed to China's graphite licensing",
       "concentration": "China dominates spherical graphite and synthetic anode",
-      "companies": []
+      "companies": [],
+      "drill": {
+        "slug": "graphite-anode-india",
+        "label": "Anode active material (natural / synthetic graphite, hard carbon)"
+      }
     },
     {
       "id": "precursor",
@@ -424,7 +440,11 @@
           "metrics": "India's first gallium recovery plant at Damanjodi with BARC and the Heavy Water Board: ion-exchange process, 10-20 t/yr of 99.99% gallium, construction started 20 Nov 2025, commissioning targeted Nov 2026 after a one-to-two-month slip; Rs 1,500-2,000 cr planned across red mud and fly ash recovery",
           "evidence": "[REPORTED-T2] Business Standard 13 Nov 2026; Times of India 13 Nov 2026; Financial Express 20 Jan 2026; [REPORTED-T3] CENJOWS Aug 2026. Immaterial to NALCO's revenue at 10-20 t/yr [INFERENCE]."
         }
-      ]
+      ],
+      "drill": {
+        "slug": "gallium-germanium-india",
+        "label": "Gallium (99.99%)"
+      }
     },
     {
       "id": "germanium",
@@ -435,7 +455,11 @@
       "fn": "Recovered from zinc smelting residues and coal fly ash; used in infrared optics, fibre-optic tetrachloride, satellite solar cells and SiGe. India has no primary germanium production; HZL's tailings plant is the first serious attempt.",
       "importDep": "Total - no primary production",
       "concentration": "China the largest producer; Belgium and Canada also refine",
-      "companies": []
+      "companies": [],
+      "drill": {
+        "slug": "gallium-germanium-india",
+        "label": "Germanium"
+      }
     },
     {
       "id": "targets",
@@ -479,7 +503,11 @@
       "fn": "A fab needs 40-50 gases at ppb purity with uninterrupted supply and full analysis and audit capability. INOX Air Products makes about 12 and is adding 10; about 25 remain import-only. Its Rs 500 crore electronic specialty gas hub at Dholera is aimed at Tata Electronics' fab.",
       "importDep": "Very high - over 90% imported",
       "concentration": "Air Liquide, Linde, Air Products, Taiyo Nippon Sanso; Chinese suppliers for some fluorinated gases",
-      "companies": []
+      "companies": [],
+      "drill": {
+        "slug": "semiconductor-gases-chemicals-india",
+        "label": "Fab-grade specialty gases (NF3, silane, BCl3, SF6, high-purity N2/Ar/H2)"
+      }
     },
     {
       "id": "wetcmp",
@@ -571,7 +599,11 @@
       "fn": "The only supply chain India can enter without a mine: end-of-life magnets, battery black mass, e-waste, mine tailings, red mud and fly ash. Incentivised by a Rs 1,500 crore scheme notified on 2 October 2025, with guidelines for recovery from overburden, tailings and red mud issued 14 November 2025.",
       "importDep": "Not applicable - this node substitutes imports",
       "concentration": "Fragmented; the listed universe has almost no exposure",
-      "companies": []
+      "companies": [],
+      "drill": {
+        "slug": "battery-recycling-india",
+        "label": "Recovery & recycling (secondary sources)"
+      }
     },
     {
       "id": "emagnet",
@@ -623,7 +655,11 @@
           "metrics": "EPC and plant construction capability for materials plants; bid for a REPM slot in Aug 2026 and was not among the four awardees",
           "evidence": "[REPORTED-T2] Fortune India 13 Aug 2026 (bidder list); ET 19 Nov 2026 (awardees). Mapped as a construction supplier, not an equipment OEM. Domestic equipment capability now includes Lakshmi Vacuum (Bengaluru; vacuum strip-casting and sintering furnaces built in India) and MAGTRANS Systems (Hyderabad; line integration on imported furnaces). [REPORTED-T3] vendor disclosures, Nov 2026 - published by the suppliers, not independently audited."
         }
-      ]
+      ],
+      "drill": {
+        "slug": "magnet-line-equipment-india",
+        "label": "Materials-processing equipment & turnkey lines"
+      }
     },
     {
       "id": "hydromet",
@@ -1070,6 +1106,40 @@
     {
       "slug": "optical-fibre-preform-india",
       "label": "Optical Fibre Preform — India (germanium tetrachloride and germanium recovery, the same germanium node mapped here)"
+    }
+  ],
+  "drill_downs": [
+    {
+      "slug": "ndfeb-magnets-india",
+      "label": "Sintered NdFeB Magnets — India (the magnet line and its feedstock, in full)"
+    },
+    {
+      "slug": "rare-earth-separation-india",
+      "label": "Rare Earth Separation & Oxide Refining — India (monazite to separated oxide)"
+    },
+    {
+      "slug": "lfp-cathode-material-india",
+      "label": "LFP Cathode Active Material — India (the cathode half of cell materials)"
+    },
+    {
+      "slug": "graphite-anode-india",
+      "label": "Graphite Anode Material — India (the anode half, and graphitisation energy)"
+    },
+    {
+      "slug": "gallium-germanium-india",
+      "label": "Gallium & Germanium Recovery — India (by-product metals from alumina, zinc and ash)"
+    },
+    {
+      "slug": "semiconductor-gases-chemicals-india",
+      "label": "Semiconductor Gases & Wet Chemicals — India (the fab's consumable layer)"
+    },
+    {
+      "slug": "battery-recycling-india",
+      "label": "Battery & Magnet Recycling — India (the only non-mined supply route)"
+    },
+    {
+      "slug": "magnet-line-equipment-india",
+      "label": "Magnet & Materials Process Equipment — India (the machines every plant buys)"
     }
   ]
 }

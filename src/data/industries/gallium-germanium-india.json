@@ -1,0 +1,434 @@
+{
+  "slug": "gallium-germanium-india",
+  "title": "Gallium & Germanium Recovery",
+  "sector": "Critical minerals",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-03",
+  "universe": "INDIA - NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Depth-first Phase 2",
+  "summary": "Two by-product metals with the widest China-to-world price gaps in the entire materials complex: gallium at $228-261/kg in China against $2,000-3,150/kg outside it, germanium at about $3,840-4,320/kg against $8,000-17,000/kg. Both are recovered from waste streams India already generates - Bayer-process liquor at alumina refineries, zinc smelter residues and coal fly ash - and neither is mined. NALCO's 10-20 t/yr ion-exchange pilot is India's first gallium plant; Hindustan Zinc's 10 Mtpa tailings project is its first germanium one. The offshore premium, not the Indian cost, is what makes either viable.",
+  "metrics": [
+    {
+      "val": "$3,150/kg",
+      "label": "GALLIUM CIF EUROPE vs $228-261/kg IN CHINA",
+      "sub": "2.8x the Q4 2025 ex-China average · fell 9% in two weeks to 26 Nov 2026 · China ~99% of primary low-purity output",
+      "tone": "gold",
+      "bullets": [
+        "Benchmark assessed gallium metal (99.99%, CIF Europe) at $3,150/kg on 26 November 2026, down 9% from $3,450/kg two weeks earlier but still about 2.8 times the Q4 2025 ex-China average; Chinese domestic gallium was $228-261/kg in the same period. [REPORTED-T2] Benchmark, 26 Nov 2026; Rare Metals price record, 7 Nov 2026.",
+        "China accounts for ~99% of global primary low-purity gallium production and about 60% of high-purity refining capacity, so even a diversified refining base depends on Chinese feedstock. [REPORTED-T2] S&P Global Gallium Market Report, Oct 2026.",
+        "The gap exists because of licensing, not scarcity: a licence is required for gallium exports to every destination since 1 August 2023, and China's unwrought gallium exports fell 94% in 2025. [REPORTED-T2] Benchmark, 26 Nov 2026."
+      ]
+    },
+    {
+      "val": "10-20 t/yr",
+      "label": "NALCO GALLIUM PILOT · DAMANJODI",
+      "sub": "Ion-exchange process with BARC and the Heavy Water Board · 99.99% purity · construction began 20 Nov 2025 · commissioning targeted Nov 2026",
+      "tone": "default",
+      "bullets": [
+        "NALCO's pilot is designed to recover 10-20 t/yr of 99.99% gallium from Bayer-process spent liquor at the Damanjodi alumina refinery, using an indigenous ion-exchange process developed with BARC and the Heavy Water Board. [REPORTED-T2] Business Standard 13 Nov 2026; [REPORTED-T3] CENJOWS analysis, Aug 2026.",
+        "Commissioning was targeted for November 2026 after a one-to-two-month slip caused by delays in importing specialised spares and consumables - the same import-dependence that afflicts the rest of the chain. [REPORTED-T2] Business Standard, 13 Nov 2026.",
+        "At the offshore price of $3,150/kg, 15 t/yr is roughly $47 million (about Rs 420 crore) of revenue from a pilot; at the Chinese price it would be about $3.7 million. [CALCULATED] from the capacity and the two assessments."
+      ]
+    },
+    {
+      "val": "182 t",
+      "label": "EX-CHINA GALLIUM SHORTFALL · 2026",
+      "sub": "China surplus 275 t vs ex-China gap 182 t · ex-China primary supply 10 t in 2026, forecast above 200 t by 2030",
+      "tone": "high",
+      "bullets": [
+        "Benchmark's gallium service puts China's 2026 surplus at 275 t against an ex-China shortfall of 182 t before trade, and forecasts ex-China primary gallium rising from 10 t in 2026 to more than 200 t by 2030 on government support including a $400 million US commitment to Atalco's Louisiana project. [REPORTED-T2] Benchmark, 26 Nov 2026.",
+        "Germanium shows the same shape: a 53 t Chinese surplus against a 52 t ex-China gap, with ex-China primary supply almost doubling from 45 t to 84 t. [REPORTED-T2] same source.",
+        "The whole ex-China shortfall is small enough that one 20 t/yr plant is a material share of the non-Chinese market - and small enough that two or three plants would close it. [DERIVED]"
+      ]
+    },
+    {
+      "val": "$15,500/kg",
+      "label": "GERMANIUM CIF EUROPE · 2.7x Q4 2025",
+      "sub": "China domestic ~$3,838-4,320/kg · Rotterdam assessments $8,000-20,000/kg across 2026 · USGS 2025 European average $4,100/kg",
+      "tone": "default",
+      "bullets": [
+        "Benchmark assessed germanium metal (99.999%, CIF Europe) at $15,500/kg on 26 November 2026, about 2.7 times its Q4 2025 average. [REPORTED-T2] Benchmark, 26 Nov 2026.",
+        "The spread between assessments is wide because reporters price different things: Rare Earth Exchanges had germanium ingot at $3,838/kg in China and $17,000-20,000/kg Rotterdam in October 2026, while the USGS put the 2025 European average at $4,100/kg. [CONFLICTING DATA] the direction is identical, the levels are not comparable across bases.",
+        "Hindustan Zinc plans a 10 Mtpa tailings reprocessing plant to recover zinc, lead, silver and germanium, targeting operation in about two years, and invited partners for germanium, gallium, antimony and REEs in September 2026. [REPORTED-T2] The Hindu BusinessLine 20 Oct 2026; HZL EOI 24 Sep 2026."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Two by-product metals, both recovered from waste streams India already produces, both with a 3-10x gap between the Chinese domestic price and the price outside China. NALCO's 10-20 t/yr gallium pilot at Damanjodi is the country's first plant of any kind; HZL's 10 Mtpa tailings project is the germanium equivalent. The physics is Indian - 30-80 ppm gallium in Bayer liquor, germanium in zinc residue and fly ash - and the constraint is not ore but the concentration step, the analytical lab and the fact that the entire ex-China gallium shortfall is only 182 t."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Feedstock concentration - Bayer liquor carries 30-80 ppm gallium and recovery becomes economic above roughly 80-100 ppm, so only long-running alumina circuits are good candidates. Resilience: MONTHS to YEARS by circuit.",
+        "Scale - the entire ex-China gallium shortfall is 182 t; a 20 t plant is material, and a second plant would move the market. Resilience: STRUCTURAL to the price premium.",
+        "Purity and analysis - 99.99% for gallium and 99.999% for germanium need ppb-level analytical capability and audit readiness. Resilience: MONTHS.",
+        "Licensing - China requires a licence for gallium and germanium exports to every destination, which is the source of the premium and also a risk if it relaxes.",
+        "No Indian germanium production exists at all; HZL's plant is at engineering stage with the outlay unfinalised."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "The offshore price premium is the pool: gallium sells at 10x and germanium at 2-4x the Chinese domestic price, and that premium is created by licensing rather than by cost.",
+        "Feedstock is free or near-free because it is a waste stream - the alumina refinery has already paid to concentrate the gallium in its liquor.",
+        "High-purity refining and analysis is a separate, defensible pool: China holds only about 60% of high-purity gallium refining despite ~99% of primary output.",
+        "Germanium from zinc residues and fly ash is a second by-product stream with the same structure, and HZL's tailings plant is the only Indian entry.",
+        "The end market - GaN and GaAs devices, infrared optics, fibre-optic tetrachloride - is a downstream pool India is separately trying to build through Semicon 2.0."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[Gallium &amp; germanium<br/>by-product recovery] --> B[Gallium from Bayer liquor<br/>30-80 ppm Ga]\n  A --> C[Germanium from zinc residue<br/>&amp; coal fly ash]\n  B --> B1[Ion exchange / resin<br/>NALCO-BARC-HWB]\n  B --> B2[Cementation &amp; caustic leach]\n  B --> B3[Electrolysis &amp; zone refining<br/>to 99.99%]\n  C --> C1[Flue dust &amp; leach]\n  C --> C2[Solvent extraction]\n  C --> C3[GeO2 then zone refining<br/>to 99.999%]\n  A --> D[End use<br/>GaN / GaAs RF &amp; power, IR optics, fibre optics, solar]\n  A --> E[Analytical lab<br/>ICP-MS / GDMS at ppb]\n  B3 -.-> F[China licence<br/>every destination since Aug 2023]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Bayer-process liquor at alumina refineries, zinc smelter residues and coal fly ash.** None of these is a mine - gallium and germanium are recovered from streams that already exist. Indian bauxite from Odisha carries 30-80 ppm gallium, and red mud in Odisha and Jharkhand is estimated to hold extractable gallium worth Rs 32,928 crore [REPORTED-T3 estimate].",
+      "suppliers": "NALCO, Vedanta and Hindalco alumina refineries; Hindustan Zinc smelters; coal ash from power plants"
+    },
+    {
+      "tier": "Refining & separation",
+      "body": "**Ion exchange or solvent extraction, cementation, electrolysis and zone refining.** NALCO's plant uses an indigenous ion-exchange process; germanium is leached from flue dust and purified through tetrachloride to metal. Purity targets are 99.99% for gallium and 99.999% for germanium.",
+      "suppliers": "NALCO (pilot); Hindustan Zinc (project); BARC, HWB and CSIR-IMMT for process"
+    },
+    {
+      "tier": "Specialty material",
+      "body": "**High-purity metal, oxide and tetrachloride.** Gallium at $228-261/kg in China and $2,000-3,150/kg outside; germanium at about $3,840-4,320/kg in China and $8,000-17,000/kg offshore on different assessment bases.",
+      "suppliers": "Imported Chinese material; NALCO at pilot scale"
+    },
+    {
+      "tier": "Component & system",
+      "body": "**GaN and GaAs devices, infrared optics, fibre-optic preforms, satellite solar cells.** The downstream is where the value multiplies, and India is separately trying to build it through Semicon 2.0 and its compound-semiconductor programmes.",
+      "suppliers": "Imported devices; Indian GaN work at DRDO and academic labs"
+    },
+    {
+      "tier": "Equipment & aftercare",
+      "body": "**Resin columns, electrolysis cells, zone refiners, APIMS and GDMS analytical instruments.** The analytical lab is the qualification gate - without ppb-level analysis there is no saleable product - and it is entirely imported.",
+      "suppliers": "Imported analytical instruments; Indian fabrication of tanks and columns"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "gaga",
+      "name": "Gallium and germanium metal",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Two by-product critical metals sold as high-purity metal, oxide or tetrachloride into compound semiconductors, infrared optics and fibre optics. India produces neither at commercial scale today.",
+      "importDep": "Total - no commercial Indian production",
+      "concentration": "China ~99% of primary gallium; a handful of refiners outside",
+      "companies": [
+        {
+          "name": "NALCO",
+          "ticker": "NSE/BSE: NATIONALUM",
+          "exposure": "direct",
+          "metrics": "India's first gallium recovery plant at Damanjodi: 10-20 t/yr of 99.99% gallium, ion-exchange process with BARC and HWB, commissioning targeted Nov 2026; Rs 1,500-2,000 cr planned across red mud and fly ash",
+          "evidence": "[REPORTED-T2] Business Standard 13 Nov 2026; Financial Express 20 Jan 2026; [REPORTED-T3] CENJOWS Aug 2026. Immaterial to NALCO revenue at 10-20 t/yr [INFERENCE]."
+        },
+        {
+          "name": "Hindustan Zinc",
+          "ticker": "NSE/BSE: HINDZINC",
+          "exposure": "indirect",
+          "metrics": "10 Mtpa tailings reprocessing plant targeting germanium alongside zinc, lead and silver, operational in about two years; EOI for germanium, gallium, antimony and REE partners in Sep 2026",
+          "evidence": "[REPORTED-T2] The Hindu BusinessLine 20 Oct 2026; HZL EOI dated 24 Sep 2026. By-product optionality inside a zinc major - minor segment [INFERENCE]."
+        },
+        {
+          "name": "Vedanta",
+          "ticker": "NSE/BSE: VEDL",
+          "exposure": "indirect",
+          "metrics": "Parent of HZL; group critical-minerals portfolio includes germanium from tailings and gallium from alumina side streams",
+          "evidence": "[REPORTED-T2] Livemint 17 Nov 2026. Minor segment [INFERENCE]."
+        }
+      ]
+    },
+    {
+      "id": "liquor",
+      "name": "Bayer-process liquor (gallium feedstock)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Gallium accumulates in the recycled caustic liquor of an alumina refinery until it reaches 30-80 ppm, and 200-300 ppm in long-running circuits; extraction becomes economic above roughly 80-100 ppm. The refinery has already done the concentration work.",
+      "importDep": "Domestic - India refines alumina at scale",
+      "concentration": "Four Indian alumina refineries",
+      "companies": []
+    },
+    {
+      "id": "ix",
+      "name": "Ion exchange and cementation",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "A chelating resin or solvent-extraction circuit pulls gallium out of the liquor, then cementation and caustic leaching produce a crude gallium concentrate. NALCO's route is an indigenous ion-exchange process developed with BARC and HWB.",
+      "importDep": "Domestic technology, imported resin and spares",
+      "concentration": "Very few process licensors worldwide",
+      "companies": []
+    },
+    {
+      "id": "refine_ga",
+      "name": "Electrolysis and zone refining to 99.99%",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Crude gallium is electrorefined and zone-refined to 4N-6N purity. China holds about 60% of high-purity refining capacity despite ~99% of primary output, so this step is less concentrated than the metal itself.",
+      "importDep": "Imported equipment",
+      "concentration": "Chinese, Japanese and European refiners",
+      "companies": []
+    },
+    {
+      "id": "znres",
+      "name": "Zinc residue and flue dust (germanium feedstock)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Germanium concentrates in the flue dust from zinc roasting at 1,000-5,000 ppm, and in lignite fly ash at 100-500 ppm. HZL's 10 Mtpa tailings project is the Indian attempt.",
+      "importDep": "Domestic feedstock, no domestic recovery",
+      "concentration": "HZL is India's only integrated zinc producer",
+      "companies": []
+    },
+    {
+      "id": "ge_refine",
+      "name": "Germanium leaching, extraction and zone refining",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Acid leaching, solvent extraction or ion exchange to a concentrate, then chlorination to tetrachloride and reduction to metal, zone-refined to 5N-6N.",
+      "importDep": "No Indian capacity",
+      "concentration": "Chinese, Belgian, Canadian and Russian refiners",
+      "companies": []
+    },
+    {
+      "id": "lab",
+      "name": "ppb-level analytical capability (ICP-MS, GDMS, APIMS)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "A 4N gallium or 5N germanium sale requires trace analysis at parts-per-billion and a customer audit. The analytical capability is the qualification gate and the instruments are imported.",
+      "importDep": "Total for instruments",
+      "concentration": "Imported instruments; thin Indian accredited capacity",
+      "companies": []
+    },
+    {
+      "id": "gan",
+      "name": "GaN / GaAs device demand",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The end market: GaN for RF and power electronics, GaAs for RF and LEDs, germanium for infrared optics, fibre-optic tetrachloride and satellite solar cells. India's demand is met by imported devices.",
+      "importDep": "Total",
+      "concentration": "Global IDMs",
+      "companies": []
+    },
+    {
+      "id": "redmud",
+      "name": "Red mud, fly ash and tailings recovery",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The wider waste-stream route: gallium, iron, alumina and rare earths from bauxite residue, and alumina plus REEs from coal fly ash. NALCO has pilots with CSIR-IMMT and the Ministry of Mines issued funding guidelines in November 2025.",
+      "importDep": "Substitutes imports",
+      "concentration": "Pilot stage; NALCO and CSIR-IMMT",
+      "companies": []
+    },
+    {
+      "id": "licence",
+      "name": "China export licensing",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "A licence is required for gallium and germanium exports to every destination since August 2023; the US-specific ban has been suspended only to 27 January 2027. The licence regime is the source of the offshore premium.",
+      "importDep": "Regulatory",
+      "concentration": "MOFCOM",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "gaga",
+        "short": "Ga/Ge"
+      },
+      {
+        "id": "liquor",
+        "short": "Bayer liquor"
+      },
+      {
+        "id": "ix",
+        "short": "Extraction"
+      },
+      {
+        "id": "ge_refine",
+        "short": "Ge refining"
+      },
+      {
+        "id": "lab",
+        "short": "Analysis"
+      },
+      {
+        "id": "redmud",
+        "short": "Waste"
+      }
+    ],
+    "rows": [
+      {
+        "name": "NALCO",
+        "cells": {
+          "gaga": "D",
+          "liquor": "D",
+          "ix": "D",
+          "ge_refine": "-",
+          "lab": "-",
+          "redmud": "D"
+        }
+      },
+      {
+        "name": "Hindustan Zinc",
+        "cells": {
+          "gaga": "I",
+          "liquor": "-",
+          "ix": "-",
+          "ge_refine": "I",
+          "lab": "-",
+          "redmud": "D"
+        }
+      },
+      {
+        "name": "Vedanta",
+        "cells": {
+          "gaga": "I",
+          "liquor": "I",
+          "ix": "-",
+          "ge_refine": "I",
+          "lab": "-",
+          "redmud": "I"
+        }
+      },
+      {
+        "name": "Hindalco Industries",
+        "cells": {
+          "gaga": "-",
+          "liquor": "D",
+          "ix": "-",
+          "ge_refine": "-",
+          "lab": "-",
+          "redmud": "I"
+        }
+      },
+      {
+        "name": "Linde India",
+        "cells": {
+          "gaga": "-",
+          "liquor": "-",
+          "ix": "-",
+          "ge_refine": "-",
+          "lab": "S",
+          "redmud": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "The premium is the whole business, and it is a policy artefact",
+      "risk": "Gallium sells at $3,150/kg outside China against $228-261/kg inside, and germanium at $15,500/kg against roughly $3,840-4,320/kg. That gap exists because China requires a licence for every destination, not because the metal is scarce - and a licensing relaxation would compress it immediately. Gallium already fell 9% in two weeks in November 2026. Resilience: WEEKS to MONTHS on price, even though the capacity takes years.",
+      "oppTitle": "Sell the licence risk, not the metal",
+      "opp": "A buyer in the US, Europe, Japan or India's own defence sector is not buying gallium - it is buying freedom from a licence application. That is why a 10-20 t/yr Indian plant can be viable at a price the Chinese producer cannot legally match offshore, and why the first qualified non-Chinese supplier of either metal holds a position that survives a price fall better than a marginal producer would."
+    },
+    {
+      "title": "Concentration is the physical constraint, not capital",
+      "risk": "Bayer liquor carries 30-80 ppm gallium and recovery becomes economic only above roughly 80-100 ppm, so a plant must be bolted onto a long-running alumina circuit with the right ore. India's bauxite is favourable but the number of viable circuits is small, and NALCO's own pilot slipped a month or two on imported spares. Resilience: MONTHS to YEARS by site.",
+      "oppTitle": "Every Indian alumina refinery is an undeveloped gallium source",
+      "opp": "NALCO, Vedanta and Hindalco all run Bayer circuits on Odisha bauxite, and red mud in Odisha and Jharkhand is estimated to hold extractable gallium worth Rs 32,928 crore [REPORTED-T3 estimate]. The refinery owns the concentration step already; a 20-50 t/yr extraction unit is a bolt-on with a free feedstock and a captive strategic buyer."
+    },
+    {
+      "title": "Germanium has no Indian production at all",
+      "risk": "India produces no primary germanium. HZL's 10 Mtpa tailings plant is at engineering stage with the investment outlay unfinalised and the technology still being selected, and the two-year timeline is management guidance rather than a construction schedule. Resilience: YEARS.",
+      "oppTitle": "The tailings plant is a template for every zinc and coal-ash stream in India",
+      "opp": "HZL is building the world's largest tailings reprocessing facility and is openly seeking partners for germanium, gallium, antimony and REEs. A technology partner that can guarantee 5N germanium from zinc residue gets a paid route into a national asset - and the same process applies to the fly ash from India's coal fleet."
+    },
+    {
+      "title": "Analysis is the qualification gate and it is imported",
+      "risk": "A 4N gallium or 5N germanium sale needs ppb-level trace analysis and a customer audit; the instruments (ICP-MS, GDMS, APIMS) are imported and Indian accredited capacity is thin. A plant that cannot prove purity cannot sell, whatever its recovery rate. Resilience: MONTHS.",
+      "oppTitle": "An accredited critical-minerals analytical lab is a small, high-margin business",
+      "opp": "Every Indian producer of gallium, germanium, rare-earth oxide, battery salt and semiconductor chemical will need the same analysis, and today it is sent abroad or to a handful of CSIR labs. A ppb-level accredited laboratory is a fraction of the capital of a plant and serves all of them - and it is the gate that a producer must pass before it can invoice."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Offshore price premium on gallium and germanium",
+      "share": 38,
+      "note": "Gallium at 10x and germanium at 2-4x the Chinese domestic price, created by export licensing rather than by scarcity. The pool exists only while the licence regime holds.",
+      "leaks": true
+    },
+    {
+      "name": "High-purity refining (4N-6N)",
+      "share": 24,
+      "note": "Less concentrated than the metal itself - China holds about 60% of high-purity gallium refining against ~99% of primary output - which makes refining the most contestable stage for a new entrant.",
+      "leaks": true
+    },
+    {
+      "name": "Feedstock recovery from waste streams",
+      "share": 16,
+      "note": "Bayer liquor, zinc residue and fly ash are free or near-free inputs because the host plant has already paid to concentrate them. The refinery captures a stream it currently discards.",
+      "leaks": false
+    },
+    {
+      "name": "Analytical and qualification services",
+      "share": 12,
+      "note": "ppb-level ICP-MS, GDMS and APIMS work plus audit readiness - a small pool that every Indian critical-minerals producer must pay for, and entirely imported capability today.",
+      "leaks": true
+    },
+    {
+      "name": "Downstream devices (GaN, GaAs, IR optics)",
+      "share": 10,
+      "note": "The value multiplies downstream, and India's device demand is met by imports; Semicon 2.0's compound-semiconductor pillar is the route in, not the recovery plant.",
+      "leaks": true
+    }
+  ],
+  "scores": {
+    "economics": 5,
+    "opportunity": 4,
+    "competitive": 4,
+    "value_chain": 4,
+    "capital": 4,
+    "technology": 4,
+    "cycle": 5,
+    "valuation": null,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "A waste stream as feedstock and a 10x price gap as the selling price: gallium at $3,150/kg outside China against $228-261/kg inside, on an input the refinery currently discards. 5, not 4: the gross margin on a by-product recovery at the offshore price is the widest in the materials map.",
+    "opportunity": "The entire ex-China gallium shortfall is 182 t against a Chinese surplus of 275 t, and ex-China primary supply is 10 t in 2026 rising above 200 t by 2030 - a market being created from zero. 4, not 5: the absolute tonnage is small, so the opportunity is high-margin rather than large.",
+    "competitive": "Very few credible non-Chinese producers exist, China holds ~99% of primary gallium and ~60% of high-purity refining, and India's first plant is a 10-20 t pilot. 4, not 5: the incumbent is enormous, but it cannot legally serve the offshore market at that price.",
+    "value_chain": "India holds the feedstock (alumina circuits, zinc smelters, coal ash), the process technology in NALCO's BARC-HWB route, and none of the downstream device market. 4, not 5: the upstream position is genuinely strong; the device end is imported.",
+    "capital": "A 10-20 t/yr gallium plant is pilot-scale capital bolted onto an existing refinery, not a greenfield complex - the cheapest entry in the entire critical-minerals map. 4, not 5: germanium's tailings route is capital-heavier and the analytical lab is a separate cost.",
+    "technology": "India owns the process: NALCO's ion-exchange route is indigenous, developed with BARC and the Heavy Water Board, and does not depend on a Chinese or Japanese licence. 4, not 5: the analytical capability and the refining equipment are still imported.",
+    "cycle": "The two Chinese licensing deadlines - 10 January 2027 for the rare-earth package and 27 January 2027 for the gallium/germanium/antimony suspension - sit weeks away, and NALCO's plant is commissioning into them. 5, not 4: both the price and the policy event are dated and imminent.",
+    "valuation": "No listed pure-play exists: NALCO's gallium is a pilot inside an aluminium major, and HZL's germanium is a project inside a zinc major. Coverage is absent rather than unfavourable.",
+    "risk": "Feedstock concentration limits, a small absolute market, imported analytical instruments and a premium that depends on Chinese licensing staying restrictive. 3, not 2: the capital at risk is small, the technology is indigenous and the price gap is unusually wide."
+  },
+  "scoreAsOf": "2026-12-03",
+  "footnote": "Phase 2 drill-down of the 'Semiconductor & electronics materials' system in the Advanced Materials & Critical Minerals entry, covering gallium and germanium recovery specifically. Scope INDIA, NSE/BSE universe, investment research, depth-first. Metal prices are quoted on incompatible bases - Chinese domestic ex-VAT, FOB China, CIF Europe and Rotterdam bonded - and the spread between reporters is wide enough that levels are shown as ranges rather than reconciled; the direction of the gap is consistent across all sources. The Rs 32,928 crore red-mud estimate is [REPORTED-T3] and should be treated as an order-of-magnitude figure. Data labels: [REPORTED-T1], [REPORTED-T2], [REPORTED-T3], [CALCULATED], [DERIVED], [CONFLICTING DATA], [INFERENCE].",
+  "derived_from": {
+    "slug": "advanced-materials-critical-minerals-india",
+    "label": "Advanced Materials & Critical Minerals - India (parent, full breadth)"
+  },
+  "related": [
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals - India (parent entry)"
+    },
+    {
+      "slug": "semiconductor-gases-chemicals-india",
+      "label": "Semiconductor Gases & Wet Chemicals - India (the downstream that consumes the gallium)"
+    },
+    {
+      "slug": "rare-earth-separation-india",
+      "label": "Rare Earth Separation & Oxide Refining - India (the other by-product-of-alumina route)"
+    },
+    {
+      "slug": "semiconductor-manufacturing-india",
+      "label": "Semiconductor Manufacturing - India (the fabs and OSATs that create the device demand)"
+    }
+  ]
+}
