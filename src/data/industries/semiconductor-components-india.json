@@ -1132,5 +1132,11 @@
       "slug": "display-manufacturing-india",
       "label": "Display Manufacturing — India (module assembly, cover glass, DDIC)"
     }
+  ],
+  "related": [
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — India (specialty and rare gas demand across the component chain)"
+    }
   ]
 }

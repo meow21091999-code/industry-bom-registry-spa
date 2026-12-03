@@ -969,5 +969,11 @@
   "scoreAsOf": "2026-12-01",
   "footnote": "Method: India scope, breadth-first Phase 1, Levels 0–2 complete with HIGH-priority nodes taken one level deeper. Company map uses NSE/BSE listed entities only; foreign and unlisted players (Tata Electronics, Foxconn Hon Hai, Pegatron, Samsung Display Noida, Q Tech, ATL Battery, Lava, Bhagwati, Salcomp) appear as context and are named in prose. Materiality floor: all exposures, including minor conglomerate segments. Industry figures come from the industry-data ladder: Level 1 MeitY, PIB, Lok Sabha answers, NITI Aayog, Ministry of Commerce trade data and MeitY scheme guidelines; Level 2 ICEA, CRISIL, HSIE, Motilal Oswal, Counterpoint, IDC, Omdia and TrendForce. Company figures come from exchange filings, earnings calls and result updates and are used only for company claims. Value-pool shares are an analytical estimate of share of industry operating profit, not a reported statistic, and are labelled [INFERENCE] or [DERIVED] in each note. Three scope rules applied throughout: production value, wholesale market value and retail value are never added; localisation percentages are ICEA component-level figures and are not DVA; and the memory price data is a global contract-price series, not an India-specific index. This entry is standalone and intentionally not linked to display-manufacturing-india or the semiconductor entries, on the user's instruction — the overlaps are noted in prose instead.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — India (process gases and consumables in phone manufacturing)"
+    }
+  ]
 }

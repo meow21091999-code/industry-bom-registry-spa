@@ -1108,5 +1108,11 @@
   "scoreAsOf": "2026-11-29",
   "footnote": "Phase 1 of a phased dissection. Market size is presented as a range because published estimates differ in scope (ELCOMA covers lighting products; Mordor includes automotive and project lighting; research firms differ by up to 1.9x) - figures are never averaged. Industry-level data comes from industry sources (ELCOMA, DPIIT, TradeStat, BIS, company filings used only where a segment figure is disclosed); company-level figures are as reported in FY25 or FY26 filings and are labelled in the evidence lines. Data labels follow the agent's convention: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market research and commentary, [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [UNAVAILABLE], [CONFLICTING DATA]. Coverage is 9 of 9 categories. Company mapping universe: NSE/BSE only, all exposures including minor conglomerate segments, no outside-universe context per the intake answer.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — India (industrial and specialty gases used in lamp and die assembly)"
+    }
+  ]
 }

@@ -690,5 +690,11 @@
     "slug": "networking-connectivity-gear-india",
     "label": "Networking & Connectivity Gear — India"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — India (helium and specialty process gases for fibre drawing)"
+    }
+  ]
 }

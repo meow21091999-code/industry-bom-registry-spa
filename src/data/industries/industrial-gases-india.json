@@ -1259,11 +1259,31 @@
   "related": [
     {
       "slug": "semiconductor-manufacturing-india",
-      "label": "Semiconductor Manufacturing — India (the fab that consumes 46 specialty gases, 40 of them imported)"
+      "label": "Semiconductor Manufacturing — India (the 46 process gases a fab consumes, 40 of them imported)"
+    },
+    {
+      "slug": "semiconductor-components-india",
+      "label": "Semiconductors & Electronic Components — India (specialty and rare gas demand across the component chain)"
+    },
+    {
+      "slug": "led-lighting-india",
+      "label": "LED Lighting — India (industrial and specialty gases in lamp and die assembly)"
+    },
+    {
+      "slug": "optical-fibre-preform-india",
+      "label": "Optical Fibre Preform — India (helium and specialty process gases for fibre drawing)"
     },
     {
       "slug": "solar-pv-india",
-      "label": "Solar PV — India (ultra-high-purity nitrous oxide and ammonia demand from cell lines)"
+      "label": "Solar PV — India (ultra-high-purity nitrous oxide and ammonia for cell lines)"
+    },
+    {
+      "slug": "mobile-phones-india",
+      "label": "Mobile Phones — India (process gases and consumables in phone manufacturing)"
+    },
+    {
+      "slug": "pfbr-india",
+      "label": "PFBR — India (argon and nitrogen cover gas for sodium systems)"
     },
     {
       "slug": "heat-exchangers-india",

@@ -904,6 +904,10 @@
     {
       "slug": "display-manufacturing-india",
       "label": "Display Manufacturing — India (module assembly, cover glass, DDIC)"
+    },
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — India (the 46 process gases a fab consumes, 40 of them imported)"
     }
   ]
 }

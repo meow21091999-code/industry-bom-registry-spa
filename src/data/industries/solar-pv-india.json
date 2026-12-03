@@ -1461,5 +1461,11 @@
   "scoreAsOf": "2026-12-01",
   "footnote": "Phase 1 of a phased dissection. Industry-level figures come from industry and official sources (MNRE parliamentary answers, PIB, CEA, JMK Research, Mercom, IEEFA, CEEW, CSE, SAMA, CRISIL, India Ratings, SBI Securities, OPIS) and are dated in the metric bullets; company figures are as reported in the latest filings (Q2 FY27 for Waaree, Q2 FY26 for Premier where noted) and are labelled in the evidence lines. Capacity figures are nameplate and are not output: announced, commissioned and operating capacity are different things and are distinguished wherever the source allows. Where sources conflict (module capacity 213-272 GW depending on ALMM versus total basis; wafer capacity 2 GW per CSE/MNRE versus 8.12 GW per JMK; CY2025 additions 36.6 GW Mercom versus 37.9 GW JMK) the range is shown and never averaged. Data labels: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market research and commentary, [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [UNAVAILABLE], [CONFLICTING DATA]. Coverage is 9 of 9 categories. Company mapping universe: NSE/BSE only, all exposures including minor conglomerate segments, foreign and private players noted as context in the digest but excluded from the mapped universe. Related entry (owner-requested cross-link): Power Transmission (Grid) — India, which covers the evacuation, transformer and switchgear layer this industry connects into; no parent/child lineage applies, so neither derived_from nor drill_downs is used.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — India (ultra-high-purity nitrous oxide and ammonia for cell lines)"
+    }
+  ]
 }
