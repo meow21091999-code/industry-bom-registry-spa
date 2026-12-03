@@ -714,9 +714,12 @@ table.data thead th:first-child { background: var(--surface-recessed); z-index: 
   line-height: 1.5;
 }
 .banner strong { color: var(--text); }
-.banner__links { display: flex; gap: 8px; flex-wrap: wrap; min-width: 0; max-width: 100%; flex: 1 1 100%; }
+/* one link per row on a phone; the grid fans out only when there is width
+   for real buttons (a 4-link row would otherwise squeeze each into a column
+   of one word per line) */
+.banner__links { display: grid; grid-template-columns: 1fr; gap: 8px; min-width: 0; max-width: 100%; flex: 1 1 100%; }
 .banner__link {
-  flex: 1 1 0;
+  width: 100%;
   min-width: 0;
   font-family: var(--font-mono);
   font-size: 11px;
