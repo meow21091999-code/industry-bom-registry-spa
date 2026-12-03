@@ -49,15 +49,6 @@ export default function Home() {
         </div>
       </div>
 
-      <div className="demo-note">
-        <b>SAMPLE DATA</b>
-        <span>
-          This build ships placeholder entries so every screen is populated. Drop your own JSON into{' '}
-          <code>src/data/industries/</code> and the grid, ranking and company list rebuild from it — see the README
-          for the schema.
-        </span>
-      </div>
-
       <div className="controls">
         <input
           className="q"

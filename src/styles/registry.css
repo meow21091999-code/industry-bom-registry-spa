@@ -338,7 +338,19 @@ code { font-family: var(--font-mono); font-size: 12px; }
   border-radius: 3px;
   padding: 1px 5px;
 }
-.row__desc { font-size: 12.8px; line-height: 1.5; color: var(--text-dim); margin-bottom: 8px; }
+.row__desc {
+  font-size: 12.8px;
+  line-height: 1.5;
+  color: var(--text-dim);
+  margin-bottom: 8px;
+  /* the summary is a full paragraph; the grid shows a preview and the entry
+     page carries the whole thing */
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
 .row__meta { display: flex; flex-wrap: wrap; gap: 6px; }
 
 /* ------------------------------------------------------------ section head */
@@ -739,21 +751,6 @@ table.data thead th:first-child { background: var(--surface-recessed); z-index: 
   text-align: left;
 }
 .banner__link:hover { background: var(--gold); color: var(--bg); text-decoration: none; }
-
-.demo-note {
-  display: flex;
-  gap: 8px;
-  align-items: flex-start;
-  font-family: var(--font-mono);
-  font-size: 10px;
-  line-height: 1.5;
-  color: var(--text-dim);
-  border: 1px dashed var(--border-bright);
-  border-radius: 7px;
-  padding: 8px 11px;
-  margin-bottom: 16px;
-}
-.demo-note b { color: var(--gold); flex: none; }
 
 .footnote { font-family: var(--font-mono); font-size: 10px; line-height: 1.6; color: var(--text-dim); border-top: 1px solid var(--border); padding-top: 12px; margin-top: 26px; }
 
