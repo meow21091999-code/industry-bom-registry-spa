@@ -1,0 +1,1281 @@
+{
+  "slug": "industrial-gases-india",
+  "title": "Industrial Gases — Air Separation, Specialty Gases & Cryogenic Distribution",
+  "sector": "Industrial gases & cryogenics",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-03",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India's industrial gases business is a utility wearing an industrial label: air is free, but the electricity, the cryogenic plant and the 300-kilometre delivery radius are not, so the industry resolves into a handful of regional monopolies selling 15-to-20-year on-site contracts to steel mills. The non-captive market was Rs 13,516 crore in FY26 and is forecast to grow 9-12% a year; two players hold about 53% of it, and the larger of the two, INOX Air Products, is unlisted and filed to list in 2026. India makes its own oxygen, nitrogen and argon and even exports cryogenic tanks, but it makes 6 of the 46 gases a semiconductor fab needs, imports 100% of its helium on seven to ten days of stock, and buys every cylinder-grade seamless tube from China. The value that leaks is the high-purity layer, not the bulk layer.",
+  "metrics": [
+    {
+      "val": "USD 1.31 bn",
+      "label": "INDIA MARKET · CY2024 · VALUE, NOMINAL",
+      "sub": "→ USD 1.75 bn CY2028F · 7.5% value CAGR · 6.3% actual CY2018–24",
+      "tone": "gold",
+      "bullets": [
+        "Frost & Sullivan puts India's industrial gases market at USD 1.31 bn in CY2024, up from USD 0.91 bn in CY2018, and forecasts USD 1.75 bn by CY2028 at a 7.5% CAGR; merchant volume runs 11.9 mn tonnes (CY2024) to 14.1 mn tonnes (CY2028F). [REPORTED-T2] Frost & Sullivan, reproduced in Ellenbarrie's investor presentations (Aug 2025 and Nov 2026) and in Shannon Research's October 2026 industry note.",
+        "The scope is outsourced supply only: on-site contracts, bulk cryogenic deliveries, packaged cylinders and specialty gas. It excludes gas that steel, fertiliser and refinery customers make for themselves.",
+        "CRISIL, in the report commissioned for INOX Air Products' DRHP, measures the non-captive market at Rs 13,516 crore in FY26 and the whole market including captive at Rs 16,091 crore, and projects 9-12% annual growth to FY32. [REPORTED-T1] INOX Air Products DRHP (CRISIL report of 2 April 2026, addendum June 2026).",
+        "The two figures are not reconcilable and are not meant to be: USD 1.31 bn at CY2024 exchange rates is roughly Rs 10,900 crore, against CRISIL's Rs 13,516 crore two years later, which implies a faster growth path than 7.5%. Treat the growth rate as a 7.5%-to-12% range. [CONFLICTING DATA]"
+      ]
+    },
+    {
+      "val": "53%",
+      "label": "TOP-TWO SHARE OF THE INDIAN MARKET · FY24",
+      "sub": "Linde India 27.5% · INOX Air Products 25.7% · Air Water 10.7%",
+      "tone": "default",
+      "bullets": [
+        "Linde India held 27.49% and INOX Air Products 25.71% of the Indian market in FY24, with Air Water 10.74%, Ellenbarrie 2.72%, Air Liquide 2.68%, Taiyo Nippon Sanso about 2% and Goyal MG Gases under 2%. [REPORTED-T2] Motilal Oswal Financial Services, Ellenbarrie initiation note, 8 September 2025.",
+        "CRISIL's independent cut for FY26 puts INOX Air Products at 22.4% of the non-captive market, split 17.8% on-site and 31.0% merchant. [REPORTED-T1] INOX Air Products DRHP.",
+        "The Air Liquide figure in the Motilal table is inconsistent with a company of its stated scale and is probably a single-entity measure; the two top shares are the ones that reconcile with the DRHP. [CONFLICTING DATA]"
+      ]
+    },
+    {
+      "val": "6 of 46",
+      "label": "SEMICONDUCTOR GASES MADE IN INDIA",
+      "sub": "Electronic specialty gas imports USD 800–1,100 mn · 65–70% of market value",
+      "tone": "high",
+      "bullets": [
+        "INOX Air Products' managing director said in February 2025 that semiconductor manufacturing needs 46 gases and only six are made in India; by September 2026 the company put its own range at about 12 of roughly 50. [REPORTED-T2] Livemint, 20 February 2025; Business Standard, 18 September 2026.",
+        "India imported USD 800-1,100 mn of electronic specialty gases in 2026, about 65-70% of market value, and import dependence is put at above 60% through 2030. [REPORTED-T3] IndexBox, India Electronic Specialty Gases Market, 2026 — a modelled estimate, not a customs figure, and labelled tier 3 for that reason.",
+        "Domestic capability so far is one ultra-high-purity nitrous oxide line — INOX Air Products' 1,700 TPA, 6N plant at Manali, Chennai, commissioned January 2025 — plus a Rs 500 crore electronic specialty gas hub under construction at Dholera, Gujarat, announced October 2025 with a 12-to-18-month build. [REPORTED-T2] Company releases; The Hindu, 6 October 2025."
+      ]
+    },
+    {
+      "val": "100% / 7–10 days",
+      "label": "HELIUM IMPORT DEPENDENCE / INVENTORY COVER",
+      "sub": "3.4 mn m³ in 2025 · over 50% from Qatar · prices up 35–50% in March 2026",
+      "tone": "high",
+      "bullets": [
+        "India has no commercial helium production and consumed about 3.4 mn cubic metres in 2025, over half of it from Qatar; typical inventories are seven to ten days because of boil-off. [REPORTED-T2] S&P Global Energy via The Hindu, 2 April 2026; Finshots, 29 April 2026.",
+        "Missile strikes and force majeure at Qatar's Ras Laffan complex in March 2026 removed up to 14% of Qatar's helium export capacity and lifted Indian prices 35-50%, with spot higher still. [REPORTED-T2] IESA and Ostara Advisors, reported April 2026.",
+        "Indian bulk helium was USD 93,000-98,000 per million cubic metres in late 2025 and early 2026, before the disruption. [REPORTED-T3] Ostara Advisors via The Hindu; IMARC bulk helium price series.",
+        "Traces in West Bengal and Jharkhand gas fields sit below the roughly 0.2% economic threshold; commercial recovery is put at five to ten years away at best. [REPORTED-T2] S&P Global Energy."
+      ]
+    },
+    {
+      "val": "Rs 750 cr",
+      "label": "CAPEX FOR A 2,150 TPD AIR SEPARATION UNIT",
+      "sub": "Rs 35 crore per 100 TPD · 23-month build · 15–20-year contract to justify it",
+      "tone": "default",
+      "bullets": [
+        "INOX Air Products commissioned a 2,150 TPD ASU at SAIL Bokaro in January 2025 for Rs 750 crore — 2,000 TPD gaseous oxygen, 150 TPD liquid oxygen, 1,200 TPD gaseous nitrogen and 100 TPD argon. [REPORTED-T2] Company release, 15 January 2025.",
+        "Linde's 1,000 TPD ASU at SAIL Rourkela was announced in January 2024 at about USD 60 mn; Air Water's 1,250 TPD Durgapur plant was a JPY 13.5 bn investment. The spread — roughly Rs 35 crore to Rs 60 crore per 100 TPD — reflects scope, liquid capacity and site, so quote it as a range. [REPORTED-T2] Linde press release; Air Water release, 22 September 2023.",
+        "This capex is only financeable against a 15-to-20-year take-or-pay contract, which is why the industry's real asset is the contract book, not the plant. [REPORTED-T1] CRISIL via INOX Air Products DRHP."
+      ]
+    },
+    {
+      "val": "48.8×",
+      "label": "EV/EBITDA · LINDE INDIA · 30 SEP 2026",
+      "sub": "Trailing P/E 110× · price/sales 19.9× · market cap Rs 54,544 crore",
+      "tone": "high",
+      "bullets": [
+        "Linde India traded at an enterprise value of Rs 55,338 crore on Rs 2,531 crore of FY26 revenue and Rs 976 crore of EBITDA — 48.8x EV/EBITDA and 110x trailing earnings. [REPORTED-T2] Yahoo Finance key statistics, series through 30 September 2026; FY26 figures from the company's audited results.",
+        "For scale, the global majors — Linde plc, Air Liquide, Air Products — have historically traded in the high-teens to low-twenties on EV/EBITDA, so the Indian listed proxy carries a scarcity premium of roughly two-and-a-half times.",
+        "This is one stock standing in for an industry whose largest participant is unlisted; the INOX Air Products IPO, filed in 2026, is the event that could reset the comparison set. [LIVE]"
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "Air is free; electricity, cryogenic plants and a 300-km delivery radius are not. India's non-captive industrial gases market was Rs 13,516 crore in FY26 with 9-12% forecast growth to FY32, split into on-site contracts to steel mills (15-20 years, take-or-pay), merchant liquid moved by tanker, and a fragmented packaged-cylinder trade. Two players hold about 53% of it. India is self-sufficient in oxygen, nitrogen and argon and exports cryogenic tanks, but makes 6 of the 46 gases a fab needs and imports all of its helium."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Helium — no domestic production, over half from Qatar, seven to ten days of stock. Resilience: STRUCTURAL.",
+        "Electronic specialty gases — 6 of 46 made locally, 65-70% of value imported, and fab qualification cycles make substitution slow. Resilience: YEARS.",
+        "Cylinder-grade seamless steel tubes — 50-55% of a cylinder's cost, imported from China on a four-to-five-month lead, 186 inventory days at Everest Kanto. Resilience: MONTHS to YEARS.",
+        "Cryogenic equipment cores — large brazed aluminium plate-fin heat exchangers, turboexpanders and cryogenic pumps are imported or made in India only at small frame sizes. Resilience: MONTHS.",
+        "Power — the largest operating cost in an air separation unit, and the reason plant siting follows state tariffs rather than customers. Resilience: STRUCTURAL on cost, WEEKS on supply."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "On-site bulk supply is the biggest pool by operating profit — about a third — because a 15-to-20-year take-or-pay contract with a steel mill converts a Rs 750 crore plant into an annuity. It stays domestic; the foreign parents own most of it.",
+        "Merchant liquid is the second pool and the most cyclical: volume grew 12% at Linde India in FY26, and the 300-km radius means each plant is a local monopoly until someone builds another.",
+        "Electronic specialty and rare gases is the highest-margin pool per unit of volume and the one that leaks: 65-70% of its value is imported, and 40 of the 46 fab gases are not made in India.",
+        "Cryogenic equipment is the pool India genuinely exports — INOX India booked Rs 1,514 crore of orders with 63% for export — but it is an equipment business at 23.8% EBITDA, not a gas annuity.",
+        "Packaged cylinder gas is the most fragmented and least profitable pool: dealer networks, 200-plus-day working capital, and a customer who can switch supplier with a phone call.",
+        "Carbon dioxide is a by-product pool that India is only starting to harvest: 7-9 mn tonnes a year is available, ethanol fermentation alone throws off 10.5-11.5 mn tonnes, and prices run Rs 3-12 a kg by source."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Value: USD 1.31 bn in CY2024 to USD 1.75 bn in CY2028, a 7.5% nominal CAGR; the actual CY2018-24 CAGR was 6.3%. [REPORTED-T2] Frost & Sullivan.",
+        "Volume: 11.9 mn tonnes in CY2024 to 14.1 mn tonnes in CY2028, an implied 4.3% volume CAGR — so roughly three points of the value growth is price and mix, not physical gas. [CALCULATED] from the same series.",
+        "The longer CRISIL series runs 9-12% a year from FY26 to FY32 on a Rs 13,516 crore base, a materially faster path than Frost & Sullivan's; both are shown rather than averaged. [CONFLICTING DATA]",
+        "Mix: oxygen 35.9% of value, nitrogen 23.6%, hydrogen 16.2%, carbon dioxide 11.2%, argon and mixtures 10.2%. Steel and other metals take 23.3% of value but 40-50% of volume — the gap is the whole story of Indian gas economics. [REPORTED-T2] Frost & Sullivan; Business Standard, 13 August 2023."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "INOX Air Products' IPO — DRHP filed in 2026, FY26 revenue Rs 3,034 crore, 22.4% of the non-captive market. Listing it would give the industry its first true pure-play benchmark. [LIVE]",
+        "Helium: whether the Ras Laffan disruption of March 2026 normalises, and whether Indian buyers move to multi-origin contracts with Russia, the US, South Africa and Tanzania. [LIVE]",
+        "Tata Electronics' Dholera fab and the Assam OSAT — both have gas supply contracts with Linde India's project division and are the anchor demand for INOX Air Products' Rs 500 crore Dholera specialty gas hub, due 12-18 months from October 2025. [LIVE]",
+        "Steel capacity additions at SAIL Rourkela, Tata Kalinganagar, JSW and AM/NS Hazira, each of which carries a new ASU award with it. [CYCLICAL]",
+        "The green hydrogen mandate decision: MNRE dropped the 10% refinery blending obligation in December 2026 in favour of voluntary sourcing, which removes the demand trigger merchant hydrogen was waiting for. [LIVE]"
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "No listed Indian maker of turboexpanders, cryogenic liquid pumps, molecular sieve adsorbents or cylinder valves — all imported, all unpriced in public disclosure.",
+        "No listed pure-play in on-site gas supply: the two largest participants, INOX Air Products and Air Water India, are unlisted or foreign-owned.",
+        "Safety licensing, gas detection and cylinder telemetry have no listed exposure in the selected universe.",
+        "Cryogenic engineering skills — welders certified for vacuum-brazed and U-stamp work — are not a traded exposure at all."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  I[\"Industrial gases — India\"] --> A[\"Cryogenic air separation\"]\n  I --> B[\"On-site BOO & pipeline supply\"]\n  I --> C[\"Merchant liquid & bulk\"]\n  I --> D[\"Packaged cylinders & dealers\"]\n  I --> E[\"PSA / VSA / membrane\"]\n  I --> F[\"Electronic specialty gases\"]\n  I --> G[\"Helium & rare gases\"]\n  I --> H[\"Hydrogen & syngas\"]\n  I --> J[\"CO2 recovery\"]\n  I --> K[\"Medical gases\"]\n  I --> L[\"Refrigerants & fluorinated\"]\n  I --> M[\"Cryogenic equipment\"]\n  I --> N[\"Cylinders & cascades\"]\n  I --> P[\"Plant engineering & cold boxes\"]\n  I --> Q[\"Power & utilities\"]\n  I --> R[\"PESO licensing & safety\"]\n  I --> S[\"Aftermarket: test, requalify, refurb\"]\n  A --> A1[\"Cold box & plate-fin exchangers\"]\n  A --> A2[\"Turboexpanders & compressors\"]\n  A --> A3[\"Molecular sieve prepurification\"]\n  A --> A4[\"Distillation columns & packing\"]\n  A --> A5[\"Cryogenic pumps & valves\"]\n  N --> N1[\"Seamless steel tubes\"]\n  N --> N2[\"Cylinder valves & regulators\"]\n  H --> H1[\"Electrolysers & SMR\"]\n  K --> K1[\"Hospital PSA & MGPS\"]\n  classDef hot fill:#1a1a1a,stroke:#d4a017,stroke-width:2px,color:#fff;\n  class F,G,A1,A2,N1,Q hot;",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Atmospheric air, water, natural gas, rock salt, fluorspar, calcium carbide, and the electricity that makes all of it economic.** Air is free and infinite; everything else is not. India has the salt, the fluorspar only partly, and the carbide capacity, but a cryogenic plant is fundamentally a machine that converts 0.45-0.6 kWh into a cubic metre of oxygen, so the real raw material is grid power at an industrial tariff.",
+      "suppliers": "State distribution utilities and open-access generators; Gujarat Fluorochemicals and SRF for fluorochemical feedstock; imported seamless steel tubes"
+    },
+    {
+      "tier": "Separation & refining",
+      "body": "**Cryogenic distillation at -196C, PSA adsorption, membrane permeation, steam methane reforming, electrolysis, amine or fermentation CO2 recovery.** This is where the industry's capital sits: a 2,150 TPD train costs Rs 750 crore and runs 23 months from award. Purity is the second product: industrial grade at 99.5%, medical at 99.5% to pharmacopoeial specification, electronics at 6N to 9N.",
+      "suppliers": "Linde India (cold boxes, Kolkata and Jamshedpur), INOX Air Products, Air Water India, Ellenbarrie, Air Liquide India, Taiyo Nippon Sanso"
+    },
+    {
+      "tier": "Bulk gas & merchant liquid",
+      "body": "**Liquid oxygen, nitrogen and argon moved by cryogenic tanker inside a roughly 300-km radius, plus pipeline supply to a single adjacent customer.** Gas travels badly — boil-off and freight make distance the industry's only real diseconomy — so every plant is a regional monopoly and every cluster is contested one tender at a time.",
+      "suppliers": "Linde India (2,360 TPD merchant deliveries FY26), Ellenbarrie (915 TPD bulk), INOX Air Products (31.0% merchant share)"
+    },
+    {
+      "tier": "On-site supply",
+      "body": "**Build-own-operate plants on a customer's site, contracted for 15 to 20 years on take-or-pay terms, with the gas piped 200 metres rather than trucked 200 kilometres.** The best business in the industry and the hardest to enter: the customer is usually a steel mill that has already chosen its supplier for two decades.",
+      "suppliers": "Linde India (SAIL Rourkela, Tata Kalinganagar, JSL Jajpur), INOX Air Products (AM/NS Hazira, 11,100 TPD), Air Water India (Tata Jamshedpur, JSW Bellary, SAIL Durgapur), Ellenbarrie (1,018 TPD)"
+    },
+    {
+      "tier": "Specialty & electronic gases",
+      "body": "**Ultra-high-purity silane, nitrogen trifluoride, tungsten hexafluoride, nitrous oxide, dopants, fluorinated etchants, and the rare gases — helium, neon, krypton, xenon.** The thinnest domestic layer and the highest value per kilogram: 40 of the 46 fab gases are imported, and rare gases require an ASU of roughly 2,000 TPD liquid oxygen just to make recovery economic.",
+      "suppliers": "INOX Air Products (12 of about 50), Linde India (6N N2O at Hyderabad), SK Specialty and Resonac packaging JVs; imports from Japan, Korea, China, the US and Qatar"
+    },
+    {
+      "tier": "Packaging & distribution",
+      "body": "**Seamless steel cylinders and cascades, cryogenic tanks, tankers, dewars, microbulk units, ISO containers, valves, regulators and manifolds.** India is genuinely competitive here and exports — INOX India shipped over 300 transport tanks in FY26 and books 63% of its backlog abroad — but the cylinder itself starts life as a Chinese seamless tube.",
+      "suppliers": "INOX India, Everest Kanto, Rama Cylinders, Time Technoplast; imported tubes from China and Italy"
+    },
+    {
+      "tier": "Final customer",
+      "body": "**Steel and other metals at 23.3% of value and 40-50% of volume, chemicals 16.3%, manufacturing 12.9%, healthcare 9.8%, food and beverage 9.2%, oil and gas 6.1%.** Steel is the anchor and the risk: the same mills that buy on-site gas also run captive ASUs, so a downturn in steel frees captive capacity into the merchant market.",
+      "suppliers": "Tata Steel, JSW Steel, SAIL, AM/NS India, Vedanta; refineries and fertiliser plants; hospitals and the pharma industry"
+    },
+    {
+      "tier": "Aftermarket & circularity",
+      "body": "**Cylinder hydro-testing and requalification, valve overhaul, dewar and tank refurbishment, ASU revamps and efficiency retrofits, helium recovery and re-liquefaction at MRI sites, and CO2 capture from fermentation and steel.** The least analysed layer and the one that grows fastest when new capacity stops being built: a cylinder fleet of a million units needs retesting on a statutory cycle whether or not anyone buys new gas.",
+      "suppliers": "PESO-recognised cylinder testing stations; INOX India (tank servicing); OEM service arms of Linde and Air Products"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "asu",
+      "name": "Cryogenic air separation (oxygen, nitrogen, argon)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Compresses, dries, cools and fractionally distils air into oxygen, nitrogen and argon at industrial or medical purity, in gas or liquid form. This is the industry's production base and the asset against which every long-term contract is written.",
+      "importDep": "Low on gas, high on equipment — the molecules are domestic, the cold box internals largely are not",
+      "concentration": "Two players at 53% of the market, plus Air Water, Air Liquide and Taiyo Nippon Sanso; regional rather than national competition because gas does not travel",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "FY26 revenue Rs 2,531 crore, EBITDA Rs 976 crore (38.6% margin), PAT Rs 550 crore; merchant deliveries 2,360 TPD, up 12%",
+          "evidence": "Audited FY26 results filed with BSE, 13 August 2026; 90th AGM presentation. Market share 27.49% in FY24 (Motilal Oswal, 8 September 2025)."
+        },
+        {
+          "name": "Ellenbarrie Industrial Gases",
+          "ticker": "NSE/BSE: ELLEN",
+          "exposure": "direct",
+          "metrics": "1,933 TPD across bulk and on-site; FY26 revenue Rs 342 crore, EBITDA Rs 116 crore (34.0%), PAT Rs 104 crore",
+          "evidence": "FY26 annual report; investor presentation 4 November 2026. Capacity target 1,910 TPD by end-FY26 and 2,130 TPD by end-FY27. Listed 1 July 2025."
+        }
+      ]
+    },
+    {
+      "id": "onsite",
+      "name": "On-site build-own-operate and pipeline supply",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The gas company finances, builds and runs an ASU inside a customer's plant and pipes gas across the fence on a 15-to-20-year take-or-pay contract. Converts a capital asset into an annuity and locks the customer out of the market for two decades.",
+      "importDep": "None commercially — the contract is domestic; the plant is imported in part",
+      "concentration": "Highly concentrated and sticky: contracts of 15-20 years make switching rare, and the same three or four bidders contest every tender",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Commissions 2x1,800 TPD for Tata Steel Kalinganagar, 1,000 TPD for SAIL Rourkela, 900 TPD for Electrosteel Bokaro; 1,450 TPD JSL Jajpur capitalised",
+          "evidence": "AGM presentation, 13 August 2026; Linde plc release on the SAIL Rourkela expansion, 25 January 2024."
+        },
+        {
+          "name": "Ellenbarrie Industrial Gases",
+          "ticker": "NSE/BSE: ELLEN",
+          "exposure": "direct",
+          "metrics": "1,018 TPD of on-site capacity across Kharagpur, Kurnool and East India",
+          "evidence": "Investor presentation, November 2026."
+        },
+        {
+          "name": "Tata Steel",
+          "ticker": "NSE/BSE: TATASTEEL",
+          "exposure": "conglomerate",
+          "metrics": "Host and counterparty rather than supplier — awards ASU contracts at Meramandali (2x1,800 TPD to INOX Air Products) while running captive oxygen of its own",
+          "evidence": "SteelOrbis, 19 January 2026. Captive and contracted capacity both sit inside a steel P&L and are not separately disclosed as a gas business."
+        }
+      ]
+    },
+    {
+      "id": "merchant",
+      "name": "Merchant liquid and bulk tanker distribution",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Sells liquid oxygen, nitrogen and argon ex-plant to customers without a pipeline, delivered by cryogenic tanker within roughly 300 km. The price-setting part of the market and the part most exposed to steel-cycle swings.",
+      "importDep": "None — domestic production and domestic distribution",
+      "concentration": "Regional oligopoly: economic radius caps competition, and merchant share is more concentrated than on-site (INOX Air Products 31.0%)",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Merchant deliveries 2,360 TPD in FY26, up 12% year on year, against 2,107 TPD in FY25",
+          "evidence": "AGM presentation, 13 August 2026."
+        },
+        {
+          "name": "Ellenbarrie Industrial Gases",
+          "ticker": "NSE/BSE: ELLEN",
+          "exposure": "direct",
+          "metrics": "915 TPD of bulk capacity across Uluberia, Parawada, Hyderabad, Kurnool and Kharagpur; 820 units of bulk revenue in Q2FY27",
+          "evidence": "Investor presentation, 4 November 2026."
+        }
+      ]
+    },
+    {
+      "id": "packaged",
+      "name": "Packaged cylinder gas and dealer network",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Fills high-pressure cylinders and small dewars at a filling plant and sells through distributors to fabricators, workshops, hospitals and retail. The most fragmented, most working-capital-intensive and least profitable layer.",
+      "importDep": "Low on gas, high on the cylinder and the valve",
+      "concentration": "Fragmented — regional fillers and dealer networks; around 10% of a large player's revenue and 18% of a mid-sized one's",
+      "companies": [
+        {
+          "name": "Ellenbarrie Industrial Gases",
+          "ticker": "NSE/BSE: ELLEN",
+          "exposure": "direct",
+          "metrics": "Dealers and retail contributed 18% of Q2FY27 revenue; packaged volumes 120 units against 820 bulk and 139 on-site",
+          "evidence": "Investor presentation, 4 November 2026."
+        },
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Runs packaged gas as one of three segments alongside on-site and merchant; segment profit is not disclosed separately",
+          "evidence": "FY26 annual report, segment discussion."
+        }
+      ]
+    },
+    {
+      "id": "psa",
+      "name": "PSA, VSA and membrane on-site generators",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Separates nitrogen or oxygen at small scale by pressure or vacuum swing adsorption instead of cryogenic distillation — cheaper below roughly 200 TPD, and the standard answer for a single factory that wants its own supply.",
+      "importDep": "Partial — vessels and skids are built in India, molecular sieve adsorbents are imported",
+      "concentration": "Fragmented among engineering firms; the majors compete here with dedicated plant builders",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Project engineering division builds VPSA and nitrogen plants; three nitrogen generators and three value-added nitrogen compressor plants delivered in FY26",
+          "evidence": "FY26 annual report, Project Engineering Division review."
+        }
+      ]
+    },
+    {
+      "id": "specgas",
+      "name": "Electronic specialty gases",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Supplies the ultra-high-purity gases a fab or solar line consumes — silane, nitrogen trifluoride, tungsten hexafluoride, nitrous oxide, dopants, fluorinated etchants — at 6N to 9N purity in specialised packages. The highest value per kilogram in the industry.",
+      "importDep": "High — 6 of 46 fab gases are made in India; 65-70% of value imported",
+      "concentration": "Global oligopoly (Linde, Air Liquide, Air Products, Merck KGaA, SK Specialty, Resonac); India has one 6N nitrous oxide line and a hub under construction",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Commissioned a high-purity nitrous oxide plant at Hyderabad in FY26; executing the gas scope for Tata's Dholera fab and Assam OSAT",
+          "evidence": "AGM presentation and FY26 annual report, 13 August 2026."
+        },
+        {
+          "name": "Gujarat Fluorochemicals",
+          "ticker": "NSE/BSE: FLUOROCHEM",
+          "exposure": "indirect",
+          "metrics": "Fluorochemical capacity that could in principle supply fluorinated etchants; no disclosed electronic-gas qualification",
+          "evidence": "Company disclosures; the link to fab-qualified product is [INFERENCE] and unverified."
+        }
+      ]
+    },
+    {
+      "id": "helium",
+      "name": "Helium and rare gases",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Imports, purifies and distributes helium for MRI magnet cooling, semiconductor and optical-fibre atmospheres, leak detection and rocketry, plus neon, krypton and xenon recovered from large ASUs or imported.",
+      "importDep": "Total — zero commercial helium production; rare gases imported at USD 58-59 mn a year",
+      "concentration": "Global supply concentrated in the US (about half of output), Qatar (about a third of exports) and Russia; India's rare gas imports are 70% Qatari by value",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "indirect",
+          "metrics": "Distributes helium through the Linde global portfolio; India has no production to offer",
+          "evidence": "Linde global helium disclosures; Indian distribution is not separately disclosed. Exposure is [INFERENCE].",
+          "qualityFlags": [
+            "import-only product line"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "name": "Hydrogen and syngas",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Supplies hydrogen to refineries for desulphurisation, to fertiliser plants for ammonia, and increasingly to steel, blending and mobility. Almost entirely captive today — refineries and fertiliser plants make their own rather than buy.",
+      "importDep": "Low on molecules, high on technology — electrolysers and SMR units are imported",
+      "concentration": "Captive and fragmented; merchant hydrogen is a thin trade. Green hydrogen is pre-commercial at scale",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE/BSE: IOCL",
+          "exposure": "conglomerate",
+          "metrics": "One of three state refiners that consume about 2 mn tonnes of grey hydrogen a year; among the 20 KTPA of green hydrogen capacity sanctioned for IOCL, BPCL and HPCL",
+          "evidence": "MNRE secretary at CII conclave, 1 December 2026; PIB release, 12 November 2025."
+        },
+        {
+          "name": "NTPC",
+          "ticker": "NSE/BSE: NTPC",
+          "exposure": "conglomerate",
+          "metrics": "Green hydrogen and electrolyser pilot capacity inside a power generation P&L; immaterial to consolidated revenue",
+          "evidence": "National Green Hydrogen Mission allocations; company disclosures. Materiality is [INFERENCE]."
+        },
+        {
+          "name": "Adani Enterprises",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "Electrolyser manufacturing and green hydrogen development under Adani New Industries",
+          "evidence": "Group disclosures. Segment contribution to consolidated revenue is not separately material and is [INFERENCE]."
+        }
+      ]
+    },
+    {
+      "id": "co2",
+      "name": "Carbon dioxide recovery and food-grade purification",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Captures CO2 from ammonia plants, ethanol fermentation, refineries and steel, then purifies, liquefies and distributes it for beverages, modified-atmosphere packaging, dry ice and pH control. A by-product business whose supply is set by somebody else's plant schedule.",
+      "importDep": "None — CO2 is recovered domestically, though volumes are structurally short",
+      "concentration": "Fragmented recovery, concentrated distribution; supply is hostage to fertiliser plant uptime and the sugar crushing season",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "indirect",
+          "metrics": "Carbon dioxide is one of six product lines; revenue not separately disclosed",
+          "evidence": "FY26 annual report product disclosure. Materiality is [INFERENCE]."
+        },
+        {
+          "name": "Gujarat State Fertilizers & Chemicals",
+          "ticker": "NSE/BSE: GSFC",
+          "exposure": "supplier",
+          "metrics": "Ammonia-plant CO2 is the largest single recovery source in India; Gujarat holds the concentrated fertiliser-based recovery base",
+          "evidence": "S&P Global/Platts CO2 sourcing survey for SECI, 19 August 2026; Mordor Intelligence on Gujarat concentration. GSFC does not disclose a gas business."
+        }
+      ]
+    },
+    {
+      "id": "acetylene",
+      "name": "Acetylene and dissolved gases",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Generates acetylene from calcium carbide and supplies it dissolved in acetone for welding, cutting and metal fabrication. A mature, price-competitive trade tied to fabrication activity.",
+      "importDep": "Partial — carbide capacity is domestic, cylinder-grade acetylene is made locally",
+      "concentration": "Fragmented among regional fillers",
+      "companies": [
+        {
+          "name": "Ellenbarrie Industrial Gases",
+          "ticker": "NSE/BSE: ELLEN",
+          "exposure": "direct",
+          "metrics": "Dissolved acetylene is one of the product lines in a portfolio dominated by oxygen (49%), nitrogen (35%) and argon (16%)",
+          "evidence": "Investor presentation, 4 November 2026."
+        }
+      ]
+    },
+    {
+      "id": "refrig",
+      "name": "Refrigerant and fluorinated gases",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Supplies HFC refrigerants, SF6 for gas-insulated switchgear, and fluorinated specialty gases. A chemicals business that behaves like a gas business because of packaging and distribution.",
+      "importDep": "Partial — India makes 48% of its HFC volume; SF6 is imported",
+      "concentration": "SRF is the only Indian manufacturer of F134a and F32 and the largest producer; the rest is import and refill",
+      "companies": [
+        {
+          "name": "SRF",
+          "ticker": "NSE/BSE: SRF",
+          "exposure": "direct",
+          "metrics": "Only Indian manufacturer of ozone-friendly F134a and F32; largest producer and seller of refrigerants in India",
+          "evidence": "SRF fluorochemicals business disclosure, 2025-26."
+        },
+        {
+          "name": "Refex Industries",
+          "ticker": "NSE/BSE: REFEX",
+          "exposure": "conglomerate",
+          "metrics": "Board approved discontinuation of the refrigerant gases segment on 21 January 2026 citing competition and pricing pressure",
+          "evidence": "Refex FY26 annual report, note 44 on discontinued operations.",
+          "qualityFlags": [
+            "segment discontinued",
+            "business exited January 2026"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "medical",
+      "name": "Medical gases and pharma-grade supply",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Supplies liquid medical oxygen, medical air, nitrous oxide and calibration gases to hospitals under drug-licensing rules, with the storage, pipeline and refill logistics that a hospital cannot run itself.",
+      "importDep": "None — fully domestic, and a net exporter of oxygen capability",
+      "concentration": "Linde India and INOX Air Products together hold about 60% of liquid oxygen manufacturing",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Healthcare is one of three growth end-markets; combined with INOX Air Products, about 60% of India's liquid oxygen manufacturing",
+          "evidence": "Lancet Commission country case study on medical oxygen security in India; FY26 annual report."
+        },
+        {
+          "name": "Ellenbarrie Industrial Gases",
+          "ticker": "NSE/BSE: ELLEN",
+          "exposure": "direct",
+          "metrics": "Healthcare 8% of Q2FY27 revenue",
+          "evidence": "Investor presentation, 4 November 2026."
+        }
+      ]
+    },
+    {
+      "id": "cryoeq",
+      "name": "Cryogenic storage, transport and vapourization equipment",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Builds the vacuum-insulated tanks, transport trailers, dewars, microbulk units and vapourizers that hold and move liquefied gas at -196C. The layer where India is genuinely world-competitive and exports.",
+      "importDep": "Low — a net exporter, with 63% of the listed leader's order backlog abroad",
+      "concentration": "INOX India is the dominant Indian maker; Chart, Cryolor and CIMC compete globally",
+      "companies": [
+        {
+          "name": "INOX India",
+          "ticker": "NSE/BSE: INOXINDIA",
+          "exposure": "direct",
+          "metrics": "FY26 total income Rs 1,632 crore (+21.2%), EBITDA Rs 388 crore (23.8%), PAT Rs 258 crore; backlog Rs 1,514 crore, 63% export; over 300 transport tanks in the year",
+          "evidence": "FY26 annual report and Q4FY26 investor presentation, May 2026. Product range 1-litre dewars to 1,500,000-litre stationary tanks."
+        },
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "indirect",
+          "metrics": "Cryogenic vessel workshop at Jamshedpur at about 2,000 KL annual capacity, U-stamp certified facility in Kolkata — captive to its own projects",
+          "evidence": "FY26 annual report, Project Engineering Division."
+        }
+      ]
+    },
+    {
+      "id": "cyl",
+      "name": "High-pressure cylinders and cascades",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Makes the seamless steel cylinder, cascade and jumbo skid in which gas is actually sold to anyone without a tank. A regulated, capital-intensive fabrication business gated by PESO approval and BIS certification.",
+      "importDep": "High upstream — 50-70% of cost is imported seamless tube",
+      "concentration": "Everest Kanto holds about 70% of the domestic market; Rama Cylinders and a long tail follow; imports of finished cylinders are licensed",
+      "companies": [
+        {
+          "name": "Everest Kanto Cylinder",
+          "ticker": "NSE/BSE: EKC",
+          "exposure": "direct",
+          "metrics": "About 70% domestic share, roughly a million cylinders a year and sales above Rs 800 crore; inventory 186 days and working capital 221 days in FY24",
+          "evidence": "Company profile; CARE Ratings rationale, 26 September 2024."
+        },
+        {
+          "name": "Time Technoplast",
+          "ticker": "NSE/BSE: TIMETECHNO",
+          "exposure": "indirect",
+          "metrics": "Composite cylinders for CNG and LPG — adjacent technology, not steel industrial-gas cylinders",
+          "evidence": "Company disclosures. The industrial-gas link is [INFERENCE]."
+        }
+      ]
+    },
+    {
+      "id": "eng",
+      "name": "Plant engineering, cold boxes and ASU project execution",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Designs and builds the ASU itself — cold box, columns, piping, controls — either for the gas company's own account or for third-party customers. The engineering capability that decides whether India can build gas plants without importing them.",
+      "importDep": "Partial — cold boxes are built in India; turboexpanders and large plate-fin cores are not",
+      "concentration": "Linde India's project division is the largest domestic player with a Rs 2,465 crore backlog; INOX Air Products and Air Water build in-house",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Order intake Rs 1,332 crore third-party plus Rs 577 crore in-house in FY26; backlog Rs 2,465 crore at March 2026; cold boxes up to 5m x 7m x 40m",
+          "evidence": "FY26 annual report; AGM presentation. Third-party order book also shown at about Rs 2,000 crore."
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "name": "Power and utilities",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Supplies the electricity that is the industry's largest operating cost and its siting constraint, plus cooling water and instrument air. An ASU is a machine for turning electricity into separated gas.",
+      "importDep": "None — but tariff and reliability decide plant economics",
+      "concentration": "State distribution utilities and open-access markets; industrial tariffs vary by state by a factor of two",
+      "companies": []
+    },
+    {
+      "id": "safety",
+      "name": "PESO licensing, safety and standards",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Gates entry: every storage vessel, filling plant and cylinder needs a licence under the Static and Mobile Pressure Vessels (Unfired) Rules 2016 or the Gas Cylinders Rules 2016, with HAZOP and QRA studies for toxic and flammable gases, and a 100-metre safety radius that decides whether a site can exist at all.",
+      "importDep": "None — a domestic regulatory layer",
+      "concentration": "Chief Controller of Explosives and PESO circle offices; BIS for cylinder and valve standards",
+      "companies": []
+    },
+    {
+      "id": "digital",
+      "name": "Control, telemetry and cylinder tracking",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Runs the plant — DCS, purity analysers, remote monitoring of unmanned ASUs — and increasingly tracks cylinders and dewars so a distributor knows where 40,000 assets are.",
+      "importDep": "High — DCS, analysers and analyser valves are imported",
+      "concentration": "Global automation vendors with Indian system-integrator partners",
+      "companies": []
+    },
+    {
+      "id": "after",
+      "name": "Aftermarket: testing, requalification and refurbishment",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Hydro-tests and requalifies cylinders on a statutory cycle, overhauls valves, services dewars and tanks, revamps ageing ASUs and recovers helium. Grows with the installed base rather than with new capacity.",
+      "importDep": "Low",
+      "concentration": "PESO-recognised testing stations and the OEM service arms; fragmented",
+      "companies": [
+        {
+          "name": "Everest Kanto Cylinder",
+          "ticker": "NSE/BSE: EKC",
+          "exposure": "indirect",
+          "metrics": "Cylinder manufacturing and certification capability that could extend into the testing cycle; no disclosed testing business",
+          "evidence": "CARE Ratings rationale, 26 September 2024. Link is [INFERENCE]."
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "Cryogenic and gas-handling skills",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Certified welders for vacuum-brazed and U-stamp pressure work, cryogenic process engineers, PESO-licensed plant operators and gas-safety supervisors. Scarce, slow to create, and a genuine constraint on adding capacity.",
+      "importDep": "None — skills cannot be imported at scale",
+      "concentration": "Concentrated in the existing operators and in a handful of welding and pressure-vessel clusters",
+      "companies": []
+    },
+    {
+      "id": "coldbox",
+      "name": "Cold box and brazed aluminium plate-fin heat exchangers",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The insulated box that holds the entire cold section — plate-fin exchangers, columns, adsorbers, piping — and the brazed aluminium core that does the heat exchange at -196C. The single most technically demanding sub-assembly in an ASU.",
+      "importDep": "Partial — cold boxes are assembled in India; large plate-fin cores are imported or made at limited scale",
+      "concentration": "Global cores from Chart, Sumitomo and Sichuan Air Separation; in India, Linde India assembles cold boxes and Apollo Heat Exchangers builds brazed aluminium units at Tarapur",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Manufactures cold boxes up to 5m x 7m x 40m at its project engineering workshops, perlite-insulated, to ASME, PED and AD-2000 codes",
+          "evidence": "Linde India project engineering division product disclosure, 2025-26."
+        }
+      ]
+    },
+    {
+      "id": "turbo",
+      "name": "Turboexpanders and cryogenic compressors",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Expands high-pressure air to generate the refrigeration that makes the whole separation possible, and recompresses product gas. A precision rotating machine running at cryogenic temperature at tens of thousands of rpm.",
+      "importDep": "High — no listed Indian manufacturer of ASU-frame turboexpanders",
+      "concentration": "Cryostar, Atlas Copco, Sichuan Air Separation Group, Nikkiso and the in-house engineering arms of Linde, Air Liquide and Air Products",
+      "companies": []
+    },
+    {
+      "id": "sieve",
+      "name": "Molecular sieve prepurification and adsorbents",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Removes water and carbon dioxide from compressed air before it reaches the cold box, using molecular sieve and activated alumina beds that must be regenerated on a cycle. If this fails, the cold box ices up and the plant stops.",
+      "importDep": "High — adsorbents are imported",
+      "concentration": "Honeywell UOP, Arkema, Zeochem and BASF supply most of the world's ASU sieve",
+      "companies": []
+    },
+    {
+      "id": "columns",
+      "name": "Distillation columns and structured packing",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The high-pressure and low-pressure columns where oxygen and nitrogen actually separate, packed with structured or random packing to give the required theoretical stages at low pressure drop.",
+      "importDep": "Partial — vessels are fabricated in India; high-performance structured packing is licensed",
+      "concentration": "Sulzer and Koch-Glitsch license the packing; vessel fabrication is domestic",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Columns are fabricated as part of its cold box scope",
+          "evidence": "Linde India cold box product disclosure."
+        }
+      ]
+    },
+    {
+      "id": "cryopump",
+      "name": "Cryogenic liquid pumps and expansion valves",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Pumps liquid oxygen, nitrogen and argon out of the cold box into storage and tankers, and controls flow through long-stem cryogenic valves that must seal at -196C without leaking.",
+      "importDep": "High — largely imported",
+      "concentration": "Nikkiso, Cryostar, Sichuan Air Separation and specialist valve makers",
+      "companies": []
+    },
+    {
+      "id": "tube",
+      "name": "Seamless steel tubes (cylinder grade)",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The hollow, thick-walled, high-strength steel tube from which every seamless gas cylinder is spun — 50-55% of the cylinder's cost and the reason the cylinder industry carries four months of inventory.",
+      "importDep": "High — imported from China and Italy; Indian mills do not make the required grades at the required dimensions",
+      "concentration": "Chinese and Italian mills; the importing cylinder makers have no domestic alternative",
+      "companies": [
+        {
+          "name": "ISMT",
+          "ticker": "NSE/BSE: ISMT",
+          "exposure": "supplier",
+          "metrics": "Indian seamless tube producer; whether its grades meet PESO-approved cylinder specification is not disclosed",
+          "evidence": "Company disclosures. The cylinder-grade qualification is [INFERENCE] and would need a PESO/BIS specification check.",
+          "qualityFlags": [
+            "product qualification unverified"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "valves",
+      "name": "Cylinder valves, regulators and manifolds",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "The valve that seals 200 bar, the regulator that reduces it and the manifold that joins cylinders into a cascade. Small, cheap, safety-critical and imported.",
+      "importDep": "High — PESO approves foreign valve manufacturers for import; domestic valve making is limited",
+      "concentration": "Rotarex, Sherwood, Ceodeux and other European and Chinese makers; PESO approval is required for each",
+      "companies": []
+    },
+    {
+      "id": "electrolyser",
+      "name": "Electrolysers and steam methane reformers",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Makes hydrogen — by reforming natural gas today, and by splitting water with renewable power tomorrow. The technology that decides whether India's 5 MMTPA green hydrogen target is a manufacturing programme or an import programme.",
+      "importDep": "High on technology — 3,000 MW a year of electrolyser capacity has been awarded for domestic manufacture but is not yet built",
+      "concentration": "Global electrolyser makers plus an emerging Indian set under the SIGHT scheme",
+      "companies": [
+        {
+          "name": "Adani Enterprises",
+          "ticker": "NSE/BSE: ADANIENT",
+          "exposure": "conglomerate",
+          "metrics": "Electrolyser manufacturing under Adani New Industries, inside a conglomerate where it is immaterial to consolidated revenue today",
+          "evidence": "Group disclosures; materiality is [INFERENCE]."
+        }
+      ]
+    },
+    {
+      "id": "hosp-psa",
+      "name": "Hospital PSA plants and medical gas pipeline systems",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The small on-site oxygen generator and the piped network inside a hospital that replaced cylinder logistics after 2021. 4,133 plants and about 4,809 MT/day of capacity were installed across the country.",
+      "importDep": "Partial — skids and MGPS are Indian-made, compressors and sieve imported",
+      "concentration": "Fragmented among engineering firms; much of the fleet is poorly maintained",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "indirect",
+          "metrics": "Builds PSA and VPSA plants through its project engineering division",
+          "evidence": "FY26 annual report."
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "asu",
+        "short": "ASU"
+      },
+      {
+        "id": "onsite",
+        "short": "On-site"
+      },
+      {
+        "id": "merchant",
+        "short": "Merchant"
+      },
+      {
+        "id": "packaged",
+        "short": "Packaged"
+      },
+      {
+        "id": "specgas",
+        "short": "Spec gas"
+      },
+      {
+        "id": "helium",
+        "short": "Helium"
+      },
+      {
+        "id": "h2",
+        "short": "H2"
+      },
+      {
+        "id": "co2",
+        "short": "CO2"
+      },
+      {
+        "id": "medical",
+        "short": "Medical"
+      },
+      {
+        "id": "cryoeq",
+        "short": "Cryo eq"
+      },
+      {
+        "id": "cyl",
+        "short": "Cylinders"
+      },
+      {
+        "id": "eng",
+        "short": "Eng/EPC"
+      },
+      {
+        "id": "refrig",
+        "short": "Refrig"
+      },
+      {
+        "id": "tube",
+        "short": "Tubes"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Linde India",
+        "ticker": "LINDEINDIA",
+        "cells": {
+          "asu": "D",
+          "onsite": "D",
+          "merchant": "D",
+          "packaged": "D",
+          "specgas": "D",
+          "helium": "I",
+          "h2": "I",
+          "co2": "I",
+          "medical": "D",
+          "cryoeq": "I",
+          "cyl": "-",
+          "eng": "D",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Ellenbarrie Industrial Gases",
+        "ticker": "ELLEN",
+        "cells": {
+          "asu": "D",
+          "onsite": "D",
+          "merchant": "D",
+          "packaged": "D",
+          "specgas": "I",
+          "helium": "-",
+          "h2": "I",
+          "co2": "D",
+          "medical": "D",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "I",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "INOX India",
+        "ticker": "INOXINDIA",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "S",
+          "h2": "S",
+          "co2": "S",
+          "medical": "I",
+          "cryoeq": "D",
+          "cyl": "I",
+          "eng": "I",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Everest Kanto Cylinder",
+        "ticker": "EKC",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "I",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "-",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "D",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "S"
+        }
+      },
+      {
+        "company": "ISMT",
+        "ticker": "ISMT",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "-",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "S"
+        }
+      },
+      {
+        "company": "SRF",
+        "ticker": "SRF",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "I",
+          "helium": "-",
+          "h2": "-",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "D",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Gujarat Fluorochemicals",
+        "ticker": "FLUOROCHEM",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "I",
+          "helium": "-",
+          "h2": "-",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "I",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Refex Industries",
+        "ticker": "REFEX",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "-",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "C",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Tata Steel",
+        "ticker": "TATASTEEL",
+        "cells": {
+          "asu": "C",
+          "onsite": "C",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "C",
+          "co2": "C",
+          "medical": "C",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "JSW Steel",
+        "ticker": "JSWSTEEL",
+        "cells": {
+          "asu": "C",
+          "onsite": "C",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "C",
+          "co2": "C",
+          "medical": "C",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "SAIL",
+        "ticker": "SAIL",
+        "cells": {
+          "asu": "C",
+          "onsite": "C",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "-",
+          "co2": "C",
+          "medical": "C",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "NTPC",
+        "ticker": "NTPC",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "C",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Indian Oil Corporation",
+        "ticker": "IOCL",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "C",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Adani Enterprises",
+        "ticker": "ADANIENT",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "C",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "Time Technoplast",
+        "ticker": "TIMETECHNO",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "-",
+          "co2": "-",
+          "medical": "-",
+          "cryoeq": "I",
+          "cyl": "I",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      },
+      {
+        "company": "GSFC",
+        "ticker": "GSFC",
+        "cells": {
+          "asu": "-",
+          "onsite": "-",
+          "merchant": "-",
+          "packaged": "-",
+          "specgas": "-",
+          "helium": "-",
+          "h2": "C",
+          "co2": "S",
+          "medical": "-",
+          "cryoeq": "-",
+          "cyl": "-",
+          "eng": "-",
+          "refrig": "-",
+          "tube": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Helium: no domestic production, half from one country, seven days of stock",
+      "risk": "India consumes about 3.4 mn cubic metres of helium a year and produces none. Over half has traditionally come from Qatar, whose Ras Laffan complex was hit by missile strikes and force majeure in March 2026, removing up to 14% of its export capacity and lifting Indian prices 35-50%. Inventories are seven to ten days because helium boils off, and MRI magnet quench makes substitution impossible on the timescale that matters. Resilience: STRUCTURAL — there is no substitute for helium and no Indian reserve above the 0.2% economic threshold.",
+      "oppTitle": "Sell the recovery system, not the gas",
+      "opp": "Every litre of helium that is captured rather than vented is a litre not imported. The addressable business is helium recovery and re-liquefaction at MRI sites and research labs, container pooling and refill logistics, and a strategic buffer built on multi-origin contracts with Russia, the US, South Africa and Tanzania. India's own route to the molecule is five to ten years out and uneconomic at current field concentrations, so the near-term value sits in recovery equipment and trading, not production."
+    },
+    {
+      "title": "Forty of the forty-six semiconductor gases are not made in India",
+      "risk": "A fab needs 46 gases; India makes six, and by the largest player's own count about 12 of roughly 50. Electronic specialty gases carry 65-70% of their value in imports, and the binding constraint is not the synthesis route but fab qualification: a new supplier must pass a customer's qualification cycle before a single cylinder ships. The technology has to be licensed from Japan, Korea, Taiwan or the US. Resilience: YEARS — plant construction is 12-18 months, qualification is longer.",
+      "oppTitle": "Build the hub before the fabs are full",
+      "opp": "INOX Air Products' Rs 500 crore Dholera hub, land already acquired and a 12-to-18-month build from October 2025, is the template: bulk ultra-high-purity nitrogen, oxygen, argon and hydrogen made on site, with the 40 specialty gases imported and packaged in India first and localised in phases. The domestic opportunity is purification, packaging, blending, analytical certification and just-in-time warehousing — the layers that need capital and licensing rather than a chemistry breakthrough — and it is worth more per rupee invested than another ASU."
+    },
+    {
+      "title": "Every gas cylinder starts as a Chinese steel tube",
+      "risk": "Seamless steel tubes are 50-55% of a cylinder's cost and 60-70% of a cylinder maker's operating expense, and Indian mills do not make the required grades at the required dimensions, so they come from China and Italy on a four-to-five-month lead. Everest Kanto held 186 days of inventory and a 221-day working-capital cycle in FY24 for exactly this reason. Resilience: MONTHS — the tubes exist elsewhere, but qualification, dimensions and freight set the clock, and a tariff or a shipping disruption hits the packaged-gas trade immediately.",
+      "oppTitle": "Domesticate the tube, and the cylinder becomes an Indian product",
+      "opp": "ISMT and the other Indian seamless producers already make tube for OCTG and engineering applications; the gap is cylinder-grade specification and PESO/BIS approval rather than metallurgy. A qualified domestic tube would take four months out of the working-capital cycle, remove the currency exposure and let Indian cylinder makers price against imports. The same logic applies one layer down to valves and regulators, where PESO already approves foreign manufacturers for import — which tells you the domestic supply does not exist yet."
+    },
+    {
+      "title": "The cold end of the plant is imported even when the plant is Indian",
+      "risk": "India assembles cold boxes — Linde India builds them up to 5m x 7m x 40m in Kolkata and Jamshedpur — but the large brazed aluminium plate-fin cores, the turboexpanders and the cryogenic pumps come from Chart, Cryostar, Atlas Copco, Nikkiso and Sichuan Air Separation. That puts a 6-to-12-month import lead on the critical path of every ASU India builds, and it is the deepest hidden import dependency in an otherwise domestic industry. Resilience: MONTHS — multiple global suppliers exist, but none of them is Indian.",
+      "oppTitle": "The machinery layer is the localisation prize",
+      "opp": "Apollo Heat Exchangers at Tarapur already vacuum-brazes aluminium plate-fin exchangers and built a helium liquefier with BARC's cryo technology division, which shows the capability is not exotic. What is missing is scale and qualification on large-frame units. A domestic large-core BAHX and turboexpander line would serve every Indian ASU, every LNG terminal and the green hydrogen liquefaction chain that follows — and would capture the value that currently leaves the country inside the plant's capital cost."
+    },
+    {
+      "title": "Power is the product cost, and the tariff decides where the plant goes",
+      "risk": "An air separation unit is a machine that converts electricity into separated gas, and electricity is its largest controllable operating cost — which is why plants cluster in states with cheap industrial power rather than next to customers, and why a tariff revision or an open-access surcharge can move a plant's economics more than a price negotiation. Power and fuel absorbed Rs 727 crore of Linde India's FY26 revenue of Rs 2,531 crore, about 29%. Resilience: STRUCTURAL on cost, WEEKS on supply — grid reliability is rarely the failure mode, but the price never stops mattering.",
+      "oppTitle": "Sell the efficiency, not the megawatt",
+      "opp": "Every kilowatt-hour saved per cubic metre is margin the gas company keeps, which is why ASU revamps, plant debottlenecking, oxygen-enriched blast and on-site nitrogen replacement of delivered liquid are all sellable projects. The retrofit market is larger than the new-build market in a country with several thousand tonnes per day of plants older than fifteen years, and it does not need a 15-year contract to justify itself."
+    },
+    {
+      "title": "The contract book is the moat, and it is already allocated",
+      "risk": "On-site supply runs on 15-to-20-year take-or-pay contracts, so a cluster is contested once and then closed for two decades. Every steel expansion in India therefore awards one ASU and locks out the losers, which concentrates the industry further with each cycle and leaves new entrants with merchant and packaged gas — the two thinnest-margin segments. Resilience: STRUCTURAL — you cannot buy your way into an awarded cluster, only into the next one.",
+      "oppTitle": "Own the customer before the tender",
+      "opp": "The way in is to be inside the customer's project before the ASU is specified — the engineering, the nitrogen for commissioning, the oxygen for the first heat. Linde India's project division does exactly this, having won the gas scope for Tata's Dholera fab and Assam OSAT before either plant was built. For a new entrant the equivalent is packaged and specialty gas at the fab gate, plus the distribution and warehousing layer that the incumbents treat as a by-product."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "On-site bulk supply under long-term contracts",
+      "share": 32,
+      "note": "The largest pool by operating profit and the most defensible: 15-20-year take-or-pay terms convert a Rs 750 crore plant into an annuity with 35-40% EBITDA margins. It is also the most capital-hungry and the least contestable — the contract is awarded once and the customer cannot switch.",
+      "leaks": false
+    },
+    {
+      "name": "Merchant liquid and bulk distribution",
+      "share": 17,
+      "note": "Volume grew 12% at Linde India in FY26 and pricing follows regional tightness. Each plant is a local monopoly inside roughly 300 km, but the pool is cyclical because captive steel capacity spills into it when steel slows.",
+      "leaks": false
+    },
+    {
+      "name": "Electronic specialty and rare gases",
+      "share": 14,
+      "note": "The highest value per kilogram in the industry and the pool that leaks hardest: 65-70% of electronic specialty gas value and essentially all helium and rare gas value is imported. Domestic capture today is one 6N nitrous oxide line and a hub under construction.",
+      "leaks": true
+    },
+    {
+      "name": "Packaged cylinder gas and dealer network",
+      "share": 13,
+      "note": "Fragmented, working-capital heavy and the easiest layer to enter — which is why it earns the least. A dealer network is an asset; a filling plant is not a moat.",
+      "leaks": false
+    },
+    {
+      "name": "Cryogenic equipment and plant engineering",
+      "share": 10,
+      "note": "The one layer where India exports rather than imports: INOX India books 63% of a Rs 1,514 crore backlog abroad, and Linde India's project division carries a Rs 2,465 crore backlog. Equipment margins (23.8% EBITDA) are lower than gas annuities but the capital turns faster.",
+      "leaks": false
+    },
+    {
+      "name": "Carbon dioxide recovery and food-grade supply",
+      "share": 8,
+      "note": "A by-product pool with structural shortage: 7-9 mn tonnes a year available against demand that spikes seasonally, priced Rs 3-12 a kg by source. The constraint is capture and logistics, not the molecule.",
+      "leaks": false
+    },
+    {
+      "name": "Hydrogen and syngas",
+      "share": 6,
+      "note": "Mostly captive and therefore not a merchant pool at all: refineries and fertiliser plants make about 10 mn tonnes a year for themselves. The merchant pool that exists is small, and the green hydrogen pool is pre-commercial pending the electrolyser build-out.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 4,
+    "opportunity": 4,
+    "competitive": 4,
+    "value_chain": 3,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Linde India earned 38.6% EBITDA and 21.7% PAT margins on Rs 2,531 crore of FY26 revenue, and about 19% pre-tax return on capital employed (EBIT Rs 831 crore on roughly Rs 4,300 crore of capital employed, [CALCULATED] from the audited FY26 results); Ellenbarrie earned 34.0% EBITDA and 30.6% PAT on Rs 342 crore. 4, not 5, because the returns rest on 15-20-year contracts that are re-priced only at renewal, and because the packaged and merchant segments dilute the blend.",
+    "opportunity": "The market grows 7.5% a year by Frost & Sullivan's count and 9-12% by CRISIL's, from a USD 1.31 bn or Rs 13,516 crore base; volume grows about 4.3% a year, so half the growth is price and mix. Semiconductor gases grow at 16% and green hydrogen at 38% off small bases. 4, not 5: the industry grows with steel and chemicals, which are 6-7% growers, and the high-growth segments are too small to move the aggregate before 2030.",
+    "competitive": "Two players hold 53% of the market and three hold 64%; merchant supply is economic only within about 300 km, which makes each cluster a local oligopoly, and 15-20-year on-site contracts make switching essentially impossible. Entry needs Rs 750 crore for a single train and a PESO licence. 4, not 5, because the packaged segment is fragmented and the largest participant is unlisted, so the structure is stronger than the listed opportunity set suggests.",
+    "value_chain": "India is self-sufficient in bulk gas and exports cryogenic equipment, but makes 6 of the 46 fab gases, imports 100% of its helium, imports 65-70% of electronic specialty gas value and buys every cylinder-grade seamless tube abroad. 3: the bulk layer is captured, the high-purity and precision-equipment layers are not, and the leak sits precisely where the margin is highest.",
+    "capital": "A 2,150 TPD ASU costs Rs 750 crore — about Rs 35 crore per 100 TPD — and takes 23 months to build, but it is financeable because the take-or-pay contract backs it. Working capital is the problem in packaged gas, at 186 inventory days and a 221-day cycle at Everest Kanto. 3: capex is high but contract-backed, while the distribution layer's capital efficiency is poor.",
+    "technology": "Cryogenic separation is a mature technology and India can build the plant — Linde India fabricates cold boxes to ASME and PED codes and INOX India exports tanks to ITER and to space agencies. But the plate-fin cores, turboexpanders and cryogenic pumps are imported, and ultra-high-purity synthesis for electronics is absent. 3: strong engineering, weak at the precision and purity frontier.",
+    "cycle": "The industry is in an upcycle: merchant volumes rose 12% at Linde India in FY26, EBITDA rose 17%, and steel capacity additions at SAIL Rourkela, Tata Kalinganagar, JSW and AM/NS Hazira each carry a new ASU award. Two fabs and an OSAT are commissioning. 4, not 5, because merchant pricing turns quickly when steel output softens and captive capacity is released.",
+    "valuation": "Linde India trades at 48.8x EV/EBITDA, 110x trailing earnings and 19.9x sales against global majors in the high-teens to low-twenties on EV/EBITDA, and Ellenbarrie at roughly 35x earnings on a Rs 3,636 crore market capitalisation and Rs 104 crore of FY26 PAT. 2: a scarcity premium of about 2.5x the global multiple is not a valuation an investor can underwrite, even for a genuinely good business — but the pool is one stock deep, so this is a proxy, not an industry multiple.",
+    "risk": "Demand is non-discretionary and contracted, which is the good news. The bad news is concentrated: helium from one region on seven days of stock, 40 of 46 fab gases imported, cylinder tubes from China, steel customers who are also competitors, and a regulatory regime where a PESO licence lapse stops the plant. 3 — resilient on demand and contracts, fragile on inputs."
+  },
+  "scoreAsOf": "2026-12-03",
+  "footnote": "Phase 1 of a phased dissection: breadth-first, India scope, NSE/BSE universe, materiality floor of 5% of revenue or a disclosed material capacity commitment, context players outside the universe shown separately. Industry-level figures come from industry and official sources — Frost & Sullivan, CRISIL (via the INOX Air Products DRHP of April 2026), Motilal Oswal, S&P Global Energy, IEA, MNRE/PIB, the Ministry of Steel, PESO, and company annual reports — and are dated in the metric bullets. Market size is shown as a range because the credible estimates differ in scope: Frost & Sullivan counts outsourced supply at USD 1.31 bn CY2024, CRISIL counts the non-captive market at Rs 13,516 crore FY26 and the total including captive at Rs 16,091 crore, and the wider figures in circulation (USD 3.81-5.06 bn) appear to include captive production and equipment revenue, which is a different market. The two largest participants, INOX Air Products (DRHP filed 2026) and Air Water India, are unlisted or foreign-owned, so the listed universe covers the merchant, packaged, equipment and specialty layers well and the on-site layer poorly. Every company-node claim carries its evidence basis in prose; where a link could not be verified it is marked [INFERENCE] and the check that would settle it is named. Valuation is scored 2 on a single-stock proxy and should be read as a caution, not an industry multiple. Sources are named in prose, never as citation markers.",
+  "derived_from": null,
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "semiconductor-manufacturing-india",
+      "label": "Semiconductor Manufacturing — India (the fab that consumes 46 specialty gases, 40 of them imported)"
+    },
+    {
+      "slug": "solar-pv-india",
+      "label": "Solar PV — India (ultra-high-purity nitrous oxide and ammonia demand from cell lines)"
+    },
+    {
+      "slug": "heat-exchangers-india",
+      "label": "Heat Exchangers — India (brazed aluminium plate-fin cores inside every cold box)"
+    },
+    {
+      "slug": "medical-devices-india",
+      "label": "Medical Devices — India (MRI magnets and the helium that cools them)"
+    },
+    {
+      "slug": "power-transmission-india",
+      "label": "Power Transmission — India (SF6 and gas-insulated switchgear)"
+    }
+  ]
+}
