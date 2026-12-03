@@ -75,7 +75,7 @@
       "bullets": [
         "NdPr oxide feedstock - IREL makes 400-500 t/yr of NdPr oxide and holds about 500 t of inventory, enough for roughly 1,200-1,500 t of magnets against a scheme target of 6,000 t. Resilience: YEARS.",
         "Heavy rare earths - India has no commercial dysprosium or terbium separation, and both are required for EV, wind and defence-grade magnets. Resilience: STRUCTURAL without imports.",
-        "Metallisation and magnet-line equipment - no Indian OEM supplies strip casters, jet mills, vacuum sintering furnaces or grain-boundary-diffusion lines; every beneficiary is buying a turnkey line abroad. Resilience: YEARS.",
+        "Metallisation and magnet-line equipment - the jet mill, aligning press and grain-boundary-diffusion line have no Indian maker, and ULVAC's standard delivery is over 24 months. Two furnace systems (strip casting and vacuum sintering) are now built in India by Lakshmi Vacuum, and MAGTRANS integrates lines from imported furnaces. Resilience: YEARS for the imported units, MONTHS for the two domestic ones.",
         "Battery materials - zero lithium refining, 0.8 ktpa anode capacity and a 235-425% capex penalty versus China; the ACC scheme has commissioned 1.4 GWh of a 50 GWh target and disbursed no incentive as of February 2026 because domestic value addition was not met. Resilience: YEARS.",
         "Semiconductor-grade purity - over 90% of gases and chemicals imported, domestic output at ppm not ppb, and roughly 25 of the 40-50 required gases have no Indian supplier even after announced expansions. Resilience: YEARS.",
         "China's licensing calendar - the rare-earth package suspension ends 10 Jan 2027 and the US-specific gallium/germanium/antimony suspension ends 27 Jan 2027; licensing applies to every destination and is a delay that can become a refusal. Resilience: WEEKS to MONTHS."
@@ -117,8 +117,8 @@
     },
     {
       "tier": "Equipment & process",
-      "body": "**The deepest import dependency and the one least discussed.** A sintered-magnet line needs a strip caster, hydrogen decrement furnace, jet mill, aligning press, vacuum sintering furnace, grain-boundary-diffusion coating line and grinding and plating equipment - none of it made in India. CAM needs kilns, spray dryers and roller-hearth furnaces; AAM needs graphitisation furnaces above 2,800 degrees C; semiconductor materials need ppb-grade purification, analysis and gas cabinets. China licenses cell-making equipment and process technology, which turns an equipment purchase into a policy exposure.",
-      "suppliers": "Chinese, Japanese and German turnkey line suppliers; no Indian OEM for magnet, CAM/AAM or fab-grade material lines"
+      "body": "**The deepest import dependency and the one least discussed.** A sintered-magnet line needs a strip caster, hydrogen decrement furnace, jet mill, aligning press, vacuum sintering furnace, grain-boundary-diffusion coating line and grinding and plating equipment. Two of those - strip casting and vacuum sintering - are now built in India (Lakshmi Vacuum, Bengaluru), and MAGTRANS Systems in Hyderabad integrates complete lines; the jet mill, press and diffusion line are imported, and ULVAC's standard delivery is over 24 months. CAM needs kilns, spray dryers and roller-hearth furnaces; AAM needs graphitisation furnaces above 2,800 degrees C; semiconductor materials need ppb-grade purification, analysis and gas cabinets. China licenses cell-making equipment and process technology, which turns an equipment purchase into a policy exposure.",
+      "suppliers": "Chinese, Japanese and German turnkey line suppliers; Indian capability exists only in the two core furnaces and in line integration"
     },
     {
       "tier": "Testing, certification & aftermarket",
@@ -612,16 +612,16 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The hidden import inside every domestic plant: strip casters, jet mills, sintering furnaces, graphitisation furnaces, solvent-extraction trains, calciners, gas cabinets and cleanroom systems. Semicon 2.0 funds equipment manufacture for the first time (30% capex, Rs 300 crore minimum investment) because there is no Indian OEM.",
-      "importDep": "Very high - effectively all of it is imported; China licenses cell-making equipment",
-      "concentration": "Chinese, Japanese, German and Italian specialists; no Indian OEM at scale",
+      "fn": "The hidden import inside every domestic plant: jet mills, aligning presses, grain-boundary-diffusion lines, graphitisation furnaces, solvent-extraction trains, calciners, gas cabinets and cleanroom systems. Capability is no longer zero - Lakshmi Vacuum builds strip-casting and vacuum-sintering furnaces in Bengaluru and MAGTRANS Systems integrates whole lines from Hyderabad - but the jet mill, press and diffusion line are still imported, and ULVAC quotes over 24 months for standard delivery. Semicon 2.0 funds equipment manufacture for the first time (30% capex, Rs 300 crore minimum investment).",
+      "importDep": "High but no longer total - the two core furnaces can be bought in India; jet mills, presses, diffusion lines and fab equipment are imported, and China licenses cell-making equipment",
+      "concentration": "Chinese, Japanese, German and Italian specialists; two Indian furnace builders and one Indian integrator, none at scale",
       "companies": [
         {
           "name": "Larsen & Toubro",
           "ticker": "NSE/BSE: LT",
           "exposure": "supplier",
           "metrics": "EPC and plant construction capability for materials plants; bid for a REPM slot in Aug 2026 and was not among the four awardees",
-          "evidence": "[REPORTED-T2] Fortune India 13 Aug 2026 (bidder list); ET 19 Nov 2026 (awardees). Mapped as a construction supplier, not an equipment OEM."
+          "evidence": "[REPORTED-T2] Fortune India 13 Aug 2026 (bidder list); ET 19 Nov 2026 (awardees). Mapped as a construction supplier, not an equipment OEM. Domestic equipment capability now includes Lakshmi Vacuum (Bengaluru; vacuum strip-casting and sintering furnaces built in India) and MAGTRANS Systems (Hyderabad; line integration on imported furnaces). [REPORTED-T3] vendor disclosures, Nov 2026 - published by the suppliers, not independently audited."
         }
       ]
     },
