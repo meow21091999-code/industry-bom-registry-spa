@@ -1265,7 +1265,7 @@
     ],
     "rows": [
       {
-        "name": "Maruti Suzuki",
+        "name": "Maruti Suzuki India",
         "cells": {
           "ev-powertrain": "I",
           "traction-motor": "-",
@@ -1333,7 +1333,7 @@
         }
       },
       {
-        "name": "TVS Motor",
+        "name": "TVS Motor Company",
         "cells": {
           "ev-powertrain": "D",
           "traction-motor": "I",
@@ -1401,7 +1401,7 @@
         }
       },
       {
-        "name": "Ola Electric",
+        "name": "Ola Electric Mobility",
         "cells": {
           "ev-powertrain": "D",
           "traction-motor": "D",
@@ -1537,7 +1537,7 @@
         }
       },
       {
-        "name": "Amara Raja",
+        "name": "Amara Raja Energy & Mobility",
         "cells": {
           "ev-powertrain": "-",
           "traction-motor": "-",
@@ -1622,7 +1622,7 @@
         }
       },
       {
-        "name": "Jyoti CNC",
+        "name": "Jyoti CNC Automation",
         "cells": {
           "ev-powertrain": "-",
           "traction-motor": "-",
