@@ -647,7 +647,11 @@
           "metrics": "Acquired a controlling stake in a CRGO processing unit for near-complete backward integration, with 80% of core steel to come in-house",
           "evidence": "TARIL Q4 FY25 earnings call transcript, 8 April 2025."
         }
-      ]
+      ],
+      "drill": {
+        "slug": "speciality-steels-india",
+        "label": "Electrical & speciality steels"
+      }
     },
     {
       "id": "oil",
@@ -1591,5 +1595,10 @@
   "scoreAsOf": "2026-11-30",
   "footnote": "Phase 1, breadth-first, India, 220 kV and above. Company mapping uses the NSE/BSE universe with all exposures including minor conglomerate segments; foreign and private players appear only in prose as context. Industry figures come from industry sources - CEA and the National Electricity Plan, PIB, CTUIL, IEEMA, ICRA, GTRI and the Parliamentary Standing Committee - with company disclosures used only where the claim is about that company. Market-size estimates for insulators and switchgear conflict across research houses and are shown as ranges, not averaged. Valuations are a data point, not a recommendation. Not investment advice.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [
+    {
+      "slug": "speciality-steels-india",
+      "label": "Electrical & speciality steels"
+    }
+  ]
 }
