@@ -38,6 +38,12 @@ for (const file of files) {
   for (const key of ['title', 'scope', 'sector', 'analysis_date', 'summary']) {
     if (!data[key]) errors.push(at(`missing "${key}"`))
   }
+  // AGENT.md §22.5: a "Market & growth" digest card is mandatory — an entry
+  // without one has no growth read at all
+  if (!(data.digest ?? []).some((c) => /market|growth/i.test(String(c?.h ?? '')))) {
+    warnings.push(at('no "Market & growth" digest card — §22.5 makes it mandatory'))
+  }
+
   // scope is the geography + lens ("INDIA"), not a description — a long one
   // becomes the page's H1 alongside the title and swamps the masthead
   if (typeof data.scope === 'string' && data.scope.length > 60) {
