@@ -1,1145 +1,1145 @@
 {
-  "slug": "advanced-materials-critical-minerals-india",
-  "title": "Advanced Materials & Critical Minerals",
-  "sector": "Critical minerals & advanced materials",
-  "scope": "INDIA",
-  "analysis_date": "2026-12-03",
-  "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research",
-  "depth": "Breadth-first Phase 1",
-  "summary": "India's advanced-materials and critical-minerals industry is three separate supply chains sharing one chokepoint: the midstream conversion step that turns a mineral into a usable material. India mines monazite and bauxite, has 767 million tonnes of mapped rare-earth ore and the world's fifth-largest rare-earth base, yet imports 100% of its sintered NdFeB magnets, ~90% of its semiconductor-grade materials and gases, and is 100% import-dependent for lithium, cobalt and nickel. The Rs 7,280 crore rare-earth magnet scheme reached its award stage on 19 November 2026 (four letters of intent, 4,800 of 6,000 MTPA), a Rs 2,814 crore lithium and nickel processing capex scheme was approved on 4 November 2026, and a Rs 12,000 crore battery-component scheme is in inter-ministerial consultation. Every node is now funded; almost none is built, and the ones that are built cost 18-61% more than the Chinese supply they replace. The industry's revenue is Indian; its margin, its technology and most of its feedstock are still imported.",
-  "metrics": [
-    {
-      "val": "8,220 t",
-      "label": "REPM DEMAND · INDIA · 2030 · 100% IMPORTED TODAY",
-      "sub": "EVs 3,250 t · wind 1,800 t · BLDC fans 980 t · other 820 t · phones/PCs 600 t · industrial motors 500 t",
-      "tone": "gold",
-      "bullets": [
-        "Government demand assessment by IREL, DMRL and BARC, tabled in the Lok Sabha on 21 July 2026: consolidated 2030 requirement of 8,220 MTPA of rare-earth permanent magnets, led by EVs at 3,250 t and wind turbines at 1,800 t. The same reply states India imports all of its sintered NdFeB demand. [REPORTED-T1] PIB / Ministry of Heavy Industries, 21 Jul 2026.",
-        "Current consumption is contested because the scopes differ: about 4,000 t a year per the Ministry of Heavy Industries (26 Nov 2026), 4,000-5,000 t per Livemint (26 Jun 2026), and about 7,000 t per a BBC estimate (16 Jan 2026). [CONFLICTING DATA] An IREL estimate of only ~850 t worth Rs 350 crore (Jul 2025) is a narrower scope, most likely sintered NdFeB alone rather than all permanent magnets. [REPORTED-T2]",
-        "The widely quoted '53,748 tonnes of rare-earth magnets imported in FY25' is an HS-8505 permanent-magnet figure that includes ferrite and other magnets, not rare earths alone - it is roughly an order of magnitude larger than every NdFeB-specific estimate. It should not be used as a rare-earth number. [REPORTED-T2] Reuters, 26 Nov 2025, with scope correction [DERIVED]."
-      ]
-    },
-    {
-      "val": "Rs 7,280 cr",
-      "label": "REPM SCHEME · 4,800 OF 6,000 MTPA AWARDED · 19 NOV 2026",
-      "sub": "Rs 6,450 cr sales-linked over 5 years + Rs 750 cr capital subsidy · 20 bids for 5 slots · 5th slot held up",
-      "tone": "default",
-      "bullets": [
-        "Cabinet approved 26 Nov 2025, notified 15 Dec 2025: 6,000 MTPA of integrated oxide-to-magnet capacity across five beneficiaries of 600-1,200 MTPA each, with assured NdPr oxide from IREL for the three lowest bidders. [REPORTED-T1] PMO release 26 Nov 2025; PIB 20 Mar 2026.",
-        "RFP issued 20 Mar 2026, bids closed 12 Aug, technical bids opened 13 Aug with 20 bidders including L&T, Coal India, 20 Microns, Attero, Lohum and Proterial India. Letters of intent went to Coal India, Prozeal Green Energy, ReNew and Midwest Energy on 19 Nov 2026 at sales-incentive rates of Rs 243-505 per kg; the fifth slot is held up on a technical issue. [REPORTED-T2] ET 19 Nov 2026; Energetica India 25 Nov 2026; Fortune India 13 Aug 2026.",
-        "Award is not capacity. Midwest Energy is the only beneficiary with a plant standing: 500 t/yr at Bollaram, commissioned Nov 2026, commercial sales from Jan 2027, built for Rs 250 crore. Prozeal's 600 MTPA Surat plant is targeted for end-2028. [REPORTED-T1] BSE filing 19 Nov 2026; [REPORTED-T2] Business Standard 29 Nov 2026."
-      ]
-    },
-    {
-      "val": "$8.01 bn",
-      "label": "CRITICAL MINERAL IMPORT BILL · FY24 · ALL CRITICAL MINERALS",
-      "sub": "Up from $3.03 bn in FY21 · 12.47 Mt imported in FY25 · a narrow DGCIS basket of selected minerals was only $521.75 mn in FY26",
-      "tone": "high",
-      "bullets": [
-        "India's critical-mineral import bill more than doubled from $3.03 bn in FY21 to $8.01 bn in FY24 while critical-mineral exports fell from $5 bn to $3.99 bn. [REPORTED-T2] ORF, 'India's Critical Minerals Challenge in the Electric Mobility Era', 7 Jul 2026, citing trade data.",
-        "Scope warning: this $8.01 bn counts all critical minerals. A much narrower DGCIS basket of selected critical minerals and rare earths was $521.75 mn in FY26 (+6.45% YoY), of which permanent magnets alone were $221.66 mn with China at 78%. Adding or comparing the two is invalid. [REPORTED-T2] Financial Express 28 May 2026, citing DGCIS and Rubix Data Sciences.",
-        "Volume context: about 12.47 Mt of critical minerals were imported in FY25 (Ministry of Mines, Rajya Sabha, 11 Aug 2025), and India is 100% import-dependent for lithium, cobalt and nickel and about 60% for natural graphite. [REPORTED-T1] [REPORTED-T2] OECD, Critical minerals in Southeast Asia and India, Oct 2026."
-      ]
-    },
-    {
-      "val": "7.98 ktpa",
-      "label": "CAM CAPACITY TODAY vs 283-472 ktpa NEEDED BY 2032",
-      "sub": "Anode active material 0.8 ktpa vs 236 ktpa · lithium refining capacity effectively zero · cobalt refining ~2,060 t/yr",
-      "tone": "high",
-      "bullets": [
-        "NETRA (with IIT Madras) assessment reported in November 2026: existing CAM capacity 7.98 ktpa against a 2032 requirement of 283-472 ktpa, and AAM capacity 0.8 ktpa against 236 ktpa. Indian component production costs run 18-61% above the landed cost of Chinese supply; CAM plant capex is 235% higher than in China and AAM capex 425% higher. [REPORTED-T2] Moneycontrol, 2 Nov 2026, citing the NETRA/IIT Madras report.",
-        "India's lithium refining capacity is effectively zero and domestic cobalt refining about 2,060 t/yr. China refines ~74% of global lithium, ~80% of cobalt and holds 98% of LFP cathode active material production. India imported 18,200 t of lithium compounds worth $1.2 bn in 2025, 68% from China and 24% from Chile. [REPORTED-T2] IEEFA, 'Securing India's battery supply chain', 2026.",
-        "What exists is a pilot layer: Himadri's 200 MTPA anode plant (commissioned 23 Apr 2026) and 2,000 t LFP CAM target for Q3 FY27, and Epsilon's 200 MTPA EAM-ONE plant at Vijayanagar, which won Rs 145 crore of MeitY capex support in August 2026. Neither is at commercial scale. [REPORTED-T1] Himadri earnings call 27 Apr 2026; Epsilon press release 18 Aug 2026."
-      ]
-    },
-    {
-      "val": "10-20 t/yr",
-      "label": "GALLIUM · NALCO PILOT vs A MARKET CHINA LICENCES",
-      "sub": "40-50 gases and chemicals per fab · >90% of semiconductor-grade inputs imported · China requires a licence for gallium, germanium, graphite, antimony, tungsten, indium and 7 rare earths",
-      "tone": "default",
-      "bullets": [
-        "NALCO's gallium plant at Damanjodi - built with BARC and the Heavy Water Board on an ion-exchange process - is designed for 10-20 t/yr of 99.99% gallium from Bayer-process spent liquor, with construction started 20 Nov 2025 and commissioning targeted for November 2026 after a one-to-two-month slip on imported spares. It is a pilot, not a supply source. [REPORTED-T2] Business Standard 13 Nov 2026; [REPORTED-T3] CENJOWS analysis, Aug 2026.",
-        "Semiconductor materials are the deepest import dependency in the chain: a fab consumes 40-50 gases and chemicals and over 90% are imported, with domestic chemicals typically at parts-per-million purity against the parts-per-billion a fab needs. INOX Air Products makes about 12 of the required gases and is adding 10 more, leaving roughly 25 import-only. [REPORTED-T2] ET Manufacturing 19 Mar 2026; Business Standard 18 Sep 2026; EY, Semicon India 2.0, Sep 2026.",
-        "China's licensing regime is the live risk: a licence is required for gallium and germanium (since 1 Aug 2023), graphite (1 Dec 2023), antimony (15 Sep 2024), tungsten, tellurium, bismuth, molybdenum and indium (4 Feb 2025) and seven medium/heavy rare earths (Apr 2025). The October 2025 package is suspended only to 10 Jan 2027 and the US-specific gallium/germanium/antimony ban only to 27 Jan 2027. [REPORTED-T2] S&P Global 24 Nov 2026; APE-M tracker verified 27 Nov 2026."
-      ]
-    }
-  ],
-  "digest": [
-    {
-      "h": "Snapshot",
-      "text": "Three supply chains, one missing step. India has the ore - 767 Mt of mapped rare-earth resources, monazite in the beach sands, gallium in Odisha bauxite, graphite, titanium, zirconium - and almost no midstream: no industrial oxide-to-metal-to-magnet line, no lithium refining, 7.98 ktpa of cathode material against 283-472 ktpa needed by 2032, and no semiconductor-grade chemicals at fab purity. The policy layer is now fully funded (Rs 7,280 cr magnets, Rs 16,300 cr NCMM, Rs 2,814 cr lithium and nickel processing, Rs 1,500 cr recycling, Rs 12,000 cr battery components in consultation, Semicon 2.0 for materials and gases), and 2026 was the year the money started turning into letters of intent. Built capacity is still pilot-scale, and what is built costs 18-61% more than the import it replaces."
-    },
-    {
-      "h": "Bottlenecks",
-      "bullets": [
-        "NdPr oxide feedstock - IREL makes 400-500 t/yr of NdPr oxide and holds about 500 t of inventory, enough for roughly 1,200-1,500 t of magnets against a scheme target of 6,000 t. Resilience: YEARS.",
-        "Heavy rare earths - India has no commercial dysprosium or terbium separation, and both are required for EV, wind and defence-grade magnets. Resilience: STRUCTURAL without imports.",
-        "Metallisation and magnet-line equipment - the jet mill, aligning press and grain-boundary-diffusion line have no Indian maker, and ULVAC's standard delivery is over 24 months. Two furnace systems (strip casting and vacuum sintering) are now built in India by Lakshmi Vacuum, and MAGTRANS integrates lines from imported furnaces. Resilience: YEARS for the imported units, MONTHS for the two domestic ones.",
-        "Battery materials - zero lithium refining, 0.8 ktpa anode capacity and a 235-425% capex penalty versus China; the ACC scheme has commissioned 1.4 GWh of a 50 GWh target and disbursed no incentive as of February 2026 because domestic value addition was not met. Resilience: YEARS.",
-        "Semiconductor-grade purity - over 90% of gases and chemicals imported, domestic output at ppm not ppb, and roughly 25 of the 40-50 required gases have no Indian supplier even after announced expansions. Resilience: YEARS.",
-        "China's licensing calendar - the rare-earth package suspension ends 10 Jan 2027 and the US-specific gallium/germanium/antimony suspension ends 27 Jan 2027; licensing applies to every destination and is a delay that can become a refusal. Resilience: WEEKS to MONTHS."
-      ]
-    },
-    {
-      "h": "Value pools",
-      "bullets": [
-        "Midstream conversion - oxide to metal to alloy to magnet, and precursor to cathode to cell - is the largest pool and it leaks almost entirely: 100% of sintered NdFeB and roughly 90% of battery materials are imported, which is precisely the pool the REPM scheme and the proposed Rs 12,000 cr component scheme are designed to pull onshore.",
-        "Feedstock and separation stays partly Indian - IREL's monazite and separation monopoly is a real asset but is capped by the Atomic Energy Act, and the 400-500 t/yr NdPr ceiling is the single number that decides how much of the magnet scheme can run on Indian oxide.",
-        "Semiconductor materials and gases leak almost completely and are the least contested domestically: no listed Indian producer of photoresist, sputtering targets, SiC substrates or fab-grade gases exists, so the pool is a greenfield invitation rather than a competitive fight.",
-        "Equipment and turnkey lines are the hidden leak - India buys the magnet line, the graphitisation furnace and the gas cabinet, so even a fully localised plant exports a large share of its capex. This is the pool with the weakest domestic coverage in the registry.",
-        "Recycling and secondary recovery is the one pool India can enter without a mine: Rs 1,500 cr of recycling incentives, magnet-to-magnet recovery at IREL's Bhopal theme park, black-mass hydrometallurgy and HZL's 10 Mtpa tailings plant for germanium all sit here, and all are pre-revenue.",
-        "Incentive capture is a pool in its own right for the next five years - Rs 6,450 cr of sales-linked magnet incentive at Rs 243-505/kg, up to Rs 150 cr of capital subsidy per beneficiary, 30% capex support on lithium and nickel plants - and it accrues to whoever commissions first, not to whoever has the best technology."
-      ]
-    }
-  ],
-  "diagram": "graph TD\n  A[Advanced materials & critical minerals<br/>India · three chains · one missing midstream] --> B[Rare-earth magnets<br/>8,220 t demand by 2030 · 100% imported]\n  A --> C[Battery materials<br/>CAM 7.98 ktpa vs 283-472 ktpa needed]\n  A --> D[Semiconductor & electronics materials<br/>&gt;90% of gases and chemicals imported]\n  A --> E[Structural advanced materials<br/>carbon fibre · superalloys · tungsten]\n  A --> F[Recovery & recycling<br/>black mass · magnets · tailings]\n  A --> G[Equipment, testing & certification<br/>the deepest hidden import]\n  B --> B1[NdFeB magnet line<br/>4,800 of 6,000 MTPA awarded 19 Nov 2026]\n  B1 --> B2[Alloy strip casting &amp; hydrogen decrement]\n  B1 --> B3[Jet mill · press &amp; align · vacuum sinter]\n  B1 --> B4[Grain-boundary diffusion · Dy/Tb<br/>no Indian heavy-RE separation]\n  B1 --> B5[Grinding · Ni-Cu-Ni / epoxy coating]\n  B --> B6[Feedstock: NdPr oxide<br/>IREL 400-500 t/yr · need ~2,000 t]\n  B6 --> B7[Monazite · IREL only<br/>Atomic Energy Act cap]\n  B6 --> B8[Imported Dy/Tb oxide<br/>Myanmar · Australia · Brazil]\n  C --> C1[Cathode active material LFP/NMC]\n  C --> C2[Anode active material · graphite]\n  C --> C3[Precursor · Li2CO3 / LiOH<br/>India refining ≈ zero]\n  C --> C4[Electrolyte · separator · Cu-Al foil]\n  D --> D1[Gallium · NALCO pilot 10-20 t/yr]\n  D --> D2[Germanium · HZL tailings plant]\n  D --> D3[Sputtering targets · photoresist]\n  D --> D4[SiC / GaN substrates · epi]\n  D --> D5[Fab gases · wet chemicals · CMP]\n  E --> E1[Carbon fibre · RIL Hazira 20,000 MTPA planned]\n  E --> E2[Nickel &amp; cobalt superalloys · titanium]\n  E --> E3[Tungsten &amp; hard materials]\n  F --> F1[Black mass → salts]\n  F --> F2[End-of-life magnets → oxide]\n  G --> G1[Strip caster · jet mill · sinter furnace<br/>no Indian OEM]\n  G --> G2[Solvent extraction · hydromet plants]\n  G --> G3[Graphitisation furnaces · calciners]\n  G -.-> H[China licensing<br/>RE package to 10 Jan 2027<br/>Ga/Ge/Sb to 27 Jan 2027]",
-  "ladder": [
-    {
-      "tier": "Raw material",
-      "body": "**Monazite and beach-sand heavy minerals, bauxite, graphite, zinc and coal ash, iron phosphate, acrylonitrile.** India has 767 Mt of mapped rare-earth ore (GSI, since 2015) and 7.23 Mt of rare-earth oxide equivalent in about 13.15 Mt of monazite, but monazite contains thorium and only the state-owned IREL may process it under the Atomic Energy Act. Bauxite from Odisha carries 30-80 ppm gallium and red mud in Odisha and Jharkhand is estimated to hold extractable gallium worth Rs 32,928 crore [REPORTED-T3 estimate]. India has no economic lithium, cobalt or nickel reserves and imports 100% of all three.",
-      "suppliers": "IREL (monazite, unlisted DAE PSU); NALCO and Vedanta (bauxite); Hindustan Zinc (zinc and residues); imported lithium, cobalt, nickel and heavy rare earths"
-    },
-    {
-      "tier": "Refining & separation",
-      "body": "**The step India does not have at scale.** IREL's OSCOM plant has 11,200 t/yr of mixed rare-earth chloride and its Aluva division separates high-purity oxides, but NdPr oxide output is only 400-500 t/yr and there is no commercial dysprosium or terbium separation. Battery-side refining is close to nil: lithium refining effectively zero, cobalt about 2,060 t/yr, against China's ~74% of lithium, ~80% of cobalt and 98% of LFP cathode material. Gallium and germanium recovery are at pilot stage - NALCO's 10-20 t/yr ion-exchange plant and HZL's 10 Mtpa tailings project.",
-      "suppliers": "IREL Aluva (separation); NALCO-BARC-HWB (gallium); Hindustan Zinc and Vedanta (germanium from residues); Chinese refiners for everything else"
-    },
-    {
-      "tier": "Specialty material",
-      "body": "**Oxide to metal to alloy, and precursor to active material.** This is where the money and the technology sit. NdFeB alloy strip, jet-milled powder, sintered blocks and diffused magnets are entirely imported today; the four REPM beneficiaries are buying turnkey lines and metallisation technology (Midwest from NFTDC's molten-salt electrolysis, others licensing abroad). On the battery side, 7.98 ktpa of CAM and 0.8 ktpa of AAM exist against 283-472 ktpa and 236 ktpa needed by 2032. Semiconductor-grade materials are the thinnest layer of all: no listed Indian producer of photoresist, sputtering targets or fab-grade gases.",
-      "suppliers": "Midwest Energy, Prozeal (announced), Coal India and ReNew (LOI holders); Himadri, Epsilon, Altmin (CAM/AAM); INOX Air Products and Linde India (gases); imported Chinese and Japanese material"
-    },
-    {
-      "tier": "Component & system",
-      "body": "**Where the material becomes a product India already makes.** Motors, EV traction drives, wind generators, BLDC fans, loudspeakers and defence actuators consume the magnets; cells, modules and packs consume the cathode and anode material; fabs, OSATs and power-electronics lines consume the semiconductor materials. India's downstream is large and growing - 8,220 t of magnet demand by 2030, battery demand from 33 GWh in 2025 to 236 GWh in 2032 - which is why a material imported at the top of the chain shows up as a component deficit at the bottom.",
-      "suppliers": "Cell makers (Ola, Amara Raja, Exide, Reliance, Tata), motor and drive makers, Tata Electronics and OSATs, wind OEMs"
-    },
-    {
-      "tier": "Equipment & process",
-      "body": "**The deepest import dependency and the one least discussed.** A sintered-magnet line needs a strip caster, hydrogen decrement furnace, jet mill, aligning press, vacuum sintering furnace, grain-boundary-diffusion coating line and grinding and plating equipment. Two of those - strip casting and vacuum sintering - are now built in India (Lakshmi Vacuum, Bengaluru), and MAGTRANS Systems in Hyderabad integrates complete lines; the jet mill, press and diffusion line are imported, and ULVAC's standard delivery is over 24 months. CAM needs kilns, spray dryers and roller-hearth furnaces; AAM needs graphitisation furnaces above 2,800 degrees C; semiconductor materials need ppb-grade purification, analysis and gas cabinets. China licenses cell-making equipment and process technology, which turns an equipment purchase into a policy exposure.",
-      "suppliers": "Chinese, Japanese and German turnkey line suppliers; Indian capability exists only in the two core furnaces and in line integration"
-    },
-    {
-      "tier": "Testing, certification & aftermarket",
-      "body": "**Qualification is a clock, not a purchase.** Magnet samples run through four validation stages over 1.5-2 years before an OEM releases a part; aerospace and defence grades take years more. Battery materials need cell-level cycling and safety qualification, semiconductor materials need ppb-level GDMS and ICP-MS analysis plus fab audit. India's testing capacity for these is thin and mostly government or CSIR-hosted. The aftermarket is the recovery loop: magnet-to-magnet recycling, black mass, e-waste and tailings - all incentivised (Rs 1,500 cr recycling scheme) and all pre-revenue.",
-      "suppliers": "CSIR labs, NFTDC, BARC, DMRL, BIS and SEMI India; recyclers Attero, Lohum, Epsilon (unlisted)"
-    }
-  ],
-  "nodes": [
-    {
-      "id": "amcm",
-      "name": "Advanced materials & critical minerals (India)",
-      "level": 0,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The industry as a whole: the conversion layer between a mineral and a usable engineering material - rare-earth magnets, battery active materials, semiconductor-grade materials, structural advanced materials, and the equipment, testing and recovery systems around them. Sold into motors, cells, fabs, wind, defence and electronics; the industry's economics are decided by the midstream, not the mine.",
-      "importDep": "Very high - the midstream conversion layer is almost entirely imported across all three chains",
-      "concentration": "Chinese dominance at the conversion step, 74-98% by material",
-      "companies": []
-    },
-    {
-      "id": "repm",
-      "name": "Rare-earth permanent magnets (sintered NdFeB)",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The strongest commercial magnet class. A sintered NdFeB magnet is roughly 29-32% rare earth by weight (Nd, Pr, and small Dy/Tb additions), the balance iron and about 1% boron; it is the component that makes a traction motor, wind generator or BLDC fan compact. India imports 100% of sintered NdFeB and has awarded 4,800 of 6,000 MTPA of domestic capacity.",
-      "importDep": "Total - 100% of sintered NdFeB imported; magnets were India's largest single critical-mineral import line at $221.66 mn in FY26",
-      "concentration": "China ~91% of refined separation and 92-94% of NdFeB magnet manufacturing",
-      "companies": [
-        {
-          "name": "Midwest Energy",
-          "ticker": "BSE: 544587",
-          "exposure": "direct",
-          "metrics": "1,200 MTPA under the REPM scheme at Rs 505.05/kg; 500 t/yr Bollaram plant commissioned Nov 2026, sales from Jan 2027; plans 5,500 t/yr by 2029 and Rs 5,000 cr revenue by FY30",
-          "evidence": "[REPORTED-T1] BSE disclosure 19 Nov 2026; [REPORTED-T2] Business Standard 29 Nov 2026. Only listed Indian company with a commissioned magnet plant. Quality flags: listed Oct 2025 (under 18 months); 1,200 MTPA award still at LOI stage pending Rs 40 crore performance security; ~65% debt funding on phases 1-2."
-        },
-        {
-          "name": "Coal India",
-          "ticker": "NSE/BSE: COALINDIA",
-          "exposure": "conglomerate",
-          "metrics": "LOI holder under the REPM scheme and the only beneficiary that sought no incentive; a diversification for a coal miner, immaterial to consolidated revenue",
-          "evidence": "[REPORTED-T2] ET 19 Nov 2026; News Minimalist summary 20 Nov 2026. Mapped as conglomerate: the project is a non-core adjacency, not an earnings driver."
-        }
-      ],
-      "drill": {
-        "slug": "ndfeb-magnets-india",
-        "label": "Rare-earth permanent magnets (sintered NdFeB)"
-      }
-    },
-    {
-      "id": "repm_alloy",
-      "name": "Alloy strip casting & hydrogen decrement",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Rare-earth metal is melted with iron and boron and strip-cast into thin flakes, then hydrogen-decremented into a brittle coarse powder. The step that fixes the alloy's composition and oxygen content; done in-house by integrated producers and bought as a turnkey unit otherwise.",
-      "importDep": "Imported equipment and, for most entrants, imported alloy",
-      "concentration": "Concentrated in Chinese and Japanese integrated producers",
-      "companies": [
-        {
-          "name": "Midwest Energy",
-          "ticker": "BSE: 544587",
-          "exposure": "direct",
-          "metrics": "Integrated oxide-to-magnet route using molten-salt electrolysis metallisation licensed from NFTDC",
-          "evidence": "[REPORTED-T1] PIB 30 May 2024 (TDB sanction for the NFTDC technology transfer); [REPORTED-T2] Business Standard 29 Nov 2026."
-        }
-      ]
-    },
-    {
-      "id": "repm_dy",
-      "name": "Heavy rare earths & grain-boundary diffusion (Dy / Tb)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Dysprosium and terbium raise a magnet's coercivity so it holds strength at 150-200 degrees C - the requirement for EV traction motors, wind generators and defence actuators. Modern practice diffuses Dy/Tb into the grain boundaries rather than alloying it through the bulk, which cuts heavy-rare-earth use by 50-70%. India has no commercial Dy or Tb separation and must import both.",
-      "importDep": "Total - no domestic heavy-rare-earth separation; IREL's EOI of 23 Feb 2026 sought 300 t of Dy oxide and 200 t of Tb oxide from external suppliers",
-      "concentration": "China and Myanmar dominate; heavy rare earths are the tightest link in the whole chain",
-      "companies": []
-    },
-    {
-      "id": "repm_line",
-      "name": "Magnet line: jet mill, aligning press, vacuum sinter, coating",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Jet milling to 2-4 micron powder, pressing under a magnetic field to align the easy axis, vacuum sintering at 1,000-1,100 degrees C, ageing, then grinding to tolerance and coating (Ni-Cu-Ni, epoxy or phosphate) for corrosion resistance. Each unit is a specialist purchase.",
-      "importDep": "Imported - no Indian OEM for any unit of a sintered magnet line",
-      "concentration": "A handful of Chinese, Japanese and German turnkey suppliers",
-      "companies": []
-    },
-    {
-      "id": "repm_smco",
-      "name": "Samarium-cobalt magnets",
-      "level": 2,
-      "priority": "low",
-      "bottleneck": false,
-      "fn": "Lower-strength but higher-temperature magnets for defence, space and aerospace. IREL's Visakhapatnam plant makes 3 t/yr and supplies DAE, defence and space users.",
-      "importDep": "Domestic at small scale",
-      "concentration": "Single domestic producer (IREL, unlisted)",
-      "companies": []
-    },
-    {
-      "id": "reemid",
-      "name": "Rare-earth feedstock: oxide, metal, alloy",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The upstream half of the magnet chain. Monazite is cracked and separated into individual oxides; NdPr oxide is the workhorse, Dy and Tb the scarce additives. India's binding number is 400-500 t/yr of NdPr oxide against roughly 2,000 t needed to fill a 6,000 t magnet scheme.",
-      "importDep": "Partial - India separates light rare earths but imports heavy rare earths and, when IREL's output is short, NdPr oxide too",
-      "concentration": "China ~91% of refined separation globally; IREL is India's sole processor",
-      "companies": [
-        {
-          "name": "Vedanta",
-          "ticker": "NSE/BSE: VEDL",
-          "exposure": "indirect",
-          "metrics": "Neodymium from land-based monazite named in the group's critical-minerals portfolio alongside potash, vanadium and tungsten; no capacity disclosed",
-          "evidence": "[REPORTED-T2] Livemint 17 Nov 2026, from CEO comments at the FT Metals & Mining conference. Pre-project; minor segment [INFERENCE]."
-        },
-        {
-          "name": "NALCO",
-          "ticker": "NSE/BSE: NATIONALUM",
-          "exposure": "indirect",
-          "metrics": "KABIL shareholder (with Hindustan Copper and MECL), the vehicle for overseas critical-mineral assets; also recovering REEs from fly ash at pilot scale with CSIR-IMMT",
-          "evidence": "[REPORTED-T1] Ministry of Mines, Lok Sabha 22 Jul 2026 (KABIL structure); [REPORTED-T2] Financial Express 20 Jan 2026."
-        },
-        {
-          "name": "Hindustan Copper",
-          "ticker": "NSE/BSE: HINDCOPPER",
-          "exposure": "indirect",
-          "metrics": "KABIL shareholder; exposure is to overseas exploration optionality, not to a domestic rare-earth flow",
-          "evidence": "[REPORTED-T1] Ministry of Mines, Lok Sabha 22 Jul 2026."
-        }
-      ],
-      "drill": {
-        "slug": "rare-earth-separation-india",
-        "label": "Rare-earth feedstock: oxide, metal, alloy"
-      }
-    },
-    {
-      "id": "monazite",
-      "name": "Beach-sand mining & monazite (Atomic Energy Act)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Monazite in the Kerala, Tamil Nadu, Odisha and Andhra coastal sands is the only large Indian rare-earth source - about 13.15 Mt of monazite ore, 7.23 Mt of rare-earth oxide equivalent. It contains thorium, so only IREL may process it; that legal monopoly is both the asset and the ceiling on the whole chain.",
-      "importDep": "Domestic resource, restricted processor",
-      "concentration": "Monopoly by statute - IREL, a Department of Atomic Energy PSU",
-      "companies": []
-    },
-    {
-      "id": "separate",
-      "name": "Solvent-extraction separation to NdPr / Dy / Tb oxide",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Hundreds of mixer-settler stages in series separate chemically similar rare earths to 99.9% purity. IREL's Aluva division does this for light rare earths at 400-500 t/yr of NdPr; there is no commercial heavy-rare-earth train in India.",
-      "importDep": "Partial - light rare earths domestic, heavy rare earths imported",
-      "concentration": "Very high capital and know-how barrier; China dominates globally",
-      "companies": []
-    },
-    {
-      "id": "metallize",
-      "name": "Oxide-to-metal conversion (molten-salt electrolysis / calciothermic)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "NdPr oxide is converted to fluoride and electrolysed to metal, or reduced calciothermically, before alloying. NFTDC's molten-salt electrolysis route is the indigenous technology being transferred to Midwest; others licence abroad.",
-      "importDep": "Imported technology, increasingly domestic at pilot scale",
-      "concentration": "Few licensors worldwide; NFTDC is India's only indigenous route",
-      "companies": []
-    },
-    {
-      "id": "batmat",
-      "name": "Battery materials (CAM, AAM, electrolyte, separator, foil)",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The materials half of the lithium-ion cell, and about 65% of cell cost for cathode plus anode. India's cell ambitions (ACC PLI, 50 GWh target) sit on top of a material base of 7.98 ktpa CAM and 0.8 ktpa AAM - roughly 3-4% of the 2032 requirement - so cells assembled in India are Chinese cells with Indian labour.",
-      "importDep": "Very high - more than 90% of cathode and anode active material is processed in China; cell imports were Rs 41,667 crore in FY26, ~84% from China",
-      "concentration": "China 85-98% of global capacity across cathode, anode, separator and electrolyte",
-      "companies": [
-        {
-          "name": "Himadri Speciality Chemical",
-          "ticker": "NSE/BSE: HSCL",
-          "exposure": "direct",
-          "metrics": "200 MTPA anode plant commissioned 23 Apr 2026 (Rs 120 cr); LFP CAM 2,000 t targeted Q3 FY27 rising to 40,000 tpa by FY28 on ~Rs 1,125 cr capex; Rs 4,200 cr outlined for CAM; targeting ~$3 bn battery-chemicals revenue",
-          "evidence": "[REPORTED-T1] Earnings call 27 Apr 2026 and Q1FY27 call 16 Jul 2026; [REPORTED-T2] Motilal Oswal initiation 12 Nov 2026. Battery materials are pre-revenue and immaterial to FY26 earnings [REPORTED]. Quality flag: valuation context - 32x TTM at Rs 27,533 crore market cap on 2 Dec 2026 against a 10-year average one-year forward P/E of 30.6x (Motilal Oswal); a data point, not a recommendation."
-        },
-        {
-          "name": "Reliance Industries",
-          "ticker": "NSE/BSE: RELIANCE",
-          "exposure": "conglomerate",
-          "metrics": "Battery giga-factory ambition raised to 120 GWh and a new-energy materials platform; materials exposure is inside a conglomerate whose O2C business was 56% of FY24 revenue",
-          "evidence": "[REPORTED-T2] The Hindu BusinessLine 19 Jun 2026. Conglomerate: attributable weight of battery materials to consolidated financials is immaterial today [INFERENCE]."
-        }
-      ]
-    },
-    {
-      "id": "cam",
-      "name": "Cathode active material (LFP / NMC)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The single largest cost line in a cell and the one that decides chemistry. LFP dominates Indian plans because it is cheaper and safer; NMC is the energy-dense alternative. China holds 98% of LFP CAM production.",
-      "importDep": "Very high - domestic capacity 7.98 ktpa against 283-472 ktpa needed by 2032",
-      "concentration": "China ~98% of LFP CAM",
-      "companies": [],
-      "drill": {
-        "slug": "lfp-cathode-material-india",
-        "label": "Cathode active material (LFP / NMC)"
-      }
-    },
-    {
-      "id": "aam",
-      "name": "Anode active material (natural / synthetic graphite, hard carbon)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Graphite anode, made from natural flake or synthetic needle coke and pitch, graphitised above 2,800 degrees C. Domestic capacity 0.8 ktpa against 236 ktpa needed by 2032; China licenses anode technology and graphite exports.",
-      "importDep": "Very high - and the node most exposed to China's graphite licensing",
-      "concentration": "China dominates spherical graphite and synthetic anode",
-      "companies": [],
-      "drill": {
-        "slug": "graphite-anode-india",
-        "label": "Anode active material (natural / synthetic graphite, hard carbon)"
-      }
-    },
-    {
-      "id": "precursor",
-      "name": "Precursor & lithium salts (Li2CO3 / LiOH, FePO4, pCAM)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Refined lithium chemicals and the co-precipitated precursor that cathode is calcined from. India's lithium refining capacity is effectively zero, so even a domestic CAM plant imports its lithium - which is why the Rs 2,814 crore capex scheme targets two 30 kt lithium plants.",
-      "importDep": "Total for lithium - 18,200 t of lithium compounds imported in 2025 worth $1.2 bn, 68% from China, 24% from Chile",
-      "concentration": "China ~74% of lithium refining; Albemarle, SQM and Ganfeng dominate upstream",
-      "companies": []
-    },
-    {
-      "id": "electrolyte",
-      "name": "Electrolyte, LiPF6 / NaPF6 and additives",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Lithium hexafluorophosphate dissolved in carbonate solvents with additives; the only cell component Indian cell makers can currently buy locally at any scale, according to Epsilon's founder.",
-      "importDep": "Partial - some Indian electrolyte-salt capacity, most solvents imported",
-      "concentration": "Chinese and Japanese producers dominate; Indian capacity nascent",
-      "companies": []
-    },
-    {
-      "id": "separator",
-      "name": "Separator film",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "A microporous polyolefin membrane that prevents short circuits while passing lithium ions; a wet-process line is capital-heavy and India has no identified commercial capacity.",
-      "importDep": "Total",
-      "concentration": "China, Japan and Korea; very few global lines",
-      "companies": []
-    },
-    {
-      "id": "foil",
-      "name": "Copper and aluminium current-collector foil",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "6-8 micron copper foil and 10-15 micron aluminium foil. India has aluminium foil capacity but battery-grade copper foil is imported; the proposed Rs 12,000 crore component scheme lists copper foil explicitly.",
-      "importDep": "High for battery-grade copper foil",
-      "concentration": "Chinese foil makers hold most capacity",
-      "companies": []
-    },
-    {
-      "id": "semimat",
-      "name": "Semiconductor & electronics materials",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Everything a fab or OSAT consumes that is not the tool: gases, wet chemicals, photoresist, CMP slurry, sputtering targets, substrates, lead frames, moulding compounds. Over 90% is imported and domestic output is typically at parts-per-million purity against the parts-per-billion a device needs.",
-      "importDep": "Very high - over 90% of gases and chemicals imported; roughly 25 of the 40-50 gases a fab needs have no Indian supplier even after announced expansions",
-      "concentration": "Japan, US, Germany and China; very high concentration per material",
-      "companies": [
-        {
-          "name": "Linde India",
-          "ticker": "NSE/BSE: LINDEINDIA",
-          "exposure": "supplier",
-          "metrics": "Industrial and specialty gas supply to Indian electronics and semiconductor customers; part of the global Linde network that supplies fab-grade gases",
-          "evidence": "[REPORTED-T2] Company disclosures and sector coverage; specific semiconductor-grade volumes are not separately disclosed [UNAVAILABLE]. Mapped as supplier, not as a materials producer."
-        },
-        {
-          "name": "Hindustan Zinc",
-          "ticker": "NSE/BSE: HINDZINC",
-          "exposure": "indirect",
-          "metrics": "10 Mtpa tailings reprocessing plant to recover zinc, lead, silver and germanium, targeted in about two years; EOI in Sep 2026 seeking partners for germanium, gallium, antimony and REEs",
-          "evidence": "[REPORTED-T2] The Hindu BusinessLine 20 Oct 2026; HZL EOI dated 24 Sep 2026. Germanium is a by-product optionality inside a zinc major - minor segment [INFERENCE]."
-        },
-        {
-          "name": "Vedanta",
-          "ticker": "NSE/BSE: VEDL",
-          "exposure": "indirect",
-          "metrics": "Parent of Hindustan Zinc; group critical-minerals portfolio spans germanium recovery from tailings and neodymium from monazite",
-          "evidence": "[REPORTED-T2] Livemint 17 Nov 2026. Minor segment [INFERENCE]."
-        }
-      ]
-    },
-    {
-      "id": "gallium",
-      "name": "Gallium (99.99%)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "A by-product of alumina refining, recovered from Bayer-process liquor by ion exchange or solvent extraction; used in GaN and GaAs compound semiconductors, RF, power electronics, LEDs and solar. NALCO's 10-20 t/yr Damanjodi pilot is India's first plant; global supply is a Chinese by-product market of a few hundred tonnes.",
-      "importDep": "Total today - the pilot is India's only capacity",
-      "concentration": "China holds the overwhelming majority of refined gallium",
-      "companies": [
-        {
-          "name": "NALCO",
-          "ticker": "NSE/BSE: NATIONALUM",
-          "exposure": "direct",
-          "metrics": "India's first gallium recovery plant at Damanjodi with BARC and the Heavy Water Board: ion-exchange process, 10-20 t/yr of 99.99% gallium, construction started 20 Nov 2025, commissioning targeted Nov 2026 after a one-to-two-month slip; Rs 1,500-2,000 cr planned across red mud and fly ash recovery",
-          "evidence": "[REPORTED-T2] Business Standard 13 Nov 2026; Times of India 13 Nov 2026; Financial Express 20 Jan 2026; [REPORTED-T3] CENJOWS Aug 2026. Immaterial to NALCO's revenue at 10-20 t/yr [INFERENCE]."
-        }
-      ],
-      "drill": {
-        "slug": "gallium-germanium-india",
-        "label": "Gallium (99.99%)"
-      }
-    },
-    {
-      "id": "germanium",
-      "name": "Germanium",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Recovered from zinc smelting residues and coal fly ash; used in infrared optics, fibre-optic tetrachloride, satellite solar cells and SiGe. India has no primary germanium production; HZL's tailings plant is the first serious attempt.",
-      "importDep": "Total - no primary production",
-      "concentration": "China the largest producer; Belgium and Canada also refine",
-      "companies": [],
-      "drill": {
-        "slug": "gallium-germanium-india",
-        "label": "Germanium"
-      }
-    },
-    {
-      "id": "targets",
-      "name": "Sputtering targets (Cu, W, Ti, Al) and high-purity metals",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "The consumable a PVD tool erodes onto a wafer; needs 5N-6N purity, fine grain and a bond to a backing plate. Semicon 2.0 names copper and tungsten targets explicitly as an incentive category.",
-      "importDep": "Total - no Indian fab-grade target producer",
-      "concentration": "Japanese, German and US refiners; Chinese capacity growing",
-      "companies": []
-    },
-    {
-      "id": "photoresist",
-      "name": "Photoresist, developers & lithography materials",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Light-sensitive polymer applied before exposure; the most technology-gated chemical in the fab and the one most concentrated in Japan. Semicon 2.0 extends 30% capex support to photoresist plants above a Rs 50 crore investment threshold.",
-      "importDep": "Total - no Indian production at any node",
-      "concentration": "JSR, Tokyo Ohka, Shin-Etsu, Fujifilm dominate; China scaling",
-      "companies": []
-    },
-    {
-      "id": "sicgan",
-      "name": "SiC / GaN substrates and epitaxy",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Wide-bandgap substrates for power and RF devices; crystal growth is slow and defect-sensitive. Semicon 2.0 funds SiC boules and substrates; India has research capacity but no commercial boule line.",
-      "importDep": "Total",
-      "concentration": "Wolfspeed, Coherent, SiCrystal, Chinese growers",
-      "companies": []
-    },
-    {
-      "id": "specgas",
-      "name": "Fab-grade specialty gases (NF3, silane, BCl3, SF6, high-purity N2/Ar/H2)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "A fab needs 40-50 gases at ppb purity with uninterrupted supply and full analysis and audit capability. INOX Air Products makes about 12 and is adding 10; about 25 remain import-only. Its Rs 500 crore electronic specialty gas hub at Dholera is aimed at Tata Electronics' fab.",
-      "importDep": "Very high - over 90% imported",
-      "concentration": "Air Liquide, Linde, Air Products, Taiyo Nippon Sanso; Chinese suppliers for some fluorinated gases",
-      "companies": [],
-      "drill": {
-        "slug": "semiconductor-gases-chemicals-india",
-        "label": "Fab-grade specialty gases (NF3, silane, BCl3, SF6, high-purity N2/Ar/H2)"
-      }
-    },
-    {
-      "id": "wetcmp",
-      "name": "Wet chemicals & CMP slurry",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "CMOS-grade acids, bases and solvents (IPA, acetone, TMAH) and the abrasive slurry used in chemical-mechanical polishing. Domestic producers exist at industrial grade; the gap is the ppb-level specification and the qualification.",
-      "importDep": "High",
-      "concentration": "BASF, Entegris, Fujimi, Cabot and Chinese suppliers",
-      "companies": []
-    },
-    {
-      "id": "quartz",
-      "name": "High-purity quartz, graphite and consumable parts",
-      "level": 2,
-      "priority": "low",
-      "bottleneck": false,
-      "fn": "Crucibles, tubes and graphite susceptors consumed by crystal growth and diffusion furnaces. A recurring consumable rather than a capex item, and largely imported.",
-      "importDep": "High",
-      "concentration": "Heraeus, Momentive, SGL, Toyo Tanso",
-      "companies": []
-    },
-    {
-      "id": "structmat",
-      "name": "Structural advanced materials (carbon fibre, superalloys, tungsten)",
-      "level": 1,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "The materials that make things lighter or hotter-capable: carbon fibre and CFRP, nickel and cobalt superalloys, titanium, tungsten and hard materials. India imports essentially all carbon fibre and most aerospace-grade superalloy, and Reliance's Hazira project is the first domestic carbon fibre line.",
-      "importDep": "High - the entire carbon fibre demand is imported today",
-      "concentration": "Toray, Teijin, Mitsubishi (carbon fibre); PCC, Carpenter, ATI (superalloys)",
-      "companies": [
-        {
-          "name": "Reliance Industries",
-          "ticker": "NSE/BSE: RELIANCE",
-          "exposure": "direct",
-          "metrics": "India's first carbon fibre plant at Hazira, 20,000 MTPA planned in phases, acrylonitrile feedstock; first 3,900 TPA line under Reliance Chemicals and Materials with commercial operations indicated from April 2026 and described as 'on track' in June 2026",
-          "evidence": "[REPORTED-T1] CARE Ratings rationale 12 Dec 2024 (3,900 TPA, part of a Rs 16,350 crore PVC plus carbon fibre programme); [REPORTED-T2] RIL New Energy materials page; Nuvama 20 Jun 2026. Commissioning of qualified fibre not confirmed - [LIVE] fact. Minor segment of consolidated revenue [INFERENCE]."
-        },
-        {
-          "name": "Mishra Dhatu Nigam",
-          "ticker": "NSE/BSE: MIDHANI",
-          "exposure": "direct",
-          "metrics": "Special steels, nickel and cobalt superalloys, titanium and molybdenum products for defence, space and aerospace - the closest listed proxy for metallurgical advanced materials",
-          "evidence": "[REPORTED-T1] Company disclosures and annual report; [REPORTED-T2] sector coverage. Revenue is dominated by defence and space alloy supply, so this is a genuine direct exposure to the superalloy node."
-        }
-      ]
-    },
-    {
-      "id": "carbonfibre",
-      "name": "Carbon fibre (PAN precursor → carbonisation)",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Acrylonitrile is polymerised to PAN, spun, oxidised at 200-300 degrees C and carbonised at 1,000-1,500 degrees C (higher for aerospace grades). Qualification, not capacity, is the barrier: a defence or aerospace programme takes years to swap a qualified Toray grade.",
-      "importDep": "Total today - every tonne consumed in India is imported",
-      "concentration": "Toray, Teijin, Mitsubishi and a fast-growing Chinese industry that now makes roughly half the world's carbon fibre",
-      "companies": []
-    },
-    {
-      "id": "superalloy",
-      "name": "Nickel / cobalt superalloys & titanium",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Vacuum-melted and remelted alloys for turbine discs, blades, rocket hardware and surgical implants. India has defence-qualified capacity at MIDHANI and some private forging, but zero-duty imports of nickel-based superalloy bars are cited by NITI Aayog as undercutting domestic investment.",
-      "importDep": "Partial - domestic defence-grade capacity exists, commercial grades imported",
-      "concentration": "Precision castings and powder alloys concentrated in the US and Europe",
-      "companies": []
-    },
-    {
-      "id": "tungsten",
-      "name": "Tungsten & hard materials",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Tungsten carbide for cutting tools and wear parts, plus tungsten heavy alloys for defence. China licenses tungsten exports; India imports most of its tungsten concentrate and powder and converts domestically into carbide tools.",
-      "importDep": "High - concentrate and powder imported, carbide conversion domestic",
-      "concentration": "China dominant in tungsten mining, refining and export licensing",
-      "companies": []
-    },
-    {
-      "id": "recycle",
-      "name": "Recovery & recycling (secondary sources)",
-      "level": 1,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "The only supply chain India can enter without a mine: end-of-life magnets, battery black mass, e-waste, mine tailings, red mud and fly ash. Incentivised by a Rs 1,500 crore scheme notified on 2 October 2025, with guidelines for recovery from overburden, tailings and red mud issued 14 November 2025.",
-      "importDep": "Not applicable - this node substitutes imports",
-      "concentration": "Fragmented; the listed universe has almost no exposure",
-      "companies": [],
-      "drill": {
-        "slug": "battery-recycling-india",
-        "label": "Recovery & recycling (secondary sources)"
-      }
-    },
-    {
-      "id": "emagnet",
-      "name": "End-of-life magnets & swarf → oxide",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Hydrogen-decrepitated scrap, grinding swarf and end-of-life magnets are re-oxidised or re-melted to recover NdPr and Dy. The shortest route to non-mined heavy rare earths, and the one that matters most for a country with no Dy or Tb separation.",
-      "importDep": "Substitutes imports",
-      "concentration": "Early-stage globally; a handful of recyclers",
-      "companies": []
-    },
-    {
-      "id": "battery_recycle",
-      "name": "Battery black mass & hydrometallurgy",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Shredded cells become black mass, from which lithium, nickel, cobalt and manganese are leached and re-sold as salts. India has informal collection and a few formal players; the Rs 1,500 crore scheme is aimed squarely here.",
-      "importDep": "Substitutes imports",
-      "concentration": "Attero, Lohum, Epsilon and a long tail of informal collectors (all unlisted)",
-      "companies": []
-    },
-    {
-      "id": "tailings",
-      "name": "Tailings, red mud & fly-ash recovery",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "HZL's 10 Mtpa tailings plant for zinc, lead, silver and germanium; NALCO's Rs 1,500-2,000 crore plan for gallium, iron, alumina and REEs from red mud and fly ash. Waste streams as ore - the cheapest feedstock India has, but unproven at scale.",
-      "importDep": "Substitutes imports",
-      "concentration": "Two large incumbents plus CSIR-IMMT and BARC technology",
-      "companies": []
-    },
-    {
-      "id": "equip",
-      "name": "Materials-processing equipment & turnkey lines",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The hidden import inside every domestic plant: jet mills, aligning presses, grain-boundary-diffusion lines, graphitisation furnaces, solvent-extraction trains, calciners, gas cabinets and cleanroom systems. Capability is no longer zero - Lakshmi Vacuum builds strip-casting and vacuum-sintering furnaces in Bengaluru and MAGTRANS Systems integrates whole lines from Hyderabad - but the jet mill, press and diffusion line are still imported, and ULVAC quotes over 24 months for standard delivery. Semicon 2.0 funds equipment manufacture for the first time (30% capex, Rs 300 crore minimum investment).",
-      "importDep": "High but no longer total - the two core furnaces can be bought in India; jet mills, presses, diffusion lines and fab equipment are imported, and China licenses cell-making equipment",
-      "concentration": "Chinese, Japanese, German and Italian specialists; two Indian furnace builders and one Indian integrator, none at scale",
-      "companies": [
-        {
-          "name": "Larsen & Toubro",
-          "ticker": "NSE/BSE: LT",
-          "exposure": "supplier",
-          "metrics": "EPC and plant construction capability for materials plants; bid for a REPM slot in Aug 2026 and was not among the four awardees",
-          "evidence": "[REPORTED-T2] Fortune India 13 Aug 2026 (bidder list); ET 19 Nov 2026 (awardees). Mapped as a construction supplier, not an equipment OEM. Domestic equipment capability now includes Lakshmi Vacuum (Bengaluru; vacuum strip-casting and sintering furnaces built in India) and MAGTRANS Systems (Hyderabad; line integration on imported furnaces). [REPORTED-T3] vendor disclosures, Nov 2026 - published by the suppliers, not independently audited."
-        }
-      ],
-      "drill": {
-        "slug": "magnet-line-equipment-india",
-        "label": "Materials-processing equipment & turnkey lines"
-      }
-    },
-    {
-      "id": "hydromet",
-      "name": "Solvent-extraction & hydrometallurgical plants",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Mixer-settlers, pulsed columns, centrifuges and the instrumentation that runs them - the plant behind every separation and recycling step. Engineering is available in India; the high-performance internals and control systems are imported.",
-      "importDep": "Partial",
-      "concentration": "Specialist licensors in China, France, Australia and Japan",
-      "companies": []
-    },
-    {
-      "id": "furnaces",
-      "name": "Vacuum, graphitisation and calcination furnaces",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Vacuum sintering for magnets, 2,800 degrees C graphitisation for anode, rotary and roller-hearth kilns for cathode. Furnace lead times and temperature uniformity are the physical bottleneck in ramping any of the three chains.",
-      "importDep": "Very high",
-      "concentration": "Chinese and German furnace makers; a few Indian industrial furnace builders at lower specification",
-      "companies": []
-    },
-    {
-      "id": "testing",
-      "name": "Testing, certification & qualification",
-      "level": 1,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Qualification is a clock: magnet samples move through four validation stages over 1.5-2 years before an OEM releases a part; aerospace and defence grades take longer; fab materials need ppb-level GDMS and ICP-MS plus a customer audit. Testing capacity is thin and mostly CSIR and government hosted.",
-      "importDep": "Partial - equipment imported, some institutional capacity domestic",
-      "concentration": "Concentrated in a few accredited labs",
-      "companies": []
-    },
-    {
-      "id": "magnet_test",
-      "name": "Magnetic characterisation & high-temperature testing",
-      "level": 2,
-      "priority": "low",
-      "bottleneck": false,
-      "fn": "BH tracers, Helmholtz coils, high-temperature flux measurement and irreversible-loss testing at 150-200 degrees C - the tests an EV or wind customer will demand before qualification.",
-      "importDep": "Equipment imported",
-      "concentration": "Few accredited labs in India",
-      "companies": []
-    },
-    {
-      "id": "certify",
-      "name": "Standards, certification & customer qualification",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "BIS and IS standards for magnets, IATF 16949 for automotive supply, AS9100 for aerospace, SEMI standards and fab audits for materials. Certification is where a plant's output becomes sellable, and where the timeline from commissioning to revenue is actually set.",
-      "importDep": "Regulatory, not physical",
-      "concentration": "BIS, SEMI, IATF and OEM-specific qualification lists",
-      "companies": []
-    },
-    {
-      "id": "policy",
-      "name": "Policy, incentive & offtake architecture",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "In a pre-commercial industry the scheme is a node in the value chain: it decides which technology gets built, at what scale, and who captures the margin. Rs 16,300 crore NCMM, Rs 7,280 crore REPM, Rs 2,814 crore lithium and nickel processing capex, Rs 1,500 crore recycling, Rs 12,000 crore battery components in consultation, and Semicon 2.0 for materials and gases.",
-      "importDep": "Not applicable",
-      "concentration": "Single-buyer policy concentration - one ministry per chain",
-      "companies": []
-    },
-    {
-      "id": "ncmm",
-      "name": "National Critical Mineral Mission & auction pipeline",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Rs 16,300 crore to FY31 (Rs 2,600 crore budgetary) targeting 1,200 exploration projects, 50 overseas mines, 4 processing parks, 5 stockpiles, 1,000 patents and 10,000 skilled workers. 56 critical-mineral blocks and 11 exploration-licence blocks auctioned; KABIL holds five lithium brine blocks in Catamarca, Argentina.",
-      "importDep": "Not applicable",
-      "concentration": "Central government, Ministry of Mines",
-      "companies": []
-    },
-    {
-      "id": "schemes",
-      "name": "Scheme mechanics: REPM, processing capex, recycling, components, Semicon 2.0",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "The four mechanics that matter: a sales-linked incentive at Rs 243-505/kg plus up to Rs 150 crore capital subsidy per magnet plant; 30% capex support for two 30 kt lithium and two nickel plants (approved 4 Nov 2026); Rs 1,500 crore for recycling; and 30% capex for materials plants above Rs 50 crore under Semicon 2.0. A Rs 12,000 crore battery-component scheme is in inter-ministerial consultation, with industry asking for up to 50% capex support.",
-      "importDep": "Not applicable",
-      "concentration": "Five separate ministries administer five separate schemes",
-      "companies": []
-    },
-    {
-      "id": "kabil",
-      "name": "Overseas asset acquisition (KABIL)",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Khanij Bidesh India - a joint venture of NALCO, Hindustan Copper and MECL - holds an exploration and development agreement for five lithium brine blocks covering 15,703 hectares in Catamarca, Argentina, and is the vehicle for the NCMM's 50-overseas-mine target.",
-      "importDep": "Not applicable - this node buys the import away",
-      "concentration": "Single state vehicle",
-      "companies": []
-    }
-  ],
-  "matrix": {
-    "columns": [
-      {
-        "id": "repm",
-        "short": "Magnets"
-      },
-      {
-        "id": "reemid",
-        "short": "RE oxide"
-      },
-      {
-        "id": "cam",
-        "short": "CAM"
-      },
-      {
-        "id": "aam",
-        "short": "AAM"
-      },
-      {
-        "id": "gallium",
-        "short": "Gallium"
-      },
-      {
-        "id": "germanium",
-        "short": "Ge"
-      },
-      {
-        "id": "semimat",
-        "short": "Semi mat."
-      },
-      {
-        "id": "carbonfibre",
-        "short": "Carbon fibre"
-      },
-      {
-        "id": "superalloy",
-        "short": "Alloys"
-      },
-      {
-        "id": "recycle",
-        "short": "Recycle"
-      }
-    ],
-    "rows": [
-      {
-        "name": "Midwest Energy",
-        "cells": {
-          "repm": "D",
-          "reemid": "-",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "-"
-        }
-      },
-      {
-        "name": "Coal India",
-        "cells": {
-          "repm": "C",
-          "reemid": "-",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "-"
-        }
-      },
-      {
-        "name": "Himadri Speciality Chemical",
-        "cells": {
-          "repm": "-",
-          "reemid": "-",
-          "cam": "D",
-          "aam": "D",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "-"
-        }
-      },
-      {
-        "name": "Reliance Industries",
-        "cells": {
-          "repm": "-",
-          "reemid": "-",
-          "cam": "C",
-          "aam": "C",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "D",
-          "superalloy": "-",
-          "recycle": "-"
-        }
-      },
-      {
-        "name": "Vedanta",
-        "cells": {
-          "repm": "-",
-          "reemid": "I",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "I",
-          "germanium": "I",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "I"
-        }
-      },
-      {
-        "name": "Hindustan Zinc",
-        "cells": {
-          "repm": "-",
-          "reemid": "-",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "I",
-          "germanium": "I",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "I"
-        }
-      },
-      {
-        "name": "NALCO",
-        "cells": {
-          "repm": "-",
-          "reemid": "I",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "D",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "I"
-        }
-      },
-      {
-        "name": "Hindustan Copper",
-        "cells": {
-          "repm": "-",
-          "reemid": "I",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "-"
-        }
-      },
-      {
-        "name": "Mishra Dhatu Nigam",
-        "cells": {
-          "repm": "-",
-          "reemid": "-",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "D",
-          "recycle": "-"
-        }
-      },
-      {
-        "name": "Linde India",
-        "cells": {
-          "repm": "-",
-          "reemid": "-",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "S",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "-"
-        }
-      },
-      {
-        "name": "Larsen & Toubro",
-        "cells": {
-          "repm": "-",
-          "reemid": "-",
-          "cam": "-",
-          "aam": "-",
-          "gallium": "-",
-          "germanium": "-",
-          "semimat": "-",
-          "carbonfibre": "-",
-          "superalloy": "-",
-          "recycle": "S"
-        }
-      }
-    ]
+ "slug": "advanced-materials-critical-minerals-india",
+ "title": "Advanced Materials & Critical Minerals",
+ "sector": "Critical minerals & advanced materials",
+ "scope": "INDIA",
+ "analysis_date": "2026-12-03",
+ "universe": "INDIA — NSE / BSE listed",
+ "interest": "Investment research",
+ "depth": "Breadth-first Phase 1",
+ "summary": "India's advanced-materials and critical-minerals industry is three separate supply chains sharing one chokepoint: the midstream conversion step that turns a mineral into a usable material. India mines monazite and bauxite, has 767 million tonnes of mapped rare-earth ore and the world's fifth-largest rare-earth base, yet imports 100% of its sintered NdFeB magnets, ~90% of its semiconductor-grade materials and gases, and is 100% import-dependent for lithium, cobalt and nickel. The Rs 7,280 crore rare-earth magnet scheme reached its award stage on 19 November 2026 (four letters of intent, 4,800 of 6,000 MTPA), a Rs 2,814 crore lithium and nickel processing capex scheme was approved on 4 November 2026, and a Rs 12,000 crore battery-component scheme is in inter-ministerial consultation. Every node is now funded; almost none is built, and the ones that are built cost 18-61% more than the Chinese supply they replace. The industry's revenue is Indian; its margin, its technology and most of its feedstock are still imported.",
+ "metrics": [
+  {
+   "val": "8,220 t",
+   "label": "REPM DEMAND · INDIA · 2030 · 100% IMPORTED TODAY",
+   "sub": "EVs 3,250 t · wind 1,800 t · BLDC fans 980 t · other 820 t · phones/PCs 600 t · industrial motors 500 t",
+   "tone": "gold",
+   "bullets": [
+    "Government demand assessment by IREL, DMRL and BARC, tabled in the Lok Sabha on 21 July 2026: consolidated 2030 requirement of 8,220 MTPA of rare-earth permanent magnets, led by EVs at 3,250 t and wind turbines at 1,800 t. The same reply states India imports all of its sintered NdFeB demand. [REPORTED-T1] PIB / Ministry of Heavy Industries, 21 Jul 2026.",
+    "Current consumption is contested because the scopes differ: about 4,000 t a year per the Ministry of Heavy Industries (26 Nov 2026), 4,000-5,000 t per Livemint (26 Jun 2026), and about 7,000 t per a BBC estimate (16 Jan 2026). [CONFLICTING DATA] An IREL estimate of only ~850 t worth Rs 350 crore (Jul 2025) is a narrower scope, most likely sintered NdFeB alone rather than all permanent magnets. [REPORTED-T2]",
+    "The widely quoted '53,748 tonnes of rare-earth magnets imported in FY25' is an HS-8505 permanent-magnet figure that includes ferrite and other magnets, not rare earths alone - it is roughly an order of magnitude larger than every NdFeB-specific estimate. It should not be used as a rare-earth number. [REPORTED-T2] Reuters, 26 Nov 2025, with scope correction [DERIVED]."
+   ]
   },
-  "bottlenecks": [
-    {
-      "title": "NdPr oxide - the 400-500 tonne ceiling that decides the magnet scheme",
-      "risk": "IREL produces 400-500 t/yr of NdPr oxide and holds about 500 t of inventory, enough for roughly 1,200-1,500 t of magnets against a 6,000 t scheme. Its own EOI of 23 February 2026 sought 1,000 t of NdPr oxide, 300 t of Dy oxide, 200 t of Tb oxide and 5,000 t of monazite from external suppliers - the state monopoly is importing its own feedstock. India's domestic raw-material self-sufficiency for the scheme is about 25%. Resilience: YEARS, because monazite processing is capped by the Atomic Energy Act and a new separation train is a multi-year build.",
-      "oppTitle": "Separation capacity is a smaller, faster bet than magnet capacity",
-      "opp": "Six thousand tonnes of magnet capacity has been awarded; the oxide to feed it has not. A 2,000 t/yr NdPr separation train, a heavy-rare-earth train for Dy and Tb, or a monazite-to-chloride expansion at OSCOM is smaller in capital than a magnet line and sells into a captive, policy-protected buyer with no alternative. The Rs 2,814 crore processing capex scheme and the NCMM's four processing parks are the funding routes, and IREL's supplier EOI is the fastest entry point for a private separation partner."
-    },
-    {
-      "title": "No heavy rare earths, and no way to buy them cheaply",
-      "risk": "India's coastal sands are light-rare-earth dominant. Dysprosium and terbium - required for EV, wind and defence-grade coercivity - have no commercial Indian separation and no economically extractable domestic reserve. China licenses seven medium and heavy rare earths for every destination since April 2025, and the October 2025 package that would tighten this further is suspended only to 10 January 2027. Resilience: STRUCTURAL without imports; YEARS even with a recycling route.",
-      "oppTitle": "Grain-boundary diffusion and magnet recycling are the workarounds that create markets",
-      "opp": "Two technologies reduce or remove the heavy-rare-earth requirement: grain-boundary diffusion, which uses 50-70% less Dy/Tb for the same coercivity, and magnet-to-magnet recycling, which recovers Dy and Tb from swarf and end-of-life magnets. Both are cheaper to build than a separation train and both are eligible under the Rs 1,500 crore recycling scheme. A recycler that can supply diffused or recycled-heavy-RE magnets to an Indian EV or wind OEM is selling the one input nobody else can source."
-    },
-    {
-      "title": "Lithium, cobalt and nickel - 100% imported, with zero refining",
-      "risk": "India is fully import-dependent for all three battery minerals and has effectively zero lithium refining; domestic cobalt refining is about 2,060 t/yr. China refines ~74% of lithium, ~80% of cobalt and holds 98% of LFP cathode material. The Rs 2,814 crore scheme approved on 4 November 2026 funds two lithium and two nickel plants at 30 kt minimum each, which is a start against a 2032 requirement measured in hundreds of kilotonnes. Resilience: STRUCTURAL - there is no Indian ore to substitute.",
-      "oppTitle": "Refining is the node that unlocks everything downstream of it",
-      "opp": "A 30 kt lithium refinery is the gateway asset: with it, a CAM plant can claim domestic value addition, which is the condition the ACC scheme's 60% DVA test actually enforces. Thirty percent capex support is already notified, overseas feedstock is available from Argentina (KABIL), Australia and Chile, and the first plant to commission sets the reference price for every Indian cathode maker. The same logic applies to nickel and to precursor."
-    },
-    {
-      "title": "Battery materials - a 3-4% capacity base and a 235-425% capex penalty",
-      "risk": "7.98 ktpa of CAM and 0.8 ktpa of AAM exist against 283-472 ktpa and 236 ktpa needed by 2032. Indian CAM plant capex is 235% higher than China's and AAM capex 425% higher; production costs run 18-61% above landed Chinese prices. The ACC scheme has commissioned 1.4 GWh of a 50 GWh target and had disbursed no incentive as of February 2026 because domestic value addition was not met. Resilience: YEARS.",
-      "oppTitle": "The Rs 12,000 crore component scheme is the first policy aimed at the actual problem",
-      "opp": "Cell incentives without component incentives produced assembly, not manufacturing - Himadri's CMD says it plainly: without raw-material components 'you will still be an assembler'. A component scheme at up to 50% capex support changes the arithmetic on a 235-425% capex gap in a way the cell PLI never did. Whoever commissions CAM or AAM capacity before the scheme's first disbursement window captures both the subsidy and the DVA premium that every Indian cell maker must now pay for."
-    },
-    {
-      "title": "Semiconductor materials - ppm purity against a ppb requirement",
-      "risk": "Over 90% of fab gases and chemicals are imported. Domestic producers make industrial-grade material at parts-per-million purity; a fab needs parts-per-billion plus full trace analysis, audit and uninterrupted supply. INOX Air Products makes about 12 of the 40-50 gases required, is adding 10, and says roughly 25 will still be import-only; it also says it has received 'zero' support under ISM 1.0. Resilience: YEARS, because qualification of a new chemical supplier at a fab is itself a 12-24 month process.",
-      "oppTitle": "Semicon 2.0 turns the missing supplier into an eligible project",
-      "opp": "Semicon 2.0, approved in July 2026, for the first time incentivises materials, chemicals and gases - 30% of capex on a Rs 50 crore minimum investment for raw materials, plus a PLI of 2-10% of BoM value sourced domestically for five years from FY29. With Tata Electronics anchoring demand at Dholera and a 363-acre vendor park being built beside it, a gas or wet-chemical plant with a binding offtake is now a bankable project rather than a speculative one. The unserved list - roughly 25 gases - is the target list."
-    },
-    {
-      "title": "China's two January 2027 deadlines",
-      "risk": "China requires an export licence for gallium, germanium, graphite, antimony, tungsten, tellurium, bismuth, molybdenum, indium and seven medium/heavy rare earths for every destination. The October 2025 rare-earth package is suspended only to 10 January 2027 and the US-specific gallium, germanium, antimony and superhard-materials ban only to 27 January 2027. A licence is not a ban but it is a delay, and reported delays run from weeks to about three months - which for a running line is a shortage. Resilience: WEEKS to decide, MONTHS to absorb.",
-      "oppTitle": "Every deadline is a purchase order for a non-Chinese qualified source",
-      "opp": "Two dated deadlines in eight weeks convert 'we should localise' into a procurement decision. Buyers who must hold safety stock anyway will pay a premium for a qualified non-Chinese supplier of gallium, germanium, magnet or graphite - which is exactly the product NALCO's gallium plant, HZL's germanium tailings project and the four REPM awardees will have. The opportunity is not to beat Chinese cost; it is to be the qualified alternative that a purchasing team is forced to open a file on."
-    }
-  ],
-  "valuePools": [
-    {
-      "name": "Midstream conversion (oxide→metal→magnet; precursor→CAM/AAM)",
-      "share": 30,
-      "note": "The largest pool in the system by revenue and the one that leaves the country almost entirely: 100% of sintered NdFeB and roughly 90% of battery active material are imported. The REPM scheme's Rs 6,450 crore of sales-linked incentive and the proposed Rs 12,000 crore component scheme both exist to pull this pool onshore. Shares here are of the addressable pool at 2030 volumes, not of today's operating profit [DERIVED].",
-      "leaks": true
-    },
-    {
-      "name": "Semiconductor-grade materials, gases and chemicals",
-      "share": 20,
-      "note": "The pool with the least domestic competition: no listed Indian producer of photoresist, sputtering targets, SiC substrates or fab-grade gases exists, so this is a greenfield invitation rather than a fight. Semicon 2.0 pays 30% of capex and a 2-10% BoM-linked PLI from FY29. The constraint is customer qualification, not capital.",
-      "leaks": true
-    },
-    {
-      "name": "Feedstock, separation and refining (NdPr/Dy/Tb oxide, lithium and nickel salts)",
-      "share": 14,
-      "note": "Partly Indian through IREL's statutory monopoly, but capped at 400-500 t/yr of NdPr oxide and with no heavy-rare-earth train. Lithium and nickel refining are zero and are the target of the Rs 2,814 crore capex scheme approved on 4 November 2026. Whoever adds separation capacity sells into a captive buyer with no alternative.",
-      "leaks": true
-    },
-    {
-      "name": "Equipment and turnkey lines",
-      "share": 13,
-      "note": "The hidden leak: even a fully Indian plant imports its strip caster, jet mill, sintering and graphitisation furnaces, gas cabinets and solvent-extraction internals. China licenses cell-making equipment, which turns a capital purchase into a policy exposure. Semicon 2.0's equipment pillar (30% capex, Rs 300 crore minimum) is the first policy aimed at this pool.",
-      "leaks": true
-    },
-    {
-      "name": "Incentive capture (REPM sales-linked, capital subsidy, processing capex, recycling)",
-      "share": 10,
-      "note": "For the next five years a meaningful share of the industry's cash flow is a government transfer: Rs 6,450 crore of magnet sales incentive at Rs 243-505/kg, up to Rs 150 crore of capital subsidy per beneficiary, 30% capex on lithium and nickel plants, Rs 1,500 crore for recycling. It accrues to whoever commissions first, and it is the reason a project that is uneconomic at Chinese prices can still be funded.",
-      "leaks": false
-    },
-    {
-      "name": "Recovery and secondary materials (black mass, magnets, tailings)",
-      "share": 8,
-      "note": "The one pool that needs no mine. HZL's 10 Mtpa tailings plant targets germanium; NALCO plans Rs 1,500-2,000 crore across red mud and fly ash; battery black mass is incentivised by the Rs 1,500 crore scheme. All pre-revenue, all import-substituting, and the only route to non-mined dysprosium and terbium in India.",
-      "leaks": false
-    },
-    {
-      "name": "Structural advanced materials (carbon fibre, superalloys, tungsten)",
-      "share": 5,
-      "note": "Small today because the volumes are small, but strategically the most defensible: Reliance's Hazira line is the first Indian carbon fibre plant, MIDHANI already supplies defence-qualified superalloy, and qualification barriers protect whoever gets there first. The risk is that qualification takes longer than the capital cycle.",
-      "leaks": true
-    }
-  ],
-  "scores": {
-    "economics": 2,
-    "opportunity": 4,
-    "competitive": 2,
-    "value_chain": 2,
-    "capital": 2,
-    "technology": 3,
-    "cycle": 4,
-    "valuation": 2,
-    "risk": 2
+  {
+   "val": "Rs 7,280 cr",
+   "label": "REPM SCHEME · 4,800 OF 6,000 MTPA AWARDED · 19 NOV 2026",
+   "sub": "Rs 6,450 cr sales-linked over 5 years + Rs 750 cr capital subsidy · 20 bids for 5 slots · 5th slot held up",
+   "tone": "default",
+   "bullets": [
+    "Cabinet approved 26 Nov 2025, notified 15 Dec 2025: 6,000 MTPA of integrated oxide-to-magnet capacity across five beneficiaries of 600-1,200 MTPA each, with assured NdPr oxide from IREL for the three lowest bidders. [REPORTED-T1] PMO release 26 Nov 2025; PIB 20 Mar 2026.",
+    "RFP issued 20 Mar 2026, bids closed 12 Aug, technical bids opened 13 Aug with 20 bidders including L&T, Coal India, 20 Microns, Attero, Lohum and Proterial India. Letters of intent went to Coal India, Prozeal Green Energy, ReNew and Midwest Energy on 19 Nov 2026 at sales-incentive rates of Rs 243-505 per kg; the fifth slot is held up on a technical issue. [REPORTED-T2] ET 19 Nov 2026; Energetica India 25 Nov 2026; Fortune India 13 Aug 2026.",
+    "Award is not capacity. Midwest Energy is the only beneficiary with a plant standing: 500 t/yr at Bollaram, commissioned Nov 2026, commercial sales from Jan 2027, built for Rs 250 crore. Prozeal's 600 MTPA Surat plant is targeted for end-2028. [REPORTED-T1] BSE filing 19 Nov 2026; [REPORTED-T2] Business Standard 29 Nov 2026."
+   ]
   },
-  "scoreBasis": {
-    "economics": "Returns are structurally negative before subsidy. Indian CAM production costs 18-61% above landed Chinese prices and CAM/AAM plant capex is 235%/425% higher (NETRA-IIT Madras, Nov 2026); the only commissioned magnet plant cost Rs 250 crore for 500 t/yr and its first output is expected to cost 20-25% more than Chinese imports. 2, not 3: the industry's largest cost lines - feedstock, equipment and technology - are all imported and priced by a foreign oligopoly, so scale does not improve the margin until the midstream exists.",
-    "opportunity": "Demand is measured and policy-underwritten: REPM demand 8,220 t by 2030 from about 4,000-5,000 t today (PIB 21 Jul 2026); battery demand 33 GWh in 2025 to 236 GWh in 2032 (NETRA); CAM requirement 283-472 ktpa by 2032 against 7.98 ktpa today; semiconductor materials over 90% imported into a market projected above $100 bn by 2030. 4, not 5: the volume is certain but the domestic capture is conditional on schemes that have disbursed almost nothing so far - ACC PLI paid zero as of February 2026.",
-    "competitive": "Upstream is a statutory monopoly (IREL) and downstream is a Chinese near-monopoly (91% of separation, 92-94% of NdFeB, 98% of LFP CAM), but the Indian midstream that sits between them is fragmented before it exists: 20 bidders for 5 magnet slots, four awardees with one plant standing, and a CAM/AAM base of three or four pilot-scale players. 2, not 3: a protected but sub-scale entrant base means no pricing power against imports and no consolidation yet.",
-    "value_chain": "India holds the ore and the demand but not the conversion: 767 Mt of mapped rare-earth resources and 400-500 t/yr of NdPr separation against ~2,000 t needed; zero lithium refining; 7.98 ktpa CAM against 283-472 ktpa; no fab-grade chemicals at ppb purity. 2, not 3: the missing node is the same one in all three chains, and it is the most capital- and know-how-intensive step in each.",
-    "capital": "Capital intensity is high and largely debt-funded: Midwest expects about 65% debt on its first two magnet phases (Business Standard 29 Nov 2026); Reliance's carbon fibre line sits inside a Rs 16,350 crore programme; a 30 kt lithium plant is the minimum ticket under the Rs 2,814 crore scheme. 2, not 3: schemes cover 30% of capex at best, and working capital is heavy because feedstock is imported on foreign terms while customers demand 1.5-2 year qualification.",
-    "technology": "Genuinely mixed, and better than the rest of the scorecard: indigenous technology exists in pockets - BARC and the Heavy Water Board's ion-exchange gallium process, NFTDC's molten-salt electrolysis metallisation, Himadri's fully in-house anode and pitch route, CSIR-IMMT's red-mud work. But magnets need licensed turnkey lines, separators and photoresist are effectively closed, and no Indian OEM builds any of the process equipment. 3, not 2: India can own process technology in gallium, anode and recycling, and cannot yet in magnets or lithography materials.",
-    "cycle": "The policy cycle is at its peak and dated: four REPM letters of intent on 19 Nov 2026, the Rs 2,814 crore lithium and nickel capex scheme on 4 Nov 2026, a Rs 12,000 crore battery-component scheme in inter-ministerial consultation, Semicon 2.0 approved July 2026, and two Chinese licensing deadlines on 10 and 27 January 2027. 4, not 5: awards are not commissioning, and the first revenue from the magnet scheme is a January 2027 event at 500 t/yr.",
-    "valuation": "The listed exposure is priced for the theme rather than for the earnings: Himadri trades at about 32x TTM on a Rs 27,533 crore market cap (2 Dec 2026) against a ten-year average one-year forward P/E of 30.6x, and its battery materials are pre-revenue; Midwest listed only in October 2025 and is being valued on a 5,500 t/yr plan that reaches 500 t this year. 2, not 3: the sector's own industry P/E of about 49x and a wave of 2025-26 listings in adjacent materials themes leave little room for execution slippage. Data point only, not a recommendation.",
-    "risk": "Resilience is low on every axis: feedstock concentration in a single state monopoly, technology licensed from abroad, equipment imported, two Chinese licensing deadlines eight weeks out, qualification cycles of 1.5-2 years before revenue, and a policy layer split across five ministries. 2, not 1: the schemes are funded and notified, the ore is real, and the recycling route offers a genuine non-mined supply of heavy rare earths."
+  {
+   "val": "$8.01 bn",
+   "label": "CRITICAL MINERAL IMPORT BILL · FY24 · ALL CRITICAL MINERALS",
+   "sub": "Up from $3.03 bn in FY21 · 12.47 Mt imported in FY25 · a narrow DGCIS basket of selected minerals was only $521.75 mn in FY26",
+   "tone": "high",
+   "bullets": [
+    "India's critical-mineral import bill more than doubled from $3.03 bn in FY21 to $8.01 bn in FY24 while critical-mineral exports fell from $5 bn to $3.99 bn. [REPORTED-T2] ORF, 'India's Critical Minerals Challenge in the Electric Mobility Era', 7 Jul 2026, citing trade data.",
+    "Scope warning: this $8.01 bn counts all critical minerals. A much narrower DGCIS basket of selected critical minerals and rare earths was $521.75 mn in FY26 (+6.45% YoY), of which permanent magnets alone were $221.66 mn with China at 78%. Adding or comparing the two is invalid. [REPORTED-T2] Financial Express 28 May 2026, citing DGCIS and Rubix Data Sciences.",
+    "Volume context: about 12.47 Mt of critical minerals were imported in FY25 (Ministry of Mines, Rajya Sabha, 11 Aug 2025), and India is 100% import-dependent for lithium, cobalt and nickel and about 60% for natural graphite. [REPORTED-T1] [REPORTED-T2] OECD, Critical minerals in Southeast Asia and India, Oct 2026."
+   ]
   },
-  "scoreAsOf": "2026-12-03",
-  "footnote": "Phase 1 of a phased dissection. Scope INDIA, NSE/BSE listed universe, investment-research interest, breadth-first. Three sub-sectors are mapped as Level-1 systems - rare-earth permanent magnets, battery materials, semiconductor and electronic materials - plus structural advanced materials, recovery and the equipment, testing and policy layers. Data labels: [REPORTED-T1] regulatory, exchange and official statistics; [REPORTED-T2] established media and research houses; [REPORTED-T3] trade or analytical commentary; [DERIVED], [INFERENCE], [CONFLICTING DATA], [LIVE], [UNAVAILABLE] where marked. SCOPE DISCIPLINE: magnet import figures differ by an order of magnitude depending on whether HS-8505 (all permanent magnets, including ferrite) or NdFeB-specific demand is being counted, and critical-mineral import bills differ by a factor of fifteen between an all-minerals total and a selected-basket total - figures with different scopes are shown side by side and never added. Value-pool shares are of the addressable pool at 2030 volumes, not of today's operating profit, and are labelled [DERIVED]. Materiality threshold for the company map: a node counts as a company's business at 5% or more of revenue or EBITDA, or where a committed capacity is disclosed; everything below that is marked conglomerate or minor-segment. No [LIVE] figure in this entry should be reused without re-checking the two Chinese licensing deadlines of 10 and 27 January 2027.",
-  "related": [
+  {
+   "val": "7.98 ktpa",
+   "label": "CAM CAPACITY TODAY vs 283-472 ktpa NEEDED BY 2032",
+   "sub": "Anode active material 0.8 ktpa vs 236 ktpa · lithium refining capacity effectively zero · cobalt refining ~2,060 t/yr",
+   "tone": "high",
+   "bullets": [
+    "NETRA (with IIT Madras) assessment reported in November 2026: existing CAM capacity 7.98 ktpa against a 2032 requirement of 283-472 ktpa, and AAM capacity 0.8 ktpa against 236 ktpa. Indian component production costs run 18-61% above the landed cost of Chinese supply; CAM plant capex is 235% higher than in China and AAM capex 425% higher. [REPORTED-T2] Moneycontrol, 2 Nov 2026, citing the NETRA/IIT Madras report.",
+    "India's lithium refining capacity is effectively zero and domestic cobalt refining about 2,060 t/yr. China refines ~74% of global lithium, ~80% of cobalt and holds 98% of LFP cathode active material production. India imported 18,200 t of lithium compounds worth $1.2 bn in 2025, 68% from China and 24% from Chile. [REPORTED-T2] IEEFA, 'Securing India's battery supply chain', 2026.",
+    "What exists is a pilot layer: Himadri's 200 MTPA anode plant (commissioned 23 Apr 2026) and 2,000 t LFP CAM target for Q3 FY27, and Epsilon's 200 MTPA EAM-ONE plant at Vijayanagar, which won Rs 145 crore of MeitY capex support in August 2026. Neither is at commercial scale. [REPORTED-T1] Himadri earnings call 27 Apr 2026; Epsilon press release 18 Aug 2026."
+   ]
+  },
+  {
+   "val": "10-20 t/yr",
+   "label": "GALLIUM · NALCO PILOT vs A MARKET CHINA LICENCES",
+   "sub": "40-50 gases and chemicals per fab · >90% of semiconductor-grade inputs imported · China requires a licence for gallium, germanium, graphite, antimony, tungsten, indium and 7 rare earths",
+   "tone": "default",
+   "bullets": [
+    "NALCO's gallium plant at Damanjodi - built with BARC and the Heavy Water Board on an ion-exchange process - is designed for 10-20 t/yr of 99.99% gallium from Bayer-process spent liquor, with construction started 20 Nov 2025 and commissioning targeted for November 2026 after a one-to-two-month slip on imported spares. It is a pilot, not a supply source. [REPORTED-T2] Business Standard 13 Nov 2026; [REPORTED-T3] CENJOWS analysis, Aug 2026.",
+    "Semiconductor materials are the deepest import dependency in the chain: a fab consumes 40-50 gases and chemicals and over 90% are imported, with domestic chemicals typically at parts-per-million purity against the parts-per-billion a fab needs. INOX Air Products makes about 12 of the required gases and is adding 10 more, leaving roughly 25 import-only. [REPORTED-T2] ET Manufacturing 19 Mar 2026; Business Standard 18 Sep 2026; EY, Semicon India 2.0, Sep 2026.",
+    "China's licensing regime is the live risk: a licence is required for gallium and germanium (since 1 Aug 2023), graphite (1 Dec 2023), antimony (15 Sep 2024), tungsten, tellurium, bismuth, molybdenum and indium (4 Feb 2025) and seven medium/heavy rare earths (Apr 2025). The October 2025 package is suspended only to 10 Jan 2027 and the US-specific gallium/germanium/antimony ban only to 27 Jan 2027. [REPORTED-T2] S&P Global 24 Nov 2026; APE-M tracker verified 27 Nov 2026."
+   ]
+  }
+ ],
+ "digest": [
+  {
+   "h": "Snapshot",
+   "text": "Three supply chains, one missing step. India has the ore - 767 Mt of mapped rare-earth resources, monazite in the beach sands, gallium in Odisha bauxite, graphite, titanium, zirconium - and almost no midstream: no industrial oxide-to-metal-to-magnet line, no lithium refining, 7.98 ktpa of cathode material against 283-472 ktpa needed by 2032, and no semiconductor-grade chemicals at fab purity. The policy layer is now fully funded (Rs 7,280 cr magnets, Rs 16,300 cr NCMM, Rs 2,814 cr lithium and nickel processing, Rs 1,500 cr recycling, Rs 12,000 cr battery components in consultation, Semicon 2.0 for materials and gases), and 2026 was the year the money started turning into letters of intent. Built capacity is still pilot-scale, and what is built costs 18-61% more than the import it replaces."
+  },
+  {
+   "h": "Bottlenecks",
+   "bullets": [
+    "NdPr oxide feedstock - IREL makes 400-500 t/yr of NdPr oxide and holds about 500 t of inventory, enough for roughly 1,200-1,500 t of magnets against a scheme target of 6,000 t. Resilience: YEARS.",
+    "Heavy rare earths - India has no commercial dysprosium or terbium separation, and both are required for EV, wind and defence-grade magnets. Resilience: STRUCTURAL without imports.",
+    "Metallisation and magnet-line equipment - the jet mill, aligning press and grain-boundary-diffusion line have no Indian maker, and ULVAC's standard delivery is over 24 months. Two furnace systems (strip casting and vacuum sintering) are now built in India by Lakshmi Vacuum, and MAGTRANS integrates lines from imported furnaces. Resilience: YEARS for the imported units, MONTHS for the two domestic ones.",
+    "Battery materials - zero lithium refining, 0.8 ktpa anode capacity and a 235-425% capex penalty versus China; the ACC scheme has commissioned 1.4 GWh of a 50 GWh target and disbursed no incentive as of February 2026 because domestic value addition was not met. Resilience: YEARS.",
+    "Semiconductor-grade purity - over 90% of gases and chemicals imported, domestic output at ppm not ppb, and roughly 25 of the 40-50 required gases have no Indian supplier even after announced expansions. Resilience: YEARS.",
+    "China's licensing calendar - the rare-earth package suspension ends 10 Jan 2027 and the US-specific gallium/germanium/antimony suspension ends 27 Jan 2027; licensing applies to every destination and is a delay that can become a refusal. Resilience: WEEKS to MONTHS."
+   ]
+  },
+  {
+   "h": "Value pools",
+   "bullets": [
+    "Midstream conversion - oxide to metal to alloy to magnet, and precursor to cathode to cell - is the largest pool and it leaks almost entirely: 100% of sintered NdFeB and roughly 90% of battery materials are imported, which is precisely the pool the REPM scheme and the proposed Rs 12,000 cr component scheme are designed to pull onshore.",
+    "Feedstock and separation stays partly Indian - IREL's monazite and separation monopoly is a real asset but is capped by the Atomic Energy Act, and the 400-500 t/yr NdPr ceiling is the single number that decides how much of the magnet scheme can run on Indian oxide.",
+    "Semiconductor materials and gases leak almost completely and are the least contested domestically: no listed Indian producer of photoresist, sputtering targets, SiC substrates or fab-grade gases exists, so the pool is a greenfield invitation rather than a competitive fight.",
+    "Equipment and turnkey lines are the hidden leak - India buys the magnet line, the graphitisation furnace and the gas cabinet, so even a fully localised plant exports a large share of its capex. This is the pool with the weakest domestic coverage in the registry.",
+    "Recycling and secondary recovery is the one pool India can enter without a mine: Rs 1,500 cr of recycling incentives, magnet-to-magnet recovery at IREL's Bhopal theme park, black-mass hydrometallurgy and HZL's 10 Mtpa tailings plant for germanium all sit here, and all are pre-revenue.",
+    "Incentive capture is a pool in its own right for the next five years - Rs 6,450 cr of sales-linked magnet incentive at Rs 243-505/kg, up to Rs 150 cr of capital subsidy per beneficiary, 30% capex support on lithium and nickel plants - and it accrues to whoever commissions first, not to whoever has the best technology."
+   ]
+  }
+ ],
+ "diagram": "graph TD\n  A[Advanced materials & critical minerals<br/>India · three chains · one missing midstream] --> B[Rare-earth magnets<br/>8,220 t demand by 2030 · 100% imported]\n  A --> C[Battery materials<br/>CAM 7.98 ktpa vs 283-472 ktpa needed]\n  A --> D[Semiconductor & electronics materials<br/>&gt;90% of gases and chemicals imported]\n  A --> E[Structural advanced materials<br/>carbon fibre · superalloys · tungsten]\n  A --> F[Recovery & recycling<br/>black mass · magnets · tailings]\n  A --> G[Equipment, testing & certification<br/>the deepest hidden import]\n  B --> B1[NdFeB magnet line<br/>4,800 of 6,000 MTPA awarded 19 Nov 2026]\n  B1 --> B2[Alloy strip casting &amp; hydrogen decrement]\n  B1 --> B3[Jet mill · press &amp; align · vacuum sinter]\n  B1 --> B4[Grain-boundary diffusion · Dy/Tb<br/>no Indian heavy-RE separation]\n  B1 --> B5[Grinding · Ni-Cu-Ni / epoxy coating]\n  B --> B6[Feedstock: NdPr oxide<br/>IREL 400-500 t/yr · need ~2,000 t]\n  B6 --> B7[Monazite · IREL only<br/>Atomic Energy Act cap]\n  B6 --> B8[Imported Dy/Tb oxide<br/>Myanmar · Australia · Brazil]\n  C --> C1[Cathode active material LFP/NMC]\n  C --> C2[Anode active material · graphite]\n  C --> C3[Precursor · Li2CO3 / LiOH<br/>India refining ≈ zero]\n  C --> C4[Electrolyte · separator · Cu-Al foil]\n  D --> D1[Gallium · NALCO pilot 10-20 t/yr]\n  D --> D2[Germanium · HZL tailings plant]\n  D --> D3[Sputtering targets · photoresist]\n  D --> D4[SiC / GaN substrates · epi]\n  D --> D5[Fab gases · wet chemicals · CMP]\n  E --> E1[Carbon fibre · RIL Hazira 20,000 MTPA planned]\n  E --> E2[Nickel &amp; cobalt superalloys · titanium]\n  E --> E3[Tungsten &amp; hard materials]\n  F --> F1[Black mass → salts]\n  F --> F2[End-of-life magnets → oxide]\n  G --> G1[Strip caster · jet mill · sinter furnace<br/>no Indian OEM]\n  G --> G2[Solvent extraction · hydromet plants]\n  G --> G3[Graphitisation furnaces · calciners]\n  G -.-> H[China licensing<br/>RE package to 10 Jan 2027<br/>Ga/Ge/Sb to 27 Jan 2027]",
+ "ladder": [
+  {
+   "tier": "Raw material",
+   "body": "**Monazite and beach-sand heavy minerals, bauxite, graphite, zinc and coal ash, iron phosphate, acrylonitrile.** India has 767 Mt of mapped rare-earth ore (GSI, since 2015) and 7.23 Mt of rare-earth oxide equivalent in about 13.15 Mt of monazite, but monazite contains thorium and only the state-owned IREL may process it under the Atomic Energy Act. Bauxite from Odisha carries 30-80 ppm gallium and red mud in Odisha and Jharkhand is estimated to hold extractable gallium worth Rs 32,928 crore [REPORTED-T3 estimate]. India has no economic lithium, cobalt or nickel reserves and imports 100% of all three.",
+   "suppliers": "IREL (monazite, unlisted DAE PSU); NALCO and Vedanta (bauxite); Hindustan Zinc (zinc and residues); imported lithium, cobalt, nickel and heavy rare earths"
+  },
+  {
+   "tier": "Refining & separation",
+   "body": "**The step India does not have at scale.** IREL's OSCOM plant has 11,200 t/yr of mixed rare-earth chloride and its Aluva division separates high-purity oxides, but NdPr oxide output is only 400-500 t/yr and there is no commercial dysprosium or terbium separation. Battery-side refining is close to nil: lithium refining effectively zero, cobalt about 2,060 t/yr, against China's ~74% of lithium, ~80% of cobalt and 98% of LFP cathode material. Gallium and germanium recovery are at pilot stage - NALCO's 10-20 t/yr ion-exchange plant and HZL's 10 Mtpa tailings project.",
+   "suppliers": "IREL Aluva (separation); NALCO-BARC-HWB (gallium); Hindustan Zinc and Vedanta (germanium from residues); Chinese refiners for everything else"
+  },
+  {
+   "tier": "Specialty material",
+   "body": "**Oxide to metal to alloy, and precursor to active material.** This is where the money and the technology sit. NdFeB alloy strip, jet-milled powder, sintered blocks and diffused magnets are entirely imported today; the four REPM beneficiaries are buying turnkey lines and metallisation technology (Midwest from NFTDC's molten-salt electrolysis, others licensing abroad). On the battery side, 7.98 ktpa of CAM and 0.8 ktpa of AAM exist against 283-472 ktpa and 236 ktpa needed by 2032. Semiconductor-grade materials are the thinnest layer of all: no listed Indian producer of photoresist, sputtering targets or fab-grade gases.",
+   "suppliers": "Midwest Energy, Prozeal (announced), Coal India and ReNew (LOI holders); Himadri, Epsilon, Altmin (CAM/AAM); INOX Air Products and Linde India (gases); imported Chinese and Japanese material"
+  },
+  {
+   "tier": "Component & system",
+   "body": "**Where the material becomes a product India already makes.** Motors, EV traction drives, wind generators, BLDC fans, loudspeakers and defence actuators consume the magnets; cells, modules and packs consume the cathode and anode material; fabs, OSATs and power-electronics lines consume the semiconductor materials. India's downstream is large and growing - 8,220 t of magnet demand by 2030, battery demand from 33 GWh in 2025 to 236 GWh in 2032 - which is why a material imported at the top of the chain shows up as a component deficit at the bottom.",
+   "suppliers": "Cell makers (Ola, Amara Raja, Exide, Reliance, Tata), motor and drive makers, Tata Electronics and OSATs, wind OEMs"
+  },
+  {
+   "tier": "Equipment & process",
+   "body": "**The deepest import dependency and the one least discussed.** A sintered-magnet line needs a strip caster, hydrogen decrement furnace, jet mill, aligning press, vacuum sintering furnace, grain-boundary-diffusion coating line and grinding and plating equipment. Two of those - strip casting and vacuum sintering - are now built in India (Lakshmi Vacuum, Bengaluru), and MAGTRANS Systems in Hyderabad integrates complete lines; the jet mill, press and diffusion line are imported, and ULVAC's standard delivery is over 24 months. CAM needs kilns, spray dryers and roller-hearth furnaces; AAM needs graphitisation furnaces above 2,800 degrees C; semiconductor materials need ppb-grade purification, analysis and gas cabinets. China licenses cell-making equipment and process technology, which turns an equipment purchase into a policy exposure.",
+   "suppliers": "Chinese, Japanese and German turnkey line suppliers; Indian capability exists only in the two core furnaces and in line integration"
+  },
+  {
+   "tier": "Testing, certification & aftermarket",
+   "body": "**Qualification is a clock, not a purchase.** Magnet samples run through four validation stages over 1.5-2 years before an OEM releases a part; aerospace and defence grades take years more. Battery materials need cell-level cycling and safety qualification, semiconductor materials need ppb-level GDMS and ICP-MS analysis plus fab audit. India's testing capacity for these is thin and mostly government or CSIR-hosted. The aftermarket is the recovery loop: magnet-to-magnet recycling, black mass, e-waste and tailings - all incentivised (Rs 1,500 cr recycling scheme) and all pre-revenue.",
+   "suppliers": "CSIR labs, NFTDC, BARC, DMRL, BIS and SEMI India; recyclers Attero, Lohum, Epsilon (unlisted)"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "amcm",
+   "name": "Advanced materials & critical minerals (India)",
+   "level": 0,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The industry as a whole: the conversion layer between a mineral and a usable engineering material - rare-earth magnets, battery active materials, semiconductor-grade materials, structural advanced materials, and the equipment, testing and recovery systems around them. Sold into motors, cells, fabs, wind, defence and electronics; the industry's economics are decided by the midstream, not the mine.",
+   "importDep": "Very high - the midstream conversion layer is almost entirely imported across all three chains",
+   "concentration": "Chinese dominance at the conversion step, 74-98% by material",
+   "companies": []
+  },
+  {
+   "id": "repm",
+   "name": "Rare-earth permanent magnets (sintered NdFeB)",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The strongest commercial magnet class. A sintered NdFeB magnet is roughly 29-32% rare earth by weight (Nd, Pr, and small Dy/Tb additions), the balance iron and about 1% boron; it is the component that makes a traction motor, wind generator or BLDC fan compact. India imports 100% of sintered NdFeB and has awarded 4,800 of 6,000 MTPA of domestic capacity.",
+   "importDep": "Total - 100% of sintered NdFeB imported; magnets were India's largest single critical-mineral import line at $221.66 mn in FY26",
+   "concentration": "China ~91% of refined separation and 92-94% of NdFeB magnet manufacturing",
+   "companies": [
     {
-      "slug": "semiconductor-manufacturing-india",
-      "label": "Semiconductor Manufacturing — India (the fab that consumes the photoresist, CMP slurry, sputtering targets and specialty gases mapped here)"
+     "name": "Midwest Energy",
+     "ticker": "BSE: 544587",
+     "exposure": "direct",
+     "metrics": "1,200 MTPA under the REPM scheme at Rs 505.05/kg; 500 t/yr Bollaram plant commissioned Nov 2026, sales from Jan 2027; plans 5,500 t/yr by 2029 and Rs 5,000 cr revenue by FY30",
+     "evidence": "[REPORTED-T1] BSE disclosure 19 Nov 2026; [REPORTED-T2] Business Standard 29 Nov 2026. Only listed Indian company with a commissioned magnet plant. Quality flags: listed Oct 2025 (under 18 months); 1,200 MTPA award still at LOI stage pending Rs 40 crore performance security; ~65% debt funding on phases 1-2."
     },
     {
-      "slug": "semiconductor-components-india",
-      "label": "Semiconductor Components — India (wafer fabrication, SiC substrates and the same materials chain seen from the device end)"
-    },
-    {
-      "slug": "sodium-ion-battery-india",
-      "label": "Sodium-ion Batteries — India (cathode active material, hard carbon anode and precursors — the alternative chemistry drawing on the same material base)"
-    },
-    {
-      "slug": "bess-india",
-      "label": "Battery Energy Storage Systems — India (the cathode, anode, separator and electrolyte node that this entry supplies)"
-    },
-    {
-      "slug": "cnc-machine-india",
-      "label": "CNC Machines — India (NdFeB magnets in servo motors and tungsten carbide, diamond and CBN powder — two nodes this entry supplies)"
-    },
-    {
-      "slug": "drones-india",
-      "label": "Drones — India (NdFeB magnets, drone-grade lithium cells and carbon fibre composites — three nodes this entry supplies)"
-    },
-    {
-      "slug": "optical-fibre-preform-india",
-      "label": "Optical Fibre Preform — India (germanium tetrachloride and germanium recovery, the same germanium node mapped here)"
+     "name": "Coal India",
+     "ticker": "NSE/BSE: COALINDIA",
+     "exposure": "conglomerate",
+     "metrics": "LOI holder under the REPM scheme and the only beneficiary that sought no incentive; a diversification for a coal miner, immaterial to consolidated revenue",
+     "evidence": "[REPORTED-T2] ET 19 Nov 2026; News Minimalist summary 20 Nov 2026. Mapped as conglomerate: the project is a non-core adjacency, not an earnings driver."
     }
+   ],
+   "drill": {
+    "slug": "ndfeb-magnets-india",
+    "label": "Rare-earth permanent magnets (sintered NdFeB)"
+   }
+  },
+  {
+   "id": "repm_alloy",
+   "name": "Alloy strip casting & hydrogen decrement",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Rare-earth metal is melted with iron and boron and strip-cast into thin flakes, then hydrogen-decremented into a brittle coarse powder. The step that fixes the alloy's composition and oxygen content; done in-house by integrated producers and bought as a turnkey unit otherwise.",
+   "importDep": "Imported equipment and, for most entrants, imported alloy",
+   "concentration": "Concentrated in Chinese and Japanese integrated producers",
+   "companies": [
+    {
+     "name": "Midwest Energy",
+     "ticker": "BSE: 544587",
+     "exposure": "direct",
+     "metrics": "Integrated oxide-to-magnet route using molten-salt electrolysis metallisation licensed from NFTDC",
+     "evidence": "[REPORTED-T1] PIB 30 May 2024 (TDB sanction for the NFTDC technology transfer); [REPORTED-T2] Business Standard 29 Nov 2026."
+    }
+   ]
+  },
+  {
+   "id": "repm_dy",
+   "name": "Heavy rare earths & grain-boundary diffusion (Dy / Tb)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Dysprosium and terbium raise a magnet's coercivity so it holds strength at 150-200 degrees C - the requirement for EV traction motors, wind generators and defence actuators. Modern practice diffuses Dy/Tb into the grain boundaries rather than alloying it through the bulk, which cuts heavy-rare-earth use by 50-70%. India has no commercial Dy or Tb separation and must import both.",
+   "importDep": "Total - no domestic heavy-rare-earth separation; IREL's EOI of 23 Feb 2026 sought 300 t of Dy oxide and 200 t of Tb oxide from external suppliers",
+   "concentration": "China and Myanmar dominate; heavy rare earths are the tightest link in the whole chain",
+   "companies": []
+  },
+  {
+   "id": "repm_line",
+   "name": "Magnet line: jet mill, aligning press, vacuum sinter, coating",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Jet milling to 2-4 micron powder, pressing under a magnetic field to align the easy axis, vacuum sintering at 1,000-1,100 degrees C, ageing, then grinding to tolerance and coating (Ni-Cu-Ni, epoxy or phosphate) for corrosion resistance. Each unit is a specialist purchase.",
+   "importDep": "Imported - no Indian OEM for any unit of a sintered magnet line",
+   "concentration": "A handful of Chinese, Japanese and German turnkey suppliers",
+   "companies": []
+  },
+  {
+   "id": "repm_smco",
+   "name": "Samarium-cobalt magnets",
+   "level": 2,
+   "priority": "low",
+   "bottleneck": false,
+   "fn": "Lower-strength but higher-temperature magnets for defence, space and aerospace. IREL's Visakhapatnam plant makes 3 t/yr and supplies DAE, defence and space users.",
+   "importDep": "Domestic at small scale",
+   "concentration": "Single domestic producer (IREL, unlisted)",
+   "companies": []
+  },
+  {
+   "id": "reemid",
+   "name": "Rare-earth feedstock: oxide, metal, alloy",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The upstream half of the magnet chain. Monazite is cracked and separated into individual oxides; NdPr oxide is the workhorse, Dy and Tb the scarce additives. India's binding number is 400-500 t/yr of NdPr oxide against roughly 2,000 t needed to fill a 6,000 t magnet scheme.",
+   "importDep": "Partial - India separates light rare earths but imports heavy rare earths and, when IREL's output is short, NdPr oxide too",
+   "concentration": "China ~91% of refined separation globally; IREL is India's sole processor",
+   "companies": [
+    {
+     "name": "Vedanta",
+     "ticker": "NSE/BSE: VEDL",
+     "exposure": "indirect",
+     "metrics": "Neodymium from land-based monazite named in the group's critical-minerals portfolio alongside potash, vanadium and tungsten; no capacity disclosed",
+     "evidence": "[REPORTED-T2] Livemint 17 Nov 2026, from CEO comments at the FT Metals & Mining conference. Pre-project; minor segment [INFERENCE]."
+    },
+    {
+     "name": "NALCO",
+     "ticker": "NSE/BSE: NATIONALUM",
+     "exposure": "indirect",
+     "metrics": "KABIL shareholder (with Hindustan Copper and MECL), the vehicle for overseas critical-mineral assets; also recovering REEs from fly ash at pilot scale with CSIR-IMMT",
+     "evidence": "[REPORTED-T1] Ministry of Mines, Lok Sabha 22 Jul 2026 (KABIL structure); [REPORTED-T2] Financial Express 20 Jan 2026."
+    },
+    {
+     "name": "Hindustan Copper",
+     "ticker": "NSE/BSE: HINDCOPPER",
+     "exposure": "indirect",
+     "metrics": "KABIL shareholder; exposure is to overseas exploration optionality, not to a domestic rare-earth flow",
+     "evidence": "[REPORTED-T1] Ministry of Mines, Lok Sabha 22 Jul 2026."
+    }
+   ],
+   "drill": {
+    "slug": "rare-earth-separation-india",
+    "label": "Rare-earth feedstock: oxide, metal, alloy"
+   }
+  },
+  {
+   "id": "monazite",
+   "name": "Beach-sand mining & monazite (Atomic Energy Act)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Monazite in the Kerala, Tamil Nadu, Odisha and Andhra coastal sands is the only large Indian rare-earth source - about 13.15 Mt of monazite ore, 7.23 Mt of rare-earth oxide equivalent. It contains thorium, so only IREL may process it; that legal monopoly is both the asset and the ceiling on the whole chain.",
+   "importDep": "Domestic resource, restricted processor",
+   "concentration": "Monopoly by statute - IREL, a Department of Atomic Energy PSU",
+   "companies": []
+  },
+  {
+   "id": "separate",
+   "name": "Solvent-extraction separation to NdPr / Dy / Tb oxide",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Hundreds of mixer-settler stages in series separate chemically similar rare earths to 99.9% purity. IREL's Aluva division does this for light rare earths at 400-500 t/yr of NdPr; there is no commercial heavy-rare-earth train in India.",
+   "importDep": "Partial - light rare earths domestic, heavy rare earths imported",
+   "concentration": "Very high capital and know-how barrier; China dominates globally",
+   "companies": []
+  },
+  {
+   "id": "metallize",
+   "name": "Oxide-to-metal conversion (molten-salt electrolysis / calciothermic)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "NdPr oxide is converted to fluoride and electrolysed to metal, or reduced calciothermically, before alloying. NFTDC's molten-salt electrolysis route is the indigenous technology being transferred to Midwest; others licence abroad.",
+   "importDep": "Imported technology, increasingly domestic at pilot scale",
+   "concentration": "Few licensors worldwide; NFTDC is India's only indigenous route",
+   "companies": []
+  },
+  {
+   "id": "batmat",
+   "name": "Battery materials (CAM, AAM, electrolyte, separator, foil)",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The materials half of the lithium-ion cell, and about 65% of cell cost for cathode plus anode. India's cell ambitions (ACC PLI, 50 GWh target) sit on top of a material base of 7.98 ktpa CAM and 0.8 ktpa AAM - roughly 3-4% of the 2032 requirement - so cells assembled in India are Chinese cells with Indian labour.",
+   "importDep": "Very high - more than 90% of cathode and anode active material is processed in China; cell imports were Rs 41,667 crore in FY26, ~84% from China",
+   "concentration": "China 85-98% of global capacity across cathode, anode, separator and electrolyte",
+   "companies": [
+    {
+     "name": "Himadri Speciality Chemical",
+     "ticker": "NSE/BSE: HSCL",
+     "exposure": "direct",
+     "metrics": "200 MTPA anode plant commissioned 23 Apr 2026 (Rs 120 cr); LFP CAM 2,000 t targeted Q3 FY27 rising to 40,000 tpa by FY28 on ~Rs 1,125 cr capex; Rs 4,200 cr outlined for CAM; targeting ~$3 bn battery-chemicals revenue",
+     "evidence": "[REPORTED-T1] Earnings call 27 Apr 2026 and Q1FY27 call 16 Jul 2026; [REPORTED-T2] Motilal Oswal initiation 12 Nov 2026. Battery materials are pre-revenue and immaterial to FY26 earnings [REPORTED]. Quality flag: valuation context - 32x TTM at Rs 27,533 crore market cap on 2 Dec 2026 against a 10-year average one-year forward P/E of 30.6x (Motilal Oswal); a data point, not a recommendation."
+    },
+    {
+     "name": "Reliance Industries",
+     "ticker": "NSE/BSE: RELIANCE",
+     "exposure": "conglomerate",
+     "metrics": "Battery giga-factory ambition raised to 120 GWh and a new-energy materials platform; materials exposure is inside a conglomerate whose O2C business was 56% of FY24 revenue",
+     "evidence": "[REPORTED-T2] The Hindu BusinessLine 19 Jun 2026. Conglomerate: attributable weight of battery materials to consolidated financials is immaterial today [INFERENCE]."
+    }
+   ]
+  },
+  {
+   "id": "cam",
+   "name": "Cathode active material (LFP / NMC)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The single largest cost line in a cell and the one that decides chemistry. LFP dominates Indian plans because it is cheaper and safer; NMC is the energy-dense alternative. China holds 98% of LFP CAM production.",
+   "importDep": "Very high - domestic capacity 7.98 ktpa against 283-472 ktpa needed by 2032",
+   "concentration": "China ~98% of LFP CAM",
+   "companies": [],
+   "drill": {
+    "slug": "lfp-cathode-material-india",
+    "label": "Cathode active material (LFP / NMC)"
+   }
+  },
+  {
+   "id": "aam",
+   "name": "Anode active material (natural / synthetic graphite, hard carbon)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Graphite anode, made from natural flake or synthetic needle coke and pitch, graphitised above 2,800 degrees C. Domestic capacity 0.8 ktpa against 236 ktpa needed by 2032; China licenses anode technology and graphite exports.",
+   "importDep": "Very high - and the node most exposed to China's graphite licensing",
+   "concentration": "China dominates spherical graphite and synthetic anode",
+   "companies": [],
+   "drill": {
+    "slug": "graphite-anode-india",
+    "label": "Anode active material (natural / synthetic graphite, hard carbon)"
+   }
+  },
+  {
+   "id": "precursor",
+   "name": "Precursor & lithium salts (Li2CO3 / LiOH, FePO4, pCAM)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Refined lithium chemicals and the co-precipitated precursor that cathode is calcined from. India's lithium refining capacity is effectively zero, so even a domestic CAM plant imports its lithium - which is why the Rs 2,814 crore capex scheme targets two 30 kt lithium plants.",
+   "importDep": "Total for lithium - 18,200 t of lithium compounds imported in 2025 worth $1.2 bn, 68% from China, 24% from Chile",
+   "concentration": "China ~74% of lithium refining; Albemarle, SQM and Ganfeng dominate upstream",
+   "companies": []
+  },
+  {
+   "id": "electrolyte",
+   "name": "Electrolyte, LiPF6 / NaPF6 and additives",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Lithium hexafluorophosphate dissolved in carbonate solvents with additives; the only cell component Indian cell makers can currently buy locally at any scale, according to Epsilon's founder.",
+   "importDep": "Partial - some Indian electrolyte-salt capacity, most solvents imported",
+   "concentration": "Chinese and Japanese producers dominate; Indian capacity nascent",
+   "companies": []
+  },
+  {
+   "id": "separator",
+   "name": "Separator film",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "A microporous polyolefin membrane that prevents short circuits while passing lithium ions; a wet-process line is capital-heavy and India has no identified commercial capacity.",
+   "importDep": "Total",
+   "concentration": "China, Japan and Korea; very few global lines",
+   "companies": []
+  },
+  {
+   "id": "foil",
+   "name": "Copper and aluminium current-collector foil",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "6-8 micron copper foil and 10-15 micron aluminium foil. India has aluminium foil capacity but battery-grade copper foil is imported; the proposed Rs 12,000 crore component scheme lists copper foil explicitly.",
+   "importDep": "High for battery-grade copper foil",
+   "concentration": "Chinese foil makers hold most capacity",
+   "companies": []
+  },
+  {
+   "id": "semimat",
+   "name": "Semiconductor & electronics materials",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Everything a fab or OSAT consumes that is not the tool: gases, wet chemicals, photoresist, CMP slurry, sputtering targets, substrates, lead frames, moulding compounds. Over 90% is imported and domestic output is typically at parts-per-million purity against the parts-per-billion a device needs.",
+   "importDep": "Very high - over 90% of gases and chemicals imported; roughly 25 of the 40-50 gases a fab needs have no Indian supplier even after announced expansions",
+   "concentration": "Japan, US, Germany and China; very high concentration per material",
+   "companies": [
+    {
+     "name": "Linde India",
+     "ticker": "NSE/BSE: LINDEINDIA",
+     "exposure": "supplier",
+     "metrics": "Industrial and specialty gas supply to Indian electronics and semiconductor customers; part of the global Linde network that supplies fab-grade gases",
+     "evidence": "[REPORTED-T2] Company disclosures and sector coverage; specific semiconductor-grade volumes are not separately disclosed [UNAVAILABLE]. Mapped as supplier, not as a materials producer."
+    },
+    {
+     "name": "Hindustan Zinc",
+     "ticker": "NSE/BSE: HINDZINC",
+     "exposure": "indirect",
+     "metrics": "10 Mtpa tailings reprocessing plant to recover zinc, lead, silver and germanium, targeted in about two years; EOI in Sep 2026 seeking partners for germanium, gallium, antimony and REEs",
+     "evidence": "[REPORTED-T2] The Hindu BusinessLine 20 Oct 2026; HZL EOI dated 24 Sep 2026. Germanium is a by-product optionality inside a zinc major - minor segment [INFERENCE]."
+    },
+    {
+     "name": "Vedanta",
+     "ticker": "NSE/BSE: VEDL",
+     "exposure": "indirect",
+     "metrics": "Parent of Hindustan Zinc; group critical-minerals portfolio spans germanium recovery from tailings and neodymium from monazite",
+     "evidence": "[REPORTED-T2] Livemint 17 Nov 2026. Minor segment [INFERENCE]."
+    }
+   ]
+  },
+  {
+   "id": "gallium",
+   "name": "Gallium (99.99%)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "A by-product of alumina refining, recovered from Bayer-process liquor by ion exchange or solvent extraction; used in GaN and GaAs compound semiconductors, RF, power electronics, LEDs and solar. NALCO's 10-20 t/yr Damanjodi pilot is India's first plant; global supply is a Chinese by-product market of a few hundred tonnes.",
+   "importDep": "Total today - the pilot is India's only capacity",
+   "concentration": "China holds the overwhelming majority of refined gallium",
+   "companies": [
+    {
+     "name": "NALCO",
+     "ticker": "NSE/BSE: NATIONALUM",
+     "exposure": "direct",
+     "metrics": "India's first gallium recovery plant at Damanjodi with BARC and the Heavy Water Board: ion-exchange process, 10-20 t/yr of 99.99% gallium, construction started 20 Nov 2025, commissioning targeted Nov 2026 after a one-to-two-month slip; Rs 1,500-2,000 cr planned across red mud and fly ash recovery",
+     "evidence": "[REPORTED-T2] Business Standard 13 Nov 2026; Times of India 13 Nov 2026; Financial Express 20 Jan 2026; [REPORTED-T3] CENJOWS Aug 2026. Immaterial to NALCO's revenue at 10-20 t/yr [INFERENCE]."
+    }
+   ],
+   "drill": {
+    "slug": "gallium-germanium-india",
+    "label": "Gallium (99.99%)"
+   }
+  },
+  {
+   "id": "germanium",
+   "name": "Germanium",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Recovered from zinc smelting residues and coal fly ash; used in infrared optics, fibre-optic tetrachloride, satellite solar cells and SiGe. India has no primary germanium production; HZL's tailings plant is the first serious attempt.",
+   "importDep": "Total - no primary production",
+   "concentration": "China the largest producer; Belgium and Canada also refine",
+   "companies": [],
+   "drill": {
+    "slug": "gallium-germanium-india",
+    "label": "Germanium"
+   }
+  },
+  {
+   "id": "targets",
+   "name": "Sputtering targets (Cu, W, Ti, Al) and high-purity metals",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "The consumable a PVD tool erodes onto a wafer; needs 5N-6N purity, fine grain and a bond to a backing plate. Semicon 2.0 names copper and tungsten targets explicitly as an incentive category.",
+   "importDep": "Total - no Indian fab-grade target producer",
+   "concentration": "Japanese, German and US refiners; Chinese capacity growing",
+   "companies": []
+  },
+  {
+   "id": "photoresist",
+   "name": "Photoresist, developers & lithography materials",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Light-sensitive polymer applied before exposure; the most technology-gated chemical in the fab and the one most concentrated in Japan. Semicon 2.0 extends 30% capex support to photoresist plants above a Rs 50 crore investment threshold.",
+   "importDep": "Total - no Indian production at any node",
+   "concentration": "JSR, Tokyo Ohka, Shin-Etsu, Fujifilm dominate; China scaling",
+   "companies": []
+  },
+  {
+   "id": "sicgan",
+   "name": "SiC / GaN substrates and epitaxy",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Wide-bandgap substrates for power and RF devices; crystal growth is slow and defect-sensitive. Semicon 2.0 funds SiC boules and substrates; India has research capacity but no commercial boule line.",
+   "importDep": "Total",
+   "concentration": "Wolfspeed, Coherent, SiCrystal, Chinese growers",
+   "companies": []
+  },
+  {
+   "id": "specgas",
+   "name": "Fab-grade specialty gases (NF3, silane, BCl3, SF6, high-purity N2/Ar/H2)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "A fab needs 40-50 gases at ppb purity with uninterrupted supply and full analysis and audit capability. INOX Air Products makes about 12 and is adding 10; about 25 remain import-only. Its Rs 500 crore electronic specialty gas hub at Dholera is aimed at Tata Electronics' fab.",
+   "importDep": "Very high - over 90% imported",
+   "concentration": "Air Liquide, Linde, Air Products, Taiyo Nippon Sanso; Chinese suppliers for some fluorinated gases",
+   "companies": [],
+   "drill": {
+    "slug": "semiconductor-gases-chemicals-india",
+    "label": "Fab-grade specialty gases (NF3, silane, BCl3, SF6, high-purity N2/Ar/H2)"
+   }
+  },
+  {
+   "id": "wetcmp",
+   "name": "Wet chemicals & CMP slurry",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "CMOS-grade acids, bases and solvents (IPA, acetone, TMAH) and the abrasive slurry used in chemical-mechanical polishing. Domestic producers exist at industrial grade; the gap is the ppb-level specification and the qualification.",
+   "importDep": "High",
+   "concentration": "BASF, Entegris, Fujimi, Cabot and Chinese suppliers",
+   "companies": []
+  },
+  {
+   "id": "quartz",
+   "name": "High-purity quartz, graphite and consumable parts",
+   "level": 2,
+   "priority": "low",
+   "bottleneck": false,
+   "fn": "Crucibles, tubes and graphite susceptors consumed by crystal growth and diffusion furnaces. A recurring consumable rather than a capex item, and largely imported.",
+   "importDep": "High",
+   "concentration": "Heraeus, Momentive, SGL, Toyo Tanso",
+   "companies": []
+  },
+  {
+   "id": "structmat",
+   "name": "Structural advanced materials (carbon fibre, superalloys, tungsten)",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "The materials that make things lighter or hotter-capable: carbon fibre and CFRP, nickel and cobalt superalloys, titanium, tungsten and hard materials. India imports essentially all carbon fibre and most aerospace-grade superalloy, and Reliance's Hazira project is the first domestic carbon fibre line.",
+   "importDep": "High - the entire carbon fibre demand is imported today",
+   "concentration": "Toray, Teijin, Mitsubishi (carbon fibre); PCC, Carpenter, ATI (superalloys)",
+   "companies": [
+    {
+     "name": "Reliance Industries",
+     "ticker": "NSE/BSE: RELIANCE",
+     "exposure": "direct",
+     "metrics": "India's first carbon fibre plant at Hazira, 20,000 MTPA planned in phases, acrylonitrile feedstock; first 3,900 TPA line under Reliance Chemicals and Materials with commercial operations indicated from April 2026 and described as 'on track' in June 2026",
+     "evidence": "[REPORTED-T1] CARE Ratings rationale 12 Dec 2024 (3,900 TPA, part of a Rs 16,350 crore PVC plus carbon fibre programme); [REPORTED-T2] RIL New Energy materials page; Nuvama 20 Jun 2026. Commissioning of qualified fibre not confirmed - [LIVE] fact. Minor segment of consolidated revenue [INFERENCE]."
+    },
+    {
+     "name": "Mishra Dhatu Nigam",
+     "ticker": "NSE/BSE: MIDHANI",
+     "exposure": "direct",
+     "metrics": "Special steels, nickel and cobalt superalloys, titanium and molybdenum products for defence, space and aerospace - the closest listed proxy for metallurgical advanced materials",
+     "evidence": "[REPORTED-T1] Company disclosures and annual report; [REPORTED-T2] sector coverage. Revenue is dominated by defence and space alloy supply, so this is a genuine direct exposure to the superalloy node."
+    }
+   ]
+  },
+  {
+   "id": "carbonfibre",
+   "name": "Carbon fibre (PAN precursor → carbonisation)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Acrylonitrile is polymerised to PAN, spun, oxidised at 200-300 degrees C and carbonised at 1,000-1,500 degrees C (higher for aerospace grades). Qualification, not capacity, is the barrier: a defence or aerospace programme takes years to swap a qualified Toray grade.",
+   "importDep": "Total today - every tonne consumed in India is imported",
+   "concentration": "Toray, Teijin, Mitsubishi and a fast-growing Chinese industry that now makes roughly half the world's carbon fibre",
+   "companies": []
+  },
+  {
+   "id": "superalloy",
+   "name": "Nickel / cobalt superalloys & titanium",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Vacuum-melted and remelted alloys for turbine discs, blades, rocket hardware and surgical implants. India has defence-qualified capacity at MIDHANI and some private forging, but zero-duty imports of nickel-based superalloy bars are cited by NITI Aayog as undercutting domestic investment.",
+   "importDep": "Partial - domestic defence-grade capacity exists, commercial grades imported",
+   "concentration": "Precision castings and powder alloys concentrated in the US and Europe",
+   "companies": []
+  },
+  {
+   "id": "tungsten",
+   "name": "Tungsten & hard materials",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Tungsten carbide for cutting tools and wear parts, plus tungsten heavy alloys for defence. China licenses tungsten exports; India imports most of its tungsten concentrate and powder and converts domestically into carbide tools.",
+   "importDep": "High - concentrate and powder imported, carbide conversion domestic",
+   "concentration": "China dominant in tungsten mining, refining and export licensing",
+   "companies": []
+  },
+  {
+   "id": "recycle",
+   "name": "Recovery & recycling (secondary sources)",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "The only supply chain India can enter without a mine: end-of-life magnets, battery black mass, e-waste, mine tailings, red mud and fly ash. Incentivised by a Rs 1,500 crore scheme notified on 2 October 2025, with guidelines for recovery from overburden, tailings and red mud issued 14 November 2025.",
+   "importDep": "Not applicable - this node substitutes imports",
+   "concentration": "Fragmented; the listed universe has almost no exposure",
+   "companies": [],
+   "drill": {
+    "slug": "battery-recycling-india",
+    "label": "Recovery & recycling (secondary sources)"
+   }
+  },
+  {
+   "id": "emagnet",
+   "name": "End-of-life magnets & swarf → oxide",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Hydrogen-decrepitated scrap, grinding swarf and end-of-life magnets are re-oxidised or re-melted to recover NdPr and Dy. The shortest route to non-mined heavy rare earths, and the one that matters most for a country with no Dy or Tb separation.",
+   "importDep": "Substitutes imports",
+   "concentration": "Early-stage globally; a handful of recyclers",
+   "companies": []
+  },
+  {
+   "id": "battery_recycle",
+   "name": "Battery black mass & hydrometallurgy",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Shredded cells become black mass, from which lithium, nickel, cobalt and manganese are leached and re-sold as salts. India has informal collection and a few formal players; the Rs 1,500 crore scheme is aimed squarely here.",
+   "importDep": "Substitutes imports",
+   "concentration": "Attero, Lohum, Epsilon and a long tail of informal collectors (all unlisted)",
+   "companies": []
+  },
+  {
+   "id": "tailings",
+   "name": "Tailings, red mud & fly-ash recovery",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "HZL's 10 Mtpa tailings plant for zinc, lead, silver and germanium; NALCO's Rs 1,500-2,000 crore plan for gallium, iron, alumina and REEs from red mud and fly ash. Waste streams as ore - the cheapest feedstock India has, but unproven at scale.",
+   "importDep": "Substitutes imports",
+   "concentration": "Two large incumbents plus CSIR-IMMT and BARC technology",
+   "companies": []
+  },
+  {
+   "id": "equip",
+   "name": "Materials-processing equipment & turnkey lines",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The hidden import inside every domestic plant: jet mills, aligning presses, grain-boundary-diffusion lines, graphitisation furnaces, solvent-extraction trains, calciners, gas cabinets and cleanroom systems. Capability is no longer zero - Lakshmi Vacuum builds strip-casting and vacuum-sintering furnaces in Bengaluru and MAGTRANS Systems integrates whole lines from Hyderabad - but the jet mill, press and diffusion line are still imported, and ULVAC quotes over 24 months for standard delivery. Semicon 2.0 funds equipment manufacture for the first time (30% capex, Rs 300 crore minimum investment).",
+   "importDep": "High but no longer total - the two core furnaces can be bought in India; jet mills, presses, diffusion lines and fab equipment are imported, and China licenses cell-making equipment",
+   "concentration": "Chinese, Japanese, German and Italian specialists; two Indian furnace builders and one Indian integrator, none at scale",
+   "companies": [
+    {
+     "name": "Larsen & Toubro",
+     "ticker": "NSE/BSE: LT",
+     "exposure": "supplier",
+     "metrics": "EPC and plant construction capability for materials plants; bid for a REPM slot in Aug 2026 and was not among the four awardees",
+     "evidence": "[REPORTED-T2] Fortune India 13 Aug 2026 (bidder list); ET 19 Nov 2026 (awardees). Mapped as a construction supplier, not an equipment OEM. Domestic equipment capability now includes Lakshmi Vacuum (Bengaluru; vacuum strip-casting and sintering furnaces built in India) and MAGTRANS Systems (Hyderabad; line integration on imported furnaces). [REPORTED-T3] vendor disclosures, Nov 2026 - published by the suppliers, not independently audited."
+    }
+   ],
+   "drill": {
+    "slug": "magnet-line-equipment-india",
+    "label": "Materials-processing equipment & turnkey lines"
+   }
+  },
+  {
+   "id": "hydromet",
+   "name": "Solvent-extraction & hydrometallurgical plants",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Mixer-settlers, pulsed columns, centrifuges and the instrumentation that runs them - the plant behind every separation and recycling step. Engineering is available in India; the high-performance internals and control systems are imported.",
+   "importDep": "Partial",
+   "concentration": "Specialist licensors in China, France, Australia and Japan",
+   "companies": []
+  },
+  {
+   "id": "furnaces",
+   "name": "Vacuum, graphitisation and calcination furnaces",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Vacuum sintering for magnets, 2,800 degrees C graphitisation for anode, rotary and roller-hearth kilns for cathode. Furnace lead times and temperature uniformity are the physical bottleneck in ramping any of the three chains.",
+   "importDep": "Very high",
+   "concentration": "Chinese and German furnace makers; a few Indian industrial furnace builders at lower specification",
+   "companies": []
+  },
+  {
+   "id": "testing",
+   "name": "Testing, certification & qualification",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Qualification is a clock: magnet samples move through four validation stages over 1.5-2 years before an OEM releases a part; aerospace and defence grades take longer; fab materials need ppb-level GDMS and ICP-MS plus a customer audit. Testing capacity is thin and mostly CSIR and government hosted.",
+   "importDep": "Partial - equipment imported, some institutional capacity domestic",
+   "concentration": "Concentrated in a few accredited labs",
+   "companies": []
+  },
+  {
+   "id": "magnet_test",
+   "name": "Magnetic characterisation & high-temperature testing",
+   "level": 2,
+   "priority": "low",
+   "bottleneck": false,
+   "fn": "BH tracers, Helmholtz coils, high-temperature flux measurement and irreversible-loss testing at 150-200 degrees C - the tests an EV or wind customer will demand before qualification.",
+   "importDep": "Equipment imported",
+   "concentration": "Few accredited labs in India",
+   "companies": []
+  },
+  {
+   "id": "certify",
+   "name": "Standards, certification & customer qualification",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "BIS and IS standards for magnets, IATF 16949 for automotive supply, AS9100 for aerospace, SEMI standards and fab audits for materials. Certification is where a plant's output becomes sellable, and where the timeline from commissioning to revenue is actually set.",
+   "importDep": "Regulatory, not physical",
+   "concentration": "BIS, SEMI, IATF and OEM-specific qualification lists",
+   "companies": []
+  },
+  {
+   "id": "policy",
+   "name": "Policy, incentive & offtake architecture",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "In a pre-commercial industry the scheme is a node in the value chain: it decides which technology gets built, at what scale, and who captures the margin. Rs 16,300 crore NCMM, Rs 7,280 crore REPM, Rs 2,814 crore lithium and nickel processing capex, Rs 1,500 crore recycling, Rs 12,000 crore battery components in consultation, and Semicon 2.0 for materials and gases.",
+   "importDep": "Not applicable",
+   "concentration": "Single-buyer policy concentration - one ministry per chain",
+   "companies": []
+  },
+  {
+   "id": "ncmm",
+   "name": "National Critical Mineral Mission & auction pipeline",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Rs 16,300 crore to FY31 (Rs 2,600 crore budgetary) targeting 1,200 exploration projects, 50 overseas mines, 4 processing parks, 5 stockpiles, 1,000 patents and 10,000 skilled workers. 56 critical-mineral blocks and 11 exploration-licence blocks auctioned; KABIL holds five lithium brine blocks in Catamarca, Argentina.",
+   "importDep": "Not applicable",
+   "concentration": "Central government, Ministry of Mines",
+   "companies": []
+  },
+  {
+   "id": "schemes",
+   "name": "Scheme mechanics: REPM, processing capex, recycling, components, Semicon 2.0",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "The four mechanics that matter: a sales-linked incentive at Rs 243-505/kg plus up to Rs 150 crore capital subsidy per magnet plant; 30% capex support for two 30 kt lithium and two nickel plants (approved 4 Nov 2026); Rs 1,500 crore for recycling; and 30% capex for materials plants above Rs 50 crore under Semicon 2.0. A Rs 12,000 crore battery-component scheme is in inter-ministerial consultation, with industry asking for up to 50% capex support.",
+   "importDep": "Not applicable",
+   "concentration": "Five separate ministries administer five separate schemes",
+   "companies": []
+  },
+  {
+   "id": "kabil",
+   "name": "Overseas asset acquisition (KABIL)",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Khanij Bidesh India - a joint venture of NALCO, Hindustan Copper and MECL - holds an exploration and development agreement for five lithium brine blocks covering 15,703 hectares in Catamarca, Argentina, and is the vehicle for the NCMM's 50-overseas-mine target.",
+   "importDep": "Not applicable - this node buys the import away",
+   "concentration": "Single state vehicle",
+   "companies": []
+  }
+ ],
+ "matrix": {
+  "columns": [
+   {
+    "id": "repm",
+    "short": "Magnets"
+   },
+   {
+    "id": "reemid",
+    "short": "RE oxide"
+   },
+   {
+    "id": "cam",
+    "short": "CAM"
+   },
+   {
+    "id": "aam",
+    "short": "AAM"
+   },
+   {
+    "id": "gallium",
+    "short": "Gallium"
+   },
+   {
+    "id": "germanium",
+    "short": "Ge"
+   },
+   {
+    "id": "semimat",
+    "short": "Semi mat."
+   },
+   {
+    "id": "carbonfibre",
+    "short": "Carbon fibre"
+   },
+   {
+    "id": "superalloy",
+    "short": "Alloys"
+   },
+   {
+    "id": "recycle",
+    "short": "Recycle"
+   }
   ],
-  "drill_downs": [
-    {
-      "slug": "ndfeb-magnets-india",
-      "label": "Sintered NdFeB Magnets — India (the magnet line and its feedstock, in full)"
-    },
-    {
-      "slug": "rare-earth-separation-india",
-      "label": "Rare Earth Separation & Oxide Refining — India (monazite to separated oxide)"
-    },
-    {
-      "slug": "lfp-cathode-material-india",
-      "label": "LFP Cathode Active Material — India (the cathode half of cell materials)"
-    },
-    {
-      "slug": "graphite-anode-india",
-      "label": "Graphite Anode Material — India (the anode half, and graphitisation energy)"
-    },
-    {
-      "slug": "gallium-germanium-india",
-      "label": "Gallium & Germanium Recovery — India (by-product metals from alumina, zinc and ash)"
-    },
-    {
-      "slug": "semiconductor-gases-chemicals-india",
-      "label": "Semiconductor Gases & Wet Chemicals — India (the fab's consumable layer)"
-    },
-    {
-      "slug": "battery-recycling-india",
-      "label": "Battery & Magnet Recycling — India (the only non-mined supply route)"
-    },
-    {
-      "slug": "magnet-line-equipment-india",
-      "label": "Magnet & Materials Process Equipment — India (the machines every plant buys)"
+  "rows": [
+   {
+    "name": "Midwest Energy",
+    "cells": {
+     "repm": "D",
+     "reemid": "-",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "-"
     }
+   },
+   {
+    "name": "Coal India",
+    "cells": {
+     "repm": "C",
+     "reemid": "-",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "-"
+    }
+   },
+   {
+    "name": "Himadri Speciality Chemical",
+    "cells": {
+     "repm": "-",
+     "reemid": "-",
+     "cam": "D",
+     "aam": "D",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "-"
+    }
+   },
+   {
+    "name": "Reliance Industries",
+    "cells": {
+     "repm": "-",
+     "reemid": "-",
+     "cam": "C",
+     "aam": "C",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "D",
+     "superalloy": "-",
+     "recycle": "-"
+    }
+   },
+   {
+    "name": "Vedanta",
+    "cells": {
+     "repm": "-",
+     "reemid": "I",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "I",
+     "germanium": "I",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "I"
+    }
+   },
+   {
+    "name": "Hindustan Zinc",
+    "cells": {
+     "repm": "-",
+     "reemid": "-",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "I",
+     "germanium": "I",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "I"
+    }
+   },
+   {
+    "name": "NALCO",
+    "cells": {
+     "repm": "-",
+     "reemid": "I",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "D",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "I"
+    }
+   },
+   {
+    "name": "Hindustan Copper",
+    "cells": {
+     "repm": "-",
+     "reemid": "I",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "-"
+    }
+   },
+   {
+    "name": "Mishra Dhatu Nigam",
+    "cells": {
+     "repm": "-",
+     "reemid": "-",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "D",
+     "recycle": "-"
+    }
+   },
+   {
+    "name": "Linde India",
+    "cells": {
+     "repm": "-",
+     "reemid": "-",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "S",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "-"
+    }
+   },
+   {
+    "name": "Larsen & Toubro",
+    "cells": {
+     "repm": "-",
+     "reemid": "-",
+     "cam": "-",
+     "aam": "-",
+     "gallium": "-",
+     "germanium": "-",
+     "semimat": "-",
+     "carbonfibre": "-",
+     "superalloy": "-",
+     "recycle": "S"
+    }
+   }
   ]
+ },
+ "bottlenecks": [
+  {
+   "title": "NdPr oxide - the 400-500 tonne ceiling that decides the magnet scheme",
+   "risk": "IREL produces 400-500 t/yr of NdPr oxide and holds about 500 t of inventory, enough for roughly 1,200-1,500 t of magnets against a 6,000 t scheme. Its own EOI of 23 February 2026 sought 1,000 t of NdPr oxide, 300 t of Dy oxide, 200 t of Tb oxide and 5,000 t of monazite from external suppliers - the state monopoly is importing its own feedstock. India's domestic raw-material self-sufficiency for the scheme is about 25%. Resilience: YEARS, because monazite processing is capped by the Atomic Energy Act and a new separation train is a multi-year build.",
+   "oppTitle": "Separation capacity is a smaller, faster bet than magnet capacity",
+   "opp": "Six thousand tonnes of magnet capacity has been awarded; the oxide to feed it has not. A 2,000 t/yr NdPr separation train, a heavy-rare-earth train for Dy and Tb, or a monazite-to-chloride expansion at OSCOM is smaller in capital than a magnet line and sells into a captive, policy-protected buyer with no alternative. The Rs 2,814 crore processing capex scheme and the NCMM's four processing parks are the funding routes, and IREL's supplier EOI is the fastest entry point for a private separation partner."
+  },
+  {
+   "title": "No heavy rare earths, and no way to buy them cheaply",
+   "risk": "India's coastal sands are light-rare-earth dominant. Dysprosium and terbium - required for EV, wind and defence-grade coercivity - have no commercial Indian separation and no economically extractable domestic reserve. China licenses seven medium and heavy rare earths for every destination since April 2025, and the October 2025 package that would tighten this further is suspended only to 10 January 2027. Resilience: STRUCTURAL without imports; YEARS even with a recycling route.",
+   "oppTitle": "Grain-boundary diffusion and magnet recycling are the workarounds that create markets",
+   "opp": "Two technologies reduce or remove the heavy-rare-earth requirement: grain-boundary diffusion, which uses 50-70% less Dy/Tb for the same coercivity, and magnet-to-magnet recycling, which recovers Dy and Tb from swarf and end-of-life magnets. Both are cheaper to build than a separation train and both are eligible under the Rs 1,500 crore recycling scheme. A recycler that can supply diffused or recycled-heavy-RE magnets to an Indian EV or wind OEM is selling the one input nobody else can source."
+  },
+  {
+   "title": "Lithium, cobalt and nickel - 100% imported, with zero refining",
+   "risk": "India is fully import-dependent for all three battery minerals and has effectively zero lithium refining; domestic cobalt refining is about 2,060 t/yr. China refines ~74% of lithium, ~80% of cobalt and holds 98% of LFP cathode material. The Rs 2,814 crore scheme approved on 4 November 2026 funds two lithium and two nickel plants at 30 kt minimum each, which is a start against a 2032 requirement measured in hundreds of kilotonnes. Resilience: STRUCTURAL - there is no Indian ore to substitute.",
+   "oppTitle": "Refining is the node that unlocks everything downstream of it",
+   "opp": "A 30 kt lithium refinery is the gateway asset: with it, a CAM plant can claim domestic value addition, which is the condition the ACC scheme's 60% DVA test actually enforces. Thirty percent capex support is already notified, overseas feedstock is available from Argentina (KABIL), Australia and Chile, and the first plant to commission sets the reference price for every Indian cathode maker. The same logic applies to nickel and to precursor."
+  },
+  {
+   "title": "Battery materials - a 3-4% capacity base and a 235-425% capex penalty",
+   "risk": "7.98 ktpa of CAM and 0.8 ktpa of AAM exist against 283-472 ktpa and 236 ktpa needed by 2032. Indian CAM plant capex is 235% higher than China's and AAM capex 425% higher; production costs run 18-61% above landed Chinese prices. The ACC scheme has commissioned 1.4 GWh of a 50 GWh target and had disbursed no incentive as of February 2026 because domestic value addition was not met. Resilience: YEARS.",
+   "oppTitle": "The Rs 12,000 crore component scheme is the first policy aimed at the actual problem",
+   "opp": "Cell incentives without component incentives produced assembly, not manufacturing - Himadri's CMD says it plainly: without raw-material components 'you will still be an assembler'. A component scheme at up to 50% capex support changes the arithmetic on a 235-425% capex gap in a way the cell PLI never did. Whoever commissions CAM or AAM capacity before the scheme's first disbursement window captures both the subsidy and the DVA premium that every Indian cell maker must now pay for."
+  },
+  {
+   "title": "Semiconductor materials - ppm purity against a ppb requirement",
+   "risk": "Over 90% of fab gases and chemicals are imported. Domestic producers make industrial-grade material at parts-per-million purity; a fab needs parts-per-billion plus full trace analysis, audit and uninterrupted supply. INOX Air Products makes about 12 of the 40-50 gases required, is adding 10, and says roughly 25 will still be import-only; it also says it has received 'zero' support under ISM 1.0. Resilience: YEARS, because qualification of a new chemical supplier at a fab is itself a 12-24 month process.",
+   "oppTitle": "Semicon 2.0 turns the missing supplier into an eligible project",
+   "opp": "Semicon 2.0, approved in July 2026, for the first time incentivises materials, chemicals and gases - 30% of capex on a Rs 50 crore minimum investment for raw materials, plus a PLI of 2-10% of BoM value sourced domestically for five years from FY29. With Tata Electronics anchoring demand at Dholera and a 363-acre vendor park being built beside it, a gas or wet-chemical plant with a binding offtake is now a bankable project rather than a speculative one. The unserved list - roughly 25 gases - is the target list."
+  },
+  {
+   "title": "China's two January 2027 deadlines",
+   "risk": "China requires an export licence for gallium, germanium, graphite, antimony, tungsten, tellurium, bismuth, molybdenum, indium and seven medium/heavy rare earths for every destination. The October 2025 rare-earth package is suspended only to 10 January 2027 and the US-specific gallium, germanium, antimony and superhard-materials ban only to 27 January 2027. A licence is not a ban but it is a delay, and reported delays run from weeks to about three months - which for a running line is a shortage. Resilience: WEEKS to decide, MONTHS to absorb.",
+   "oppTitle": "Every deadline is a purchase order for a non-Chinese qualified source",
+   "opp": "Two dated deadlines in eight weeks convert 'we should localise' into a procurement decision. Buyers who must hold safety stock anyway will pay a premium for a qualified non-Chinese supplier of gallium, germanium, magnet or graphite - which is exactly the product NALCO's gallium plant, HZL's germanium tailings project and the four REPM awardees will have. The opportunity is not to beat Chinese cost; it is to be the qualified alternative that a purchasing team is forced to open a file on."
+  }
+ ],
+ "valuePools": [
+  {
+   "name": "Midstream conversion (oxide→metal→magnet; precursor→CAM/AAM)",
+   "share": 30,
+   "note": "The largest pool in the system by revenue and the one that leaves the country almost entirely: 100% of sintered NdFeB and roughly 90% of battery active material are imported. The REPM scheme's Rs 6,450 crore of sales-linked incentive and the proposed Rs 12,000 crore component scheme both exist to pull this pool onshore. Shares here are of the addressable pool at 2030 volumes, not of today's operating profit [DERIVED].",
+   "leaks": true
+  },
+  {
+   "name": "Semiconductor-grade materials, gases and chemicals",
+   "share": 20,
+   "note": "The pool with the least domestic competition: no listed Indian producer of photoresist, sputtering targets, SiC substrates or fab-grade gases exists, so this is a greenfield invitation rather than a fight. Semicon 2.0 pays 30% of capex and a 2-10% BoM-linked PLI from FY29. The constraint is customer qualification, not capital.",
+   "leaks": true
+  },
+  {
+   "name": "Feedstock, separation and refining (NdPr/Dy/Tb oxide, lithium and nickel salts)",
+   "share": 14,
+   "note": "Partly Indian through IREL's statutory monopoly, but capped at 400-500 t/yr of NdPr oxide and with no heavy-rare-earth train. Lithium and nickel refining are zero and are the target of the Rs 2,814 crore capex scheme approved on 4 November 2026. Whoever adds separation capacity sells into a captive buyer with no alternative.",
+   "leaks": true
+  },
+  {
+   "name": "Equipment and turnkey lines",
+   "share": 13,
+   "note": "The hidden leak: even a fully Indian plant imports its strip caster, jet mill, sintering and graphitisation furnaces, gas cabinets and solvent-extraction internals. China licenses cell-making equipment, which turns a capital purchase into a policy exposure. Semicon 2.0's equipment pillar (30% capex, Rs 300 crore minimum) is the first policy aimed at this pool.",
+   "leaks": true
+  },
+  {
+   "name": "Incentive capture (REPM sales-linked, capital subsidy, processing capex, recycling)",
+   "share": 10,
+   "note": "For the next five years a meaningful share of the industry's cash flow is a government transfer: Rs 6,450 crore of magnet sales incentive at Rs 243-505/kg, up to Rs 150 crore of capital subsidy per beneficiary, 30% capex on lithium and nickel plants, Rs 1,500 crore for recycling. It accrues to whoever commissions first, and it is the reason a project that is uneconomic at Chinese prices can still be funded.",
+   "leaks": false
+  },
+  {
+   "name": "Recovery and secondary materials (black mass, magnets, tailings)",
+   "share": 8,
+   "note": "The one pool that needs no mine. HZL's 10 Mtpa tailings plant targets germanium; NALCO plans Rs 1,500-2,000 crore across red mud and fly ash; battery black mass is incentivised by the Rs 1,500 crore scheme. All pre-revenue, all import-substituting, and the only route to non-mined dysprosium and terbium in India.",
+   "leaks": false
+  },
+  {
+   "name": "Structural advanced materials (carbon fibre, superalloys, tungsten)",
+   "share": 5,
+   "note": "Small today because the volumes are small, but strategically the most defensible: Reliance's Hazira line is the first Indian carbon fibre plant, MIDHANI already supplies defence-qualified superalloy, and qualification barriers protect whoever gets there first. The risk is that qualification takes longer than the capital cycle.",
+   "leaks": true
+  }
+ ],
+ "scores": {
+  "economics": 2,
+  "opportunity": 4,
+  "competitive": 2,
+  "value_chain": 2,
+  "capital": 2,
+  "technology": 3,
+  "cycle": 4,
+  "valuation": 2,
+  "risk": 2
+ },
+ "scoreBasis": {
+  "economics": "Returns are structurally negative before subsidy. Indian CAM production costs 18-61% above landed Chinese prices and CAM/AAM plant capex is 235%/425% higher (NETRA-IIT Madras, Nov 2026); the only commissioned magnet plant cost Rs 250 crore for 500 t/yr and its first output is expected to cost 20-25% more than Chinese imports. 2, not 3: the industry's largest cost lines - feedstock, equipment and technology - are all imported and priced by a foreign oligopoly, so scale does not improve the margin until the midstream exists.",
+  "opportunity": "Demand is measured and policy-underwritten: REPM demand 8,220 t by 2030 from about 4,000-5,000 t today (PIB 21 Jul 2026); battery demand 33 GWh in 2025 to 236 GWh in 2032 (NETRA); CAM requirement 283-472 ktpa by 2032 against 7.98 ktpa today; semiconductor materials over 90% imported into a market projected above $100 bn by 2030. 4, not 5: the volume is certain but the domestic capture is conditional on schemes that have disbursed almost nothing so far - ACC PLI paid zero as of February 2026.",
+  "competitive": "Upstream is a statutory monopoly (IREL) and downstream is a Chinese near-monopoly (91% of separation, 92-94% of NdFeB, 98% of LFP CAM), but the Indian midstream that sits between them is fragmented before it exists: 20 bidders for 5 magnet slots, four awardees with one plant standing, and a CAM/AAM base of three or four pilot-scale players. 2, not 3: a protected but sub-scale entrant base means no pricing power against imports and no consolidation yet.",
+  "value_chain": "India holds the ore and the demand but not the conversion: 767 Mt of mapped rare-earth resources and 400-500 t/yr of NdPr separation against ~2,000 t needed; zero lithium refining; 7.98 ktpa CAM against 283-472 ktpa; no fab-grade chemicals at ppb purity. 2, not 3: the missing node is the same one in all three chains, and it is the most capital- and know-how-intensive step in each.",
+  "capital": "Capital intensity is high and largely debt-funded: Midwest expects about 65% debt on its first two magnet phases (Business Standard 29 Nov 2026); Reliance's carbon fibre line sits inside a Rs 16,350 crore programme; a 30 kt lithium plant is the minimum ticket under the Rs 2,814 crore scheme. 2, not 3: schemes cover 30% of capex at best, and working capital is heavy because feedstock is imported on foreign terms while customers demand 1.5-2 year qualification.",
+  "technology": "Genuinely mixed, and better than the rest of the scorecard: indigenous technology exists in pockets - BARC and the Heavy Water Board's ion-exchange gallium process, NFTDC's molten-salt electrolysis metallisation, Himadri's fully in-house anode and pitch route, CSIR-IMMT's red-mud work. But magnets need licensed turnkey lines, separators and photoresist are effectively closed, and no Indian OEM builds any of the process equipment. 3, not 2: India can own process technology in gallium, anode and recycling, and cannot yet in magnets or lithography materials.",
+  "cycle": "The policy cycle is at its peak and dated: four REPM letters of intent on 19 Nov 2026, the Rs 2,814 crore lithium and nickel capex scheme on 4 Nov 2026, a Rs 12,000 crore battery-component scheme in inter-ministerial consultation, Semicon 2.0 approved July 2026, and two Chinese licensing deadlines on 10 and 27 January 2027. 4, not 5: awards are not commissioning, and the first revenue from the magnet scheme is a January 2027 event at 500 t/yr.",
+  "valuation": "The listed exposure is priced for the theme rather than for the earnings: Himadri trades at about 32x TTM on a Rs 27,533 crore market cap (2 Dec 2026) against a ten-year average one-year forward P/E of 30.6x, and its battery materials are pre-revenue; Midwest listed only in October 2025 and is being valued on a 5,500 t/yr plan that reaches 500 t this year. 2, not 3: the sector's own industry P/E of about 49x and a wave of 2025-26 listings in adjacent materials themes leave little room for execution slippage. Data point only, not a recommendation.",
+  "risk": "Resilience is low on every axis: feedstock concentration in a single state monopoly, technology licensed from abroad, equipment imported, two Chinese licensing deadlines eight weeks out, qualification cycles of 1.5-2 years before revenue, and a policy layer split across five ministries. 2, not 1: the schemes are funded and notified, the ore is real, and the recycling route offers a genuine non-mined supply of heavy rare earths."
+ },
+ "scoreAsOf": "2026-12-03",
+ "footnote": "Phase 1 of a phased dissection. Scope INDIA, NSE/BSE listed universe, investment-research interest, breadth-first. Three sub-sectors are mapped as Level-1 systems - rare-earth permanent magnets, battery materials, semiconductor and electronic materials - plus structural advanced materials, recovery and the equipment, testing and policy layers. Data labels: [REPORTED-T1] regulatory, exchange and official statistics; [REPORTED-T2] established media and research houses; [REPORTED-T3] trade or analytical commentary; [DERIVED], [INFERENCE], [CONFLICTING DATA], [LIVE], [UNAVAILABLE] where marked. SCOPE DISCIPLINE: magnet import figures differ by an order of magnitude depending on whether HS-8505 (all permanent magnets, including ferrite) or NdFeB-specific demand is being counted, and critical-mineral import bills differ by a factor of fifteen between an all-minerals total and a selected-basket total - figures with different scopes are shown side by side and never added. Value-pool shares are of the addressable pool at 2030 volumes, not of today's operating profit, and are labelled [DERIVED]. Materiality threshold for the company map: a node counts as a company's business at 5% or more of revenue or EBITDA, or where a committed capacity is disclosed; everything below that is marked conglomerate or minor-segment. No [LIVE] figure in this entry should be reused without re-checking the two Chinese licensing deadlines of 10 and 27 January 2027.",
+ "related": [
+  {
+   "slug": "semiconductor-manufacturing-india",
+   "label": "Semiconductor Manufacturing — India (the fab that consumes the photoresist, CMP slurry, sputtering targets and specialty gases mapped here)"
+  },
+  {
+   "slug": "semiconductor-components-india",
+   "label": "Semiconductor Components — India (wafer fabrication, SiC substrates and the same materials chain seen from the device end)"
+  },
+  {
+   "slug": "sodium-ion-battery-india",
+   "label": "Sodium-ion Batteries — India (cathode active material, hard carbon anode and precursors — the alternative chemistry drawing on the same material base)"
+  },
+  {
+   "slug": "bess-india",
+   "label": "Battery Energy Storage Systems — India (the cathode, anode, separator and electrolyte node that this entry supplies)"
+  },
+  {
+   "slug": "cnc-machine-india",
+   "label": "CNC Machines — India (NdFeB magnets in servo motors and tungsten carbide, diamond and CBN powder — two nodes this entry supplies)"
+  },
+  {
+   "slug": "drones-india",
+   "label": "Drones — India (NdFeB magnets, drone-grade lithium cells and carbon fibre composites — three nodes this entry supplies)"
+  },
+  {
+   "slug": "optical-fibre-preform-india",
+   "label": "Optical Fibre Preform — India (germanium tetrachloride and germanium recovery, the same germanium node mapped here)"
+  }
+ ],
+ "drill_downs": [
+  {
+   "slug": "ndfeb-magnets-india",
+   "label": "Sintered NdFeB Magnets — India (the magnet line and its feedstock, in full)"
+  },
+  {
+   "slug": "rare-earth-separation-india",
+   "label": "Rare Earth Separation & Oxide Refining — India (monazite to separated oxide)"
+  },
+  {
+   "slug": "lfp-cathode-material-india",
+   "label": "LFP Cathode Active Material — India (the cathode half of cell materials)"
+  },
+  {
+   "slug": "graphite-anode-india",
+   "label": "Graphite Anode Material — India (the anode half, and graphitisation energy)"
+  },
+  {
+   "slug": "gallium-germanium-india",
+   "label": "Gallium & Germanium Recovery — India (by-product metals from alumina, zinc and ash)"
+  },
+  {
+   "slug": "semiconductor-gases-chemicals-india",
+   "label": "Semiconductor Gases & Wet Chemicals — India (the fab's consumable layer)"
+  },
+  {
+   "slug": "battery-recycling-india",
+   "label": "Battery Recycling - India (lead-acid and lithium-ion, the only non-mined supply route)"
+  },
+  {
+   "slug": "magnet-line-equipment-india",
+   "label": "Magnet & Materials Process Equipment — India (the machines every plant buys)"
+  }
+ ]
 }
