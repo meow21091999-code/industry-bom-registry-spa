@@ -1,0 +1,1412 @@
+{
+ "slug": "fertilisers-india",
+ "title": "Fertilisers, Phosphoric Acid & Potash",
+ "sector": "Agri-inputs & industrial chemicals",
+ "scope": "INDIA",
+ "analysis_date": "2026-12-04",
+ "universe": "INDIA — NSE / BSE listed, all exposures including minor conglomerate segments; players outside the universe shown as context",
+ "interest": "Investment research / company mapping",
+ "depth": "Breadth-first Phase 1",
+ "summary": "India is the world's second-largest fertiliser market and buys its nutrients twice: once as finished fertiliser and again, upstream, as the rock, acid, sulphur, gas and potash that make them. It mines almost none of the four inputs that matter — 100% of potash, 89% of rock phosphate, 50% of phosphoric acid and 76% of the gas behind urea are imported — so the industry is a conversion business sitting on an imported feedstock base, with a subsidy bill that reached a record ₹2.76 lakh crore requirement in FY27 against a ₹1.71 lakh crore budget. Consumption is 33.54 Mt of nutrients (FY26) growing about 2% a year; the investable growth is not volume but import substitution, where about 2 Mt of phosphatic capacity and 76.2 LMTPA of new urea capacity are being built.",
+ "metrics": [
+  {
+   "val": "33.54 Mt",
+   "label": "NUTRIENT CONSUMPTION · FY26 · N+P2O5+K2O",
+   "sub": "+1.9% YoY · N 22.59 · P2O5 8.61 · K2O 2.34 Mt · 72.64 Mt of product",
+   "tone": "gold",
+   "bullets": [
+    "FAI estimates FY26 nutrient consumption at 33.54 Mt, up 1.9%: N 22.59 Mt (+2.0%), P2O5 8.61 Mt (+2.6%), K2O 2.34 Mt (-1.9%). In product terms urea 39.64 Mt, DAP 9.40 Mt, MOP 2.26 Mt, SSP 5.53 Mt, NP/NPK 14.07 Mt and TSP 0.68 Mt, totalling 72.64 Mt (+2.7%). [REPORTED-T1] FAI Annual Report 2025-26 (September 2026), from DBT point-of-sale data.",
+    "The FY26 consumption figures are FAI estimates from DBT sales, not final government consumption data; the two have historically differed by 1-2%. [REPORTED-T1] FAI states this caveat explicitly.",
+    "Volume growth has been slow and lumpy: nutrients went 32.54 Mt (FY21) to 29.84 Mt (FY23) to 33.54 Mt (FY26), a 3-year CAGR of 4.0% but a 5-year CAGR of 0.6%. [CALCULATED] from Department of Fertilizers data in the Economic Survey statistical appendix and the FAI FY26 estimate.",
+    "Scope: nutrients consumed in Indian agriculture, all products, excluding industrial-grade urea and non-fertiliser potash. It is not a market value — subsidy-inclusive retail value is a different number."
+   ]
+  },
+  {
+   "val": "₹2.76 lakh cr",
+   "label": "FY27 SUBSIDY REQUIREMENT vs ₹1.71 LAKH CR BUDGET",
+   "sub": "ICRA estimate · FAI ₹2.5 lakh cr · P&K alone ₹1.02 lakh cr against ₹0.54 lakh cr budgeted",
+   "tone": "high",
+   "bullets": [
+    "ICRA's November 2026 sector report projects the FY27 fertiliser subsidy requirement at an all-time high ₹2.76 lakh crore against a budget estimate of ₹1.71 lakh crore, ₹1.05 lakh crore higher than budgeted; FAI's chairman put the outgo at about ₹2.50 lakh crore. [REPORTED-T2] ICRA Indian Fertiliser Industry, November 2026; Economic Times, 23 November 2026.",
+    "The Rabi 2026-27 NBS package approved on 11 November 2026 carries a tentative outlay of ₹62,370 crore, 64% above the ₹37,952 crore of Rabi 2025-26, with Kharif 2026 at ₹41,534 crore — P&K subsidy alone has crossed ₹1 lakh crore against a ₹54,000 crore allocation. [REPORTED-T1] PIB, 12 November 2026; Cabinet release, 11 November 2026.",
+    "Nutrient rates for Rabi 2026-27 (₹/kg): N 94.21, P 66.11, K 2.38, S 10.42 — nitrogen nearly doubled and sulphur nearly quadrupled against H1 FY27, while potash was left unchanged. DAP product subsidy rose to ₹47,368/t from ₹32,787/t. [REPORTED-T1] PIB, 12 November 2026; ICRA, November 2026.",
+    "The fiscal exposure is the industry's central risk: the subsidy is the revenue, so a payout delay becomes a working-capital event for every manufacturer in the chain."
+   ]
+  },
+  {
+   "val": "100 / 89 / 50%",
+   "label": "IMPORT DEPENDENCE · POTASH / ROCK PHOSPHATE / PHOSPHORIC ACID",
+   "sub": "Also sulphur 51% · ammonia 72% · natural gas 76% · DAP 66% of requirement",
+   "tone": "high",
+   "bullets": [
+    "FAI's import-dependence series for 2025-26: potash 100%, rock phosphate 89%, phosphoric acid 50%, sulphur 51%, ammonia 72%, natural gas for urea 76%, DAP 66%. [REPORTED-T1] Department of Fertilizers reply, Lok Sabha Unstarred Question 2087, 31 July 2026, citing FAI.",
+    "The three-year trend shows no structural improvement: rock phosphate 88→90→89%, phosphoric acid 54→50→50%, ammonia 72→77→72%, potash flat at 100%, and DAP dependence rising from 49% to 66% as domestic DAP output fell. [REPORTED-T1] Same source.",
+    "FY26 imports of the four critical inputs: phosphoric acid 2.2 Mt (about $2.7 bn), rock phosphate 11.1 Mt ($1.9 bn / ₹16,410 crore), ammonia 2.5 Mt ($1.1 bn), sulphur 2.1 Mt ($776 mn) and sulphuric acid 2.0 Mt ($250 mn). [REPORTED-T2] Trade-data compilation, November 2026; DGCI&S via RasayanXchange, 14 November 2026.",
+    "Total fertiliser imports hit a record ~$18 bn in FY26, up 76% from $10.23 bn, on urea and DAP volume. [REPORTED-T2] Reuters, 21 January 2026, citing government and industry officials."
+   ]
+  },
+  {
+   "val": "₹242 / ₹1,350",
+   "label": "ADMINISTERED FARM-GATE PRICES · UREA 45 KG / DAP 50 KG",
+   "sub": "Urea bag cut from 50 kg to 45 kg in March 2026 · DAP held at ₹1,350 with a ₹3,500/t special package",
+   "tone": "default",
+   "bullets": [
+    "Urea is sold at a statutorily notified ₹242 per 45 kg bag (₹5,378/t), unchanged in per-bag terms since 2018, with the gap between delivered cost and realisation paid as subsidy. The bag was reduced from 50 kg to 45 kg in March 2026 as a demand-management measure — a ~11% effective price increase per tonne. [REPORTED-T1] PIB, 20 March 2026 and 28 July 2026.",
+    "DAP is held at ₹1,350 per 50 kg bag (₹27,000/t) through a special package of ₹3,500/t over and above NBS, covering freight, international price movement, GST embedded in MRP and a 4% return on net MRP; the package extends to imported and domestic TSP and imported MAP. [REPORTED-T1] PIB, 28 July 2026 and 12 November 2026.",
+    "P&K fertilisers are otherwise decontrolled: manufacturers set MRP, so the pass-through mechanism differs between urea (cost-plus, fully administered) and DAP/NPK/MOP (subsidy-fixed, price-discretionary). [REPORTED-T1] PIB NBS factsheet, 12 November 2026.",
+    "MOP is not price-controlled and rose through 2026: MRP around ₹1,750-1,800 per bag (about ₹35,500/t) against a $383/t CFR import cost, an importer margin of about -$51/t in May 2026. [REPORTED-T3] Profercy, 27 May 2026 — trade-press estimate of margins."
+   ]
+  },
+  {
+   "val": "76.2 LMTPA",
+   "label": "NEW UREA CAPACITY APPROVED UNDER NIPU-2026",
+   "sub": "Six brownfield plants · ₹54,000 crore · reassessed capacity 269.42 LMTPA in 2026-27",
+   "tone": "default",
+   "bullets": [
+    "CCEA approved the National Investment Policy for Urea 2026 on 15 July 2026; six brownfield projects of 12.7 LMTPA each — MFL Chennai, NFL Nangal, KRIBHCO Shahjahanpur, Matix Panagarh, Chambal Gadepan and IIPL Jagdishpur — add 76.2 LMTPA for about ₹54,000 crore. [REPORTED-T1] PIB, 25 November 2026; PIB, 24 July 2026.",
+    "Indigenous reassessed capacity is 269.42 LMTPA in 2026-27 against consumption of about 400 LMT; production was a record 314.07 LMT in 2023-24 but 293.30 LMT in 2025-26, and urea imports rose to 97.99 LMT in FY26 to February against 56.47 LMT in FY24-25. [REPORTED-T1] PIB, 25 November 2026; Standing Committee material summarised by India Unfolding, 2026.",
+    "Two further 12.7 LMTPA projects are under execution: Talcher (coal gasification, targeted December 2027) and AVFCCL Namrup, Assam. [REPORTED-T1] PIB, 24 July 2026.",
+    "The capacity is a decade-long answer to a structural gap, not a near-term one: even at full build-out, 400 LMT of demand against 345 LMTPA of capacity leaves imports in the system."
+   ]
+  },
+  {
+   "val": "6.2 → 4.41 Mt",
+   "label": "DAP IMPORTS · FY26 FULL YEAR → H1 FY27",
+   "sub": "Down 29% in volume, $4.11 bn in H1 FY27 · Morocco shipments halved after the Hormuz disruption",
+   "tone": "high",
+   "bullets": [
+    "India imported 6.2 Mt of DAP in FY26, up 36% year on year. In April-September FY27 phosphatic fertiliser imports fell 29% to 4.41 Mt worth $4.11 bn, from 6.22 Mt a year earlier. [REPORTED-T1] Figures presented to Parliament, cited by Mint, 1 December 2026.",
+    "Morocco, the largest single phosphate source, shipped 800,152 t to India in April-September FY27, down 44.8% year on year, after 2.79 Mt in FY26 (from 1.4 Mt in FY25). [REPORTED-T2] Mint interview with Morocco's ambassador, 1 December 2026.",
+    "The FY26 annual contracting frame was 8.6 Mt from abroad: 3.1 Mt Saudi Arabia, 3.0 Mt Russia, 2.5 Mt Morocco. [REPORTED-T1] Fertiliser minister's statement to the Rajya Sabha, March 2026, reported 2 December 2026.",
+    "DAP CFR India traded at $915-935/t through June-September 2026 and held near $785/t in the ARPC's post-reopening read, still 26% above pre-war. [REPORTED-T3] Trade-press price reporting (mcg24, 5 September 2026); ARPC NDSU, 2026."
+   ]
+  }
+ ],
+ "digest": [
+  {
+   "h": "Snapshot",
+   "text": "India consumes 33.54 Mt of nutrients a year and manufactures the middle of the chain — ammonia, phosphoric acid, DAP, NPK, urea — on an almost entirely imported feedstock base: 100% potash, 89% rock phosphate, 50% phosphoric acid, 51% sulphur and 76% of the gas behind urea come from abroad, and fertiliser imports hit a record ~$18 bn in FY26. Farm-gate prices are administered (urea ₹242 per 45 kg bag, DAP ₹1,350 per 50 kg), so revenue is a subsidy transfer rather than a market price, and the FY27 subsidy requirement of ₹2.76 lakh crore is 61% above budget."
+  },
+  {
+   "h": "Bottlenecks",
+   "bullets": [
+    "Phosphoric acid and rock phosphate — 50% and 89% imported, concentrated in Morocco, Jordan, Saudi Arabia and Togo, and the pool most exposed to sulphur availability. Resilience: MONTHS to YEARS.",
+    "Sulphur and sulphuric acid — 51% imported, roughly 50% of world sulphur exports move through the Strait of Hormuz, spot passed $1,000/t in September 2026. Resilience: MONTHS.",
+    "Potash — 100% imported under annual contracts at $383/t CFR for 2026, with import margins deeply negative; India's 2,476 Mt Rajasthan resource is G2-G4 exploration, years from production. Resilience: STRUCTURAL near term.",
+    "Natural gas and LNG for urea — 76% imported, pooled price $22-23/mmbtu, and about 60% of LNG arrives through Hormuz. Resilience: MONTHS.",
+    "The subsidy itself — a ₹2.76 lakh crore requirement against a ₹1.71 lakh crore budget; delayed payout becomes a working-capital squeeze on every manufacturer. Resilience: STRUCTURAL."
+   ]
+  },
+  {
+   "h": "Value pools",
+   "bullets": [
+    "Urea manufacturing is the largest pool by operating profit, but it is a cost-plus tolling business: the ₹242 MRP is fixed and the subsidy covers delivered cost, so the return is a regulated margin on capital, not a price.",
+    "DAP and NPK complexes are the second pool and the one that most leaks: DAP contribution margin was negative even at ₹47,368/t subsidy in H2 FY27, and the value sits with whoever owns the phosphoric acid plant.",
+    "Imported feedstock — rock phosphate, phosphoric acid, MOP, sulphur and ammonia — is the largest pool that leaves India entirely, roughly $6-7 bn a year of value captured by OCP, Saudi and Russian producers and Gulf gas suppliers.",
+    "Backward integration is where domestic value is being created: Coromandel's 650 TPD acid plant, Paradeep's 0.5 Mt acid expansion, GSFC's approved 600 MTPD unit and Hindustan Zinc's smelter-acid-linked DAP plant all convert an import into a domestic margin.",
+    "Distribution is a real but thin pool — 100,000-plus dealer networks and DBT point-of-sale infrastructure earn a trading spread, not a manufacturing return.",
+    "Speciality, nano and water-soluble fertilisers are small (about 0.4 Mt a year) but the only segment with pricing power, growing 6.5% a year."
+   ]
+  },
+  {
+   "h": "Process & equipment",
+   "bullets": [
+    "Ammonia and urea plants are licensed turnkey packages — KBR, Haldor Topsoe, thyssenkrupp for ammonia; Saipem, Toyo, Stamicarbon, Casale for urea — with no Indian process licensor at scale.",
+    "Phosphoric acid is built on Prayon, Metso Outotec or JESA dihydrate/hemihydrate routes; Coromandel's Kakinada unit uses DA-HF (dihydrate attack, hemihydrate filtration) technology with an automated DCS.",
+    "Sulphuric acid comes from MECS/Chemetics or Outotec double-absorption plants, or from copper and zinc smelter off-gas — which is why Hindustan Zinc can enter DAP without a burner.",
+    "Granulation, the step that turns acid and ammonia into DAP and NPK, is the least licensable and most locally executed part of the chain; India builds these trains itself, with foreign rotary drums, dryers and coating systems."
+   ]
+  },
+  {
+   "h": "Market & growth",
+   "bullets": [
+    "Volume: 33.54 Mt of nutrients in FY26, +1.9% year on year; 4.0% 3-year CAGR (FY23 29.84 Mt to FY26 33.54 Mt) and 0.6% 5-year CAGR. [CALCULATED] from Department of Fertilizers and FAI data.",
+    "Value: [CONFLICTING DATA] USD 19.40 bn (Fortune Business Insights, 2026), USD 25.06 bn (Mordor Intelligence, 2026) and USD 31.9 bn of demand (Euromonitor, 2025, ISIC 2412 including nitrogen compounds) — the spread is a scope difference, not a disagreement about growth.",
+    "Value CAGR is quoted at 5.3% (Mordor, 2027-32) to 6.6% (Expert Market Research, 2026-35); both are nominal and price-led, so the physical growth underneath is about 2%.",
+    "FY26 value growth was almost entirely price and mix: DAP CFR rose above $900/t, sulphur above $800/t, and the Rabi 2026-27 subsidy rates were raised 64% in outlay to keep farm-gate prices flat. [REPORTED-T1/T3] PIB; trade price reporting."
+   ]
+  },
+  {
+   "h": "Watch items",
+   "bullets": [
+    "Strait of Hormuz — closed in March 2026 after the 28 February US-Israel strikes on Iran, reopened 17 June, and attacks intensified again in early December 2026. Roughly 20-30% of internationally traded fertiliser transits it. [LIVE]",
+    "Rabi 2026-27 NBS rates run 1 October 2026 to 31 March 2027; the Kharif 2027-28 rate decision is the next re-pricing event for every P&K maker. [LIVE]",
+    "Chambal's additional incentives on Gadepan-3 expire in December 2026, removing a discrete earnings support. [REPORTED-T2]",
+    "Green ammonia supply to 13 fertiliser units begins three years after the 30 March 2026 GASA signing; the differential against grey ammonia is borne by the Department of Fertilizers. [REPORTED-T1]",
+    "NIPU-2026 project awards and Talcher's December 2027 commissioning date. [LIVE]"
+   ]
+  },
+  {
+   "h": "Coverage gaps",
+   "bullets": [
+    "Rock phosphate mining — no listed Indian miner; Coromandel's 53.8% Baobab stake in Senegal is the only listed-company exposure, and it is a captive feed source, not a merchant mining business.",
+    "Potash mining — no producing asset anywhere in the listed universe; the Rajasthan blocks sit with Oil India and Hindustan Zinc at composite-licence stage.",
+    "Process licences and catalysts — ammonia, urea, phosphoric and sulphuric acid technologies are foreign-owned; no Indian listed licensor.",
+    "Phosphogypsum and by-product valorisation — consumed by unlisted and cement-sector buyers with no disclosed contract structure."
+   ]
+  }
+ ],
+ "diagram": "graph TD\n  I[\"Fertilisers, phosphoric acid & potash — India\"] --> N[\"Nitrogen chain\"]\n  I --> P[\"Phosphate chain\"]\n  I --> K[\"Potash chain\"]\n  I --> S[\"Sulphur & sulphuric acid\"]\n  I --> A[\"Ammonia\"]\n  I --> G[\"Granulation & product grades\"]\n  I --> SP[\"Speciality, nano & water-soluble\"]\n  I --> GA[\"Green ammonia\"]\n  I --> D[\"Distribution, retail & DBT\"]\n  I --> F[\"Subsidy & price control\"]\n  I --> L[\"Ports, rail, warehousing & bagging\"]\n  I --> T[\"Process licences, equipment & automation\"]\n  I --> C[\"By-products & circularity\"]\n  N --> N1[\"Natural gas / RLNG feedstock\"]\n  N --> N2[\"Urea plants (gas-based, coal gasification)\"]\n  P --> P1[\"Rock phosphate\"]\n  P --> P2[\"Phosphoric acid\"]\n  P --> P3[\"DAP\"]\n  P --> P4[\"NPK complexes\"]\n  P --> P5[\"SSP & TSP\"]\n  K --> K1[\"MOP — 100% imported\"]\n  K --> K2[\"Domestic potash (Rajasthan evaporites)\"]\n  S --> S1[\"Elemental sulphur (refinery recovery)\"]\n  S --> S2[\"Sulphuric acid (burner + smelter)\"]\n  classDef hot fill:#1a1a1a,stroke:#d4a017,stroke-width:2px,color:#fff;\n  class N1,P1,P2,K1,S1,S2,A,F hot;",
+ "ladder": [
+  {
+   "tier": "Raw material",
+   "body": "**Natural gas, rock phosphate, potash ore, elemental sulphur — three of the four are almost entirely imported.** India produces about 24% of the gas its urea plants need, 11% of its rock phosphate, no potash at all and about half its sulphur, the rest coming from refinery recovery. This is the layer where the industry's cost is decided and where it has least control.",
+   "suppliers": "GAIL, ONGC and Reliance for gas; Petronet LNG for RLNG; OCP (Morocco), Jordan Phosphate Mines, Togo and Senegal for rock; BPC, Canpotex, ICL, Arab Potash and Uralkali for MOP; IOCL, BPCL, HPCL, Reliance and MRPL for recovered sulphur"
+  },
+  {
+   "tier": "Intermediate refining",
+   "body": "**Ammonia from gas, sulphuric acid from sulphur or smelter off-gas, phosphoric acid from rock and sulphuric acid.** Each step is a licensed chemical plant with a 24-36 month build and a 20-30 year life. India's phosphoric acid capacity is about 2.2 Mt against a 4.3-4.5 Mt requirement, so roughly half the acid is imported as acid and the rest as finished DAP.",
+   "suppliers": "Coromandel, Paradeep Phosphates, FACT, IFFCO (Paradeep and Kandla), GSFC (Sikka, approved), Hindustan Zinc (smelter acid), Deepak Fertilisers (ammonia), Chambal (captive ammonia)"
+  },
+  {
+   "tier": "Fertiliser manufacture",
+   "body": "**Urea, DAP, NPK complexes, SSP and TSP.** Granulation is where acid, ammonia and potash meet; it is capital-light relative to the acid plants but determines the grade mix, and grade mix determines the subsidy captured per tonne. DAP and NP/NPK complexes ran at 101.8% of capacity in 2025-26 while SSP ran at 44.9%.",
+   "suppliers": "IFFCO (unlisted, 4.24 MMTPA urea, 4.4 MMTPA P&K), Coromandel (36 lakh t NPK/DAP, 10 lakh t SSP), Paradeep Phosphates (3.7 MMTPA), Chambal (33.7 lakh t urea), RCF, NFL, GSFC, FACT, Deepak, Khaitan, Rama Phosphates, M B Agro"
+  },
+  {
+   "tier": "Blending, coating & speciality",
+   "body": "**Nano urea and nano DAP, water-soluble NPKs, micronutrients, coated and fortified grades.** The only layer with pricing power: about 0.4 Mt a year, growing 6.5%, sold on agronomic advice rather than subsidy arithmetic. Nano urea is notified under the Fertilizer (Control) Order and distributed through PMKSKs.",
+   "suppliers": "IFFCO (nano urea, unlisted), Coromandel (nano DAP, 10,000 KL capacity), Aries Agro, GSFC, Deepak (speciality crop nutrition)"
+  },
+  {
+   "tier": "Distribution & retail",
+   "body": "**Rail and road movement from port or plant to 250,000-plus retail points, sold against DBT point-of-sale devices that authenticate the farmer before the subsidy is released.** Distribution is the moat that survives price control: Coromandel and Paradeep each reach over 100,000 retailers, and a new entrant cannot buy that reach quickly.",
+   "suppliers": "Coromandel, Paradeep, Chambal, RCF, NFL, IFFCO and KRIBHCO cooperative networks; PACS and PMKSK retail points"
+  },
+  {
+   "tier": "Farmer & agronomy",
+   "body": "**33.54 Mt of nutrients applied across roughly 140 million holdings, with a nitrogen-heavy imbalance that policy has been trying to correct since 2010.** Urea is 55% of product volume because it is the cheapest nitrogen per rupee at a fixed price — the subsidy design, not agronomy, drives the mix.",
+   "suppliers": "State agriculture departments, KVKs, agri-input retailers, custom hiring centres and drone spraying services"
+  },
+  {
+   "tier": "Aftermarket & services",
+   "body": "**Soil testing, fertigation and drip, drone spraying, custom application, crop advisory and dealer credit.** Small in revenue, but it is where the switch from commodity tonnage to solutions is being attempted, and where the speciality and nano portfolios earn their margin.",
+   "suppliers": "Coromandel (Gromor, agri-drone spraying), Aries Agro, IFFCO, micro-irrigation players, fintech lenders"
+  },
+  {
+   "tier": "Circularity",
+   "body": "**Phosphogypsum from phosphoric acid plants, spent sulphuric acid from LABSA units, bag and packaging waste, and the Rajasthan halite stream that comes with potash.** Phosphogypsum is the largest by-product stream and its use in cement and gypsum boards is the difference between a waste liability and a revenue line.",
+   "suppliers": "Coromandel, Paradeep, FACT, IFFCO; cement and gypsum-board makers as buyers"
+  }
+ ],
+ "nodes": [
+  {
+   "id": "urea",
+   "name": "Urea (nitrogen fertiliser)",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The dominant nitrogen carrier: 46% N, 39.64 Mt consumed in FY26, 55% of product volume. Made by reacting ammonia with CO2; price-administered at ₹242 per 45 kg bag, with delivered cost minus realisation paid as subsidy.",
+   "importDep": "Urea 25-26% imported; but 76% of the gas behind domestic urea is imported, so the true import content is far higher",
+   "concentration": "Fragmented across about 30 units: IFFCO (unlisted) is the largest at 4.24 MMTPA; listed capacity sits with Chambal, NFL, RCF, GNFC, GSFC, FACT, MFL and SPIC",
+   "companies": [
+    {
+     "name": "Chambal Fertilisers & Chemicals",
+     "ticker": "NSE/BSE: CHAMBLFERT",
+     "exposure": "direct",
+     "metrics": "Urea production 33.70 lakh t in FY26 (34.62 lakh t FY25); own manufactured fertiliser segment revenue ₹12,566 crore; FY26 revenue ₹20,794 crore, PAT ₹1,950 crore",
+     "evidence": "Annual Report FY2025-26 segment disclosure; audited results for the year ended 31 March 2026. Gadepan-3 additional incentives expire December 2026 (Elara Securities, 4 November 2026)."
+    },
+    {
+     "name": "National Fertilizers",
+     "ticker": "NSE/BSE: NFL",
+     "exposure": "direct",
+     "metrics": "FY26 revenue from operations ₹21,514 crore, PBT ₹233 crore, PAT ₹170 crore; Nangal brownfield replacement of 12.7 LMTPA approved under NIPU-2026",
+     "evidence": "Audited FY26 results filed 27 May 2026; PIB, 25 November 2026 on the Nangal project."
+    },
+    {
+     "name": "Rashtriya Chemicals & Fertilizers",
+     "ticker": "NSE/BSE: RCF",
+     "exposure": "direct",
+     "metrics": "FY26 revenue from operations ₹18,480 crore, EBITDA ₹1,152 crore, PAT ₹430 crore (+78%); P/E 12.4",
+     "evidence": "Annual Report 2025-26; valuation from Value Research peer table, 30 November 2026."
+    },
+    {
+     "name": "Gujarat State Fertilizers & Chemicals",
+     "ticker": "NSE/BSE: GSFC",
+     "exposure": "direct",
+     "metrics": "FY26 standalone gross sales ₹10,827 crore, PAT ₹652 crore; consolidated PAT ₹673 crore",
+     "evidence": "Annual Report 2025-26 financial highlights; audited results 22 May 2026."
+    },
+    {
+     "name": "Gujarat Narmada Valley Fertilizers & Chemicals",
+     "ticker": "NSE/BSE: GNFC",
+     "exposure": "direct",
+     "metrics": "FY26 revenue ₹7,773 crore, EBITDA ₹879 crore, PAT ₹797 crore",
+     "evidence": "Annual Report 2025-26; P/E 6.3 and dividend yield 4.65% (Value Research, 30 November 2026)."
+    },
+    {
+     "name": "Madras Fertilizers",
+     "ticker": "NSE/BSE: MADRASFERT",
+     "exposure": "direct",
+     "metrics": "FY26 revenue ₹2,300 crore, PAT ₹80 crore; 12.7 LMTPA brownfield replacement approved under NIPU-2026",
+     "evidence": "60th Annual Report 2025-26; PIB, 25 November 2026."
+    },
+    {
+     "name": "Fertilisers & Chemicals Travancore",
+     "ticker": "NSE/BSE: FACT",
+     "exposure": "direct",
+     "metrics": "FY26 net sales ₹5,724 crore, loss of ₹39.6 crore on sulphur and RLNG cost escalation",
+     "evidence": "Annual Report 2025-26, directors' report."
+    }
+   ]
+  },
+  {
+   "id": "ammonia",
+   "name": "Ammonia (captive and merchant)",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The nitrogen source for both urea and phosphate complexes. Urea plants make it captively; DAP and NPK makers buy it, and 72% of the merchant ammonia they use is imported.",
+   "importDep": "High — 72% of ammonia for DAP/NP/NPK imported (2025-26), 2.5 Mt worth about $1.1 bn in FY26",
+   "concentration": "Merchant supply is concentrated in the Gulf (Oman, Saudi Arabia, Qatar) plus Russia; domestic merchant ammonia is a handful of players led by Deepak Fertilisers in western India",
+   "companies": [
+    {
+     "name": "Deepak Fertilisers & Petrochemicals",
+     "ticker": "NSE/BSE: DEEPAKFERT",
+     "exposure": "direct",
+     "metrics": "1,500 TPD ammonia plant produced 452 KT in FY26, about 93% of group requirement; merchant ammonia share about 33% in western India; FY26 revenue ₹11,506 crore, EBITDA ₹1,684 crore, PAT ₹739 crore",
+     "evidence": "Annual Report 2025-26; results release 28 May 2026. Long-term gas supply agreement with Equinor from May 2026."
+    },
+    {
+     "name": "Chambal Fertilisers & Chemicals",
+     "ticker": "NSE/BSE: CHAMBLFERT",
+     "exposure": "direct",
+     "metrics": "Captive ammonia for 33.7 lakh t of urea; surplus sold into the market when technical conditions allow",
+     "evidence": "Annual Report FY2025-26 notes surplus ammonia sales in March 2026."
+    },
+    {
+     "name": "Rashtriya Chemicals & Fertilizers",
+     "ticker": "NSE/BSE: RCF",
+     "exposure": "direct",
+     "metrics": "Captive ammonia at Thal and Trombay feeding urea and complex fertiliser production",
+     "evidence": "Annual Report 2025-26."
+    },
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "supplier",
+     "metrics": "Consumer of imported ammonia for DAP and NPK; no captive ammonia",
+     "evidence": "Investor call transcript, 8 May 2026 — raw material sourcing described as import-led."
+    }
+   ]
+  },
+  {
+   "id": "gas",
+   "name": "Natural gas and RLNG feedstock",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The feedstock and fuel for ammonia synthesis. Urea's cost curve is a gas price curve: pooled gas at $22-23/mmbtu sets the subsidy requirement more than any other single variable.",
+   "importDep": "High — 76% of urea-sector gas is imported; about 60% of India's LNG transits the Strait of Hormuz",
+   "concentration": "Imported LNG from Qatar, Oman, the UAE and the US; domestic gas from ONGC and Reliance; allocation through GAIL's pooled pricing mechanism",
+   "companies": [
+    {
+     "name": "GAIL (India)",
+     "ticker": "NSE/BSE: GAIL",
+     "exposure": "supplier",
+     "metrics": "Transmission and marketing of pooled gas to urea units; the interface through which fertiliser plants receive allocated gas",
+     "evidence": "Annual Report FY2025-26; gas pooling mechanism administered under the urea subsidy scheme."
+    },
+    {
+     "name": "Petronet LNG",
+     "ticker": "NSE/BSE: PETRONET",
+     "exposure": "supplier",
+     "metrics": "India's largest LNG regasification capacity, contracted largely on Qatar's long-term volumes",
+     "evidence": "Annual Report FY2025-26; Qatar-origin volumes are the single largest source of fertiliser-sector LNG."
+    },
+    {
+     "name": "Reliance Industries",
+     "ticker": "NSE/BSE: RELIANCE",
+     "exposure": "supplier",
+     "metrics": "Domestic gas production from KG-D6 sold into the fertiliser allocation pool; also a refinery sulphur producer",
+     "evidence": "Annual Report FY2025-26."
+    }
+   ]
+  },
+  {
+   "id": "phosacid",
+   "name": "Phosphoric acid",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Rock phosphate digested with sulphuric acid into a P2O5-bearing acid that is ammoniated into DAP or blended into NPK. Domestic capacity is about 2.2 Mt against a 4.3-4.5 Mt requirement, so the balance is imported as acid.",
+   "importDep": "High — 50% imported in 2025-26 (2.2 Mt, about $2.7 bn); the rest is domestic acid from imported rock and sulphur",
+   "concentration": "Imported acid concentrated in OCP (Morocco), Jordan, Senegal, China and Tunisia; domestic capacity with Coromandel, Paradeep, FACT, GSFC and IFFCO",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "4.7 lakh t phosphoric acid capacity; FY26 output 4.5 lakh t; commissioned a 650 TPD (200,000 t/yr) plant at Kakinada in March 2026 at about ₹1,100 crore with a 2,000 TPD sulphuric acid unit",
+     "evidence": "FY26 results release 7 May 2026; investor call 8 May 2026; NSE intimation 6 March 2026."
+    },
+    {
+     "name": "Paradeep Phosphates",
+     "ticker": "NSE/BSE: PARADEEP",
+     "exposure": "direct",
+     "metrics": "0.30 Mt phosphoric acid capacity at Paradeep, being raised to 0.70 Mt as part of a ₹3,600 crore programme; FY26 revenue ₹21,826 crore, EBITDA ₹2,259 crore, PAT ₹1,000 crore",
+     "evidence": "FY26 results release 11 May 2026; Q2 FY26 call (₹3,600 crore programme); Financial Express, 19 November 2026 on the acid expansion."
+    },
+    {
+     "name": "Gujarat State Fertilizers & Chemicals",
+     "ticker": "NSE/BSE: GSFC",
+     "exposure": "direct",
+     "metrics": "Board approved a 600 MTPD phosphoric acid and 1,800 MTPD sulphuric acid plant at Sikka on 13 October 2026",
+     "evidence": "SEBI Regulation 30 intimation, 13 October 2026."
+    },
+    {
+     "name": "Fertilisers & Chemicals Travancore",
+     "ticker": "NSE/BSE: FACT",
+     "exposure": "direct",
+     "metrics": "Captive phosphoric acid at Cochin; FY26 net sales ₹5,724 crore but a ₹39.6 crore loss on sulphur and RLNG costs",
+     "evidence": "Annual Report 2025-26."
+    }
+   ]
+  },
+  {
+   "id": "rockphos",
+   "name": "Rock phosphate",
+   "level": 3,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The only economic source of phosphorus. India imports 11.1 Mt a year and mines almost none of commercial grade; every domestic phosphoric acid plant therefore starts with an imported ore.",
+   "importDep": "Very high — 89% imported in 2025-26; 11.1 Mt for ₹16,410 crore, led by Jordan (37.6%), Morocco (19.7%) and Togo (16%)",
+   "concentration": "Global supply concentrated in Morocco (OCP), China, Jordan, Saudi Arabia and West Africa; India has no listed merchant miner",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "53.8% of Baobab Mining & Chemicals, Senegal; ROM processing plant commissioned in FY26 and over 3.5 lakh t of rock phosphate produced, targeted to rise 30-40% in FY27",
+     "evidence": "Integrated Annual Report 2025-26; investor call 8 May 2026."
+    }
+   ]
+  },
+  {
+   "id": "sulphur",
+   "name": "Elemental sulphur",
+   "level": 3,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Burned to sulphuric acid, which dissolves rock phosphate. The P&K industry needs 30-35 lakh tonnes a year; about half is imported and the rest recovered from Indian refineries.",
+   "importDep": "High — 51% imported in 2025-26 (2.1 Mt, $776 mn), largely from the Gulf; roughly 50% of world sulphur exports transit Hormuz",
+   "concentration": "Imported supply from Oman, UAE, Qatar, Kuwait and Saudi Arabia; domestic recovery concentrated in a few refiners",
+   "companies": [
+    {
+     "name": "Indian Oil Corporation",
+     "ticker": "NSE/BSE: IOC",
+     "exposure": "supplier",
+     "metrics": "Recovered sulphur from refinery operations; the Department of Fertilizers has asked PSU and private refiners to prioritise fertiliser-sector supply",
+     "evidence": "Lok Sabha Unstarred Question 3267, 7 August 2026 — government reply on sulphur availability."
+    },
+    {
+     "name": "Reliance Industries",
+     "ticker": "NSE/BSE: RELIANCE",
+     "exposure": "supplier",
+     "metrics": "Refinery sulphur recovery at Jamnagar, one of the larger single domestic sources",
+     "evidence": "Annual Report FY2025-26; refinery configuration disclosed in the petroleum segment."
+    },
+    {
+     "name": "Hindustan Petroleum",
+     "ticker": "NSE/BSE: HINDPETRO",
+     "exposure": "supplier",
+     "metrics": "Refinery sulphur recovery sold into the acid and fertiliser chain",
+     "evidence": "Annual Report FY2025-26."
+    }
+   ]
+  },
+  {
+   "id": "sulphacid",
+   "name": "Sulphuric acid",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The workhorse acid of the phosphate chain: 2.6-2.8 tonnes are needed per tonne of phosphoric acid, and it is also the acid for SSP. Made by burning sulphur or recovered from copper and zinc smelter off-gas.",
+   "importDep": "Partial — India imported about 2.0 Mt of sulphuric acid in FY26 ($250 mn) and remains a net importer, but smelter acid and captive burner capacity cover most of the base",
+   "concentration": "Captive acid inside fertiliser complexes (IFFCO Paradip 2.31 Mt, Paradeep 1.39 Mt, Coromandel) plus smelter acid from Hindustan Zinc, Hindalco and Vedanta",
+   "companies": [
+    {
+     "name": "Hindustan Zinc",
+     "ticker": "NSE/BSE: HINDZINC",
+     "exposure": "supplier",
+     "metrics": "Smelter sulphuric acid from Chanderiya and Dariba, now being forward-integrated into 510,000 t/yr of DAP/NPK at Chanderiya for about ₹1,800 crore",
+     "evidence": "Mint, 29 November 2026, company response; Hindustan Zinc annual report FY2025-26."
+    },
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "2,000 TPD sulphuric acid plant commissioned at Kakinada in March 2026 with waste-heat power generation; a further 1,650 TPD unit planned at Visakhapatnam",
+     "evidence": "FY26 results release; NSE intimation 6 March 2026; industry trade coverage of the Vizag unit, October 2026."
+    },
+    {
+     "name": "Paradeep Phosphates",
+     "ticker": "NSE/BSE: PARADEEP",
+     "exposure": "direct",
+     "metrics": "1.39 Mt of sulphuric acid capacity at Paradeep across three plants; a further 1.5 Mt planned across Paradeep and Mangalore",
+     "evidence": "Company manufacturing disclosures; Q2 FY26 earnings call."
+    },
+    {
+     "name": "Gujarat State Fertilizers & Chemicals",
+     "ticker": "NSE/BSE: GSFC",
+     "exposure": "direct",
+     "metrics": "1,800 MTPD sulphuric acid approved with the Sikka phosphoric acid plant, 13 October 2026",
+     "evidence": "SEBI Regulation 30 intimation, 13 October 2026."
+    }
+   ]
+  },
+  {
+   "id": "dap",
+   "name": "DAP (di-ammonium phosphate)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "18-46-0, the benchmark phosphatic fertiliser: 9.40 Mt consumed in FY26, about 50% of all P2O5 use. Made by ammoniating phosphoric acid; price held at ₹1,350 per 50 kg bag with a special package on top of NBS.",
+   "importDep": "High — 66% of DAP requirement imported in 2025-26; 6.2 Mt imported in FY26",
+   "concentration": "Domestic production with Coromandel, Paradeep, RCF, GSFC, FACT and IFFCO; imports channelled through IPL, PPL, RCF, HURL and FACT",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "NPK+DAP sales 42.77 lakh t in FY26 (39.88 lakh t FY25); 36 lakh t of NPK/DAP capacity across three plants; about 18% NPK consumption share",
+     "evidence": "FY26 investor presentation; integrated annual report 2025-26; Q4 FY26 call 8 May 2026."
+    },
+    {
+     "name": "Paradeep Phosphates",
+     "ticker": "NSE/BSE: PARADEEP",
+     "exposure": "direct",
+     "metrics": "DAP sales including traded 761,357 t in FY26; manufactured DAP output deliberately cut 16.2% to 561,489 t as acid was redirected to higher-margin NPK",
+     "evidence": "Annual Report 2025-26; FY26 results release."
+    },
+    {
+     "name": "Rashtriya Chemicals & Fertilizers",
+     "ticker": "NSE/BSE: RCF",
+     "exposure": "direct",
+     "metrics": "DAP and complex production at Thal; one of the five importers in the September 2026 OCP agreement",
+     "evidence": "Annual Report 2025-26; OCP-linked import agreement reported 5 September 2026."
+    },
+    {
+     "name": "Fertilisers & Chemicals Travancore",
+     "ticker": "NSE/BSE: FACT",
+     "exposure": "direct",
+     "metrics": "DAP and NPK from Cochin; also an importer in the OCP September 2026 tranche",
+     "evidence": "Annual Report 2025-26."
+    }
+   ]
+  },
+  {
+   "id": "npk",
+   "name": "NPK complexes",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Multi-nutrient granulated grades (10-26-26, 12-32-16, 20-20-0-13 and others) that combine nitrogen, phosphorus and potash in one granule. 14.07 Mt sold in FY26 and the segment where product mix, not volume, decides margin.",
+   "importDep": "Low to moderate — 20-25% of NP/NPK requirement imported, but the acid and potash inside them are imported",
+   "concentration": "Coromandel is the largest private NPK player at about 18% consumption share; IFFCO, Paradeep, Chambal, RCF, GSFC and Deepak hold the rest; regional rather than national competition",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "Adding a 7.5 lakh t granulation train at Kakinada for about ₹600 crore, taking the site to 30 lakh t and the company past 3.5 Mt of phosphatic capacity; completion guided to Q4 FY27",
+     "evidence": "Integrated Annual Report 2025-26; Mint, 29 November 2026."
+    },
+    {
+     "name": "Paradeep Phosphates",
+     "ticker": "NSE/BSE: PARADEEP",
+     "exposure": "direct",
+     "metrics": "NPK including TSP grew 21.8% to 24.64 lakh t in FY26; total NPK production 22.24 lakh t, up 18.7%; adding 1 Mt of granulation",
+     "evidence": "FY26 results release and annual report; Q2 FY26 call on the ₹3,600 crore programme."
+    },
+    {
+     "name": "Chambal Fertilisers & Chemicals",
+     "ticker": "NSE/BSE: CHAMBLFERT",
+     "exposure": "direct",
+     "metrics": "Complex fertiliser segment revenue ₹7,025 crore in FY26, up from ₹2,561 crore, as imported complex volumes were scaled",
+     "evidence": "Annual Report FY2025-26 segment disclosure."
+    },
+    {
+     "name": "Deepak Fertilisers & Petrochemicals",
+     "ticker": "NSE/BSE: DEEPAKFERT",
+     "exposure": "direct",
+     "metrics": "NPK fertiliser volume 4.94 lakh t and nitro-phosphate 2.41 lakh t in FY26; crop-specific and speciality grades at 33% of crop nutrition revenue",
+     "evidence": "Annual Report 2025-26 product mix table."
+    },
+    {
+     "name": "M B Agro Products",
+     "ticker": "NSE/BSE: MBAPL",
+     "exposure": "direct",
+     "metrics": "Granulation capacity 2.4 lakh t in FY26 planned to reach 9.9 lakh t by FY28; TTM revenue ₹2,139 crore; P/E 43.2",
+     "evidence": "PL Capital capacity table (March 2026); stock metrics from StockScans peer table, December 2026."
+    }
+   ]
+  },
+  {
+   "id": "ssp",
+   "name": "SSP and TSP",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Single super phosphate (16% P2O5 plus sulphur and calcium) and triple super phosphate (46% P2O5). SSP is the cheap alternative to DAP that policy is actively promoting; TSP is the import substitute India has leaned on since 2024.",
+   "importDep": "Low on SSP (domestic rock and acid), high on TSP which is largely imported until Paradeep's franchise scaled",
+   "concentration": "SSP is fragmented across dozens of units running at 44.9% utilisation against 13.18 Mt of capacity; Coromandel is the largest single producer",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "10 lakh t of SSP capacity across seven plants, the largest in India; SSP sales 8.41 lakh t in FY26",
+     "evidence": "FY26 investor presentation; integrated annual report 2025-26."
+    },
+    {
+     "name": "Khaitan Chemicals & Fertilizers",
+     "ticker": "NSE/BSE: KHAICHEM",
+     "exposure": "direct",
+     "metrics": "FY26 turnover ₹1,003 crore, PBT ₹114 crore, PAT ₹68.8 crore — a sharp recovery from ₹1.4 crore PAT in FY25",
+     "evidence": "Annual Report 2025-26, directors' report."
+    },
+    {
+     "name": "Rama Phosphates",
+     "ticker": "NSE/BSE: RAMA",
+     "exposure": "direct",
+     "metrics": "FY26 revenue ₹893 crore, PBT ₹70.3 crore, PAT ₹52.7 crore; fertiliser, micronutrient and chemical segment ₹845 crore",
+     "evidence": "Audited results for the year ended 31 March 2026, filed 18 May 2026."
+    },
+    {
+     "name": "Paradeep Phosphates",
+     "ticker": "NSE/BSE: PARADEEP",
+     "exposure": "direct",
+     "metrics": "TSP sales nearly doubled to 282,939 t in FY26, built on the OCP Nutricrops partnership",
+     "evidence": "Annual Report 2025-26."
+    }
+   ]
+  },
+  {
+   "id": "mop",
+   "name": "MOP (muriate of potash)",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "60% K2O, the only potassium source at scale. 2.26 Mt applied directly in FY26 and the rest blended into NPK. India has no commercial potash mine, so every tonne is imported and the NBS rate on K (₹2.38/kg) covers almost none of the cost.",
+   "importDep": "Total — 100% imported; 2.93 Mt in FY26, with Russia 51%, Canada 25%, Israel 8% and Jordan 8% of volume",
+   "concentration": "Global supply from BPC (Belarus), Canpotex (Canada), Uralkali (Russia), ICL (Israel) and Arab Potash (Jordan); Indian buying is coordinated through Indian Potash Limited (unlisted)",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "MOP sales 0.67 lakh t in FY26; one of the three Indian companies covered by the Canpotex memorandum",
+     "evidence": "FY26 investor presentation; PIB release on the Canpotex MoU, 28 September 2022."
+    },
+    {
+     "name": "Chambal Fertilisers & Chemicals",
+     "ticker": "NSE/BSE: CHAMBLFERT",
+     "exposure": "direct",
+     "metrics": "MOP importer and NPK potash buyer; a Canpotex MoU signatory",
+     "evidence": "PIB, 28 September 2022; annual report FY2025-26."
+    },
+    {
+     "name": "Gujarat State Fertilizers & Chemicals",
+     "ticker": "NSE/BSE: GSFC",
+     "exposure": "indirect",
+     "metrics": "47.73% of Karnalyte Resources (Canada), whose Wynyard project plans 675,000 t/yr in Phase 1; CAD 49.68 mn invested since 2013",
+     "evidence": "Mint, 31 May 2026, citing government officials and company disclosures."
+    }
+   ]
+  },
+  {
+   "id": "potashdom",
+   "name": "Domestic potash (Rajasthan evaporites)",
+   "level": 3,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "India's only credible potash resource: bedded salt in the Nagaur-Ganganagar basin with 2,476 Mt of potash resource and 21,199 Mt of halite. Two blocks have been auctioned and solution mining is untested commercially in India.",
+   "importDep": "Zero today — nothing is produced; the resource is at G2-G4 exploration stage",
+   "concentration": "Two composite licences issued: Oil India (Jorkian-Satipura-Khunja) and Hindustan Zinc (Jhandawali-Satipura); nine further blocks offered in tranche IX in November 2026",
+   "companies": [
+    {
+     "name": "Oil India",
+     "ticker": "NSE/BSE: OIL",
+     "exposure": "indirect",
+     "metrics": "Preferred bidder for the Jorkian-Satipura-Khunja potash and halite block, Hanumangarh, declared 28 May 2025; composite licence at prospecting stage",
+     "evidence": "Ministry of Mines tranche V result; trade coverage 13 October 2026."
+    },
+    {
+     "name": "Hindustan Zinc",
+     "ticker": "NSE/BSE: HINDZINC",
+     "exposure": "indirect",
+     "metrics": "Successful bidder for the Jhandawali-Satipura potash and halite block, 1,841 ha, at a 3.05% revenue share, notified 12 April 2026",
+     "evidence": "Ministry of Mines notification, April 2026; PSU Connect, 13 April 2026."
+    }
+   ]
+  },
+  {
+   "id": "nano",
+   "name": "Nano, water-soluble and speciality fertilisers",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Liquid nano urea and nano DAP, water-soluble NPKs, micronutrients and bio-stimulants. Small by volume (about 0.4 Mt a year) but the only part of the industry that prices on agronomic value rather than subsidy arithmetic.",
+   "importDep": "Low — formulated domestically, though some chelates and speciality intermediates are imported",
+   "concentration": "IFFCO created the nano urea category (unlisted); Coromandel leads nano DAP; Aries Agro, GSFC and Deepak hold speciality positions",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "10,000 KL of nano fertiliser capacity; pioneering nano DAP producer; speciality nutrients capacity 87,500 t",
+     "evidence": "FY26 investor presentation; integrated annual report 2025-26."
+    },
+    {
+     "name": "Aries Agro",
+     "ticker": "NSE/BSE: ARIES",
+     "exposure": "direct",
+     "metrics": "FY26 gross sales ₹918 crore, PAT ₹38 crore; 1,01,400 t of installed capacity at 73% utilisation; EBITDA margin 9.29%",
+     "evidence": "Annual Report 2025-26 financial highlights; press release 29 May 2026."
+    },
+    {
+     "name": "Deepak Fertilisers & Petrochemicals",
+     "ticker": "NSE/BSE: DEEPAKFERT",
+     "exposure": "direct",
+     "metrics": "Crop-specific and speciality fertilisers at 33% of crop nutrition revenue in FY26; B2C share 16% of the mining chemicals business",
+     "evidence": "Annual Report 2025-26; AGM proceedings 1 September 2026."
+    }
+   ]
+  },
+  {
+   "id": "greenamm",
+   "name": "Green ammonia (SIGHT Mode-2A)",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Renewable hydrogen converted to ammonia to displace imported grey ammonia in DAP and NPK. SECI allocated 7.24 lakh t/yr across 13 fertiliser units in March 2026 on 10-year agreements; supply starts after three years, with the green premium borne by the Department of Fertilizers.",
+   "importDep": "Substitutes imports — the scheme's stated purpose is displacing imported grey ammonia in non-urea fertiliser",
+   "concentration": "Supply contracted through SECI at ₹49.75-64.74/kg against an international benchmark of about ₹110/kg; producers are largely unlisted project developers",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "indirect",
+     "metrics": "One of 13 fertiliser offtakers under the SECI green ammonia allocation",
+     "evidence": "PIB, 31 March 2026; Department of Fertilizers reply, Lok Sabha, 2026."
+    },
+    {
+     "name": "Larsen & Toubro",
+     "ticker": "NSE/BSE: LT",
+     "exposure": "supplier",
+     "metrics": "EPC contractor for fertiliser and ammonia plants, including Chambal's 240,000 MTPA TAN and 210,000 MTPA weak nitric acid project on a lump-sum turnkey basis",
+     "evidence": "Chambal Annual Report FY2025-26, TAN project note."
+    },
+    {
+     "name": "Praj Industries",
+     "ticker": "NSE/BSE: PRAJIND",
+     "exposure": "supplier",
+     "metrics": "Process technology and plants for ethanol and green hydrogen/ammonia applications",
+     "evidence": "Annual Report FY2025-26, bioenergy and green chemistry segments."
+    }
+   ]
+  },
+  {
+   "id": "granulation",
+   "name": "Granulation, blending and grade design",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "The step that turns acid, ammonia and potash into saleable granules of a chosen grade. Grade choice determines how much subsidy a tonne captures, so product-mix engineering is a genuine margin lever under NBS.",
+   "importDep": "Low on process, high on equipment — rotary drums, dryers, coaters and DCS packages are largely imported",
+   "concentration": "Executed in-house by every P&K manufacturer; equipment supply is concentrated in a few global granulation and drying vendors",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "New granulation train (Train H) of 7.5 lakh t at Kakinada for about ₹600 crore, guided for Q4 FY27",
+     "evidence": "Integrated Annual Report 2025-26; Mint, 29 November 2026."
+    },
+    {
+     "name": "Paradeep Phosphates",
+     "ticker": "NSE/BSE: PARADEEP",
+     "exposure": "direct",
+     "metrics": "1 Mt of new granulation at Paradeep inside a ₹3,600 crore programme; capacity to reach 5 Mt by FY29",
+     "evidence": "Q2 FY26 earnings call; FY26 investor presentation."
+    }
+   ]
+  },
+  {
+   "id": "dist",
+   "name": "Distribution, retail and DBT point-of-sale",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Movement from plant or port to over 250,000 retail points, with subsidy released only against authenticated point-of-sale transactions. Distribution reach and dealer credit are the durable moat in a price-controlled product.",
+   "importDep": "None — domestic logistics and retail",
+   "concentration": "Coromandel and Paradeep each reach more than 100,000 retailers; cooperative networks (IFFCO, KRIBHCO) and PACS carry a large share of urea",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "Over 100,000 dealer and retailer touchpoints; fertiliser market share 19% in H1 FY27, up from 17%",
+     "evidence": "FY26 investor presentation; Q2 FY27 earnings call, reported 19 November 2026."
+    },
+    {
+     "name": "Paradeep Phosphates",
+     "ticker": "NSE/BSE: PARADEEP",
+     "exposure": "direct",
+     "metrics": "Reaches over 15 million farmers through 100,000-plus retailers across 18 states",
+     "evidence": "FY26 investor presentation."
+    }
+   ]
+  },
+  {
+   "id": "subsidy",
+   "name": "Subsidy, price control and working capital",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The economic layer that determines whether the industry earns anything: urea on cost-plus with a fixed MRP, P&K on a nutrient-based subsidy with discretionary MRP, both released against point-of-sale sales. Subsidy receivable is the largest working-capital item on every balance sheet in the sector.",
+   "importDep": "Not applicable — but the subsidy exists precisely because the feedstock is imported",
+   "concentration": "A single buyer (the Department of Fertilizers) sets the revenue for the entire industry",
+   "companies": [
+    {
+     "name": "Coromandel International",
+     "ticker": "NSE/BSE: COROMANDEL",
+     "exposure": "direct",
+     "metrics": "Subsidy business was 85% of FY26 revenue and 66% of EBITDA; FY26 total income ₹31,827 crore, EBITDA ₹3,232 crore, PAT ₹1,898 crore",
+     "evidence": "Q4 FY26 investor call, 8 May 2026."
+    },
+    {
+     "name": "Chambal Fertilisers & Chemicals",
+     "ticker": "NSE/BSE: CHAMBLFERT",
+     "exposure": "direct",
+     "metrics": "FY26 revenue ₹20,794 crore, PBT ₹2,575 crore, PAT ₹1,950 crore; urea realisation set by the administered price",
+     "evidence": "Annual Report FY2025-26."
+    },
+    {
+     "name": "Rashtriya Chemicals & Fertilizers",
+     "ticker": "NSE/BSE: RCF",
+     "exposure": "direct",
+     "metrics": "PAT ₹430 crore in FY26 on ₹18,480 crore of revenue; subsidy and trading mix drives the swing",
+     "evidence": "Annual Report 2025-26."
+    }
+   ]
+  },
+  {
+   "id": "logistics",
+   "name": "Ports, rail, warehousing and bagging",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Coastal plants, imported cargo discharge, rail rakes to hinterland warehouses and bagging into 45 kg and 50 kg packs. In a supply shock, port and rake availability binds before production does.",
+   "importDep": "Low — the infrastructure is domestic; bagging film and some equipment are imported",
+   "concentration": "Port handling concentrated at Kandla, Paradip, Vizag, Kakinada, Cochin and Haldia; rail movement dominated by Indian Railways freight",
+   "companies": [
+    {
+     "name": "Container Corporation of India",
+     "ticker": "NSE/BSE: CONCOR",
+     "exposure": "indirect",
+     "metrics": "Rail container movement for bagged fertiliser and raw material",
+     "evidence": "Annual Report FY2025-26; fertiliser is a disclosed commodity segment."
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "name": "Process licences, equipment and automation",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": true,
+   "fn": "Ammonia, urea, phosphoric and sulphuric acid plants are bought as licensed packages: process design, catalysts, proprietary internals and DCS. No Indian company licenses these routes at scale, which is the deepest unaddressed import dependency in the chain.",
+   "importDep": "High — process licences and proprietary equipment are foreign-owned; EPC and civil construction are domestic",
+   "concentration": "Ammonia: KBR, Haldor Topsoe, thyssenkrupp. Urea: Saipem, Toyo, Stamicarbon, Casale. Phosphoric acid: Prayon, Metso Outotec, JESA. Sulphuric acid: MECS/Chemetics, Metso Outotec",
+   "companies": [
+    {
+     "name": "Larsen & Toubro",
+     "ticker": "NSE/BSE: LT",
+     "exposure": "supplier",
+     "metrics": "Lump-sum turnkey EPC for Chambal's TAN and weak nitric acid plant at Gadepan; long record in fertiliser plant construction",
+     "evidence": "Chambal Annual Report FY2025-26."
+    },
+    {
+     "name": "Thermax",
+     "ticker": "NSE/BSE: THERMAX",
+     "exposure": "indirect",
+     "metrics": "Process heating, waste-heat recovery and effluent treatment packages for chemical and fertiliser plants",
+     "evidence": "Annual Report FY2025-26, industrial products segment."
+    }
+   ]
+  },
+  {
+   "id": "circularity",
+   "name": "Phosphogypsum, spent acid and by-products",
+   "level": 1,
+   "priority": "low",
+   "bottleneck": false,
+   "fn": "Every tonne of phosphoric acid leaves 4-5 tonnes of phosphogypsum, plus spent sulphuric acid from LABSA units and packaging waste. Disposal is a regulatory obligation; sale into cement and gypsum board turns it into a small revenue line.",
+   "importDep": "None — a domestic by-product stream",
+   "concentration": "Concentrated at the phosphoric acid plants; buyers are cement and gypsum-board makers with no disclosed long-term contract structure",
+   "companies": []
+  }
+ ],
+ "matrix": {
+  "columns": [
+   {
+    "id": "urea",
+    "short": "Urea"
+   },
+   {
+    "id": "ammonia",
+    "short": "Ammonia"
+   },
+   {
+    "id": "gas",
+    "short": "Gas"
+   },
+   {
+    "id": "phosacid",
+    "short": "Phos acid"
+   },
+   {
+    "id": "rockphos",
+    "short": "Rock phos"
+   },
+   {
+    "id": "sulphur",
+    "short": "Sulphur"
+   },
+   {
+    "id": "sulphacid",
+    "short": "Sulph acid"
+   },
+   {
+    "id": "dap",
+    "short": "DAP"
+   },
+   {
+    "id": "npk",
+    "short": "NPK"
+   },
+   {
+    "id": "ssp",
+    "short": "SSP/TSP"
+   },
+   {
+    "id": "mop",
+    "short": "MOP"
+   },
+   {
+    "id": "nano",
+    "short": "Nano/spec"
+   },
+   {
+    "id": "greenamm",
+    "short": "Green NH3"
+   }
+  ],
+  "rows": [
+   {
+    "company": "Coromandel International",
+    "ticker": "COROMANDEL",
+    "cells": {
+     "urea": "I",
+     "ammonia": "S",
+     "gas": "-",
+     "phosacid": "D",
+     "rockphos": "D",
+     "sulphur": "-",
+     "sulphacid": "D",
+     "dap": "D",
+     "npk": "D",
+     "ssp": "D",
+     "mop": "I",
+     "nano": "D",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "Chambal Fertilisers",
+    "ticker": "CHAMBLFERT",
+    "cells": {
+     "urea": "D",
+     "ammonia": "D",
+     "gas": "-",
+     "phosacid": "I",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "I",
+     "npk": "D",
+     "ssp": "-",
+     "mop": "I",
+     "nano": "-",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "Paradeep Phosphates",
+    "ticker": "PARADEEP",
+    "cells": {
+     "urea": "D",
+     "ammonia": "D",
+     "gas": "-",
+     "phosacid": "D",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "D",
+     "dap": "D",
+     "npk": "D",
+     "ssp": "I",
+     "mop": "I",
+     "nano": "-",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "Rashtriya Chemicals & Fertilizers",
+    "ticker": "RCF",
+    "cells": {
+     "urea": "D",
+     "ammonia": "D",
+     "gas": "-",
+     "phosacid": "I",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "I",
+     "dap": "D",
+     "npk": "D",
+     "ssp": "I",
+     "mop": "I",
+     "nano": "-",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "National Fertilizers",
+    "ticker": "NFL",
+    "cells": {
+     "urea": "D",
+     "ammonia": "D",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "I",
+     "npk": "I",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "Gujarat State Fertilizers & Chemicals",
+    "ticker": "GSFC",
+    "cells": {
+     "urea": "D",
+     "ammonia": "D",
+     "gas": "-",
+     "phosacid": "I",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "I",
+     "dap": "D",
+     "npk": "D",
+     "ssp": "I",
+     "mop": "I",
+     "nano": "I",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "GNFC",
+    "ticker": "GNFC",
+    "cells": {
+     "urea": "D",
+     "ammonia": "I",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Deepak Fertilisers",
+    "ticker": "DEEPAKFERT",
+    "cells": {
+     "urea": "-",
+     "ammonia": "D",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "D",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "D",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "FACT",
+    "ticker": "FACT",
+    "cells": {
+     "urea": "D",
+     "ammonia": "I",
+     "gas": "-",
+     "phosacid": "D",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "D",
+     "dap": "D",
+     "npk": "D",
+     "ssp": "I",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "I"
+    }
+   },
+   {
+    "company": "Madras Fertilizers",
+    "ticker": "MADRASFERT",
+    "cells": {
+     "urea": "D",
+     "ammonia": "I",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "I",
+     "npk": "I",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Khaitan Chemicals & Fertilizers",
+    "ticker": "KHAICHEM",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "I",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "D",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Rama Phosphates",
+    "ticker": "RAMA",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "I",
+     "sulphur": "-",
+     "sulphacid": "I",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "D",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "M B Agro Products",
+    "ticker": "MBAPL",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "I",
+     "npk": "I",
+     "ssp": "D",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Aries Agro",
+    "ticker": "ARIES",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "D",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Hindustan Zinc",
+    "ticker": "HINDZINC",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "D",
+     "dap": "I",
+     "npk": "I",
+     "ssp": "-",
+     "mop": "I",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Oil India",
+    "ticker": "OIL",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "S",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "I",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "GAIL (India)",
+    "ticker": "GAIL",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "S",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Petronet LNG",
+    "ticker": "PETRONET",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "S",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Indian Oil Corporation",
+    "ticker": "IOC",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "S",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "-"
+    }
+   },
+   {
+    "company": "Larsen & Toubro",
+    "ticker": "LT",
+    "cells": {
+     "urea": "-",
+     "ammonia": "S",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "S"
+    }
+   },
+   {
+    "company": "Praj Industries",
+    "ticker": "PRAJIND",
+    "cells": {
+     "urea": "-",
+     "ammonia": "-",
+     "gas": "-",
+     "phosacid": "-",
+     "rockphos": "-",
+     "sulphur": "-",
+     "sulphacid": "-",
+     "dap": "-",
+     "npk": "-",
+     "ssp": "-",
+     "mop": "-",
+     "nano": "-",
+     "greenamm": "S"
+    }
+   }
+  ]
+ },
+ "bottlenecks": [
+  {
+   "title": "Phosphoric acid and rock phosphate: the P in the ground is not in India",
+   "risk": "India imports 89% of its rock phosphate (11.1 Mt, ₹16,410 crore in FY26) and 50% of its phosphoric acid (2.2 Mt, about $2.7 bn), sourced from Morocco, Jordan, Saudi Arabia, Togo, Senegal and China. Domestic acid capacity is about 2.2 Mt against a 4.3-4.5 Mt requirement. Morocco's shipments to India fell 44.8% in April-September FY27 because Morocco itself could not get sulphuric acid through the Gulf. Resilience: MONTHS for acid (importable, requalifiable), YEARS for rock phosphate (mine development).",
+   "oppTitle": "The acid plant is the import-substitution asset",
+   "opp": "Every tonne of phosphoric acid made in India converts an imported finished product into a domestic margin plus a domestic sulphur purchase. Coromandel's 200,000 t Kakinada plant, Paradeep's move from 0.5 Mt to 0.7 Mt, GSFC's approved 600 MTPD unit and Hindustan Zinc's smelter-acid-linked 510,000 t DAP plant together address roughly 1.5 Mt of acid-equivalent import. Rock phosphate is the harder half: Coromandel's 53.8% Baobab stake in Senegal is the template, and it is a captive-feed play rather than a merchant mining business."
+  },
+  {
+   "title": "Sulphur: half of it arrives through one strait",
+   "risk": "The P&K industry needs 30-35 lakh t of sulphur a year; 51% is imported, largely from Oman, the UAE, Qatar, Kuwait and Saudi Arabia, and roughly 50% of world sulphur exports transit the Strait of Hormuz. Spot sulphur passed $1,000/t in September 2026 after trading at $815-1,200/t in June, against a pre-crisis norm far below that. Indian refiners recover about 4 Mt a year but export part of it. Resilience: MONTHS — the acid can be imported from Korea, Japan and China, but at the same elevated price.",
+   "oppTitle": "Smelter acid and refinery sulphur are the domestic hedge",
+   "opp": "Hindustan Zinc and Hindalco produce sulphuric acid as a smelter by-product with no sulphur purchase at all — the single cheapest acid in India. The policy lever already exists: the Rabi 2026-27 package pays 20% of the procurement cost of sulphur (floor $800/t) and sulphuric acid (floor $266.67/t) to domestic manufacturers. A domestic acid merchant market built on smelter off-gas and refinery recovery is the substitution path, and it is where a non-fertiliser balance sheet can enter the chain."
+  },
+  {
+   "title": "Potash: 100% imported, and the subsidy does not cover it",
+   "risk": "India has no commercial potash mine. The 2026 MOP contract settled at $383/t CFR with 180 days' credit, $34 above 2025 and $35 above China's contract, leaving direct-application importers a loss of about $51/t because the NBS rate on potash is ₹2.38/kg — unchanged through every season since 2023. Rajasthan's 2,476 Mt resource is at G2-G4 exploration, and solution mining has never been done commercially in India. Resilience: STRUCTURAL for the next five years at least.",
+   "oppTitle": "Potash is the least-served substitution story in the industry",
+   "opp": "Three routes are open and all are early: the Rajasthan evaporite blocks (Oil India and Hindustan Zinc hold composite licences, nine more blocks offered in tranche IX in November 2026), overseas equity (GSFC's 47.73% of Karnalyte, whose Wynyard Phase 1 is 675,000 t/yr), and potash recovery from distillery and molasses waste at pilot scale. A domestic mine of even 0.5 Mt would displace about 17% of direct-application MOP and would be the first potash production in Indian history — but the timeline is a decade, not a cycle."
+  },
+  {
+   "title": "Gas and ammonia: the urea cost curve is an LNG price curve",
+   "risk": "76% of urea-sector gas is imported at a pooled price of $22-23/mmbtu, and about 60% of India's LNG transits Hormuz. The February-June 2026 closure cost an estimated 500,000 t of urea production and forced 25 LMT and 17.7 LMT of urea tenders in April and June 2026. Merchant ammonia, 72% imported, feeds DAP and NPK and remains near $775/t. Resilience: MONTHS — cargoes re-route and plants restart, but the price does not come back.",
+   "oppTitle": "Green ammonia converts a permanent import into a domestic industry",
+   "opp": "SECI's 7.24 lakh t/yr green ammonia allocation to 13 fertiliser units at ₹49.75-64.74/kg, against an international benchmark near ₹110/kg, is the largest demand-side intervention in the chain. It displaces grey ammonia in DAP and NPK from about 2029, with the differential paid by the Department of Fertilizers. The opportunity sits with electrolyser and ammonia plant EPC, renewable developers and the fertiliser offtakers who lock 10-year supply at a known premium — not with urea, where green ammonia cannot supply the CO2 stream the process needs."
+  },
+  {
+   "title": "The subsidy is the revenue, and it is ₹1 lakh crore short",
+   "risk": "The FY27 requirement is ₹2.76 lakh crore against a ₹1.71 lakh crore budget, with P&K alone at ₹1.02 lakh crore against ₹54,000 crore. Spending crossed 70% of the budget in the first half. Manufacturers carry the gap as receivables, so a slow release becomes a liquidity event: DAP contribution margin was negative even after the Rabi 2026-27 rate increase. Resilience: STRUCTURAL — this is a fiscal transfer the industry cannot substitute away from.",
+   "oppTitle": "Every rupee of working capital released is a return improvement",
+   "opp": "Because the industry's returns are set by the timing of a government payment, the investable edge is balance-sheet strength and receivable velocity, not volume. Companies that fund the gap cheaply and collect on time earn a spread their competitors do not; that is why Chambal earns 16.8% ROE at 7.8x earnings while a more integrated peer earns 11.6% at 38x. The policy alternative — direct benefit transfer to farmers instead of product subsidy — would re-price the entire chain, and is the single largest structural risk to the current model."
+  }
+ ],
+ "valuePools": [
+  {
+   "name": "Urea manufacturing under the administered price",
+   "share": 30,
+   "note": "The largest pool by operating profit and the most stable: revenue is delivered cost plus a regulated margin, so the return is a function of energy efficiency and gas allocation rather than price. [DERIVED] from the scale of the urea segment relative to P&K in company disclosures; not an audited industry split.",
+   "leaks": false
+  },
+  {
+   "name": "DAP and NPK complex manufacturing",
+   "share": 22,
+   "note": "The pool that most depends on policy: DAP contribution margin was negative even at ₹47,368/t in H2 FY27, while NPK grades with less P2O5 earn a positive spread. Value accrues to whoever owns the acid, not to whoever owns the granulator.",
+   "leaks": false
+  },
+  {
+   "name": "Imported feedstock (rock phosphate, phosphoric acid, MOP, sulphur, ammonia)",
+   "share": 20,
+   "note": "The largest pool that leaves India — roughly $6-7 bn a year to OCP, Saudi and Russian producers, BPC and Canpotex, and Gulf gas suppliers. It is also the pool that domestic acid and ammonia capacity is designed to capture.",
+   "leaks": true
+  },
+  {
+   "name": "Gas and LNG supply",
+   "share": 12,
+   "note": "Urea's single largest cost line and almost entirely imported. Captured by LNG exporters and regasification, not by the fertiliser industry; domestic gas allocation shifts the rent between the government and the producer without changing the total.",
+   "leaks": true
+  },
+  {
+   "name": "Distribution, retail and dealer credit",
+   "share": 8,
+   "note": "Thin per tonne but durable, and the reason market share moves slowly. Earns a trading spread plus working-capital float; does not survive a move to direct benefit transfer in its current form.",
+   "leaks": false
+  },
+  {
+   "name": "Speciality, nano and water-soluble fertilisers",
+   "share": 5,
+   "note": "About 0.4 Mt a year and the only pool with genuine pricing power, growing 6.5% a year. Small enough that no listed company's earnings depend on it, large enough to be the strategic direction of every major player.",
+   "leaks": false
+  },
+  {
+   "name": "Process licences, equipment and EPC",
+   "share": 3,
+   "note": "Small in profit but decisive in control: every ammonia, urea and acid plant in India runs on a foreign process licence. Domestic EPC captures construction value; the licensor captures the annuity.",
+   "leaks": true
+  }
+ ],
+ "scores": {
+  "economics": 2,
+  "opportunity": 3,
+  "competitive": 2,
+  "value_chain": 2,
+  "capital": 2,
+  "technology": 2,
+  "cycle": 3,
+  "valuation": 4,
+  "risk": 2
+ },
+ "scoreBasis": {
+  "economics": "Industry profitability was 7.3% of production value in 2025 (Euromonitor, ISIC 2412), and the listed majors earned net margins of 3.5-10.7% in FY26: Paradeep 3.5% (PAT ₹1,000 crore on ₹21,826 crore), RCF 2.6%, Coromandel 4.5%, GNFC 10.7%. DAP contribution margin was negative even at ₹47,368/t subsidy in H2 FY27 (ICRA, November 2026). 2, not 3, because the return on capital is set by a subsidy formula and a receivable cycle rather than by price or cost position.",
+  "opportunity": "Nutrient volume grew 1.9% in FY26 and 4.0% a year over three years; the real growth is substitution — about 2 Mt of new phosphatic capacity (Coromandel 0.75 Mt, Hindustan Zinc 0.51 Mt, plus RCF, GSFC and M B Agro) and 76.2 LMTPA of urea under NIPU-2026. 3, not 4: physical demand grows with cropped area at roughly 2%, and the capacity being built largely replaces imports rather than expanding the market.",
+  "competitive": "The top five producers generate 51.1% of production value and IFFCO alone 17.9% (Euromonitor, 2025), but the two largest products are price-controlled, so concentration does not convert into pricing power. Moats are distribution reach (100,000-plus retailers), backward integration into acid, and brand — none of them defensible against a subsidy change. 2, not 3, because the strongest participant is an unlisted cooperative and the listed field competes on the same administered price.",
+  "value_chain": "India occupies the middle of the chain and imports at every node above it: 89% of rock phosphate, 50% of phosphoric acid, 51% of sulphur, 72% of merchant ammonia, 76% of urea gas and 100% of potash. 2: the conversion layer is well developed and competitive, the feedstock layer is almost entirely absent, and the value that leaks is the value the industry most needs to capture.",
+  "capital": "Capex is large and slow — a 12.7 LMTPA urea train, a 650 TPD acid plant at ₹1,100 crore, ₹3,600 crore of committed expansion at Paradeep — and it sits on top of a working-capital cycle set by subsidy release. ROE ranges from 4.4% (GSFC) to 17.6% (Chambal) and debt-to-equity from 0.05 to 1.38. 2, not 3, because the capital is deployed against a price the government sets.",
+  "technology": "All four core process technologies — ammonia, urea, phosphoric acid and sulphuric acid — are licensed from KBR, Haldor Topsoe, Saipem, Toyo, Stamicarbon, Prayon, Metso Outotec and MECS; no Indian licensor operates at scale. Innovation is real but small: nano urea and nano DAP, DA-HF acid technology at Kakinada, and green ammonia offtake from 2029. 2: mature, imported and incremental.",
+  "cycle": "FY27 is a stress peak, not a trough: subsidy rates were raised 64% for Rabi 2026-27, DAP is loss-making at current acid and sulphur prices, and the FY27 requirement is ₹1 lakh crore above budget. Demand is stable and policy-cushioned, and the rate reset is margin-accretive for NPK producers into H2. 3 — the cycle is neither cheap nor expensive, it is policy-determined.",
+  "valuation": "The sector trades well below its own history and the market: Chambal 7.8x, GNFC 6.3x, GSFC 10.0x at 0.44x book, RCF 12.4x, Paradeep 17.0x and Deepak 15.4x, against an industry P/E of 24.7 and Coromandel at 38.6x (November 2026). 4, not 5, because the low multiples reflect real earnings risk — Gadepan-3 incentives expire in December 2026, and FY27 earnings depend on a subsidy payout that is running behind budget.",
+  "risk": "Risk is high and mostly exogenous: 100% potash and 89% rock phosphate import dependence, a chokepoint (Hormuz) that carries 20-30% of traded fertiliser and was closed for three months in 2026, a single buyer setting revenue, and a fiscal gap of ₹1 lakh crore. 2 (where 5 is lowest risk), because the industry has no way to substitute away from any of these within a normal investment horizon."
+ },
+ "scoreAsOf": "2026-12-04",
+ "footnote": "Phase 1 of a phased dissection: breadth-first, India scope, NSE/BSE universe with all exposures including minor conglomerate segments, context players outside the universe shown separately. Industry-level figures come from industry and official sources — the Fertiliser Association of India (Annual Report 2025-26), the Department of Fertilizers and PIB releases, Lok Sabha and Rajya Sabha replies, ICRA's November 2026 sector report, DGCI&S trade data as compiled in November 2026, and company annual reports and results releases — and are dated in the metric bullets. Market size is deliberately shown as a range because the credible estimates differ in scope: Fortune Business Insights puts the India fertiliser market at USD 19.40 bn for 2026, Mordor Intelligence at USD 25.06 bn, Euromonitor at USD 31.9 bn of demand in 2025 for ISIC 2412 (which includes industrial nitrogen compounds), and Expert Market Research at USD 47.73 bn for 2025; these are not reconcilable and are not added or averaged. Consumption, import-dependence and subsidy figures are government or FAI data and are preferred wherever they exist. Coverage: nine of nine scorecard categories are evidenced. The largest participants in several nodes are unlisted — IFFCO, KRIBHCO, Indian Potash Limited, HURL, Matix, Talcher Fertilizers and Indorama India — so the listed universe covers urea, DAP, NPK, SSP and the traded-input layers well and the mining and process-licence layers not at all. Every company-node claim carries its evidence basis in prose; where a link could not be verified it is marked [INFERENCE] and the check that would settle it is named. Valuation multiples are point-in-time (November-December 2026) and are data, not recommendations. Sources are named in prose, never as citation markers.",
+ "derived_from": null,
+ "drill_downs": []
+}
