@@ -1,0 +1,1774 @@
+{
+  "slug": "automotive-ev-powertrain-india",
+  "title": "Automotive & EV Powertrain",
+  "sector": "Automotive & Mobility",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-04",
+  "universe": "NSE / BSE",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India's automotive industry is a ₹7.6 lakh crore component base feeding roughly 34.7 million vehicles a year, and the structural story inside it is the migration of the powertrain from engine-and-gearbox to cell-and-inverter. The mechanical half of that chain is genuinely local — forgings, castings, gears, bearings, machining — while the electrical half is not: cells are ~85% imported, power semiconductors 80–90%, heavy rare-earth magnets almost entirely. That split explains the sector's central anomaly in FY26, when turnover grew 12.7% but the component trade balance flipped into a $1.37 billion deficit for the first time in three years. The investment question is therefore not whether Indian vehicle demand grows, but which nodes capture the content growth as the powertrain electrifies — and which keep leaking value to China.",
+  "metrics": [
+    {
+      "val": "₹7.60 lakh cr",
+      "label": "FY26 component turnover",
+      "sub": "+12.7% YoY · USD 85.9 bn",
+      "tone": "gold",
+      "bullets": [
+        "Scope: ACMA industry turnover = supplies to OEMs + aftermarket + exports; excludes tyres, paints, batteries and consumables.",
+        "FY26 ₹7,59,234 cr vs FY25 ₹6,73,557 cr, growth in INR terms; USD figures use ₹88.46/USD (ACMA, 7 July 2026).",
+        "Supply to OEMs ₹6,62,893 cr (+16.3%); aftermarket ₹1,08,453 cr (+9.0%); exports ₹2,12,176 cr / USD 24 bn (+5%).",
+        "Doubled in five years — ₹3.40 lakh cr in FY21, a 17% CAGR."
+      ]
+    },
+    {
+      "val": "USD 1.37 bn",
+      "label": "FY26 component trade deficit",
+      "sub": "First deficit in three years · China 36% of imports",
+      "tone": "high",
+      "bullets": [
+        "Imports USD 25.4 bn (+13%) against exports USD 24 bn (+5%) — a reversal from a USD 0.5 bn surplus in FY25.",
+        "China's share of component imports rose to 36% in FY26 from 29% in FY25; Japan 11%, Germany 10%, South Korea 7%.",
+        "ACMA attributes the swing to low EV localisation: imported cells and power electronics arrive inside components.",
+        "Scope: components only; excludes tyres, batteries and consumables, so the true auto-sector import bill is larger."
+      ]
+    },
+    {
+      "val": "8.27%",
+      "label": "EV share of FY26 vehicle sales",
+      "sub": "24.52 lakh units · +24.6% YoY",
+      "tone": "default",
+      "bullets": [
+        "FY26 EV retail 24,52,921 units of 29.63 million vehicles; FY25 was 7.52% penetration (FADA / Autocar Professional, April 2026).",
+        "Segment split: e-2W 14.02 lakh (6.5% of 2Ws), e-3W 8.31 lakh (61% of 3Ws), e-PV ~2.0–2.3 lakh (4.2–4.9% of PVs), e-CV 19,454 (+120%).",
+        "PV penetration reads 4.2% on retail registrations and 4.9% on wholesale dispatches — different scopes, not a conflict to average.",
+        "GST 2.0 from 22 September 2025 cut ICE prices (small cars to 18% from 29–31%), narrowing the EV–ICE gap and slowing penetration gains even as EV volumes grew."
+      ]
+    },
+    {
+      "val": "₹41,667 cr",
+      "label": "FY26 lithium-ion cell imports",
+      "sub": "+64% YoY · ~85% from China",
+      "tone": "high",
+      "bullets": [
+        "HS 85076000 imports: FY25 ₹25,459 cr, FY26 ₹41,663 cr, then ₹28,454 cr in April–August 2026 alone (+103%) — Department of Commerce data.",
+        "The code covers phone, EV and grid-storage cells, so it overstates automotive demand; the direction of travel is unambiguous.",
+        "Against this, 1 GWh of ACC PLI capacity was installed by March 2026 of 40 GWh awarded under the ₹18,100 cr scheme, with no incentive paid.",
+        "Two plants commissioned in FY27 to date: Ola Cell Technologies (~6 GWh, Tamil Nadu) and Exide (~6 GWh, Bengaluru)."
+      ]
+    },
+    {
+      "val": "35%",
+      "label": "Traction-motor localisation (2025)",
+      "sub": "Battery packs 10–20% · inverter ~22% · BMS 28%",
+      "tone": "default",
+      "bullets": [
+        "IESA / Customized Energy Solutions, India EV & Components Market Overview, July 2026 — localisation by value, 2025 base.",
+        "Battery packs are 52% of the EV component market, motors 22%, inverters 12%, BMS 11%, DC–DC 3%.",
+        "Assembly-level localisation runs higher than value localisation: motor controllers 60–70% and inverters 70–80% are 'effectively localised' by assembly, with 80–90% of semiconductors still imported (IEEFA, June 2026).",
+        "The gap between the two measures is the whole investment thesis: India integrates, it does not yet make the expensive part."
+      ]
+    },
+    {
+      "val": "17.4%",
+      "label": "5-year value CAGR (nominal, INR)",
+      "sub": "FY21 ₹3.40 lakh cr → FY26 ₹7.59 lakh cr · volume +10–13%",
+      "tone": "default",
+      "bullets": [
+        "Value CAGR calculated from ACMA turnover: (7.59 / 3.40)^(1/5) − 1 = 17.4% nominal INR, FY21–FY26.",
+        "Last year: +12.7% value in INR, +7.1% in USD (rupee depreciation accounts for most of the gap).",
+        "Volume: vehicle production 34.7 million units in FY26; PV +7.9%, 2W +10.7%, 3W +12.8%, CV +12.6% (SIAM).",
+        "Growth is roughly half volume, half price/mix — premiumisation and higher content per vehicle, not just more units.",
+        "Three-year CAGR unavailable: the FY23 turnover base is not in the ACMA release used here."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "bullets": [
+        "A ₹7.6 lakh crore component industry plus ~34.7 million vehicles a year — India's largest manufacturing employer after textiles.",
+        "Structurally two industries in one: a mature, export-competitive mechanical chain and an import-dependent electrical chain.",
+        "Scope: India, NSE/BSE universe, Phase 1 breadth-first; tyres, paints and battery cells sit outside the ACMA turnover definition."
+      ]
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Heavy rare-earth magnets — April 2025 licensing on Dy/Tb never lifted; the October 2025 package is only paused to 10 Jan 2027. Structural, not cyclical.",
+        "Lithium-ion cells — ~85% imported, ACC PLI at 1 GWh installed against 40 GWh awarded. Years to close.",
+        "Power semiconductors — 80–90% imported, no automotive-grade fab; 12–24 month requalification makes substitution slow.",
+        "Motor controllers and inverters — ~22% localised by value, with a 1 April 2027 PMP deadline for e-trucks that industry has asked to defer.",
+        "Machine tools, dies and cell-line equipment — imported lead times gate capacity more tightly than capital does."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Vehicle assembly and brand capture the largest pool (est. 23% of industry operating profit) and stay in India — OEM EBITDA 11.7–24.7% in FY26.",
+        "ICE powertrain (~20%) is the most defensible domestic pool: engine, transmission and exhaust are 20–40% import-dependent at most, and export-competitive.",
+        "Battery cells and packs (~17%) is the largest pool that leaks: cells ~85% imported, packs only 10–20% localised.",
+        "Power electronics and semiconductors (~11%) leaks almost entirely — the silicon is imported even where the board is assembled here.",
+        "The localisation opportunity is concentrated where India already has process depth: forgings, die-castings, gears, bearings and machining move to e-axles and motor housings with modest retooling.",
+        "Aftermarket (~5% of profit but ₹1.08 lakh cr of revenue) is the quiet compounder — 9% growth on an ageing parc, formalising fast."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Mechanical chain: stamping, high-pressure die-casting, closed-die forging, heat treatment, CNC machining, gear cutting and grinding, welding, painting, assembly.",
+        "Electrical chain: stator winding and magnet insertion, rotor assembly and magnetisation, SMT and power-module assembly, cell winding/stacking, formation and ageing, pack assembly.",
+        "Equipment is the hidden import: servo presses, die-casting machines, gear grinders, magnet line equipment and complete cell lines.",
+        "Testing is domestic and institutional — ARAI, ICAT and CIRT run homologation, with ₹780 cr under PM E-DRIVE for test-agency upgrading."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "17.4% five-year value CAGR (nominal INR, FY21–FY26) — [CALCULATED] from ACMA turnover of ₹3.40 lakh cr to ₹7.59 lakh cr.",
+        "Last year 12.7% value growth in INR; volume growth 10–13% across PV, 2W and CV in FY26.",
+        "EV component market ₹41,000 cr (2025) growing to ₹3.02 lakh cr by 2032 at ~38% CAGR (IESA, business-as-usual case).",
+        "Growth is nominal and mostly volume plus premiumisation; the EV share of it rises from 4.6% of OEM component supplies in FY26.",
+        "Three-year CAGR unavailable — FY23 base not in the source used."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "10 January 2027 — expiry of China's suspension of the October 2025 rare-earth package; April 2025 Dy/Tb licensing continues regardless.",
+        "1 April 2027 — CAFE III takes effect (3.996 → 3.3273 l/100 km by FY32, EV super-credits), and the PM E-DRIVE PMP deadline for e-truck motor and controller localisation.",
+        "1 April 2029 — BS-VII phase 1 for M1 vehicles, adding brake-particle, tyre-abrasion and battery-durability rules that reach EVs for the first time.",
+        "31 March 2028 — PM E-DRIVE scheme end (₹11,900 cr outlay); e-2W incentives are already near their unit cap.",
+        "ACC PLI and the proposed ₹12,000 cr cell-component PLI — whether cathode, anode and electrolyte capacity actually gets commissioned."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "No NSE/BSE-listed maker of sintered NdFeB magnets, LFP cathode material or automotive-grade power semiconductors — all three are import-only exposures.",
+        "No listed pure-play in cell-line or magnet-line equipment; the nearest listed exposure is general machine tools.",
+        "Testing and homologation is institutional (ARAI, ICAT) with no listed vehicle.",
+        "BMS, separator/electrolyte and copper foil have no listed domestic pure-play — proxy exposure only via pack assemblers."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[\"Automotive & EV powertrain — India<br/>₹7.60 lakh cr components · 34.7 mn vehicles FY26\"]:::root\n  A --> B[\"Vehicle assembly & OEM integration\"]\n  A --> C[\"ICE powertrain\"]\n  A --> D[\"EV powertrain\"]:::bn\n  A --> E[\"Battery system\"]:::bn\n  A --> F[\"Power electronics\"]:::bn\n  A --> G[\"Chassis, braking, steering\"]\n  A --> H[\"Body, stampings, castings\"]\n  A --> I[\"Electronics, wiring, lighting, software\"]\n  A --> J[\"Thermal & HVAC\"]\n  A --> K[\"Manufacturing equipment\"]:::bn\n  A --> L[\"Testing & homologation\"]\n  A --> M[\"Aftermarket & recycling\"]\n  C --> C1[\"Engine block, head, castings\"]\n  C --> C2[\"Fuel injection & after-treatment\"]\n  C --> C3[\"Gears, shafts, forgings\"]\n  D --> D1[\"Traction motor (PMSM)\"]:::bn\n  D --> D2[\"Motor controller & inverter\"]:::bn\n  D --> D3[\"E-axle & reduction gear\"]\n  E --> E1[\"Lithium-ion cell\"]:::bn\n  E --> E2[\"Cathode & anode material\"]:::bn\n  E --> E3[\"Separator, electrolyte, copper foil\"]:::bn\n  E --> E4[\"BMS\"]\n  F --> F1[\"IGBT / SiC power modules\"]:::bn\n  F --> F2[\"MCU, DSP & analog ICs\"]:::bn\n  F --> F3[\"PCB, capacitors, connectors\"]\n  D1 --> M1[\"NdFeB magnets (Dy/Tb)\"]:::bn\n  D1 --> M2[\"Electrical steel\"]\n  D1 --> M3[\"Enamelled copper wire\"]\n  D1 --> M4[\"Bearings\"]\n  M1 --> M5[\"Rare-earth oxides & metals\"]:::bn\n  K --> K1[\"Presses & dies\"]\n  K --> K2[\"CNC machining & grinding\"]\n  K --> K3[\"Cell & magnet line equipment\"]:::bn\n  classDef root fill:#111827,stroke:#111827,color:#fff\n  classDef bn fill:#fee2e2,stroke:#b91c1c,color:#111",
+  "ladder": [
+    {
+      "tier": "Tier 4 — Raw material & mining",
+      "body": "Iron ore, bauxite, copper concentrate, limestone, silica, natural graphite, and the rare earths India does not separate at scale. **The chain starts offshore for everything electrical.**",
+      "suppliers": "NMDC, Vedanta, Hindalco (bauxite/alumina), imported rare-earth oxide and lithium chemicals"
+    },
+    {
+      "tier": "Tier 3 — Refining & specialty material",
+      "body": "Steel and aluminium making, CRNO electrical steel, copper rod and enamelled wire, aluminium alloy ingot, sintered NdFeB, LFP/NMC cathode powder, graphite anode, electrolyte salts, separator film, copper foil, semiconductor wafers. **This is where India's value leaks: nearly every specialty material on the electrical side is imported.**",
+      "suppliers": "JSW Steel, SAIL, Hindalco, Vedanta, Precision Wires; imports from China, Japan, Korea"
+    },
+    {
+      "tier": "Tier 2 — Component manufacturing",
+      "body": "Castings, forgings, gears, bearings, stampings, harnesses, lighting, sensors, motor stators and rotors, power modules, PCBs, cells. **Mechanical components are largely domestic and export-competitive; electrical components are assembled here from imported inputs.**",
+      "suppliers": "Bharat Forge, Sona Comstar, Endurance, Sundram, Motherson, Uno Minda, Bosch India, Exide, Amara Raja"
+    },
+    {
+      "tier": "Tier 1 — Subassembly & system integration",
+      "body": "Engine assemblies, e-axles, battery packs, thermal modules, ADAS clusters, complete instrument and infotainment modules. **Pack assembly and system integration are India's fastest-growing Tier-1 activity — and the point at which imported content becomes an Indian part number.**",
+      "suppliers": "Sona Comstar, Motherson, Bosch, Tata AutoComp (unlisted), Uno Minda, Subros"
+    },
+    {
+      "tier": "OEM — Final product",
+      "body": "Two-wheelers, three-wheelers, passenger vehicles, commercial vehicles, tractors. **FY26: 34.7 million units produced; PV 46.4 lakh domestic, 2W 2.17 crore, CV 10.8 lakh — all record years.**",
+      "suppliers": "Maruti Suzuki, M&M, Tata Motors, Hyundai India, Bajaj Auto, TVS, Hero, Eicher, Ashok Leyland, Ola Electric, Ather"
+    },
+    {
+      "tier": "Distribution & aftermarket",
+      "body": "Dealer networks, spares distribution, organised service chains, e-commerce for parts. **Aftermarket ₹1.08 lakh cr in FY26 (+9%), growing on an ageing parc and formalising repair.**",
+      "suppliers": "OEM dealer networks, Bosch, Schaeffler, Gabriel, Banco; unlisted independents dominate volume"
+    },
+    {
+      "tier": "End-of-life & circularity",
+      "body": "Vehicle scrappage, ELV dismantling, battery second-life and black-mass recovery, magnet and rare-earth recovery. **Regulated and still small, but the only domestic source of Dy, Tb and nickel sulphate.**",
+      "suppliers": "Unlisted recyclers, OEM take-back programmes, informal dismantling sector"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "industry",
+      "name": "Automotive & EV powertrain — India",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The whole chain from mined material to scrapped vehicle, with the powertrain as the axis of value and of technological change.",
+      "importDep": "20–30% of component demand met by imports, concentrated in electrical and electronic content",
+      "concentration": "Fragmented — 1,100+ ACMA members supply over 90% of organised turnover",
+      "companies": []
+    },
+    {
+      "id": "vehicle-assembly",
+      "name": "Vehicle assembly & OEM integration",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Stamping, welding, painting and final assembly of complete vehicles; the point where supplier content becomes a product and where brand value is captured.",
+      "importDep": "Low at the assembly step; high in the content assembled",
+      "concentration": "Oligopoly per segment — 2–4 players hold most of each category",
+      "companies": [
+        {
+          "name": "Maruti Suzuki India",
+          "ticker": "NSE/BSE: MARUTI",
+          "exposure": "direct",
+          "metrics": "Largest PV maker by volume; FY26 EBITDA margin 11.7%, ROCE 14.0%",
+          "evidence": "Q4FY26 coverage table, broker review of FY26 results; SIAM FY26 segment data"
+        },
+        {
+          "name": "Mahindra & Mahindra",
+          "ticker": "NSE/BSE: M&M",
+          "exposure": "direct",
+          "metrics": "SUV and tractor leader; FY26 EBITDA 14.4%, ROCE 21.0%",
+          "evidence": "FY26 results coverage; SIAM FY26 data"
+        },
+        {
+          "name": "Tata Motors",
+          "ticker": "NSE/BSE: TATAMOTORS",
+          "exposure": "direct",
+          "metrics": "CV and EV passenger car leader; FY26 standalone revenue ₹77,399 cr, EBITDA 13.2%, EBIT 11.0%",
+          "evidence": "Tata Motors Q4/FY26 press release, 13 May 2026"
+        },
+        {
+          "name": "Bajaj Auto",
+          "ticker": "NSE/BSE: BAJAJ-AUTO",
+          "exposure": "direct",
+          "metrics": "FY26 standalone revenue ₹58,732 cr (+17%), EBITDA 20.5%, PAT ₹9,825 cr",
+          "evidence": "Bajaj Auto Annual Report 2025-26, Directors' Report"
+        },
+        {
+          "name": "TVS Motor Company",
+          "ticker": "NSE/BSE: TVSMOTOR",
+          "exposure": "direct",
+          "metrics": "FY26 EBITDA 12.9%, ROCE 40.0%; largest e-2W seller by volume at 3.42 lakh units",
+          "evidence": "FY26 results coverage; FADA FY26 retail data"
+        },
+        {
+          "name": "Hero MotoCorp",
+          "ticker": "NSE/BSE: HEROMOTOCO",
+          "exposure": "direct",
+          "metrics": "FY26 EBITDA 14.7%, ROCE 26.3%; disclosed a full switch to ferrite magnets to escape rare-earth licensing",
+          "evidence": "FY26 results coverage; Hero MotoCorp Annual Report FY26 as reported by Mint, Aug 2026"
+        },
+        {
+          "name": "Ashok Leyland",
+          "ticker": "NSE/BSE: ASHOKLEY",
+          "exposure": "direct",
+          "metrics": "FY26 EBITDA 13.0%, ROCE 32.9%; CV volumes at record on 12.6% segment growth",
+          "evidence": "FY26 results coverage; SIAM FY26 CV data"
+        },
+        {
+          "name": "Eicher Motors",
+          "ticker": "NSE/BSE: EICHERMOT",
+          "exposure": "direct",
+          "metrics": "FY26 EBITDA 24.7%, highest margin in the sector; exposed to the >350cc GST rise to 40%",
+          "evidence": "FY26 results coverage; GST 2.0 rate schedule effective 22 Sep 2025"
+        }
+      ]
+    },
+    {
+      "id": "ice-powertrain",
+      "name": "ICE powertrain — engine, transmission, exhaust",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Converts fuel to motion: engine, fuel system, transmission, driveline, exhaust and after-treatment. Still the largest mechanical value pool and the base load of the component industry.",
+      "importDep": "Moderate — engine components 20–30% imported, drive transmission and steering 30–40%",
+      "concentration": "Fragmented domestically; imported turbochargers and injectors concentrated in a few global suppliers",
+      "companies": [
+        {
+          "name": "Bosch India",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Dominant domestic fuel-injection and engine-management supplier; also supplies EV power electronics",
+          "evidence": "Company disclosures; ACMA-McKinsey import-dependence exhibit lists injectors and turbochargers as high-import items"
+        },
+        {
+          "name": "Cummins India",
+          "ticker": "NSE/BSE: CUMMINSIND",
+          "exposure": "direct",
+          "metrics": "Engines for CV, industrial and genset applications; joint venture with Tata Motors for CV engines",
+          "evidence": "Company disclosures; Tata Motors Q4FY26 release refers to Tata Cummins joint operations"
+        },
+        {
+          "name": "Bharat Forge",
+          "ticker": "NSE/BSE: BHARATFORG",
+          "exposure": "direct",
+          "metrics": "Forged engine and chassis components, crankshafts, front axle beams; exports to global OEMs",
+          "evidence": "Company disclosures; ACMA export composition — engine components and drive transmission over half of exports"
+        },
+        {
+          "name": "Sundram Fasteners",
+          "ticker": "NSE/BSE: SUNDRMFAST",
+          "exposure": "direct",
+          "metrics": "High-tensile fasteners, engine and driveline components; export-led",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Sansera Engineering",
+          "ticker": "NSE/BSE: SANSERA",
+          "exposure": "direct",
+          "metrics": "Forged and machined engine, transmission and aerospace components; FY26 EBITDA 18.1%, ROCE 12.3%",
+          "evidence": "FY26 results coverage"
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "ticker": "NSE/BSE: RKFORGE",
+          "exposure": "direct",
+          "metrics": "Closed-die forgings for CV, off-highway and rail",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "ev-powertrain",
+      "name": "EV powertrain — e-motor, inverter, e-axle",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converts stored electrical energy to wheel torque: traction motor, motor controller with inverter, reduction gear and e-axle, and the software that governs them.",
+      "importDep": "High in value — traction motors 35% localised, inverters ~22%, controllers 60–70% localised by assembly only",
+      "concentration": "Domestic assemblers numerous; the semiconductor and magnet content inside them is a global oligopoly",
+      "companies": [
+        {
+          "name": "Sona Comstar",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "Gears, differentials, e-axle and driveline assemblies; moved from heavy rare-earth to light-RE and RE-free motor designs within two months of the 2025 magnet shock",
+          "evidence": "BCG-ACMA 'Beyond Resilience', Sep 2026; Sona Comstar management commentary on the 23 July earnings call as reported by Mint"
+        },
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "indirect",
+          "metrics": "EV kits, motor controllers and switched-reluctance traction motors for 2W/3W; FY26 EBITDA 11.5%, ROCE 18.2%",
+          "evidence": "Company disclosures; FY26 results coverage"
+        },
+        {
+          "name": "Ola Electric Mobility",
+          "ticker": "NSE/BSE: OLAELEC",
+          "exposure": "direct",
+          "metrics": "Vertically integrated 2W maker with in-house motor and cell (Ola Cell Technologies, ~6 GWh commissioned)",
+          "evidence": "Company statements reported Nov 2026; DMRK compilation of MHI Lok Sabha answers"
+        },
+        {
+          "name": "Ather Energy",
+          "ticker": "NSE/BSE: ATHERENERGY",
+          "exposure": "direct",
+          "metrics": "2.39 lakh e-2Ws in FY26, third by volume; in-house motor and controller design",
+          "evidence": "FADA FY26 retail data; company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "battery-system",
+      "name": "Battery system — pack, cells, BMS",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Stores and delivers traction energy: cells, module and pack assembly, thermal management, BMS and safety systems. 52% of the EV component market by value.",
+      "importDep": "Very high — cells ~85% imported; pack localisation 10–20%",
+      "concentration": "Cell supply is a Chinese-dominated global oligopoly; pack assembly in India is fragmented",
+      "companies": [
+        {
+          "name": "Exide Industries",
+          "ticker": "NSE/BSE: EXIDEIND",
+          "exposure": "direct",
+          "metrics": "Cell subsidiary commissioned a 6 GWh lithium-ion plant at Bengaluru on 23 September 2026, expandable to 12 GWh, configured for both LFP and NMC",
+          "evidence": "Commissioning reported Nov 2026 from company statements and ministry data"
+        },
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "ticker": "NSE/BSE: ARE&M",
+          "exposure": "direct",
+          "metrics": "Pilot cell line in Telangana (~60 MWh); ₹2,320 cr approved on 2 Nov 2026 to expand pack assembly from 4 to 9 GWh and build an LFP cell plant within 30 months",
+          "evidence": "Company disclosures reported Nov 2026"
+        },
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "Holds 15 GWh of ACC PLI awards (5 GWh first round, 10 GWh second); no capacity installed as of March 2026 — an energy segment of a diversified group, not a pure-play",
+          "evidence": "Ministry of Heavy Industries Lok Sabha answers, 24 Mar 2026 and 11 Aug 2026"
+        }
+      ]
+    },
+    {
+      "id": "power-electronics",
+      "name": "Power electronics & automotive semiconductors",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The silicon layer that switches, senses and controls: power modules, microcontrollers, gate drivers, sensors and the boards they sit on.",
+      "importDep": "Very high — 80–90% of semiconductors imported; electricals and electronics 30–50% import-dependent as a component family",
+      "concentration": "Global oligopoly — Infineon, STMicro, onsemi, TI, NXP; no automotive-grade fab in India",
+      "companies": [
+        {
+          "name": "Kaynes Technology",
+          "ticker": "NSE/BSE: KAYNES",
+          "exposure": "indirect",
+          "metrics": "EMS and OSAT for automotive electronics; packaging and board assembly, not wafer fabrication",
+          "evidence": "Company disclosures; India semiconductor mission OSAT approvals"
+        },
+        {
+          "name": "Syrma SGS Technology",
+          "ticker": "NSE/BSE: SYRMA",
+          "exposure": "indirect",
+          "metrics": "Electronics manufacturing services including automotive boards and magnetics",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Bosch India",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "indirect",
+          "metrics": "Power electronics and ECU assembly in India on imported silicon",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "chassis-braking",
+      "name": "Chassis, suspension, braking, steering",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Carries and controls the vehicle: frame, suspension, brakes, steering, wheels and bearings.",
+      "importDep": "Low — 5–15% for suspension and braking; bearings 10–20%",
+      "concentration": "Fragmented domestically with strong Tier-1 incumbents",
+      "companies": [
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Aluminium die-castings, braking and suspension for 2W/3W and 4W; FY26 revenue +37.9% YoY, EBITDA 13.5%",
+          "evidence": "Q4FY26 coverage review"
+        },
+        {
+          "name": "Gabriel India",
+          "ticker": "NSE/BSE: GABRIEL",
+          "exposure": "direct",
+          "metrics": "Shock absorbers and suspension; FY26 EBITDA 9.4%, ROCE 22.0%",
+          "evidence": "FY26 results coverage"
+        }
+      ]
+    },
+    {
+      "id": "body-structures",
+      "name": "Body, BIW, stampings & castings",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The structural shell: steel stampings, aluminium die-castings, closures, glass and body panels.",
+      "importDep": "Low — body, chassis and BIW 5–15% imported",
+      "concentration": "Fragmented; aluminium die-casting consolidating around a few large suppliers",
+      "companies": [
+        {
+          "name": "Craftsman Automation",
+          "ticker": "NSE/BSE: CRAFTSMAN",
+          "exposure": "direct",
+          "metrics": "Powertrain machining and aluminium die-casting for PV and CV",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Rico Auto Industries",
+          "ticker": "NSE/BSE: RICOAUTO",
+          "exposure": "direct",
+          "metrics": "Aluminium and ferrous castings, machined assemblies",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Samvardhana Motherson International",
+          "ticker": "NSE/BSE: MOTHERSON",
+          "exposure": "direct",
+          "metrics": "Modules, bumpers, mirrors and interior assemblies; FY26 EBITDA 9.2%, ROCE 35.3%",
+          "evidence": "FY26 results coverage"
+        }
+      ]
+    },
+    {
+      "id": "vehicle-electronics",
+      "name": "Vehicle electronics, lighting, wiring & software",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Everything that senses, illuminates, communicates and computes on the vehicle: harnesses, lighting, sensors, clusters, ADAS and the software layer above them.",
+      "importDep": "High in content — 30–50% for electricals and electronics as a family",
+      "concentration": "Domestic assembly base strong; silicon and sensors concentrated abroad",
+      "companies": [
+        {
+          "name": "Motherson Sumi Wiring India",
+          "ticker": "NSE/BSE: MSUMI",
+          "exposure": "direct",
+          "metrics": "Wiring harness leader for Indian PVs; FY26 revenue +32.9% YoY",
+          "evidence": "Q4FY26 coverage review"
+        },
+        {
+          "name": "Lumax Industries",
+          "ticker": "NSE/BSE: LUMAXIND",
+          "exposure": "direct",
+          "metrics": "Automotive lighting leader; FY26 revenue ₹4,184 cr (+23%), EBITDA 9.8%, LED 61% of revenue",
+          "evidence": "Lumax Industries Q4/FY26 press release, 28 May 2026"
+        },
+        {
+          "name": "Lumax Auto Technologies",
+          "ticker": "NSE/BSE: LUMAXTECH",
+          "exposure": "direct",
+          "metrics": "Lighting, structures and mechatronics modules; FY26 revenue ₹4,870 cr (+34%), EBITDA 14.5%",
+          "evidence": "Lumax Auto Technologies investor release, 29 May 2026"
+        },
+        {
+          "name": "Pricol",
+          "ticker": "NSE/BSE: PRICOLLTD",
+          "exposure": "direct",
+          "metrics": "Driver information systems, sensors and telematics",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "KPIT Technologies",
+          "ticker": "NSE/BSE: KPITTECH",
+          "exposure": "indirect",
+          "metrics": "Automotive software, middleware and powertrain control engineering for global OEMs",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Tata Elxsi",
+          "ticker": "NSE/BSE: TATAELXSI",
+          "exposure": "indirect",
+          "metrics": "Engineering and design services including EV powertrain and ADAS software",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "thermal-systems",
+      "name": "Thermal management & HVAC",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Keeps the cabin and the powertrain within temperature limits: compressors, heat exchangers, cooling modules, battery thermal plates.",
+      "importDep": "Very high — cooling systems 60–70% imported, the worst family in the ACMA-McKinsey import map",
+      "concentration": "Compressors and thermal units concentrated in a few global suppliers",
+      "companies": [
+        {
+          "name": "Subros",
+          "ticker": "NSE/BSE: SUBROS",
+          "exposure": "direct",
+          "metrics": "Largest domestic automotive AC and thermal supplier; joint venture with Denso and Suzuki",
+          "evidence": "Company disclosures; ACMA-McKinsey import map flags cooling as the highest-dependence family"
+        },
+        {
+          "name": "Banco Products (India)",
+          "ticker": "NSE/BSE: BANCOINDIA",
+          "exposure": "direct",
+          "metrics": "Gaskets, radiators and heat-exchange products for OEM and aftermarket",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Talbros Automotive Components",
+          "ticker": "NSE/BSE: TALBROAUTO",
+          "exposure": "direct",
+          "metrics": "Gaskets, heat shields and chassis components",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "mfg-equipment",
+      "name": "Manufacturing equipment, dies & tooling",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The capital goods that make every other node: presses, dies, die-casting machines, machining centres, gear grinders, winding and magnet lines, cell lines.",
+      "importDep": "High — servo presses, die-casting machines, gear grinders and complete cell lines are imported; lead times gate capacity",
+      "concentration": "Global for cell and magnet lines; domestic for general machining and presses",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "direct",
+          "metrics": "CNC machining centres used across powertrain component lines",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "ISGEC Heavy Engineering",
+          "ticker": "NSE/BSE: ISGEC",
+          "exposure": "direct",
+          "metrics": "Presses and heavy fabrication for automotive stamping lines",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "testing-homologation",
+      "name": "Testing, homologation & certification",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Gates market entry: type approval, emission and fuel-economy certification, safety and battery testing, EMC.",
+      "importDep": "Low — institutional capability is domestic",
+      "concentration": "Government and quasi-government bodies (ARAI, ICAT, CIRT) with a few private labs",
+      "companies": []
+    },
+    {
+      "id": "aftermarket-circularity",
+      "name": "Aftermarket, remanufacturing & recycling",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Keeps the parc running and closes the loop: spares, service, remanufacturing, ELV dismantling, battery recycling and magnet recovery.",
+      "importDep": "Moderate — electronics spares are import-dependent even where mechanical parts are domestic",
+      "concentration": "Fragmented, with a large informal sector and a formalising organised tier",
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "indirect",
+          "metrics": "OEM and aftermarket bearings and engine components; aftermarket is a disclosed growth channel",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Bosch India",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "indirect",
+          "metrics": "Largest organised aftermarket franchise for diagnostics and spares",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "traction-motor",
+      "name": "Traction motor (PMSM / BLDC)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converts electrical to mechanical energy; stator, rotor, magnets, windings, housing and shaft. 22% of the EV component market.",
+      "importDep": "High in value — 35% localised in 2025; stator and rotor cores largely imported, housings and shafts domestic",
+      "concentration": "Assembly fragmented; magnet supply is a Chinese near-monopoly",
+      "companies": [
+        {
+          "name": "Sona Comstar",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "Motor and driveline assemblies; led the industry response to the 2025 magnet shock by re-engineering to light-RE and RE-free designs",
+          "evidence": "BCG-ACMA 'Beyond Resilience', Sep 2026"
+        },
+        {
+          "name": "Bharat Forge",
+          "ticker": "NSE/BSE: BHARATFORG",
+          "exposure": "supplier",
+          "metrics": "Shafts, housings and forged motor and axle components; named among domestic suppliers showing moderate localisation",
+          "evidence": "ICCT e-bus readiness study, July 2026, citing Foresee Advisors"
+        }
+      ]
+    },
+    {
+      "id": "motor-controller",
+      "name": "Motor controller & inverter",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Regulates power into the motor: power stage, gate drivers, control board, firmware and thermal design. 12% of the EV component market.",
+      "importDep": "High — ~22% localised by value in 2025; 60–70% localised at assembly level only",
+      "concentration": "Domestic assemblers growing; the semiconductor content is imported",
+      "companies": [
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "direct",
+          "metrics": "Motor controllers and EV kits for 2W/3W",
+          "evidence": "Company disclosures; IEEFA 'Beyond battery packs', June 2026, lists Indian controller and inverter players"
+        },
+        {
+          "name": "Bosch India",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "indirect",
+          "metrics": "Power electronics assembly for OEM programmes",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "e-axle-reducer",
+      "name": "E-axle & reduction gear",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Integrates motor, reduction gear and differential into one unit; the point at which India's gear-making depth converts into EV content.",
+      "importDep": "Low to moderate — gears, housings and differentials are a domestic strength",
+      "concentration": "Oligopoly of a few large driveline suppliers",
+      "companies": [
+        {
+          "name": "Sona Comstar",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "E-axle and differential assemblies, the clearest domestic bridge from ICE driveline to EV driveline",
+          "evidence": "Company disclosures; IEEFA June 2026"
+        },
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "indirect",
+          "metrics": "Driveline and castings for 2W/3W electric platforms",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "lib-cell",
+      "name": "Lithium-ion cell",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The electrochemical unit: cathode, anode, separator, electrolyte and casing, wound or stacked and formed. The single largest cost item in an EV.",
+      "importDep": "Very high — ₹41,667 cr imported in FY26 (+64%), ~85% from China; domestic capacity ~12 GWh commissioned against 40 GWh awarded",
+      "concentration": "Global oligopoly (CATL, BYD, LG, Panasonic); India at early commercial scale",
+      "companies": [
+        {
+          "name": "Exide Industries",
+          "ticker": "NSE/BSE: EXIDEIND",
+          "exposure": "direct",
+          "metrics": "6 GWh LFP/NMC-capable plant commissioned 23 Sep 2026, expandable to 12 GWh",
+          "evidence": "Commissioning reported Nov 2026"
+        },
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "ticker": "NSE/BSE: ARE&M",
+          "exposure": "direct",
+          "metrics": "₹2,320 cr approved for an LFP cell plant within 30 months; pilot line at ~60 MWh",
+          "evidence": "Company disclosures, Nov 2026"
+        },
+        {
+          "name": "Ola Electric Mobility",
+          "ticker": "NSE/BSE: OLAELEC",
+          "exposure": "direct",
+          "metrics": "Ola Cell Technologies at ~6 GWh commercial operation; ACC PLI incentive window extended to 2031, worth up to ₹7,240 cr",
+          "evidence": "Company statements and MHI Lok Sabha answers, Nov 2026"
+        },
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "15 GWh of ACC awards with no capacity installed by March 2026; build period runs to June 2027 on the second tranche",
+          "evidence": "MHI Lok Sabha answers, 24 Mar 2026 and 11 Aug 2026"
+        }
+      ]
+    },
+    {
+      "id": "cathode-anode",
+      "name": "Cathode & anode active material",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The chemistry that sets cell energy density and cost: LFP or NMC cathode powder, synthetic or natural graphite anode, hard carbon for sodium-ion.",
+      "importDep": "Very high — almost entirely imported; a ₹12,000 cr PLI for cell components is proposed but not yet operational",
+      "concentration": "China holds the overwhelming majority of LFP cathode and graphite anode processing",
+      "companies": []
+    },
+    {
+      "id": "sep-electrolyte-foil",
+      "name": "Separator, electrolyte & copper foil",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "The passive cell components: microporous separator, LiPF6-based electrolyte and the copper current collector.",
+      "importDep": "Very high — separator film and battery-grade copper foil are imported; electrolyte blending capacity is nascent",
+      "concentration": "Concentrated in China, Japan and Korea",
+      "companies": []
+    },
+    {
+      "id": "bms",
+      "name": "Battery management system",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Monitors and balances cells, enforces safety limits and reports state of charge and health to the vehicle.",
+      "importDep": "Moderate — 28% localised in 2025; localising faster than cells because it is software-led and low-capital",
+      "concentration": "Fragmented; pack assemblers and electronics firms compete",
+      "companies": []
+    },
+    {
+      "id": "power-semis",
+      "name": "Power semiconductors — IGBT, MOSFET, SiC",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Switches the traction current; the highest-cost, lowest-localisation item inside an inverter.",
+      "importDep": "Very high — 80–90% imported; no automotive-qualified fab or module line at scale in India",
+      "concentration": "Global oligopoly — Infineon, STMicro, onsemi, Fuji, Mitsubishi",
+      "companies": []
+    },
+    {
+      "id": "mcu-semis",
+      "name": "MCUs, DSPs & analog ICs",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Runs the control loops and the vehicle's distributed ECUs; the reason an Indian-built controller is still an imported board.",
+      "importDep": "Very high — the core of the 80–90% semiconductor import figure",
+      "concentration": "Global oligopoly — NXP, Infineon, TI, Renesas, STMicro",
+      "companies": []
+    },
+    {
+      "id": "pcb-passives",
+      "name": "PCB, capacitors, inductors & connectors",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The physical platform of every controller: laminate, copper foil, passives, connectors and high-voltage cabling.",
+      "importDep": "High — automotive-grade laminate and film capacitors imported; board assembly increasingly domestic",
+      "concentration": "Fragmented assembly; concentrated materials",
+      "companies": [
+        {
+          "name": "Kaynes Technology",
+          "ticker": "NSE/BSE: KAYNES",
+          "exposure": "supplier",
+          "metrics": "Board assembly and electronics packaging for automotive customers",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Syrma SGS Technology",
+          "ticker": "NSE/BSE: SYRMA",
+          "exposure": "supplier",
+          "metrics": "EMS including magnetics, boards and cable assemblies",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "ndfeb-magnets",
+      "name": "Sintered NdFeB magnets (heavy rare-earth grades)",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Provides the magnetic flux in a PMSM rotor; dysprosium and terbium additions let the magnet survive motor temperatures, and those two elements are the choke point.",
+      "importDep": "Very high — ~54,000 t of rare-earth permanent magnets imported in FY25, 93% from China; no domestic sintered NdFeB capacity at scale",
+      "concentration": "China ~90% of global processing; a handful of licensed exporters",
+      "companies": []
+    },
+    {
+      "id": "electrical-steel",
+      "name": "Electrical steel (CRNO / CRGO)",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The laminated core that carries magnetic flux in motors and transformers; grade determines motor efficiency and therefore CAFE compliance.",
+      "importDep": "Partial — CRGO largely imported historically; CRNO capacity exists domestically and is expanding",
+      "concentration": "Concentrated among a few integrated steelmakers",
+      "companies": [
+        {
+          "name": "JSW Steel",
+          "ticker": "NSE/BSE: JSWSTEEL",
+          "exposure": "supplier",
+          "metrics": "Domestic producer of CRGO and CRNO electrical steel grades used in motors and transformers",
+          "evidence": "Company disclosures; product portfolio statements"
+        }
+      ]
+    },
+    {
+      "id": "magnet-wire",
+      "name": "Enamelled copper magnet wire",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The stator winding: copper conductor with enamel insulation rated for high temperature and high voltage.",
+      "importDep": "Low to moderate — winding wire capacity is domestic; specialty high-temperature enamels partly imported",
+      "concentration": "Fragmented among wire drawers",
+      "companies": [
+        {
+          "name": "Precision Wires India",
+          "ticker": "NSE/BSE: PRECWIRE",
+          "exposure": "direct",
+          "metrics": "Enamelled copper and aluminium winding wires for motors and transformers",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "bearings",
+      "name": "Bearings — motor, gearbox, wheel",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Carries rotating loads with minimal friction; a precision component whose grade gates motor efficiency and noise.",
+      "importDep": "Moderate — 10–20% of bearing demand imported, concentrated in high-precision and sensorised grades",
+      "concentration": "Oligopoly — a few global majors dominate Indian production",
+      "companies": [
+        {
+          "name": "SKF India",
+          "ticker": "NSE/BSE: SKFINDIA",
+          "exposure": "direct",
+          "metrics": "Bearings across automotive, industrial and EV applications; named among localised motor-component suppliers",
+          "evidence": "ICCT e-bus readiness study, July 2026"
+        },
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "Engine, transmission and wheel bearings plus e-mobility components",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Timken India",
+          "ticker": "NSE/BSE: TIMKEN",
+          "exposure": "direct",
+          "metrics": "Tapered and cylindrical roller bearings for driveline and industrial use",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "NRB Bearings",
+          "ticker": "NSE/BSE: NRBBEARING",
+          "exposure": "direct",
+          "metrics": "Needle roller and special bearings for 2W and PV applications",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "gears-forgings",
+      "name": "Gears, shafts & precision forgings",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Transmits torque: gear blanks, cutting and grinding, shafts, crankshafts and closed-die forgings. India's deepest process capability and its largest component export category.",
+      "importDep": "Low — a domestic and export strength; drive transmission and engine components are over half of component exports",
+      "concentration": "Fragmented but consolidating among scaled forgers",
+      "companies": [
+        {
+          "name": "Bharat Forge",
+          "ticker": "NSE/BSE: BHARATFORG",
+          "exposure": "direct",
+          "metrics": "Forged and machined powertrain and chassis components; global OEM supplier",
+          "evidence": "Company disclosures; ACMA FY26 export composition"
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "ticker": "NSE/BSE: RKFORGE",
+          "exposure": "direct",
+          "metrics": "Closed-die forgings for CV, off-highway and rail",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Sona Comstar",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "Precision forged gears and differential assemblies",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Sansera Engineering",
+          "ticker": "NSE/BSE: SANSERA",
+          "exposure": "direct",
+          "metrics": "Forged and machined transmission and engine parts; FY26 ROCE 12.3%",
+          "evidence": "FY26 results coverage"
+        }
+      ]
+    },
+    {
+      "id": "al-castings",
+      "name": "Aluminium die-castings & machined housings",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Forms the structural and enclosure content: motor housings, gearbox casings, e-axle bodies, structural castings that replace steel assemblies.",
+      "importDep": "Low — a domestic strength, though high-pressure die-casting machines are imported",
+      "concentration": "Fragmented with several scaled players",
+      "companies": [
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Aluminium die-casting among India's largest for 2W/3W; FY26 revenue +37.9%",
+          "evidence": "Q4FY26 coverage review"
+        },
+        {
+          "name": "Craftsman Automation",
+          "ticker": "NSE/BSE: CRAFTSMAN",
+          "exposure": "direct",
+          "metrics": "Aluminium die-casting and precision machining for PV and CV",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Sundram Fasteners",
+          "ticker": "NSE/BSE: SUNDRMFAST",
+          "exposure": "indirect",
+          "metrics": "Iron and aluminium castings plus machining alongside its fastener business",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "engine-fuel-emission",
+      "name": "Fuel injection, turbocharging & after-treatment",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Meters fuel and cleans exhaust: injectors, pumps, turbochargers, catalytic and particulate after-treatment. The BS-VII transition lands squarely here.",
+      "importDep": "High — turbochargers and injectors are named among India's high-import engine components",
+      "concentration": "Global oligopoly in injection and turbocharging",
+      "companies": [
+        {
+          "name": "Bosch India",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Diesel and gasoline injection systems, engine management and after-treatment controls",
+          "evidence": "Company disclosures; ACMA-McKinsey import map"
+        },
+        {
+          "name": "Cummins India",
+          "ticker": "NSE/BSE: CUMMINSIND",
+          "exposure": "direct",
+          "metrics": "Engine platforms and after-treatment integration for CV and industrial use",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "sensors-adas",
+      "name": "Sensors, cameras, radar & ADAS",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Perceives the environment and the vehicle state: ultrasonic, radar, camera modules, IMUs and the fusion software behind them.",
+      "importDep": "Very high — sensor and semiconductor content imported; assembly and software increasingly domestic",
+      "concentration": "Global Tier-1s dominate; Indian firms entering at module and software level",
+      "companies": [
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "direct",
+          "metrics": "ADAS products, sensors and switches; growing content per vehicle",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Pricol",
+          "ticker": "NSE/BSE: PRICOLLTD",
+          "exposure": "direct",
+          "metrics": "Sensors, driver information and telematics",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "KPIT Technologies",
+          "ticker": "NSE/BSE: KPITTECH",
+          "exposure": "indirect",
+          "metrics": "ADAS and autonomous driving software engineering",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "wiring-lighting",
+      "name": "Wiring harness, lighting & connectors",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Distributes power and signal and provides illumination; content per vehicle rises with electrification and ADAS.",
+      "importDep": "Moderate — assembly domestic, connectors and LEDs imported",
+      "concentration": "Harness supply concentrated in a few large players; lighting consolidating",
+      "companies": [
+        {
+          "name": "Motherson Sumi Wiring India",
+          "ticker": "NSE/BSE: MSUMI",
+          "exposure": "direct",
+          "metrics": "Wiring harness leader for Indian PVs; FY26 revenue +32.9%",
+          "evidence": "Q4FY26 coverage review"
+        },
+        {
+          "name": "Lumax Industries",
+          "ticker": "NSE/BSE: LUMAXIND",
+          "exposure": "direct",
+          "metrics": "Lighting leader; LED 61% of FY26 revenue",
+          "evidence": "Lumax Q4/FY26 press release"
+        }
+      ]
+    },
+    {
+      "id": "sdv-software",
+      "name": "Vehicle software, SDV & E/E architecture",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The layer that increasingly defines the vehicle: zonal architecture, middleware, OTA updates, functional safety and cybersecurity.",
+      "importDep": "Low as a service export; high as embedded licensed IP",
+      "concentration": "Indian engineering-services firms are globally competitive; product IP is licensed from abroad",
+      "companies": [
+        {
+          "name": "KPIT Technologies",
+          "ticker": "NSE/BSE: KPITTECH",
+          "exposure": "direct",
+          "metrics": "Pure-play automotive software and middleware",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Tata Elxsi",
+          "ticker": "NSE/BSE: TATAELXSI",
+          "exposure": "direct",
+          "metrics": "Design and engineering services across EV, ADAS and infotainment",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "L&T Technology Services",
+          "ticker": "NSE/BSE: LTTS",
+          "exposure": "indirect",
+          "metrics": "Engineering R&D services for mobility and powertrain programmes",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "tyres",
+      "name": "Tyres",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "The only contact with the road; outside the ACMA turnover definition but a large adjacent pool, and now inside BS-VII tyre-abrasion rules from April 2031.",
+      "importDep": "Low — domestic manufacturing is mature and export-oriented",
+      "concentration": "Oligopoly of large domestic players",
+      "companies": [
+        {
+          "name": "MRF",
+          "ticker": "NSE/BSE: MRF",
+          "exposure": "direct",
+          "metrics": "Largest domestic tyre maker across PV, 2W and CV",
+          "evidence": "Company disclosures; note tyres sit outside the ACMA component turnover scope"
+        },
+        {
+          "name": "Apollo Tyres",
+          "ticker": "NSE/BSE: APOLLOTYRE",
+          "exposure": "direct",
+          "metrics": "PV, CV and 2W tyres with European operations",
+          "evidence": "Company disclosures"
+        },
+        {
+          "name": "Balkrishna Industries",
+          "ticker": "NSE/BSE: BALKRISIND",
+          "exposure": "direct",
+          "metrics": "Off-highway and specialty tyres, largely export",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "press-dies",
+      "name": "Presses, dies & stamping tooling",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Forms every steel body panel; die lead times and press tonnage gate model launch schedules.",
+      "importDep": "High for large servo and transfer presses; die-making capability is domestic",
+      "concentration": "Imported for large presses, fragmented domestically for dies",
+      "companies": [
+        {
+          "name": "ISGEC Heavy Engineering",
+          "ticker": "NSE/BSE: ISGEC",
+          "exposure": "direct",
+          "metrics": "Presses and heavy engineering for stamping and forging lines",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "cnc-lines",
+      "name": "CNC machining & grinding lines",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Turns castings and forgings into finished powertrain parts; gear grinding in particular is a precision bottleneck.",
+      "importDep": "High — precision gear grinders and multi-axis machines imported; general CNC increasingly domestic",
+      "concentration": "Global for high-precision gear and grinding machines; domestic for general machining centres",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "direct",
+          "metrics": "CNC machining centres supplying automotive component lines",
+          "evidence": "Company disclosures"
+        }
+      ]
+    },
+    {
+      "id": "gigafactory-equipment",
+      "name": "Cell & magnet line equipment",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The turnkey lines that make cells and magnets: coating, calendering, winding or stacking, formation, and for magnets strip casting, jet milling, aligning presses and vacuum sintering.",
+      "importDep": "Very high — complete lines are imported from China, Korea and Japan; this is the deepest hidden import dependency in an otherwise localising EV chain",
+      "concentration": "Global oligopoly of a handful of turnkey suppliers",
+      "companies": []
+    },
+    {
+      "id": "rare-earth-oxides",
+      "name": "Rare-earth oxides & metals (Nd, Pr, Dy, Tb)",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The feedstock for magnets: separated neodymium, praseodymium, dysprosium and terbium oxides, reduced to metal and alloyed.",
+      "importDep": "Very high — separation and metal-making capacity in India is at pilot scale; China controls roughly 90% of global processing",
+      "concentration": "Near-monopoly — China, with small volumes from Myanmar, Australia and the US",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "ev-powertrain",
+        "short": "EV pwt"
+      },
+      {
+        "id": "traction-motor",
+        "short": "Motor"
+      },
+      {
+        "id": "motor-controller",
+        "short": "Ctrl/Inv"
+      },
+      {
+        "id": "lib-cell",
+        "short": "Cell"
+      },
+      {
+        "id": "ndfeb-magnets",
+        "short": "Magnets"
+      },
+      {
+        "id": "power-semis",
+        "short": "Semis"
+      },
+      {
+        "id": "ice-powertrain",
+        "short": "ICE"
+      },
+      {
+        "id": "gears-forgings",
+        "short": "Gears/Forg"
+      },
+      {
+        "id": "al-castings",
+        "short": "Al cast"
+      },
+      {
+        "id": "bearings",
+        "short": "Bearings"
+      },
+      {
+        "id": "vehicle-electronics",
+        "short": "Elec/SW"
+      },
+      {
+        "id": "aftermarket-circularity",
+        "short": "Aftmkt"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Maruti Suzuki",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Mahindra & Mahindra",
+        "cells": {
+          "ev-powertrain": "D",
+          "traction-motor": "I",
+          "motor-controller": "I",
+          "lib-cell": "I",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Tata Motors",
+        "cells": {
+          "ev-powertrain": "D",
+          "traction-motor": "I",
+          "motor-controller": "I",
+          "lib-cell": "I",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Bajaj Auto",
+        "cells": {
+          "ev-powertrain": "D",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "TVS Motor",
+        "cells": {
+          "ev-powertrain": "D",
+          "traction-motor": "I",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Hero MotoCorp",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Eicher Motors",
+        "cells": {
+          "ev-powertrain": "-",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Ashok Leyland",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Ola Electric",
+        "cells": {
+          "ev-powertrain": "D",
+          "traction-motor": "D",
+          "motor-controller": "D",
+          "lib-cell": "D",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "-",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "I",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Ather Energy",
+        "cells": {
+          "ev-powertrain": "D",
+          "traction-motor": "D",
+          "motor-controller": "D",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "-",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "I",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Sona Comstar",
+        "cells": {
+          "ev-powertrain": "D",
+          "traction-motor": "D",
+          "motor-controller": "I",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "I",
+          "gears-forgings": "D",
+          "al-castings": "I",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "-"
+        }
+      },
+      {
+        "name": "Uno Minda",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "I",
+          "motor-controller": "D",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "-",
+          "gears-forgings": "-",
+          "al-castings": "I",
+          "bearings": "-",
+          "vehicle-electronics": "D",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Bharat Forge",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "S",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "D",
+          "al-castings": "S",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Endurance Technologies",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "I",
+          "gears-forgings": "I",
+          "al-castings": "D",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Bosch India",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "-",
+          "motor-controller": "I",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "I",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "D",
+          "aftermarket-circularity": "D"
+        }
+      },
+      {
+        "name": "Exide Industries",
+        "cells": {
+          "ev-powertrain": "-",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "D",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "-",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Amara Raja",
+        "cells": {
+          "ev-powertrain": "-",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "D",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "-",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Reliance Industries",
+        "cells": {
+          "ev-powertrain": "-",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "C",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "-",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "-"
+        }
+      },
+      {
+        "name": "SKF India",
+        "cells": {
+          "ev-powertrain": "-",
+          "traction-motor": "S",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "S",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "D",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      },
+      {
+        "name": "Schaeffler India",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "S",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "S",
+          "gears-forgings": "I",
+          "al-castings": "-",
+          "bearings": "D",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "D"
+        }
+      },
+      {
+        "name": "KPIT Technologies",
+        "cells": {
+          "ev-powertrain": "I",
+          "traction-motor": "-",
+          "motor-controller": "I",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "I",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "D",
+          "aftermarket-circularity": "-"
+        }
+      },
+      {
+        "name": "Jyoti CNC",
+        "cells": {
+          "ev-powertrain": "-",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "-",
+          "gears-forgings": "S",
+          "al-castings": "S",
+          "bearings": "S",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "-"
+        }
+      },
+      {
+        "name": "Cummins India",
+        "cells": {
+          "ev-powertrain": "-",
+          "traction-motor": "-",
+          "motor-controller": "-",
+          "lib-cell": "-",
+          "ndfeb-magnets": "-",
+          "power-semis": "-",
+          "ice-powertrain": "D",
+          "gears-forgings": "-",
+          "al-castings": "-",
+          "bearings": "-",
+          "vehicle-electronics": "-",
+          "aftermarket-circularity": "I"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Heavy rare-earth magnets (Dy / Tb)",
+      "risk": "STRUCTURAL. China's April 2025 licensing on seven medium and heavy rare earths — including NdFeB magnets containing terbium or dysprosium — was never suspended; only the October 2025 package is paused, now to 10 January 2027. India imported ~54,000 t of rare-earth magnets in FY25, 93% from China, and PV and 2W makers cut or deferred EV output in 2025, with one OEM scaling its new EV model plan back by about two-thirds.",
+      "oppTitle": "Magnet making, and motor designs that do not need heavy rare earths",
+      "opp": "The ₹7,300 cr Rare-earth Permanent Magnet scheme (November 2025) targets ~6,000 t/yr. Hero MotoCorp moved to ferrite magnets and Sona Comstar re-engineered to light-RE and RE-free designs within two months — proof that design ownership is itself a substitute for supply. Alloy strip casting, jet milling, aligning presses and vacuum sintering are the missing process steps, and each is a business."
+    },
+    {
+      "title": "Lithium-ion cells",
+      "risk": "YEARS. ₹41,667 cr imported in FY26 (+64%), ~85% from China, then ₹28,454 cr in April–August 2026 alone. Five years into a ₹18,100 cr ACC PLI, 1 GWh was installed against 40 GWh awarded and no incentive had been paid.",
+      "oppTitle": "Cell and cell-component manufacturing",
+      "opp": "The pipeline is finally real: Ola ~6 GWh and Exide 6 GWh commissioned, Agratas Sanand (20 GWh phase one) due first cells in early 2027, Amara Raja committing ₹2,320 cr to an LFP plant. A proposed ₹12,000 cr PLI for cathode, anode, electrolyte and copper foil targets exactly the layer above cells — where the value and the import bill now sit."
+    },
+    {
+      "title": "Power semiconductors (MCU, IGBT, SiC)",
+      "risk": "YEARS. 80–90% imported, with no automotive-qualified fab or module line in India; requalification runs 12–24 months even when a substitute exists.",
+      "oppTitle": "OSAT, module packaging and compound semiconductors",
+      "opp": "Automotive-qualified discretes and power modules, not leading-edge logic, are the realistic prize: packaging and test capability is being built under the semiconductor mission, and the compound-semiconductor fab push maps onto SiC and GaN for 800V traction. India's first credible step is module assembly on imported dies."
+    },
+    {
+      "title": "Motor controller & inverter",
+      "risk": "MONTHS to YEARS. ~22% localised by value in 2025 while 60–70% is localised by assembly — a gap that is entirely silicon. The PM E-DRIVE phased manufacturing programme requires board-level assembly in India for e-trucks from 1 April 2027, and SIAM has asked for a deferral citing magnet supply.",
+      "oppTitle": "Controller assembly, thermal design and firmware",
+      "opp": "Assembly, thermal management and control firmware are capturable today; the semiconductors are not. That makes controllers the best near-term localisation trade — and the reason a controller business without design ownership is a thin-margin build-to-print."
+    },
+    {
+      "title": "Machine tools, dies and cell-line equipment",
+      "risk": "YEARS. Large servo presses, precision gear grinders, magnet lines and complete cell lines are imported; equipment lead times gate capacity more tightly than capital does.",
+      "oppTitle": "Capital goods localisation",
+      "opp": "Domestic machine tools cover general machining and presses (Jyoti CNC, ISGEC), but cell and magnet line equipment is the largest unaddressed equipment gap in the chain. The ₹7,300 cr magnet scheme and the ACC pipeline together create the first domestic order book for it."
+    },
+    {
+      "title": "Engineering design ownership",
+      "risk": "STRUCTURAL. Build-to-print suppliers cannot re-engineer when an input is restricted. BCG-ACMA found that a driveline maker with in-house design switched magnet grades in two months and largely avoided the revenue loss, while suppliers without design ownership had no equivalent option.",
+      "oppTitle": "Design-led supplier margin",
+      "opp": "Engineering capability, not capacity, is what separates a commodity supplier from a margin holder — and it is the one input India can build without importing anything. Engineering-services firms (KPIT, Tata Elxsi, LTTS) already sell it; few component makers own it on their own balance sheet."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Vehicle assembly, brand & distribution",
+      "share": 23,
+      "note": "OEM EBITDA 11.7–24.7% and PAT 7.7–23.8% in FY26 — the deepest pool, and the most competitive.",
+      "leaks": false
+    },
+    {
+      "name": "ICE powertrain — engine, transmission, exhaust",
+      "share": 20,
+      "note": "Largely domestic and export-competitive: engine components 20–30% import-dependent, drive transmission 30–40%.",
+      "leaks": false
+    },
+    {
+      "name": "Battery pack & cells",
+      "share": 17,
+      "note": "The largest pool that leaves India — cells ~85% imported, packs only 10–20% localised.",
+      "leaks": true
+    },
+    {
+      "name": "Power electronics & semiconductors",
+      "share": 11,
+      "note": "MCUs, IGBT and SiC 80–90% imported; inverter localisation ~22% by value.",
+      "leaks": true
+    },
+    {
+      "name": "Chassis, suspension, braking, steering",
+      "share": 10,
+      "note": "Mature domestic base at 5–15% import dependence.",
+      "leaks": false
+    },
+    {
+      "name": "Electronics, lighting, wiring & sensors",
+      "share": 7,
+      "note": "Assembly is domestic; the silicon and sensors inside are not.",
+      "leaks": true
+    },
+    {
+      "name": "Body, stampings, castings & glass",
+      "share": 7,
+      "note": "Domestic, with rising aluminium die-casting content per vehicle.",
+      "leaks": false
+    },
+    {
+      "name": "Aftermarket & service",
+      "share": 5,
+      "note": "₹1.08 lakh cr revenue in FY26 (+9%) on an ageing parc; formalising fast, but electronics spares are import-dependent.",
+      "leaks": false
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 2,
+    "capital": 2,
+    "technology": 3,
+    "cycle": 3,
+    "valuation": 3,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "OEM EBITDA 11.7–24.7% and ROCE 14–40% in FY26, but the component tier runs 9–18% EBITDA and 4.5–9.7% PAT margins; turnover grew 12.7% while the sector swung to a USD 1.37 bn trade deficit — 3, not 4, because value leaks out through imports faster than volume adds it.",
+    "opportunity": "EV component market ₹41,000 cr (2025) to ₹3.02 lakh cr by 2032 at ~38% CAGR (IESA, July 2026), from an EV base of only 8.27% of FY26 vehicle sales and 4.2–4.9% of PVs — content per vehicle is early, which is what makes the growth structural rather than cyclical.",
+    "competitive": "Fragmented at 1,100+ ACMA members with strong OEM bargaining power, and China supplying 36% of component imports; a few niches are genuine oligopolies (bearings, forged gears, lighting) — 3, because most nodes have no durable moat.",
+    "value_chain": "20–30% of component demand is imported overall, 30–50% in electricals and electronics and 60–70% in cooling (ACMA-McKinsey, September 2025); cells, power semiconductors and heavy-RE magnets sit almost entirely outside India — 2, the weakest link in the scorecard.",
+    "capital": "Cell capacity needs ~₹225 cr per GWh and the ACC scheme expected ₹45,000 cr of investment; only ₹5,180 cr was invested by May 2026, and under 10% of the ₹25,938 cr auto PLI had been disbursed by early 2026 — high capex with slow incentive realisation.",
+    "technology": "The transition is real — SiC, 800V architectures, SDV — but Indian capability is largely build-to-print; BCG-ACMA records that suppliers without design ownership could not re-engineer around the 2025 magnet shock while one design-owning driveline maker did it in two months.",
+    "cycle": "FY26 was a record year on GST 2.0 (small cars to 18% from 22 September 2025), repo cuts and income-tax relief: PV +7.9%, 2W +10.7%, CV +12.6%, EV +24.6%. That stimulus is now in the base, and Nifty Auto returned only 4.6% in the year to November 2026 — mid-cycle, not early.",
+    "valuation": "Nifty Auto P/E 30.7× on 3 December 2026 against a 5-year median of 29.4× and a 3-year median of 26.0×; P/B 4.49× sits at the 41st percentile of full history. In line to slightly rich — 3, with no valuation cushion for a demand disappointment.",
+    "risk": "Two chokepoints sit outside India's control: China holds ~90% of rare-earth processing and supplies ~85% of India's magnets and lithium-ion cells, with April 2025 licensing on Dy/Tb still in force and the October 2025 package only paused to 10 January 2027. Add policy dependence (PM E-DRIVE ends March 2028) and two regulatory step-ups (CAFE III 2027, BS-VII 2029) — 2 on a scale where 5 is lowest risk."
+  },
+  "scoreAsOf": "2026-12-04",
+  "footnote": "Phase 1 breadth-first dissection. Scope: India, NSE/BSE universe, India/localisation lens on, investment-research interest. Industry-level figures are taken from industry sources before company disclosures: ACMA Industry Performance Review FY2025-26 (7 July 2026), ACMA-McKinsey report (September 2025), BCG-ACMA 'Beyond Resilience' (September 2026), SIAM FY26 data, FADA FY26 retail data, IESA EV components report (July 2026), IEEFA 'Beyond battery packs' (June 2026), ICCT e-bus readiness (July 2026), Ministry of Heavy Industries Lok Sabha answers and PM E-DRIVE gazette notifications, PIB CAFE III notification (30 September 2026), MoRTH BS-VII draft (13 October 2026), Department of Commerce HS 85076000 trade data, and NSE index data (26 November – 3 December 2026). Company financials are FY26 reported figures from company releases and results coverage. Market sizes are nominal INR unless stated. Shares of industry operating profit in valuePools are analyst estimates derived from the component cost structure and are labelled accordingly; they are not reported statistics. Node-level localisation percentages are 2025 base-year estimates from IESA and IEEFA and will move.",
+  "derived_from": null,
+  "drill_downs": []
+}
