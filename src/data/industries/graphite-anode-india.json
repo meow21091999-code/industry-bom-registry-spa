@@ -78,6 +78,16 @@
         "Incentive capture matters more than margin: a proposed Rs 12,000 crore component scheme at up to 50% capex is worth more than several years of anode processing margin.",
         "Recycling of spent anode and off-spec graphite is a small but real loop, and recycled-content mandates begin in FY2027-28."
       ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Volume, India: anode demand about 77 kt in FY25 (the base), rising to roughly 150 ktpa by FY30E, a 14.27% CAGR [CALCULATED from Arihant Capital, 'Graphite Electrodes & Anode' sector report, FY26 basis]. A wider estimate built on NITI Aayog's 260 GWh cell case puts 2030 demand at 286 kt, 30.01% CAGR on the same base [CALCULATED from OMI Foundation / Himadri, September 2024] - [CONFLICTING DATA], shown as a range. Arihant's text also quotes a ~57% CAGR from a 10 ktpa FY26 base, which cannot be reconciled with its own 77 kt 'today' figure.",
+        "Value, India: US$0.42 bn in 2025 (base year), US$0.47 bn in 2026 and US$1.29 bn by 2035, an 11.9% CAGR over 2026-2035 [REPORTED-T3, Chemical Industry Insights, 2026]. Last year +11.9% [CALCULATED, US$0.42 bn to US$0.47 bn]; the 3-year and 5-year horizons are [UNAVAILABLE] - only endpoints are published.",
+        "Consistency check: US$0.42 bn against 77 kt implies about US$5.45/kg of anode material in 2025 [CALCULATED], inside the normal synthetic-anode price band - the value and volume series are at least mutually plausible, though they come from different publishers and neither states its scope boundary.",
+        "Price versus physical: global anode value runs US$9.8 bn in 2025 to US$34.7 bn in 2035, 13.48% CAGR [CALCULATED], against global volume of 2.9 Mt to 8.0 Mt over the same years, 10.68% CAGR [REPORTED-T3, Singularity One, 7 September 2026] - about 2.8 points a year of the global value growth is price and mix rather than tonnage [CALCULATED]. That is a global scope and does not transfer to India, where anode prices are set by Chinese import parity.",
+        "Scope note: Mordor Intelligence's 'India EV battery anode' series, US$5.66 mn in 2025 to US$11.79 mn by 2030 at 15.79% [REPORTED-T2, forecast window 2025-2030], measures a far narrower slice - EV batteries only - and is not comparable with the US$0.42 bn whole-market figure. Both are shown; neither is reconciled to the other."
+      ]
     }
   ],
   "diagram": "graph TD\n  A[Graphite anode material<br/>0.8 ktpa vs 236 ktpa by 2032] --> B[Precursor<br/>coal tar pitch, pet coke, needle coke]\n  A --> C[Shaping &amp; classification]\n  A --> D[Graphitisation<br/>2,800-3,000 C, 5-7 kWh/kg]\n  A --> E[Coating &amp; surface treatment]\n  A --> F[Cell makers<br/>1.4 GWh built of 50 GWh awarded]\n  B --> B1[India: coal tar pitch from steel<br/>Himadri ~80% of domestic CTP]\n  B --> B2[Imported needle coke<br/>+3.5% price in 2026]\n  D --> D1[Acheson furnaces<br/>48-72 h batch]\n  D --> D2[Continuous graphitisation<br/>3-4 kWh/kg, lower crystallinity]\n  D -.-> G[Chinese tolling $1,144-1,364/t<br/>the price to beat]",

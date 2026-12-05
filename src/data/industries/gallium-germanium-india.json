@@ -78,6 +78,16 @@
         "Germanium from zinc residues and fly ash is a second by-product stream with the same structure, and HZL's tailings plant is the only Indian entry.",
         "The end market - GaN and GaAs devices, infrared optics, fibre-optic tetrachloride - is a downstream pool India is separately trying to build through Semicon 2.0."
       ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Germanium, India, value: US$18.1 mn in 2025 (base year), US$19.3 mn estimated for 2026 and US$29.3 mn by 2033, a 6.15% CAGR over 2026-2033 [REPORTED-T2, Grand View Research, 'India Germanium Market Outlook 2026-2033', published 7 July 2026]; India was 5.5% of the global germanium market by revenue in 2025 on the same source.",
+        "Last year: +6.63% value, 2025 to 2026 [CALCULATED from Grand View's US$18.1 mn and US$19.3 mn]. The 5-year and 3-year horizons are [UNAVAILABLE] - Grand View publishes the endpoints and the 2026-2033 rate only, not an annual path.",
+        "Gallium, India, value: about US$0.8 mn in 2024 rising to US$1.5 mn by 2033, roughly 6.8% CAGR [REPORTED-T3, PL Capital sector report, 19 March 2026]; 7.23% on the endpoints [CALCULATED]. Base year 2024 and high-purity gallium only - a different base and definition from the germanium series, so the two are shown side by side and never added.",
+        "Volume, India: [UNAVAILABLE] - no published Indian tonnage series exists, and customs cannot stand in for one. HS 811292, the only gallium and germanium line India reports separately, recorded 0.1 t and US$21,000 of imports in 2025 [REPORTED-T1, UN Comtrade as reported by India, via MiningBridge, pulled 16 October 2026] - an incomplete record, because the metals also enter as compounds and wafers under other headings.",
+        "Price versus physical, global proxy: high-purity gallium volume runs about 550 t in 2025 to 750-800 t by 2030, a 6.5-7% volume CAGR, while the gallium market's value is put at about 20% CAGR over CY25-30 on the same source [REPORTED-T3, PL Capital, 19 March 2026] - so roughly 13 points a year of the value growth is price and mix, not tonnage [CALCULATED]. Global germanium volume grows far slower: 236.2 t in 2025 to 321.3 t in 2031, 5.26% CAGR [REPORTED-T2, Mordor Intelligence, 2026]."
+      ]
     }
   ],
   "diagram": "graph TD\n  A[Gallium &amp; germanium<br/>by-product recovery] --> B[Gallium from Bayer liquor<br/>30-80 ppm Ga]\n  A --> C[Germanium from zinc residue<br/>&amp; coal fly ash]\n  B --> B1[Ion exchange / resin<br/>NALCO-BARC-HWB]\n  B --> B2[Cementation &amp; caustic leach]\n  B --> B3[Electrolysis &amp; zone refining<br/>to 99.99%]\n  C --> C1[Flue dust &amp; leach]\n  C --> C2[Solvent extraction]\n  C --> C3[GeO2 then zone refining<br/>to 99.999%]\n  A --> D[End use<br/>GaN / GaAs RF &amp; power, IR optics, fibre optics, solar]\n  A --> E[Analytical lab<br/>ICP-MS / GDMS at ppb]\n  B3 -.-> F[China licence<br/>every destination since Aug 2023]",
