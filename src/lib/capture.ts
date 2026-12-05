@@ -20,11 +20,16 @@ export function scoreCapture(vc: ValueCapture): { value: number | null; given: n
   return { value: acc / wsum, given }
 }
 
-/** Tone buckets for the money map: colour is capture quality, not size. */
+/** Tone buckets for the money map: colour is capture quality, not size.
+ *
+ *  The bucket is taken from the ROUNDED score, because that is the number the
+ *  reader sees. Bucketing the raw value put a 3.471 in the "3 mixed" colour
+ *  while its label read 3.5 — the label and the colour disagreed. */
 export function captureTone(value: number | null): string {
   if (value === null) return 'vc-tone--none'
-  if (value >= 4.2) return 'vc-tone--gold'
-  if (value >= 3.5) return 'vc-tone--blue'
-  if (value >= 3) return 'vc-tone--amber'
+  const v = Math.round(value * 10) / 10
+  if (v >= 4.2) return 'vc-tone--gold'
+  if (v >= 3.5) return 'vc-tone--blue'
+  if (v >= 3) return 'vc-tone--amber'
   return 'vc-tone--high'
 }
