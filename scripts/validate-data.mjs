@@ -89,6 +89,14 @@ for (const file of files) {
     if (data.scores?.[c.id] === undefined) warnings.push(at(`no score for "${c.id}" (shown as unscored)`))
   }
 
+  // Value capture became part of the standard on 2026-12-06: every entry
+  // analysed from then on must carry it. Older entries are exempt until the
+  // backfill reaches them, so the rule cannot block the current pipeline.
+  const VC_REQUIRED_FROM = '2026-12-06'
+  if (String(data.analysis_date ?? '') >= VC_REQUIRED_FROM && !(data.valueCapture ?? []).length) {
+    errors.push(at(`no "valueCapture" — mandatory for every entry analysed on or after ${VC_REQUIRED_FROM}`))
+  }
+
   // node-level value capture: separate from scores, keyed by node id
   const vcParams = new Set((weights.valueCapture?.params ?? []).map((x) => x.id))
   const vcSeen = new Set()
