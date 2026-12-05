@@ -1048,46 +1048,66 @@
   ],
   "valuePools": [
     {
-      "name": "Downstream services and applications",
-      "share": 28,
-      "note": "Satcom services, EO analytics, navigation applications - the largest pool in the USD 44 bn 2033 target (space-for-Earth is USD 32.1 bn of it). Stays in India only if Indian operators and constellations win the consumer layer; a foreign-constellation-dominated outcome exports the pool. Share is an analytical estimate of operating profit, [DERIVED], not a reported figure.",
-      "leaks": false
+      "name": "Satellite communication services",
+      "share": 20,
+      "node": "satcom-services",
+      "leaks": false,
+      "note": "Split out of the 28% downstream-services pool, whose total is unchanged. Satcom services are the largest single line in the USD 44 bn 2033 target at about USD 14.8 bn; service delivery is domestic but capacity is largely leased foreign, so the margin sits on Indian licences and subscriber revenue rather than on Indian satellites. [DERIVED]"
     },
     {
-      "name": "Space-grade EEE and payload imports",
-      "share": 20,
-      "note": "About 50% of satellite cost and roughly 60% when materials are added; this profit accrues to US and European rad-hard vendors and payload houses. The single largest leak in the Indian chain and the largest localisation prize. [DERIVED] from IN-SPACe's November 2026 cost chart.",
-      "leaks": true
+      "name": "Earth observation and downstream analytics",
+      "share": 8,
+      "node": "eo-downstream",
+      "leaks": false,
+      "note": "Split out of the 28% downstream-services pool. Data supply is shifting domestic through the Pixxel-led 12-satellite EO PPP worth Rs 1,200 crore, while analytics remains fragmented software. [DERIVED]"
+    },
+    {
+      "name": "Space-grade EEE components",
+      "share": 15,
+      "node": "eee-components",
+      "leaks": true,
+      "note": "Split out of the 20% EEE-and-payload import pool, whose total is unchanged. About 50% of satellite cost and roughly 60% once materials are added; this profit accrues to US and European rad-hard vendors and payload houses and is the single largest leak in the Indian chain. [DERIVED] from IN-SPACe's November 2026 cost chart."
+    },
+    {
+      "name": "Payloads — transponders, imagers and sensors",
+      "share": 5,
+      "node": "payloads",
+      "leaks": true,
+      "note": "Split out of the 20% EEE-and-payload import pool. Indian payload supply is largely build-to-print under ISRO design at SAC and LEOS, with high-end SAR and hyperspectral units still bought abroad or built around foreign detectors. [DERIVED]"
     },
     {
       "name": "Satellite assembly, AIT and structures",
       "share": 13,
       "note": "Domestic and growing - Ananth's 20,000 sq m Bengaluru facility supports four 4,000 kg-class satellites simultaneously and has completed the first private ISRO AIT contract. Thin margin, project-based, and no listed participant. [DERIVED].",
-      "leaks": false
+      "leaks": false,
+      "node": "spacecraft-bus"
     },
     {
       "name": "Launch services",
       "share": 13,
       "note": "State-anchored through NSIL with HAL and L&T moving in and Skyroot now orbital. The pool exists but has negative price headroom against SpaceX rideshare, so returns depend on volume and subsidy rather than pricing power. [DERIVED].",
-      "leaks": false
+      "leaks": false,
+      "node": "launch-vehicles"
+    },
+    {
+      "name": "Materials, propellants and alloys",
+      "share": 7,
+      "note": "A genuine Indian moat - MIDHANI supplies titanium for every ISRO tank and gas bottle and runs near capacity - but the sponge is imported and volumes are small. [DERIVED].",
+      "leaks": false,
+      "node": "materials"
+    },
+    {
+      "name": "Test, qualification and certification",
+      "share": 5,
+      "note": "Recurring, technology-light, capacity-constrained and almost entirely inside ISRO today. The clearest unclaimed pool in the chain, with no listed participant. [DERIVED].",
+      "leaks": false,
+      "node": "test-qual"
     },
     {
       "name": "Ground segment and user terminals",
       "share": 11,
       "note": "Splits cleanly: gateways, civil works and integration are Indian; RF chains, modems, terminal chipsets and phased arrays are imported. Jio's 23-station build-out and the security-checkpoint requirement are the domestic capture points. [DERIVED].",
       "leaks": true
-    },
-    {
-      "name": "Materials, propellants and alloys",
-      "share": 7,
-      "note": "A genuine Indian moat - MIDHANI supplies titanium for every ISRO tank and gas bottle and runs near capacity - but the sponge is imported and volumes are small. [DERIVED].",
-      "leaks": false
-    },
-    {
-      "name": "Test, qualification and certification",
-      "share": 5,
-      "note": "Recurring, technology-light, capacity-constrained and almost entirely inside ISRO today. The clearest unclaimed pool in the chain, with no listed participant. [DERIVED].",
-      "leaks": false
     },
     {
       "name": "Space situational awareness and software",
@@ -1121,5 +1141,119 @@
   "scoreAsOf": "2026-11-29",
   "footnote": "Phase 1 of a phased dissection, India scope, India/localisation lens on, listed universe NSE/BSE with foreign and private players shown only as context. Market size is the government's own estimate (PIB, August and November 2026) and is not an audited survey; MoSPI and DoS were still building a formal measurement in April 2026. Cost, import-content and supplier counts come from IN-SPACe's Supply Chain Landscape of Satellite Manufacturing in India, released 25 November 2026, which describes itself as a reference map rather than a statistical survey. Launch cost per kilogram is a modelled figure from Terzi and Nicoli, Economics Letters, September 2026, disputed by the Department of Space on methodology; operating cost ranges from Carnegie India are shown alongside. Value-pool shares are analytical estimates of operating profit, not reported figures, and are labelled as derived. Company valuations are as of 26-27 November 2026 and move daily. Companies outside NSE/BSE - Skyroot, Agnikul, Pixxel, Dhruva, GalaxEye, Digantara, Ananth Technologies, Godrej Aerospace, Azista - appear only as context and are not in the main map.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "valueCapture": [
+    {
+      "node": "satcom-services",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "The largest pool in the entry at 20% of industry value [DERIVED], and the largest line of the USD 44 bn 2033 target at about USD 14.8 bn [REPORTED-T2]. Three GMPCS licensees — Eutelsat OneWeb, Jio Satellite Communications and Starlink — plus DTH incumbents, all with commercial launch pending spectrum and security clearance, so pricing power is scored 3 rather than higher; subscriber revenue recurs, which supports cash conversion 4 [INFERENCE]. The entry carries no capital-employed figure, so ROIC is left null."
+    },
+    {
+      "node": "eo-downstream",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "An 8% pool split out of downstream services [DERIVED], with demand created rather than served: the Pixxel-led 12-satellite Earth-observation PPP worth Rs 1,200 crore is the first serial EO order in India [REPORTED-T2]. Analytics is fragmented software with low capital intensity but equally low lock-in, hence barriers 3 and switching 3 [INFERENCE]; pool growth 5 rests on that PPP plus Jio's constellation plan. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "eee-components",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "About half of satellite cost and the largest single import block, at 15% of industry value [REPORTED-T2, IN-SPACe November 2026]. The seller side is a US and European rad-hard oligopoly, procurement runs 12-16 months and a single export-control change stops integration lines — that is total pricing power and a total barrier, but the operating profit accrues offshore, which is why op_share is 4 and not 5. Pool growth 4 is [INFERENCE] from the announced constellations; cash conversion 3 reflects long procurement and strategic inventory. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "payloads",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Only 5% of industry value in this entry [DERIVED], and mostly build-to-print under ISRO design at SAC and LEOS, which caps pricing at cost-plus — Astra Microwave's space line was 4.8% of Q2 FY27 revenue and 0.8% of its order book [REPORTED-T1]. Payload qualification is long and payload-specific (barriers 4, switching 4), and IN-SPACe names optical and radar payloads among the persistent import gaps, so the pool grows with the EO PPP and the constellations. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "spacecraft-bus",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The AIT and assembly pool at 13% of industry value [DERIVED]: Ananth's 20,000 sq m Bengaluru facility supports four 4,000 kg-class satellites at once and has completed the first private ISRO AIT contract, but there is no listed satellite prime and the buyer is effectively one government customer [REPORTED-T2]. Project-based single-buyer pricing (2) and government receivables (cash 2) are the constraints; barriers 3 because the facility capex is real but three or four credible entrants exist. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "launch-vehicles",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "Launch is 13% of industry value [DERIVED] but carries negative price headroom: a modelled USD 13,302/kg against SpaceX rideshare at roughly USD 7,000/kg, on four orbital launches in 2025 [REPORTED-T2], so returns depend on volume and subsidy rather than pricing. The barrier is nonetheless the highest in the chain (5) — two consecutive PSLV third-stage failures in May 2025 and January 2026 show how hard it is — and HAL now owns SSLV outright with 15 vehicles ordered, giving pool growth 4 [REPORTED-T2]. Cash conversion 2 reflects state-anchored, milestone-billed programmes. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "materials",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "A genuine domestic moat at 7% of industry value: MIDHANI supplies titanium for every ISRO propellant tank and gas bottle, holds about Rs 741 crore of titanium-alloy orders and runs near capacity, which is what supports pricing 4 [REPORTED-T2]. Barrier 5 rests on alloy qualification and the fact that no Indian space-grade CFRP or honeycomb producer exists, though the titanium sponge itself is imported and Chavara runs at about 150 tpa against 500 tpa capacity, capping volume. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "test-qual",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 4
+      },
+      "basis": "The smallest scored pool at 5% of industry value [DERIVED], but the tightest gate: accredited thermal-vacuum, vibration, acoustic and EMC facilities are scarce and centralised in ISRO, so queues rather than fabrication set programme timelines, and without ECSS/NASA/ESA-aligned accreditation Indian parts cannot be sold to Western primes [REPORTED-T2]. Fee-for-service billing on every component and every satellite gives recurring cash (4), while the shakers, chambers and EMC suites are themselves imported. No capital-employed figure is carried, so ROIC is null."
+    }
+  ]
 }

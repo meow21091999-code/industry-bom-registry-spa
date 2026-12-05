@@ -1103,52 +1103,80 @@
   ],
   "valuePools": [
     {
-      "name": "Radio units, antennas and RAN systems",
-      "share": 20,
-      "note": "Captured by Ericsson, Nokia, Samsung, Huawei and ZTE; India's slice is Tejas and ITI, both sub-scale against the incumbents.",
-      "leaks": true
+      "name": "6G RAN and base stations",
+      "share": 13,
+      "node": "ran",
+      "leaks": true,
+      "note": "Split out of the 20% radio-and-RAN pool, whose total is unchanged. Captured by Ericsson, Nokia, Samsung, Huawei and ZTE; India's slice is Tejas and ITI, both sub-scale — Tejas posted a Rs 909 crore loss in FY26 against Rs 1,103 crore of revenue."
     },
     {
-      "name": "RF, PHY and baseband silicon",
-      "share": 18,
-      "note": "The deepest localisation prize and the largest leak; India is at MMIC design, not 6G silicon.",
-      "leaks": true
+      "name": "Radio unit, RF front-end and antenna arrays",
+      "share": 7,
+      "node": "radio",
+      "leaks": true,
+      "note": "Split out of the 20% radio-and-RAN pool. Fragmented at module level and an oligopoly at device level (Qorvo, Skyworks, MACOM, Analog Devices); India's strongest position is Astra Microwave at 28.7% EBITDA in FY26 on Rs 1,163 crore of revenue."
+    },
+    {
+      "name": "Baseband SoC, PHY and protocol stack",
+      "share": 11,
+      "node": "baseband",
+      "leaks": true,
+      "note": "Split out of the 18% RF-and-baseband-silicon pool, whose total is unchanged. Qualcomm, MediaTek, Marvell and Broadcom hold the modem silicon and its royalty stream; Tejas owns an Indian L2/L3 and PHY stack with 748 cumulative patent filings but no silicon."
+    },
+    {
+      "name": "Compound semiconductors and RF/PHY silicon",
+      "share": 7,
+      "node": "semis",
+      "leaks": true,
+      "note": "Split out of the 18% RF-and-baseband-silicon pool. GaN, GaAs, InP and SiGe devices come from a global oligopoly; India is present at design through Aelius (to 40 GHz) and in a less-than-three-year-old OSAT layer."
     },
     {
       "name": "Optical fibre, cable and connectivity",
       "share": 16,
       "note": "The one pool India owns and exports - HFCL at 28 mn fkm fibre, STL across 10+ plants.",
-      "leaks": false
+      "leaks": false,
+      "node": "optical"
     },
     {
-      "name": "Network software, core and integration",
-      "share": 12,
-      "note": "Talent-led and contestable; Tejas owns a stack and Indian services firms can enter O-RAN and orchestration.",
-      "leaks": false
+      "name": "Network software, O-RAN and orchestration",
+      "share": 7,
+      "node": "software",
+      "leaks": false,
+      "note": "Split out of the 12% software-and-core pool, whose total is unchanged. Talent-led and contestable; Tejas owns a stack and Indian services firms can enter O-RAN and orchestration."
+    },
+    {
+      "name": "6G core network and service architecture",
+      "share": 5,
+      "leaks": true,
+      "note": "Split out of the 12% software-and-core pool. Commercial core software is held by Ericsson, Nokia and a few others, with open-source cores rising; this sub-pool is not scored as a segment, so it carries no node."
     },
     {
       "name": "Devices, chipsets and terminals",
       "share": 10,
-      "note": "Assembly is domestic, the modem chipset is not - value accrues to Qualcomm and MediaTek.",
-      "leaks": true
+      "note": "Assembly is domestic, the modem chipset is not - value accrues to Qualcomm and MediaTek. HFCL supplied 8 lakh+ indigenously developed 5G FWA devices to a leading Indian operator in FY26.",
+      "leaks": true,
+      "node": "devices"
     },
     {
       "name": "Deployment, towers and O&M",
       "share": 10,
       "note": "Stays domestic and recurs every year; the cash line that funds the capital-intensive layers.",
-      "leaks": false
+      "leaks": false,
+      "node": "deploy"
     },
     {
       "name": "Test, measurement and metrology",
       "share": 6,
       "note": "Leaks entirely to Keysight, Rohde & Schwarz and Anritsu; India has ATE capability but no 6G instruments.",
-      "leaks": true
+      "leaks": true,
+      "node": "test"
     },
     {
       "name": "Satellite and NTN capacity",
       "share": 5,
       "note": "Constellation capacity and terminals imported; Indian value is licence-holding and resale.",
-      "leaks": true
+      "leaks": true,
+      "node": "ntn"
     },
     {
       "name": "Enterprise and industrial 6G applications",
@@ -1191,5 +1219,119 @@
     "slug": "networking-connectivity-gear-india",
     "label": "Networking & Connectivity Gear — India"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "valueCapture": [
+    {
+      "node": "radio",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "India's best-evidenced RF position: Astra Microwave's FY26 consolidated revenue was Rs 1,163 crore at 28.7% EBITDA with a Rs 4,708 crore order book at September 2026, built on GaN/GaAs MMICs to 40 GHz through Aelius [REPORTED-T1]. Device supply is an oligopoly (Qorvo, Skyworks, MACOM, Analog Devices) while module assembly is fragmented, which is why pricing is 4 and not 5; FR3 and sub-THz requirements make the front end the binding technical node for 6G (bottleneck 5). No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "optical",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "The one pool India owns and exports — HFCL at 28 million fkm of fibre and 39 million fkm of cable, STL preform-to-connectivity across 10+ plants [REPORTED-T1]. But it is the least attractive kind of capture: HFCL's FY26 EBITDA margin was 16.7% on Rs 4,949 crore and STL is loss-making at the group level, against a commodity global fibre market (YOFC, Corning, Sumitomo, Prysmian) — hence pricing 2 and switching 2. Pool growth 3 is [INFERENCE] from data-centre and BharatNet fibre demand. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "ran",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "13% of industry value and the layer where operator capex concentrates [DERIVED], but the incumbents are Ericsson, Nokia, Samsung, Huawei and ZTE and India's slice is sub-scale: Tejas lost Rs 909 crore in FY26 on Rs 1,103 crore of revenue while ITI carried Rs 2,465 crore of turnover against an Rs 18,637 crore order book [REPORTED-T1]. That is price-taking (2) and weak cash generation (2); the offset is switching cost, since swapping a RAN vendor means re-planning a network (4). No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "baseband",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "Where the standard's rent is collected: Qualcomm, MediaTek, Marvell and Broadcom hold modem silicon and the SEP royalty stream, and 3GPP's first normative 6G release freezes only in December 2028, so the royalty regime is still being written [REPORTED-T2]. India's asset is protocol IP rather than silicon — Tejas's 748 cumulative patent filings — which is a foothold, not a position, so the 5s belong to the global incumbents rather than to Indian capture. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "software",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "A 7% pool split out of software-and-core [DERIVED], and the layer an Indian entrant can reach without owning a fab: Tejas owns its RAN software stack and Indian services firms can enter O-RAN, orchestration and security [REPORTED-T2]. Barriers are 3 because the code is replicable and Ericsson/Nokia are incumbent, while open RAN lowers the integration moat rather than raising it; TCS discloses no 6G-specific revenue, so the size is [INFERENCE]. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "test",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 4
+      },
+      "basis": "Only 6% of industry value but the tightest gate: OTA chambers, sub-THz signal generation and conformance test are held by Keysight, Rohde & Schwarz, Anritsu and Spirent, and India has ATE capability (Data Patterns, 40.1% EBITDA on Rs 924.8 crore in FY26) but no 6G instruments [REPORTED-T1]. Every product must pass the gate before it ships, which is why barriers and bottleneck are both 5 and the revenue recurs (cash 4). No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "deploy",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 5,
+        "switching": 4
+      },
+      "basis": "The recurring cash line that funds the capital-intensive layers: 10% of industry value, a tower oligopoly of Indus Towers and Summit, and HFCL carrying Rs 5,070 crore of O&M and Rs 4,090 crore of network contracts inside its September 2026 order book [REPORTED-T1]. Tenancy contracts are monthly-billed and sticky (cash 5, switching 4), but the work is largely labour and steel, so pricing is 3 and barriers 3. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "semis",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Compound-semiconductor supply (GaN, GaAs, InP, SiGe) is a global oligopoly and the physical precondition for FR3 and sub-THz radios, which is why pricing and barriers are 5 [REPORTED-T2]. India's entire position is design — Aelius MMICs to 40 GHz — plus a packaging layer under three years old at Kaynes, so the profit is largely imported and op_share stays 3. No capital-employed figure is carried, so ROIC is null."
+    }
+  ]
 }

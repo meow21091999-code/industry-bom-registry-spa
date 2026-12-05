@@ -1231,39 +1231,73 @@
   "valuePools": [
     {
       "name": "Machine building and integration",
-      "share": 32,
-      "note": "Six listed OEMs plus a long unlisted tail. Jyoti earns ~25% EBITDA margin at scale; Batliboi earns ~6%. Competitive, working-capital heavy, priced against imports. [INFERENCE] on the profit share.",
-      "leaks": false
+      "share": 22,
+      "node": "mt",
+      "leaks": false,
+      "note": "Split out of the 32% machine-building pool, whose total is unchanged; assembly and commissioning is carried separately. Six listed OEMs plus a long unlisted tail. Jyoti earns ~25% EBITDA margin at scale; Batliboi earns ~6%. Competitive, working-capital heavy, priced against imports. [INFERENCE] on the profit share."
+    },
+    {
+      "name": "Assembly, commissioning and application engineering",
+      "share": 10,
+      "node": "assembly",
+      "leaks": false,
+      "note": "Split out of the 32% machine-building pool. Hand-scraping, geometric alignment, laser calibration and try-outs are where a kit of imported aggregates becomes an accurate machine — skill-constrained rather than capital-constrained, and the least importable part of machine building. [INFERENCE] on the share."
     },
     {
       "name": "Cutting tools and consumables",
       "share": 20,
       "note": "Kennametal India (19.9% operating margin, 23% segment margin in hard metal), Sandvik and the importers. Re-bought for the life of every machine — the best structural margin in the ecosystem. [INFERENCE] on the share.",
-      "leaks": false
+      "leaks": false,
+      "node": "cuttingtools"
     },
     {
       "name": "CNC controllers, drives and feedback",
-      "share": 16,
-      "note": "Fanuc, Siemens, Mitsubishi, Heidenhain. Imported into nearly every Indian machine; Fanuc's group operating margin is above 20%. The largest single leak of Indian machine-tool profit. [INFERENCE] on the share.",
-      "leaks": true
+      "share": 10,
+      "node": "cnc",
+      "leaks": true,
+      "note": "Split out of the 16% controller-and-drive pool, whose total is unchanged; servo motors and drives are carried separately. Fanuc, Siemens, Mitsubishi and Heidenhain supply the controller into nearly every Indian machine, and Fanuc's group operating margin is above 20%. The largest single leak of Indian machine-tool profit. [INFERENCE] on the share."
     },
     {
-      "name": "Precision aggregates — screws, guides, spindles, bearings",
-      "share": 13,
-      "note": "NSK, THK, Hiwin, Bosch Rexroth, GMN, SKF/Schaeffler precision grades. About 40% of machine value passes through this tier, mostly imported. [INFERENCE] on the share.",
-      "leaks": true
+      "name": "Servo motors and drives",
+      "share": 6,
+      "node": "servomotor",
+      "leaks": true,
+      "note": "Split out of the 16% controller-and-drive pool. Japanese, German and Taiwanese suppliers hold the matched motor-and-drive sets; the Indian presence is distribution and integration through Siemens Ltd, ABB India and CG Power rather than manufacture. [INFERENCE] on the share."
+    },
+    {
+      "name": "Precision ball screws",
+      "share": 6,
+      "node": "ballscrew",
+      "leaks": true,
+      "note": "Split out of the 13% precision-aggregates pool, whose total is unchanged. Ground C3-C5 screws come from NSK, THK, Hiwin and Bosch Rexroth; India has two small makers — MTAR and HMT Machine Tools — so the pool leaks almost entirely. [INFERENCE] on the share."
+    },
+    {
+      "name": "Linear guideways and hardened slideways",
+      "share": 4,
+      "node": "guideways",
+      "leaks": true,
+      "note": "Split out of the 13% precision-aggregates pool. Effectively three global suppliers of rolling guides, which Macpower's management puts at a combined 99% of the world market. [INFERENCE] on the share."
+    },
+    {
+      "name": "Precision and motorised spindles",
+      "share": 3,
+      "node": "spindleunit",
+      "leaks": true,
+      "note": "Split out of the 13% precision-aggregates pool. European specialists hold the top of the range and a thin private Indian layer sits below; about 40% of machine value passes through the aggregates tier, mostly imported. [INFERENCE] on the share."
     },
     {
       "name": "Abrasives and super abrasives",
       "share": 9,
       "note": "Grindwell Norton (18.3% EBIT, 45.8% return on business assets), CUMI, Wendt. Domestic and genuinely competitive. [INFERENCE] on the share.",
-      "leaks": false
+      "leaks": false,
+      "node": "abrasives"
     },
     {
       "name": "Hydraulics and pneumatics",
       "share": 5,
-      "note": "Yuken India leads and localises; SMC and Festo take the pneumatics. The one aggregate where India substitutes credibly. [INFERENCE] on the share.",
-      "leaks": false
+      "note": "Yuken India leads and localises machine-tool hydraulics; SMC and Festo take the pneumatics. The one aggregate where India substitutes credibly. [INFERENCE] on the share.",
+      "leaks": false,
+      "node": "hydraulics"
     },
     {
       "name": "Metrology, software and application services",
@@ -1275,7 +1309,8 @@
       "name": "Aftermarket, retrofit and reconditioning",
       "share": 2,
       "note": "About 4.3% of Jyoti's revenue against ~45% at Makino India — the annuity is structurally under-monetised across the Indian industry, which makes it an opportunity rather than a pool. [INFERENCE] on the share.",
-      "leaks": false
+      "leaks": false,
+      "node": "aftermarket"
     }
   ],
   "scores": {
@@ -1311,6 +1346,120 @@
     {
       "slug": "cnc-machine-india",
       "label": "CNC machines"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "mt",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The largest pool at 22% of industry value and the widest margin spread: Jyoti CNC earned ~25% EBITDA on Rs 1,949 crore of FY26 standalone revenue with Rs 336 crore of PAT, while Batliboi made Rs 7 crore of PAT on Rs 440 crore [REPORTED-T1] — so the average is strong but not uniform, hence pricing 3. Macpower's 29% ROCE against Batliboi's near-zero return puts ROIC at 3 [REPORTED-T1]. Demand is in its strongest cycle in three decades (production +19%, exports +76%, imports still 59% of demand), which is pool growth 5; the pool note records that it is working-capital heavy, which is cash conversion 2."
+    },
+    {
+      "node": "cuttingtools",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "Kennametal India's FY26 revenue was Rs 1,511 crore at 19.9% operating margin with PAT up 90.5%, and hard-metal products at 90.3% of revenue carry about 23% segment margin — the best structural margin in the ecosystem [REPORTED-T1]. Tools are re-bought for the life of every machine (cash 4), and grade, coating and geometry are proprietary, which supports barriers 4; pool growth is tied to the installed machine base rather than to new-machine demand, so 3. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "cnc",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "A three-supplier world — Fanuc, Siemens and Mitsubishi — with Fanuc estimated at about 40,000 controls a month globally and a group operating margin above 20% [REPORTED-T2]. Controller choice locks the builder into a drive-and-motor ecosystem, which is the definition of switching cost 5, and Siemens Ltd's Indian business sells and supports SINUMERIK without manufacturing controllers in India at scale [REPORTED-T1]. Little Indian operating profit sits in the node, so op_share is 3; no capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "ballscrew",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Ground C3-C5 screws set the accuracy grade of the machine and are supplied by an oligopoly of NSK, THK, Hiwin and Bosch Rexroth; India has two small makers — MTAR describes itself as the sole Indian ball-screw manufacturer and HMT Machine Tools makes precision ground screws inside a loss-making CPSE [REPORTED-T1]. That combination gives real pricing power and barriers while leaving almost no Indian operating profit, hence op_share 2. Demand rises with the domestic machine cycle, so pool growth 4 [INFERENCE]. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "abrasives",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 5,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "The best-evidenced returns in the Indian machine-tool ecosystem: Grindwell Norton's FY26 standalone revenue was Rs 3,073 crore at 18.3% EBIT with a 45.8% return on business assets, and CUMI's Rs 5,149 crore of consolidated revenue was dragged 27% lower by overseas subsidiaries rather than by the Indian abrasives business [REPORTED-T1]. Domestic and genuinely competitive, so the barrier is a brand-and-grade one (3) rather than a technology monopoly; wheels are consumed continuously, which supports cash 4. Pool growth 3 [INFERENCE] tracks machine hours."
+    },
+    {
+      "node": "hydraulics",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "The one aggregate tier where India substitutes credibly: Yuken India builds pumps, valves, cylinders and power packs across nine plants and its Japanese parent uses it as a global manufacturing base [REPORTED-T1], while pneumatics splits between SMC, Festo and Janatics. Only 5% of industry value and functionally substitutable (bottleneck 1, barriers 2), so pricing is 3 rather than higher. No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "assembly",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "Hand-scraping, geometric alignment and laser calibration are where imported aggregates become an accurate machine, and the entry records the tier as skill-constrained rather than capital-constrained — a capability gate (bottleneck 4, barriers 4) that cannot be bought quickly. It is nonetheless billed as project commissioning against machine orders, so cash conversion is 2 [INFERENCE]; growth follows the machine cycle, which is the strongest in three decades (pool growth 5). No capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "aftermarket",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "The smallest pool at 2% and the most under-monetised: spares and service were about 4.3% of Jyoti's FY26 revenue against about 45% at Makino India, on a 10-20 year installed base [REPORTED-T1]. Fragmented independent reconditioners keep barriers low (2), but retrofit and reconditioning are cash-billed against capital orders, so cash conversion is 4 [INFERENCE], and pool growth is 4 because the gap to international annuity ratios is the opportunity rather than a mature market. No capital-employed figure is carried, so ROIC is null."
     }
   ]
 }
