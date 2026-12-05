@@ -1047,40 +1047,174 @@
   ],
   "valuePools": [
     {
-      "name": "Brand, channel & luminaire assembly",
-      "share": 38,
-      "note": "Stays in India; the largest pool but the most price-deflated. Leaders earn 10-16% EBIT on lighting, and distribution reach is the moat.",
-      "leaks": false
+      "name": "Brand, channel & distribution",
+      "share": 22,
+      "node": "channel",
+      "leaks": false,
+      "note": "Split out of the combined brand-channel-and-assembly pool; the 38% total is unchanged. The moat in this chain: leaders earn 10-16% EBIT on lighting and distribution reach - Havells about 2.72 lakh outlets, Crompton about 2.75 lakh - decides who survives price deflation."
+    },
+    {
+      "name": "LED lamps & consumer lighting assembly",
+      "share": 10,
+      "node": "lamps",
+      "leaks": false,
+      "note": "Split out of the combined brand-channel-and-assembly pool. Bulb, batten, TLED and downlight assembly: the largest volume rung and the most price-deflated, with every large listed player reporting industry-wide price erosion in FY25 and 41% of a 9W lamp's BOM imported."
+    },
+    {
+      "name": "LED luminaires & professional lighting",
+      "share": 6,
+      "node": "luminaires",
+      "leaks": false,
+      "note": "Split out of the combined brand-channel-and-assembly pool. Street, flood, high-bay and industrial fixtures, protected by a 20% BCD plus 5% AIDC wall on finished luminaires; project-priced and growing double digit, but exposed to municipal receivables."
     },
     {
       "name": "LED packages & emitters",
       "share": 20,
-      "note": "Leaks almost entirely to China, Taiwan and Korea; the emitter is 10% of a 9W lamp's BOM with 0% local content in ELCOMA's study.",
-      "leaks": true
+      "node": "lightengine",
+      "leaks": true,
+      "note": "Leaks almost entirely to China, Taiwan and Korea; the emitter is 10% of a 9W lamp's BOM with 0% local content in ELCOMA's study."
     },
     {
       "name": "Driver & power-electronics BOM",
       "share": 15,
-      "note": "Board assembly is domestic; the IC and MOSFET value leaves. About 31% of a 9W lamp's BOM is imported driving electronics.",
-      "leaks": true
+      "node": "driver",
+      "leaks": true,
+      "note": "Board assembly is domestic; the IC and MOSFET value leaves. About 31% of a 9W lamp's BOM is imported driving electronics."
     },
     {
       "name": "Installation, O&M, ESCO & street lighting",
       "share": 13,
-      "note": "Fastest-growing pool and fully domestic; annuity-style contracts now that municipalities buy O&M directly rather than through EESL capex.",
-      "leaks": false
+      "node": "services",
+      "leaks": false,
+      "note": "Fastest-growing pool and fully domestic; annuity-style contracts now that municipalities buy O&M directly rather than through EESL capex."
     },
     {
       "name": "Smart controls, CCMS & lighting software",
       "share": 9,
-      "note": "Small today but the least commoditised; hardware silicon imported, firmware and integration domestic.",
-      "leaks": false
+      "node": "smart",
+      "leaks": false,
+      "note": "Small today but the least commoditised; hardware silicon imported, firmware and integration domestic."
     },
     {
       "name": "Spares, aftermarket & recycling",
       "share": 5,
-      "note": "Replacement drivers and modules plus EPR-driven recycling; compulsory under the E-Waste Rules, so volume is regulation-backed.",
-      "leaks": false
+      "node": "eol",
+      "leaks": false,
+      "note": "Replacement drivers and modules plus EPR-driven recycling; compulsory under the E-Waste Rules, so volume is regulation-backed."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "channel",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 1
+      },
+      "basis": "Where the industry's operating profit actually sits: leaders earn 10-16% EBIT on lighting (Crompton 11.8% FY25) and distribution reach is the moat, with Havells at about 2.72 lakh outlets and Crompton at about 2.75 lakh [REPORTED]. But top three brands hold just under a quarter of 2025 revenue against a long unorganised tail, switching costs for a bulb buyer are nil and BIS is the only entry gate, so pricing power is 2 while the profit share is 5. Value grows only 5.0% a year (ELCOMA to 2031) and deflates faster than volume; no capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "lamps",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 1,
+        "cash_conversion": 2,
+        "switching": 1
+      },
+      "basis": "The largest volume rung and the most price-deflated: Bajaj's Lighting Solutions fell 1.5% in FY25 and Havells' Lighting & Fixtures grew 1.6%, with every large listed player reporting industry-wide price erosion [REPORTED]. BIS registration and a brand are the only gates, buyers switch on price, and 41% of a 9W lamp's BOM is imported so the domestic margin is a conversion margin. Pool growth is 1 on a 5.0% nominal value CAGR that is running below inflation; ROIC is null - no capital-employed figure in the entry."
+    },
+    {
+      "node": "luminaires",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "Finished luminaires attract 20% BCD plus 5% AIDC, which keeps assembly domestic, and professional lighting is growing double digit (Orient B2B mid-teens in Q4 FY25, Surya street-lighting volumes up more than 2.5x) [REPORTED]. But project work is tender-priced and the municipal receivables have already defaulted once, which is why cash conversion is 2; optics and drivers inside are imported. ROIC is null - no capital-employed figure in the entry."
+    },
+    {
+      "node": "lightengine",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The emitter is 10% of a 9W lamp's value with 0% local content in ELCOMA's BOM study, 65-70% of LED chips are imported and China controls roughly 80% of LED epi capacity - so the pool is large (20% of industry value) but almost none of its operating profit accrues in India [REPORTED]. Barriers and bottleneck scores reflect the offshore oligopoly, not a domestic position; PLI is pushing the packaging layer onshore (Rs 716 cr committed in round one, Rs 442 cr in round three), which supports pool growth of 4. ROIC is null."
+    },
+    {
+      "node": "driver",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "Board assembly is domestic and fragmented while about 31% of a 9W lamp's BOM is imported driving electronics and there is no Indian LED driver IC fab, so the silicon value leaves and the domestic rung earns a conversion margin [REPORTED]. The driver is also the lifetime bottleneck of a lamp, and BIS registration runs per model, which supports switching 3. Pool growth is 4 on the PLI component layer (Dixon, Calcom, Surya, Orient all PLI-approved for drivers); ROIC is null - no capital-employed figure in the entry."
+    },
+    {
+      "node": "services",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "The fastest-growing and fully domestic pool, now annuity-style as municipalities buy O&M directly rather than through EESL capex, with a live street-lighting pipeline (GHMC Rs 1,720 cr, Delhi Rs 473 cr, Andhra 10.5 lakh lights) [REPORTED]. Multi-year O&M contracts carry real switching costs, but execution is concentrated in a handful of contractors per city and receivables are the risk - Bajaj cited order-execution delays as its FY25 drag. ROIC is null - no capital-employed figure in the entry."
+    },
+    {
+      "node": "smart",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Small today at 9% of industry value but the least commoditised pool: hardware silicon is imported while firmware and CCMS integration are domestic and are the differentiator, and Dixon's 50:50 Lightanium JV with Signify targets connected and professional categories [REPORTED]. Once a lighting management system is installed the switching cost is real, which is why pricing power and switching score above the lamp rung. Pool growth of 4 is [INFERENCE] from the smart-lighting and street-lighting pipeline cited in the entry; ROIC is null."
+    },
+    {
+      "node": "eol",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "A 5% pool that is compulsory rather than contested: collection and recycling are mandatory under the E-Waste Rules, and Eco Recycling runs Rs 48.2 cr of FY26 revenue on 31,200 MTPA of CPCB-registered capacity [REPORTED]. Volume is regulation-backed, which supports pool growth of 4, but the trade is fragmented and the recovered material is a commodity, so pricing power is 2 and the operating-profit share is 1. ROIC is null - no capital-employed figure in the entry."
     }
   ],
   "scores": {

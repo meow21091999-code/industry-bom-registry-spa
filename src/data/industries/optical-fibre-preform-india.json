@@ -628,38 +628,151 @@
     {
       "name": "Preform glass",
       "share": 40,
-      "note": "The largest single pool and the most localisable: 60-70% of fibre cost sits here. Today it accrues to Corning, Shin-Etsu, Sumitomo, Furukawa and the Chinese majors, with only Sterlite capturing it domestically.",
-      "leaks": true
+      "node": "preform",
+      "leaks": true,
+      "note": "The largest single pool and the most localisable: 60-70% of fibre cost sits here. Today it accrues to Corning, Shin-Etsu, Sumitomo, Furukawa and the Chinese majors, with only Sterlite capturing it domestically."
     },
     {
       "name": "Cable manufacturing and supply",
       "share": 25,
-      "note": "Stays in India and is the most mature rung, but it is tender-driven with thin conversion margins; BharatNet awards and telco cycles set the cadence.",
-      "leaks": false
+      "node": "cable",
+      "leaks": false,
+      "note": "Stays in India and is the most mature rung, but it is tender-driven with thin conversion margins; BharatNet awards and telco cycles set the cadence."
     },
     {
       "name": "Fibre drawing",
       "share": 15,
-      "note": "Domestic conversion value; a drawer without preform earns a conversion margin on someone else's glass, which is why the integrated players out-earn in a tight market.",
-      "leaks": false
+      "node": "draw",
+      "leaks": false,
+      "note": "Domestic conversion value; a drawer without preform earns a conversion margin on someone else's glass, which is why the integrated players out-earn in a tight market."
     },
     {
       "name": "Connectivity and data-centre products",
       "share": 10,
-      "note": "Fastest-growing domestic pool, tied to AI data-centre build-out; high fibre counts and pre-termination lift value per fibre and reward design capability rather than tonnage.",
-      "leaks": false
+      "node": "connectivity",
+      "leaks": false,
+      "note": "Fastest-growing domestic pool, tied to AI data-centre build-out; high fibre counts and pre-termination lift value per fibre and reward design capability rather than tonnage."
     },
     {
-      "name": "Equipment, gases and consumables",
-      "share": 8,
-      "note": "Draw towers, deposition lines, GeCl4, helium, substrate tubes and UV coatings all leave the country; the least discussed and most complete import dependency in the chain.",
-      "leaks": true
+      "name": "Preform and draw equipment",
+      "share": 5,
+      "node": "equipment",
+      "leaks": true,
+      "note": "Split out of the combined equipment-and-inputs pool; the 8% total is unchanged. Draw towers, deposition lines, glass-working lathes and sintering furnaces come from Rosendahl Nextrom and a handful of Japanese and Chinese OEMs - no Indian OEM builds preform or draw lines."
+    },
+    {
+      "name": "Process gases, dopants and coatings",
+      "share": 3,
+      "node": "gecl4",
+      "leaks": true,
+      "note": "Split out of the combined equipment-and-inputs pool; the imported input rung is proxied by GeCl4, the dopant that gates preform deposition. GeCl4, helium, fibre-grade synthetic silica tubes and UV-curable coatings all leave the country - the least discussed and most complete import dependency in the chain."
     },
     {
       "name": "Germanium and glass recycling",
       "share": 2,
-      "note": "Small today and entirely offshore, but the only pool that can be built without a mine, and the natural hedge against germanium licensing risk.",
-      "leaks": true
+      "node": "recycle",
+      "leaks": true,
+      "note": "Small today and entirely offshore, but the only pool that can be built without a mine, and the natural hedge against germanium licensing risk."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "preform",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 2,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "60-70% of the cost of a finished fibre sits in this one stage, and CRU calls preform the defining constraint of 2026 - the best structural position in the chain [REPORTED]. Returns have nonetheless been poor through the down-cycle: Sterlite lost Rs 71 cr in FY24 and Rs 72 cr in FY25 before a Rs 56 cr profit in FY26 on Rs 4,745 cr revenue, which is why ROIC is 2 rather than 4 [REPORTED]. Barriers are chemistry and equipment, not capital alone: only Sterlite is integrated and the two entrants arrive in FY29; working capital is heavy and returns lag capex by 2-3 years."
+    },
+    {
+      "node": "draw",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "Domestic conversion value on someone else's glass: one tonne of preform yields roughly 33,000-37,000 fibre-km, and a drawer without preform earns only a conversion margin, which is why the integrated players out-earn in a tight market [REPORTED]. Capacity is ample rather than scarce - Sterlite's ~50 mn fkm runs at about 70% utilisation across seven plants - so the node is not the binding constraint. Draw-stage returns are not disclosed separately from the integrated fibre business, so ROIC is null."
+    },
+    {
+      "node": "cable",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 1,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 2,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "The most mature rung and the one that carries the export book, but tender-driven with thin conversion margins: Birla Cable's FY26 growth came from structured LAN cable while OFC order flow stayed flat, and Vindhya's cable segment is 24% of a business that is 76% EPC [REPORTED]. Fragmented-to-moderate with four listed majors plus a long regional tail, and price supported by an anti-dumping duty rather than by capability. ROIC of 2 is [INFERENCE] from thin conversion margins and flat OFC order flow; no capital-employed figure is carried."
+    },
+    {
+      "node": "connectivity",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "The rung where AI data-centre demand lands and value per fibre is highest: Sterlite's order book passed Rs 17,000 cr after about USD 2.9 bn of 2026 contract wins, largely data-centre and hyperscaler, and both Sterlite (Neuralis) and HFCL (OptiQ) have launched data-centre product ranges [REPORTED]. Indian data-centre capacity heads from roughly 1,550-1,650 MW in FY26 to 4,800-5,200 MW by FY30, which is why pool growth is 5. Precision ferrules and some connectors are imported, and no segment return is disclosed, so ROIC is null."
+    },
+    {
+      "node": "equipment",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "Fully imported - no Indian OEM builds preform or draw lines - so the pricing power and the barrier belong to Rosendahl Nextrom and the Japanese and Chinese OEMs, and almost no operating profit accrues in India, which is why op_share is 1 against barriers and bottleneck of 5 [REPORTED]. Pool growth of 4 is [INFERENCE]: every Indian preform project needs a line (HFCL's Rs 670 cr for 300 MT, Finolex's commissioned 100 t, Birla Furukawa's ~Rs 4,500 cr greenfield, STL's Rs 3,000 cr programme). No equipment-maker return is carried, so ROIC is null."
+    },
+    {
+      "node": "gecl4",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "India has no reported germanium production or refining, and China refines more than 90% of world germanium and supplies more than 60% of GeCl4, so the dopant value leaves entirely - op_share 1 against barriers 5 [REPORTED]. Without steady GeCl4 preform deposition stops, and only 8-15% of the germanium fed in ends up in the finished fibre, which makes the node a genuine bottleneck; germanium licensing has already idled Indian capacity, so pricing power sits with the seller. Pool growth of 3 is [INFERENCE] from preform volumes net of 80-95% in-process germanium recycling. ROIC is null."
+    },
+    {
+      "node": "recycle",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "Small and entirely offshore today - India has no listed recovery player and refining sits with Chinese and European refiners - so the operating-profit share is 1 [REPORTED]. It is the only pool that can be built without a mine, and 80-95% of process germanium is already recycled in-house, which is the natural hedge against germanium licensing risk; pool growth of 4 is [INFERENCE] on that hedge plus trade-policy pressure. No recovery-economics disclosure is carried, so ROIC is null."
     }
   ],
   "scores": {

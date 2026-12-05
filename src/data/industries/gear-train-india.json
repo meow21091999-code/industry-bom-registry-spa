@@ -1392,50 +1392,178 @@
     {
       "name": "Industrial gearboxes and gearmotors",
       "share": 30,
-      "note": "The best margins in the chain because qualification, not machining, sets the price: Elecon's gear division earned 18.8% EBIT on ₹1,699 cr in FY26 and Triveni's high-speed business about 35% PBIT on ₹340 cr. Bonfiglioli's 23 Oct 2026 listing crystallised the concentration — 25% of low/medium-duty gearboxes, 32% of off-highway drives, 68% of wind drives.",
-      "leaks": false
+      "node": "igeabox",
+      "leaks": false,
+      "note": "The best margins in the chain because qualification, not machining, sets the price: Elecon's gear division earned 18.8% EBIT on Rs 1,699 cr in FY26 and Triveni's high-speed business about 35% PBIT on Rs 340 cr. Bonfiglioli's 23 Oct 2026 listing crystallised the concentration - 25% of low/medium-duty gearboxes, 32% of off-highway drives, 68% of wind drives."
     },
     {
-      "name": "Automotive transmission gears and driveline",
-      "share": 28,
-      "note": "The largest revenue pool and the thinnest margin: Him Teknoforge at 10% EBITDA, Hi-Tech Gears at 14.7%, Shivam Autotech loss-making on working capital. Export mix decides survival — RACL at 75% exports and GNA at 55% earn where domestic-only peers struggle.",
-      "leaks": false
+      "name": "Automotive transmission gears",
+      "share": 20,
+      "node": "gearsets",
+      "leaks": false,
+      "note": "Split out of the combined automotive gears-and-driveline pool. The largest revenue pool and the thinnest margin: Him Teknoforge at 10% EBITDA, Hi-Tech Gears at 14.7%, Shivam Autotech loss-making on working capital. Export mix decides survival - RACL at 75% exports and GNA at 55% earn where domestic-only peers struggle."
+    },
+    {
+      "name": "EV reduction gears, e-axle and differential assemblies",
+      "share": 8,
+      "node": "evdriveline",
+      "leaks": false,
+      "note": "Split out of the combined automotive gears-and-driveline pool; the 28% total is unchanged. Fewer ratios but higher precision per tooth and more grinding content: Sona Comstar's FY26 revenue grew 26% to Rs 4,475 cr with BEV 35% of automotive revenue and a Rs 23,700 cr order book about 70% EV. The power electronics and magnets inside an e-axle are imported."
     },
     {
       "name": "Gear steel and forging",
       "share": 10,
-      "note": "Captured upstream by alloy-steel mills and forgers, and largely commodity in behaviour — but the clean-steel and large-section grades that carry a premium are still imported, so part of this pool leaks.",
-      "leaks": true
+      "leaks": true,
+      "note": "Captured upstream by alloy-steel mills and forgers, and largely commodity in behaviour - but the clean-steel and large-section grades that carry a premium are still imported, so part of this pool leaks."
     },
     {
       "name": "Bearings",
       "share": 9,
-      "note": "A top-five oligopoly holds about 80% of the Indian market, and roughly 40% of demand — including the large-bore and special-purpose bearings wind and heavy industry need — is imported. Value is stable but the growth tier leaks.",
-      "leaks": true
+      "node": "bearings",
+      "leaks": true,
+      "note": "A top-five oligopoly holds about 80% of the Indian market, and roughly 40% of demand - including the large-bore and special-purpose bearings wind and heavy industry need - is imported. Value is stable but the growth tier leaks."
     },
     {
       "name": "Machine tools and cutting tooling",
       "share": 9,
-      "note": "The clearest leak in the chain: gear-cutting machine imports are 49% German and 21% Japanese, gear grinders are 100% imported, and AAA-class hobs and powder-metallurgy HSS come from abroad. India captures the conventional-machine and HSS-tool tier only.",
-      "leaks": true
+      "node": "machines",
+      "leaks": true,
+      "note": "The clearest leak in the chain: gear-cutting machine imports are 49% German and 21% Japanese, gear grinders are 100% imported, and AAA-class hobs and powder-metallurgy HSS come from abroad. India captures the conventional-machine and HSS-tool tier only."
     },
     {
       "name": "Heat treatment and hard finishing services",
       "share": 8,
-      "note": "Split between in-house capability at every serious gear plant and independent job-work. Furnace supply is partly domestic; the highest-specification vacuum and gas-quench equipment is imported, so the equipment pool leaks while the process pool stays.",
-      "leaks": false
+      "node": "heattreat",
+      "leaks": false,
+      "note": "Split between in-house capability at every serious gear plant and independent job-work. Furnace supply is partly domestic; the highest-specification vacuum and gas-quench equipment is imported, so the equipment pool leaks while the process pool stays."
     },
     {
       "name": "Wind gearboxes, yaw and pitch drives",
       "share": 4,
-      "note": "Concentrated and partly repatriated: about 8,000 MW of domestic gearbox capacity exists, much of it export-oriented, and the largest Indian player is a royalty-paying subsidiary of an Italian parent — technology rent leaves the country even when the factory does not.",
-      "leaks": true
+      "node": "wind",
+      "leaks": true,
+      "note": "Concentrated and partly repatriated: about 8,000 MW of domestic gearbox capacity exists, much of it export-oriented, and the largest Indian player is a royalty-paying subsidiary of an Italian parent - technology rent leaves the country even when the factory does not."
     },
     {
       "name": "Aftermarket, service and scrap recovery",
       "share": 2,
-      "note": "The under-owned annuity: a ₹1.08 lakh cr auto-component aftermarket growing 9%, OEM service arms on industrial gearboxes, and alloy-rich scrap that returns to the melt with nickel and molybdenum still in it.",
-      "leaks": false
+      "node": "aftermarket",
+      "leaks": false,
+      "note": "The under-owned annuity: a Rs 1.08 lakh cr auto-component aftermarket growing 9%, OEM service arms on industrial gearboxes, and alloy-rich scrap that returns to the melt with nickel and molybdenum still in it."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "igeabox",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "The best margin pool in the chain: Elecon's gear division earned 18.8% EBIT on Rs 1,699 cr in FY26 and Triveni's power-transmission business about 35% PBIT on Rs 340 cr, against 10-14.7% EBITDA in automotive gears [REPORTED]. Pricing is set by qualification and application engineering rather than machining, and Bonfiglioli's 25% of low/medium-duty gearboxes, 32% of off-highway drives and 68% of wind drives mark a concentrated seller side; the commodity worm-gearbox tail and cheap Chinese units cap the low end. No capital-employed or ROCE figure is carried in the entry, so ROIC is left null rather than imputed."
+    },
+    {
+      "node": "gearsets",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 2,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The largest revenue pool and the thinnest margin: Him Teknoforge at 10% EBITDA, Hi-Tech Gears at 14.7% and Shivam Autotech loss-making on working capital [REPORTED]. Export mix decides survival - RACL at 75% exports and GNA at 55% earn where domestic-only peers struggle - which is evidence of price-taking rather than pricing power; ROIC is scored 2 [INFERENCE] from a listed peer running losses on working capital, with no capital-employed figure in the entry."
+    },
+    {
+      "node": "evdriveline",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Sona Comstar's FY26 revenue of Rs 4,475 cr grew 26% with BEV at 35% of automotive revenue, differential assemblies 17% of revenue and a Rs 23,700 cr net order book about 70% from EV programmes [REPORTED]; precision per tooth and grinding content per vehicle rise as ratios fall. The pool is small today (8% of industry value, split out of the automotive gear pool) and the power electronics and rare-earth magnets inside an e-axle are imported, so part of the value leaves; no capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "bearings",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "A top-five oligopoly holds about 80% of the Indian market - SKF about 19% overall and over 40% of ball bearings, Timken 50-65% of tapered roller - so the sellers are branded and specification-driven, but roughly 40% of demand including large-bore and special-purpose bearings is imported, so part of the pool's profit accrues offshore [REPORTED]. A gearbox fails at its bearings more often than at its teeth, and bearing requalification is long, which supports the barrier and switching scores; no capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "machines",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "Gear grinders are 100% imported and gear-cutting machine imports were 49% German and 21% Japanese by value in 2024; Gleason, Liebherr, Kapp Niles, Reishauer and Mitsubishi hold the technology, and India's listed machine-tool builders (Jyoti CNC, Macpower) do not make dedicated gear-cutting or grinding machines [REPORTED]. So the seller sets price and the barrier is total, but little Indian operating profit sits in the node - hence op_share 2. Pool growth is 4 [INFERENCE] from rising grinding content per EV driveline and import substitution; no machine-tool growth series is carried in the entry."
+    },
+    {
+      "node": "heattreat",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "An 8% pool split between in-house capability at every serious gear plant and independent job-work, so much of it is a cost centre rather than a margin pool; atmosphere carburising furnaces are largely domestic and only the high-specification vacuum and 10-16 bar gas-quench lines are imported from Poland, Germany and Italy [REPORTED]. Distortion control sets the grinding stock the next step carries, which is why it is a capability gate (bottleneck 4) even at commodity job-work pricing. Pool growth, cash conversion and ROIC are not evidenced in the entry - growth and cash are scored [INFERENCE] from gear volumes and job-work billing, ROIC is null."
+    },
+    {
+      "node": "wind",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Bonfiglioli holds about 68% of Indian wind drives by value (over 50% on the narrower definition) and wind was 27.4% of its H1CY26 revenue, on a gearbox that is about 12% of turbine cost and the most reliability-critical bought-out system [REPORTED]. But the largest Indian player is a royalty-paying subsidiary of an Italian parent, so technology rent leaves even where the factory does not, and several OEMs still import gearboxes - which caps the capture. Pool growth is 4 [INFERENCE] on capacity additions and yaw/pitch localisation; no series is carried in the entry, and ROIC is null."
+    },
+    {
+      "node": "aftermarket",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "Only 2% of industry value in this entry, but an annuity on the installed base: a Rs 1.08 lakh cr auto-component aftermarket growing 9%, OEM service arms on industrial gearboxes, and Elecon reporting about 70% repeat buyers [REPORTED]. Fragmented and partly informal, so barriers are low; cash conversion is scored 4 [INFERENCE] because branded aftermarket sells on cash terms against the project receivables that dominate the rest of the chain. No capital-employed figure is carried, so ROIC is null."
     }
   ],
   "scores": {
