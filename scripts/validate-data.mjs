@@ -107,6 +107,9 @@ for (const file of files) {
     if (given === 0) errors.push(at(`valueCapture "${vc.node}" scores nothing`))
     if (given < 4) warnings.push(at(`valueCapture "${vc.node}" covers ${given} of 8 parameters — thin`))
     if (!vc.basis) warnings.push(at(`valueCapture "${vc.node}" has no basis line`))
+    if (!(data.valuePools ?? []).some((p) => p.node === vc.node)) {
+      warnings.push(at(`valueCapture "${vc.node}" has no valuePools entry with "node" — it cannot be sized on the money map`))
+    }
   }
 
   if (data.matrix?.columns) {

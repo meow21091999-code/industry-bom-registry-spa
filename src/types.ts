@@ -88,6 +88,9 @@ export interface Bottleneck {
 
 export interface ValuePool {
   name: string
+  /** id of the node this pool belongs to — lets the money map size a segment
+   *  by its profit share and colour it by its capture score */
+  node?: string
   /** Share of industry operating profit, 0-100 */
   share: number
   note?: string

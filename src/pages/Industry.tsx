@@ -20,6 +20,7 @@ import Matrix from '../components/Matrix'
 import Bottlenecks from '../components/Bottlenecks'
 import ValuePools from '../components/ValuePools'
 import ValueCaptureTable from '../components/ValueCapture'
+import MoneyMap from '../components/MoneyMap'
 import Scorecard from '../components/Scorecard'
 import NotFound from './NotFound'
 
@@ -280,6 +281,7 @@ export default function Industry() {
             title="Value capture by segment"
             note="which part of the chain keeps the money · 1 poor → 5 excellent"
           />
+          <MoneyMap pools={industry.valuePools ?? []} capture={industry.valueCapture} nodes={industry.nodes} />
           <ValueCaptureTable items={industry.valueCapture} nodes={industry.nodes} />
         </section>
       ) : null}
