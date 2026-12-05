@@ -1,15 +1,58 @@
 {
   "categories": [
-    { "id": "economics",   "name": "Industry economics & value creation",     "weight": 0.20, "lens": "structural" },
-    { "id": "opportunity", "name": "Market opportunity & structural growth",   "weight": 0.15, "lens": "structural" },
-    { "id": "competitive", "name": "Competitive structure & moat",             "weight": 0.15, "lens": "structural" },
-    { "id": "value_chain", "name": "Value-chain position & bottlenecks",       "weight": 0.10, "lens": "structural" },
-    { "id": "capital",     "name": "Capital intensity & financial quality",    "weight": 0.05, "lens": "structural" },
-    { "id": "technology",  "name": "Technology & innovation",                  "weight": 0.05, "lens": "structural" },
-    { "id": "cycle",       "name": "Current opportunity & cycle position",     "weight": 0.15, "lens": "current" },
-    { "id": "valuation",   "name": "Valuation & market expectations",          "weight": 0.15, "lens": "current" }
+    {
+      "id": "economics",
+      "name": "Industry economics & value creation",
+      "weight": 0.2,
+      "lens": "structural"
+    },
+    {
+      "id": "opportunity",
+      "name": "Market opportunity & structural growth",
+      "weight": 0.15,
+      "lens": "structural"
+    },
+    {
+      "id": "competitive",
+      "name": "Competitive structure & moat",
+      "weight": 0.15,
+      "lens": "structural"
+    },
+    {
+      "id": "value_chain",
+      "name": "Value-chain position & bottlenecks",
+      "weight": 0.1,
+      "lens": "structural"
+    },
+    {
+      "id": "capital",
+      "name": "Capital intensity & financial quality",
+      "weight": 0.05,
+      "lens": "structural"
+    },
+    {
+      "id": "technology",
+      "name": "Technology & innovation",
+      "weight": 0.05,
+      "lens": "structural"
+    },
+    {
+      "id": "cycle",
+      "name": "Current opportunity & cycle position",
+      "weight": 0.15,
+      "lens": "current"
+    },
+    {
+      "id": "valuation",
+      "name": "Valuation & market expectations",
+      "weight": 0.15,
+      "lens": "current"
+    }
   ],
-  "risk": { "id": "risk", "name": "Risk & resilience (5 = lowest risk)" },
+  "risk": {
+    "id": "risk",
+    "name": "Risk & resilience (5 = lowest risk)"
+  },
   "scale": {
     "1": "Very unattractive — materially adverse or unsupported by evidence",
     "2": "Below average — weak outlook or economics",
@@ -17,5 +60,66 @@
     "4": "Attractive — strong evidence of favourable economics",
     "5": "Highly attractive — exceptional, durable advantage"
   },
-  "overall": { "structural": 0.65, "current": 0.35 }
+  "overall": {
+    "structural": 0.65,
+    "current": 0.35
+  },
+  "valueCapture": {
+    "note": "Node-level value capture. Weighted mean of the parameters present, reported 1-5 and /100.",
+    "params": [
+      {
+        "id": "op_share",
+        "name": "Share of industry operating profit",
+        "short": "Op. share",
+        "weight": 0.2
+      },
+      {
+        "id": "pricing_power",
+        "name": "Pricing power",
+        "short": "Pricing",
+        "weight": 0.15
+      },
+      {
+        "id": "roic",
+        "name": "ROIC and incremental ROIC",
+        "short": "ROIC",
+        "weight": 0.15
+      },
+      {
+        "id": "barriers",
+        "name": "Entry barriers",
+        "short": "Barriers",
+        "weight": 0.15
+      },
+      {
+        "id": "bottleneck",
+        "name": "Strategic bottleneck importance",
+        "short": "Bottleneck",
+        "weight": 0.1
+      },
+      {
+        "id": "pool_growth",
+        "name": "Pool growth",
+        "short": "Pool growth",
+        "weight": 0.1
+      },
+      {
+        "id": "cash_conversion",
+        "name": "Cash conversion",
+        "short": "Cash",
+        "weight": 0.1
+      },
+      {
+        "id": "switching",
+        "name": "Switching costs",
+        "short": "Switching",
+        "weight": 0.05
+      }
+    ],
+    "scale": {
+      "1": "Poor — value leaks or is competed away",
+      "3": "Mixed — real but fragile",
+      "5": "Excellent — durable capture"
+    }
+  }
 }

@@ -415,6 +415,19 @@ section.block { margin-bottom: 30px; }
   box-shadow: var(--shadow);
   padding: 20px 22px;
 }
+/* value capture table (entry page) */
+.vc th { white-space: nowrap; }
+.vc__cell { font-family: var(--font-mono); font-weight: 600; }
+.vc__cell--1 { color: var(--high); }
+.vc__cell--2 { color: var(--high); opacity: 0.85; }
+.vc__cell--3 { color: var(--text-dim); }
+.vc__cell--4 { color: var(--blue); }
+.vc__cell--5 { color: var(--gold); }
+.vc__cover { font-family: var(--font-mono); font-size: 9.5px; font-weight: 400; color: var(--text-dim); }
+.vc__basis { margin-top: 12px; }
+.vc__basis p { font-size: 12.5px; line-height: 1.55; color: var(--text-dim); margin-bottom: 7px; }
+.vc__basis strong { color: var(--text); font-weight: 600; }
+
 /* company detail popup (companies master list) */
 .co-name { font-family: var(--font-mono); font-size: 19px; font-weight: 600; letter-spacing: -0.4px; margin-bottom: 4px; line-height: 1.25; }
 .co-block { border-top: 1px solid var(--border); padding-top: 10px; margin-top: 12px; }

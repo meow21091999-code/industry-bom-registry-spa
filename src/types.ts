@@ -95,6 +95,29 @@ export interface ValuePool {
   leaks?: boolean
 }
 
+/** Value capture scores one node, not the industry: how well a segment of the
+ *  chain keeps the money it generates. Deliberately separate from `scores` and
+ *  never blended into the industry's overall — a segment can be a large pool
+ *  and still a poor business. Each parameter is 1-5, 5 = most attractive. */
+export interface ValueCaptureParams {
+  op_share?: number | null
+  pricing_power?: number | null
+  roic?: number | null
+  barriers?: number | null
+  bottleneck?: number | null
+  pool_growth?: number | null
+  cash_conversion?: number | null
+  switching?: number | null
+}
+
+export interface ValueCapture {
+  /** id of a node in this entry's `nodes` */
+  node: string
+  params: ValueCaptureParams
+  /** why these numbers — the evidence, not the verdict */
+  basis?: string
+}
+
 export interface Industry {
   slug: string
   title: string
@@ -119,6 +142,8 @@ export interface Industry {
   matrix?: { columns: MatrixColumn[]; rows: MatrixRow[] }
   bottlenecks: Bottleneck[]
   valuePools?: ValuePool[]
+  /** node-level value capture — see ValueCapture */
+  valueCapture?: ValueCapture[]
   /** categoryId -> 1..5, null when unscored */
   scores: Record<string, number | null>
   scoreBasis?: Record<string, string>
@@ -138,6 +163,11 @@ export interface WeightsFile {
   risk: { id: string; name: string }
   scale: Record<string, string>
   overall: { structural: number; current: number }
+  valueCapture: {
+    note?: string
+    params: { id: keyof ValueCaptureParams; name: string; short: string; weight: number }[]
+    scale?: Record<string, string>
+  }
 }
 
 /** A company rolled up across every industry that references it. */

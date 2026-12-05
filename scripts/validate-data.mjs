@@ -89,6 +89,26 @@ for (const file of files) {
     if (data.scores?.[c.id] === undefined) warnings.push(at(`no score for "${c.id}" (shown as unscored)`))
   }
 
+  // node-level value capture: separate from scores, keyed by node id
+  const vcParams = new Set((weights.valueCapture?.params ?? []).map((x) => x.id))
+  const vcSeen = new Set()
+  for (const vc of data.valueCapture ?? []) {
+    if (!vc.node) errors.push(at('valueCapture entry without "node"'))
+    else if (!nodeIds.has(vc.node)) errors.push(at(`valueCapture node "${vc.node}" is not a node id`))
+    if (vcSeen.has(vc.node)) errors.push(at(`valueCapture node "${vc.node}" scored twice`))
+    vcSeen.add(vc.node)
+    for (const [k, v] of Object.entries(vc.params ?? {})) {
+      if (!vcParams.has(k)) errors.push(at(`valueCapture unknown parameter "${k}"`))
+      if (v !== null && (!Number.isInteger(v) || v < 1 || v > 5)) {
+        errors.push(at(`valueCapture ${vc.node}.${k} must be an integer 1-5 or null`))
+      }
+    }
+    const given = Object.values(vc.params ?? {}).filter((v) => typeof v === 'number').length
+    if (given === 0) errors.push(at(`valueCapture "${vc.node}" scores nothing`))
+    if (given < 4) warnings.push(at(`valueCapture "${vc.node}" covers ${given} of 8 parameters — thin`))
+    if (!vc.basis) warnings.push(at(`valueCapture "${vc.node}" has no basis line`))
+  }
+
   if (data.matrix?.columns) {
     for (const col of data.matrix.columns) {
       if (!nodeIds.has(col.id)) errors.push(at(`matrix column "${col.id}" is not a node id`))

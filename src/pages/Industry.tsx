@@ -19,6 +19,7 @@ import BomMap from '../components/BomMap'
 import Matrix from '../components/Matrix'
 import Bottlenecks from '../components/Bottlenecks'
 import ValuePools from '../components/ValuePools'
+import ValueCaptureTable from '../components/ValueCapture'
 import Scorecard from '../components/Scorecard'
 import NotFound from './NotFound'
 
@@ -29,7 +30,8 @@ const SECTIONS = [
   { id: 'matrix', label: '04 Matrix' },
   { id: 'bottlenecks', label: '05 Bottlenecks' },
   { id: 'pools', label: '06 Value pools' },
-  { id: 'scorecard', label: '07 Scorecard' },
+  { id: 'capture', label: '07 Value capture' },
+  { id: 'scorecard', label: '08 Scorecard' },
 ]
 
 export default function Industry() {
@@ -271,9 +273,20 @@ export default function Industry() {
         </section>
       ) : null}
 
+      {industry.valueCapture?.length ? (
+        <section className="block" id="capture">
+          <SectionHead
+            num="07"
+            title="Value capture by segment"
+            note="which part of the chain keeps the money · 1 poor → 5 excellent"
+          />
+          <ValueCaptureTable items={industry.valueCapture} nodes={industry.nodes} />
+        </section>
+      ) : null}
+
       <section className="block" id="scorecard">
         <SectionHead
-          num="07"
+          num="08"
           title="Industry scorecard"
           note="nine categories · 1 very unattractive → 5 highly attractive"
         />
