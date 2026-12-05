@@ -3,11 +3,14 @@ import type { BomNode, ValueCapture, ValuePool } from '../types'
 
 /** Money map — where the profit sits, and whether the segment holding it keeps it.
  *
- *  Desktop: a strip in chain order (width = share of industry operating profit,
- *  colour = capture quality) plus a size-against-capture scatter.
- *  Phone: the same rows as a bar chart — the bar length is the share, its colour
- *  is the capture — because a colour slab per row shows quality but hides size.
- *  Only segments with BOTH a pool share and a capture score can be drawn. */
+ *  Desktop: a strip (width = share of industry operating profit, colour = capture
+ *  quality) plus a size-against-capture scatter.
+ *  Phone: the same rows as a bar chart — bar length is the share, colour is the
+ *  capture — because a colour slab per row shows quality but hides size.
+ *
+ *  Rows are ordered by SHARE, largest first: a bar chart is read as a ranking, so
+ *  a bar that is longer than the one above it is a lie the eye has to undo. Only
+ *  segments with both a pool share and a capture score can be drawn. */
 export default function MoneyMap({
   pools,
   capture,
@@ -40,15 +43,21 @@ export default function MoneyMap({
   const unsized = rows.filter((r) => r.share === null)
   if (!sized.length) return null
 
-  // left-to-right in node order, which is the order the tree declares
-  const order = new Map(nodes.map((n, i) => [n.id, i]))
-  sized.sort((a, b) => (order.get(a.id) ?? 0) - (order.get(b.id) ?? 0))
-
   const totalShare = sized.reduce((s, r) => s + r.share, 0)
   const residual = Math.max(0, 100 - totalShare)
-  const maxShare = Math.max(...sized.map((r) => r.share))
+
+  // The unallocated remainder is a bar like any other, so it takes its place in
+  // the ranking instead of trailing at the bottom where a 10% block would sit
+  // under a 2% one.
+  type Item = { id: string; name: string; share: number; leaks: boolean; value: number | null; rest?: boolean }
+  const display: Item[] = [...sized]
+  if (residual >= 1) {
+    display.push({ id: '__rest', name: 'rest of chain', share: residual, leaks: false, value: null, rest: true })
+  }
+  display.sort((a, b) => b.share - a.share || (b.value ?? 0) - (a.value ?? 0))
+
+  const maxShare = Math.max(...display.map((r) => r.share))
   const minShare = Math.min(...sized.map((r) => r.share))
-  // bars are scaled against the largest share so the biggest segment fills the row
   const barWidth = (share: number) => Math.max(3, (share / maxShare) * 100)
 
   return (
@@ -58,39 +67,33 @@ export default function MoneyMap({
           <div
             className="mm__strip"
             role="img"
-            aria-label="Share of industry operating profit by segment, coloured by value capture"
+            aria-label="Segments ordered by share of industry operating profit, coloured by value capture"
           >
-            {sized.map((r) => (
+            {display.map((r) => (
               <div
                 key={r.id}
-                className={`mm__seg ${captureTone(r.value)}${r.leaks ? ' mm__seg--leak' : ''}`}
+                className={`mm__seg ${r.rest ? 'mm__seg--rest' : captureTone(r.value)}${
+                  r.leaks ? ' mm__seg--leak' : ''
+                }`}
                 style={{ flexGrow: r.share, flexBasis: 0 }}
-                title={`${r.name} — ${r.share}% of operating profit · capture ${r.value?.toFixed(1) ?? '—'}`}
+                title={
+                  r.rest
+                    ? `${r.share}% of operating profit not allocated to a scored segment`
+                    : `${r.name} — ${r.share}% of operating profit · capture ${r.value?.toFixed(1) ?? '—'}`
+                }
               >
                 <b>{r.name}</b>
-                <span>
-                  {r.share}% · {r.value?.toFixed(1) ?? '—'}
-                </span>
+                <span>{r.rest ? `${r.share}% unscored` : `${r.share}% · ${r.value?.toFixed(1) ?? '—'}`}</span>
                 <span className="mm__track">
                   <i className="mm__bar" style={{ width: `${barWidth(r.share)}%` }} aria-hidden="true" />
                 </span>
               </div>
             ))}
-            {residual >= 1 ? (
-              <div className="mm__seg mm__seg--rest" style={{ flexGrow: residual, flexBasis: 0 }}>
-                <b>rest of chain</b>
-                <span>{residual}% unscored</span>
-                <span className="mm__track">
-                  <i className="mm__bar" style={{ width: `${barWidth(residual)}%` }} aria-hidden="true" />
-                </span>
-              </div>
-            ) : null}
           </div>
         </div>
         <div className="mm__axis">
-          <span>upstream · materials</span>
-          <span>equipment</span>
-          <span>integration · ownership · service</span>
+          <span>largest share of operating profit</span>
+          <span>smallest →</span>
         </div>
 
         <div className="mm__legend">
