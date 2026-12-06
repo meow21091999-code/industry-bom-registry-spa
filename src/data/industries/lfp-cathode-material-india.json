@@ -67,6 +67,16 @@
         "The domestic-value-addition premium is a real, policy-created pool: a cell maker that must hit 60% DVA will pay above import parity for qualified Indian cathode.",
         "Precursor and purified phosphoric acid are adjacent pools India could localise before it localises cathode."
       ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Size and trailing growth: India's cathode active material market — all chemistries, counted as CAM consumed including imported material — was USD 1.8–2.2 bn in 2026, up from USD 1.0–1.2 bn in 2023, an implied 22–30% nominal CAGR over those three years [CALCULATED] from IndexBox's series (India lithium-ion battery cathode market, report updated 29 April 2026) [REPORTED-T2].",
+        "Forward value: USD 5–7 bn by 2030 on the same series, 23–40% nominal a year from the 2026 base [CALCULATED] (IndexBox, 29 April 2026). Two other publishers sit lower and are shown rather than averaged in: MarketsandMarkets has India cathode materials at USD 4,310 mn in 2025 rising to USD 7,832 mn in 2030, a 12.7% CAGR (August 2026); Grand View has USD 900 mn in 2023 to USD 3,201 mn in 2030 at 19.9% (2026). The spread is scope, not direction [CONFLICTING DATA].",
+        "Volume and price: 25,000–35,000 t of CAM in 2026 to more than 100,000 t in 2030, a 30–51% volume CAGR [CALCULATED] (IndexBox, 29 April 2026). Value per tonne falls from about USD 67,000 in 2026 to about USD 52,000 in 2030, roughly −6% a year — the value-volume gap is lithium pass-through deflating, not the conversion fee [CALCULATED].",
+        "LFP's slice of that: LFP is 35–40% of India's CAM volume in 2026 and is forecast at 50–55% by 2030, so at mid-points LFP volumes go from about 11 kt to about 61 kt, roughly 50% a year — faster than the CAM market it sits in [CALCULATED] from the same IndexBox series.",
+        "Conflict on the 2030 LFP number: NITI Aayog's 100 GWh-by-2030 build case needs 193 kt/yr of CAM with LFP at about 60% of it, roughly 116 kt of LFP — nearly double IndexBox's 2030 LFP volume, and inside the 283–472 ktpa 2032 requirement this entry already carries (NITI Aayog, Mine to Market, June 2023) [REPORTED-T1]. The cell-capacity assumption, not the growth rate, is what moves that number [CONFLICTING DATA]."
+      ]
     }
   ],
   "diagram": "graph TD\n  A[LFP cathode active material<br/>7.98 ktpa vs 283-472 ktpa by 2032] --> B[Lithium carbonate / hydroxide<br/>India refining = zero]\n  A --> C[Purified phosphoric acid<br/>&amp; iron phosphate]\n  A --> D[Carbon source &amp; additives]\n  A --> E[Conversion train]\n  E --> E1[Precursor blending &amp; milling]\n  E --> E2[Spray drying]\n  E --> E3[Calcination in roller-hearth / rotary kiln]\n  E --> E4[Milling, classification, sieving]\n  E --> E5[QC: tap density, XRD, cell cycling]\n  A --> F[Cell makers<br/>ACC PLI 50 GWh awarded, 1.4 GWh built]\n  B -.-> G[China 98% of LFP CAM<br/>lithium 74% refined in China]",

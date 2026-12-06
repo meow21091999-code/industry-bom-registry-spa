@@ -78,6 +78,16 @@
         "Service, spares and refurbishment is a recurring pool that imports also capture today, and it is the reason a domestic OEM's total value is larger than its order book.",
         "The policy pool is mispriced: an equipment incentive at a Rs 300 crore threshold does not reach a Rs 10-150 crore machine, so the subsidy available to this node is close to zero."
       ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "[UNAVAILABLE] at this scope: no publisher sizes India's sintered-magnet line, CAM plant or graphitisation equipment market. Reports checked (MarketsandMarkets, Astute Analytica, Grand View, 6Wresearch, Euromonitor, August–December 2026) size furnaces and machine tools, never the magnet or battery-material line. The four nearest series follow, each with its scope stated rather than substituted for this one.",
+        "Closest priced proxy: India's vacuum furnace market was USD 111.99 mn in 2024, heading to USD 208.23 mn by 2033 at 7.28% a year, with over 1,200 units sold in 2024 (Astute Analytica, 15 February 2025) [REPORTED-T3]. Four of the eight machines in a magnet line are vacuum furnaces, so this is the band the strip caster and sintering furnace in this entry sit in.",
+        "The industry-level frame: India's industrial and laboratory furnace demand was USD 2.0 bn in 2024 against USD 1.1 bn of domestic production, imports 19.6% of the market (Euromonitor, October 2025) [REPORTED-T2] — the same import gap this entry's bottleneck map shows, measured at industry level rather than per machine.",
+        "Growth rate that applies: vacuum annealing furnaces are the fastest-growing furnace category in India at 12–15% a year against 6–8% for batch furnaces (IndexBox, India annealing furnaces, updated 11 August 2026) [REPORTED-T3] — roughly twice nominal GDP, which is the honest growth read for this equipment band; no volume series exists in units, so a volume CAGR is [UNAVAILABLE].",
+        "The one-time demand pulse [CALCULATED]: the REPM scheme's 6,000 MTPA, allocated to five beneficiaries at up to 1,200 tpa each, implies five integrated plants at ₹2,000–2,500 cr of capex each — ₹10,000–12,500 cr of plant capex (Grant Thornton Bharat, 2 July 2026) [REPORTED-T2] — of which process equipment is the largest single line, all of it spent inside a two-year gestation window."
+      ]
     }
   ],
   "diagram": "graph TD\n  A[Magnet &amp; materials process equipment<br/>the node that gates every other node] --> B[Magnet line]\n  A --> C[Battery materials line]\n  A --> D[Semiconductor materials plant]\n  B --> B1[Strip casting furnace<br/>built in India]\n  B --> B2[Hydrogen decrement furnace<br/>imported]\n  B --> B3[Jet mill to 3-4 um<br/>imported - Hosokawa reference]\n  B --> B4[Aligning press<br/>imported]\n  B --> B5[Vacuum sintering furnace<br/>built in India]\n  B --> B6[Grain-boundary diffusion line<br/>imported]\n  C --> C1[Calcination kiln]\n  C --> C2[Graphitisation furnace<br/>2,800-3,000 C]\n  D --> D1[Air separation unit]\n  D --> D2[Gas cabinets &amp; abatement]\n  A --> E[Line integration &amp; commissioning<br/>MAGTRANS, Hyderabad]\n  B3 -.-> F[ULVAC &gt;24 months<br/>Chinese lines 6-12 months]",

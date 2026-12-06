@@ -78,6 +78,16 @@
         "Machining and coating are the domestic add-on pools - grinding cells and coating at $3-8/kg, mostly outsourced today.",
         "Recycling of swarf and end-of-life magnets is the only route to non-mined Dy/Tb and is not yet industrial in India."
       ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Size and trailing growth: India's rare-earth magnet market was USD 486.1 mn in 2025 rising to USD 675.3 mn in 2030, a 6.8% nominal CAGR; the published path runs 429.3 (2023), 455.1 (2024), 486.1 (2025), 519.1 (2026), so last year was +6.8% and the 2023–26 three-year CAGR 6.5% [CALCULATED] (MarketsandMarkets, India Rare Earth Magnets, August 2026) [REPORTED-T2].",
+        "Volume: India's REPM requirement is 4,010 t/yr today and 8,220 t/yr in 2030, a 15.4% volume CAGR [CALCULATED] (PIB, 21 July 2026, IREL/DMRL/BARC assessment) [REPORTED-T1]. Narrower scopes grow faster: Marqstats sizes EV-traction demand alone at 1,373 t in 2025 to 3,628 t in 2030, 21.4% (December 2026) [REPORTED-T3]; Primus Partners has total NdFeB consumption at 1,700 t in 2022 to 7,154 t in 2030, 20% (From Extraction to Innovation).",
+        "Price versus physical: value growing at 6.8% while volume grows at 15.4% implies unit magnet value falling about 7% a year — grade mix and Chinese export pricing, not physical demand, decide the rupee line [CALCULATED]. The rupee series points the other way: ₹1,245 cr in 2022 to ₹7,295 cr in 2030 is 24.7% a year against 19.7% volume, i.e. rising unit value (Primus Partners, From Extraction to Innovation) [CONFLICTING DATA] — the price line is unresolved, not settled.",
+        "How much of 2030 the scheme covers: 6,000 MTPA against the 8,220 t requirement is 73% [CALCULATED]; at ₹5,000–7,000 cr of annual revenue at prevailing prices (Baker Tilly, 13 January 2026) [REPORTED-T2], against ₹10,000–12,500 cr of plant capex for five 1,200 tpa integrated plants at ₹2,000–2,500 cr each (Grant Thornton Bharat, 2 July 2026) [REPORTED-T2].",
+        "Scope of the series above: NdFeB is about 89% of India's rare-earth permanent magnet value and sintered grades about 76% of NdFeB, so the entry's product is roughly two-thirds of it (Market Research Outlook, India rare earth permanent magnet market, accessed 6 December 2026) [REPORTED-T3]. MarketsandMarkets' wider 'permanent magnets' India series — USD 3,178 mn in 2025 to USD 4,825 mn in 2030 at 8.7% — is 6.5× the rare-earth figure because it includes ferrite: a different scope, not a contradiction."
+      ]
     }
   ],
   "diagram": "graph TD\n  A[Sintered NdFeB magnets<br/>4,800 of 6,000 MTPA awarded] --> B[Feedstock: NdPr oxide<br/>IREL 400-500 t/yr]\n  A --> C[Heavy rare earths<br/>Dy / Tb - all imported]\n  A --> D[Magnet line<br/>the conversion step]\n  D --> D1[Vacuum induction melt &amp; strip cast]\n  D --> D2[Hydrogen decrement]\n  D --> D3[Jet mill to 3-4 um]\n  D --> D4[Align &amp; press in &gt;20,000 gauss]\n  D --> D5[Vacuum sinter 1,000-1,200 C]\n  D --> D6[Grain-boundary diffusion of Dy/Tb]\n  D --> D7[Grind, coat, magnetise, inspect]\n  A --> E[End use<br/>EV traction, wind, BLDC fans, defence]\n  B --> F[Monazite - IREL only]\n  C -.-> G[China licensing<br/>7 heavy REs since Apr 2025]",
