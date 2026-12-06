@@ -1,0 +1,1552 @@
+{
+ "slug": "forgings-castings-india",
+ "title": "Forgings & castings",
+ "sector": "Metals & capital goods / formed components",
+ "scope": "INDIA",
+ "analysis_date": "2026-12-06",
+ "universe": "INDIA — NSE / BSE listed",
+ "interest": "Investment research",
+ "depth": "Breadth-first Phase 1",
+ "summary": "India is the world's second-largest producer of both forgings (2.9 mn t, ₹443 bn, FY25, ~60% capacity utilisation) and castings (15.86 mn t, US$22 bn, FY24-25), and it is two industries wearing one name: an export-facing forging tier of about ten listed groups with customer-approved part numbers, and a foundry base of ~5,000 units, ~90% MSMEs, pouring grey iron at single-digit margins. The country is a net exporter of commodity forgings and castings and a heavy importer of the hard end — 100% of wind main-shaft forgings, most 600 MW-class rotor forgings and most aerospace titanium and superalloy forgings — while its foundries import the binders, zircon and refractories they pour with. The value is migrating to machining (Happy Forgings 30.6% EBITDA at 89% machined output against Nelcast's 9.3% on raw iron) and to the capacity now being built for heavy and aerospace forgings and EV structural castings.",
+ "metrics": [
+  {
+   "val": "₹443 bn",
+   "label": "FORGING TURNOVER · FY25 · ORGANISED SECTOR",
+   "sub": "value · nominal · ~US$5.2 bn · installed capacity 4.8 mn t, output 2.9 mn t",
+   "tone": "gold",
+   "bullets": [
+    "AIFI figures presented at the International Forging Congress, Frankfurt, October 2025: installed capacity 4.8 mn t, production 2.9 mn t, investment ~US$3.8 bn, 300,000+ direct and indirect jobs.",
+    "AIFI's own ten-year series (FY15→FY25) shows turnover up from ₹278.35 bn to ₹443 bn and capacity from 3.76 mn t to 4.73 mn t — capacity grew faster than demand.",
+    "Scope: organised-sector forging turnover. The IMARC estimate of US$3.84 bn for 2026 is a different, narrower scope (merchant forging sales by material segment) and is not added to this figure.",
+    "India is the world's second-largest forging producer after China."
+   ]
+  },
+  {
+   "val": "15.86 mn t",
+   "label": "CASTING OUTPUT · FY24-25 · IIF",
+   "sub": "volume · ~5,000 units · 90% MSMEs · ferrous 83.8%, non-ferrous 16.2%",
+   "tone": "default",
+   "bullets": [
+    "Institute of Indian Foundrymen, quoted at IFC/IFEX February 2026: 15.86 mn t in 2024-25, valued at US$22 bn, from ~5,000 units employing over 2 mn people directly and indirectly.",
+    "Grey iron is ~68% of Indian casting tonnage, which is why the industry's average realisation per tonne is low.",
+    "End-use split (IIF): automotive 32%, pipes and fittings 9%, agricultural machinery 8%, industrial machinery 7%, railways 6%, power 5%, pumps and compressors 5%, sanitary 8%.",
+    "India is the second-largest casting producer after China."
+   ]
+  },
+  {
+   "val": "US$4.31 bn",
+   "label": "CASTING EXPORTS · FY24-25",
+   "sub": "US 27.8% · Germany 7.5% · UK 6.4% · ~15–20% of production",
+   "tone": "default",
+   "bullets": [
+    "IIF export figure for 2024-25; the US is the single largest destination at 27.8%, followed by Germany and the UK — the concentration that made the 2025–26 US tariff cycle so disruptive.",
+    "Forging exports were ₹124 bn in FY25, roughly 30% of turnover, up from ~22% a decade earlier.",
+    "Both figures are gross export value of castings/forgings, not value added in India — imported scrap, alloys and consumables sit inside them."
+   ]
+  },
+  {
+   "val": "~60%",
+   "label": "FORGING CAPACITY UTILISATION · FY25–FY26",
+   "sub": "1.9 mn t of installed forging capacity unused",
+   "tone": "high",
+   "bullets": [
+    "AIFI's own assessment: utilisation was ~60% in FY15 and is still ~60% today — the industry built capacity faster than it built demand.",
+    "Company-level corroboration: Happy Forgings ran forging at 60% in H1 FY27 (machining 77–82%), MM Forgings at ~48% in FY26.",
+    "The unused capacity is mostly in commodity automotive parts, not in the heavy and aerospace segments where India imports — which is why utilisation and import dependence coexist."
+   ]
+  },
+  {
+   "val": "₹45,000/t",
+   "label": "FOUNDRY-GRADE PIG IRON · APRIL 2026",
+   "sub": "from ₹40,000/t in January 2026 · +13% · scrap +₹3,000/t · resins ₹100→₹160/kg",
+   "tone": "high",
+   "bullets": [
+    "Pig iron rose from ₹40,000/t in January 2026 to ₹45,000/t by 10 April 2026; foundry-grade coke rose ₹2,000–3,000/t; resin went from ~₹100/kg to over ₹160/kg.",
+    "Drivers: the West Asia conflict from late February 2026 (freight, crude, LPG), plus a freight increase of 50–60% to the US, Europe and the Middle East.",
+    "Foundry order cycles run 5–6 months from sample approval to delivery, so a mid-cycle input spike is absorbed by the foundry, not passed on — the structural reason casting margins are thin."
+   ]
+  },
+  {
+   "val": "4.8%",
+   "label": "10-YEAR CAGR · FORGING TURNOVER (NOMINAL) · 2.6% VOLUME",
+   "sub": "FY15→FY25 · value nominal · volume from 2.25 mn t to 2.9 mn t",
+   "tone": "gold",
+   "bullets": [
+    "[CALCULATED] from AIFI's ten-year series: ₹278.35 bn (FY15) → ₹443 bn (FY25) = 4.8% nominal CAGR; 2.25 mn t → 2.9 mn t = 2.6% volume CAGR.",
+    "Forward views disagree on scope: IIF/Bharat Foundry 360° projects castings from US$23.6 bn (2024) to US$42.5 bn (2029), a 9.4% CAGR; Credence projects 6.03% for 2025–35; the IIF Foundry Informatics Centre projected 10.3% to US$31.77 bn by 2029. These are different scopes and are not averaged. [CONFLICTING DATA]",
+    "Five-year and three-year industry CAGRs are [UNAVAILABLE] — AIFI publishes a ten-year series and IIF publishes projections, not a matched time series."
+   ]
+  }
+ ],
+ "digest": [
+  {
+   "h": "Snapshot",
+   "text": "India is the world's second-largest producer of both forgings (2.9 mn t, ₹443 bn, FY25) and castings (15.86 mn t, US$22 bn, FY24-25), and the industry is two businesses wearing one name: a consolidated, export-facing forging tier of about ten listed groups with customer-approved part numbers, and a fragmented foundry base of ~5,000 units, ~90% MSMEs, pouring grey iron at single-digit margins. Automotive takes ~65% of forging output and 32% of casting output; the rest is tractors, railways, defence, power, oil and gas, and infrastructure pipes."
+  },
+  {
+   "h": "Bottlenecks",
+   "bullets": [
+    "Heavy and open-die forgings — 100% of wind main-shaft forgings and most 600 MW-class steam-turbine rotor forgings are imported. Resilience YEARS: 10,000–15,000-t presses plus ingot, metallurgy and NDT qualification.",
+    "Foundry consumables — furfuryl alcohol, phenol, zircon sand and low-ash coal are import-dependent, largely on China and Australia. Resilience MONTHS: prices move, formulations can be re-qualified, but not quickly.",
+    "Pig iron, scrap and energy — a 13% pig-iron rise and a 60% resin rise inside four months of 2026, with no pass-through until the next order cycle. Resilience WEEKS on availability, STRUCTURAL on margin.",
+    "Equipment and automation — presses and moulding lines are a global oligopoly; DISA India localises >60% of what it sells but only since recently. Resilience MONTHS–YEARS by equipment class.",
+    "Skilled labour — moulders, die designers, metallurgists and certified NDT inspectors, named by both the foundry associations and DISA India as the reason automation adoption stays slow."
+   ]
+  },
+  {
+   "h": "Value pools",
+   "bullets": [
+    "Machining and value-added finishing is where the money actually is — Happy Forgings earns a 30.6% EBITDA margin at 89% machined output while Nelcast earns 9.3% pouring iron. The same tonnage, three times the margin.",
+    "Closed-die automotive forging is the largest pool and the most competitive: 60% industry utilisation, a 5–6 month order cycle, and commodity pass-through.",
+    "Aluminium die casting is the fastest-growing pool — Endurance, Uno Minda, Craftsman and Alicon are all adding capacity in 2026–27 — and the one where EV structural parts could move India up the value curve.",
+    "Heavy and aerospace forgings are the smallest pool today and the most valuable per tonne: PTC's Aerolloy press, HAL's 10,000-t EoI and Bharat Forge's landing gear line are all attempts to capture it.",
+    "The pools that leak abroad are steel specification (heavy ingots, die steels, clean bearing grades), consumables (furfuryl alcohol, zircon, phenol) and equipment (large presses, moulding lines) — roughly a fifth of the industry's value added sits in imported inputs."
+   ]
+  },
+  {
+   "h": "Process & equipment",
+   "bullets": [
+    "Forging: billet cutting → induction heating → impression or open-die pressing → trim → heat treatment → shot blast → NDT → machining → assembly. Casting: pattern and core making → sand mixing → moulding → melting → pouring → shakeout → fettling → heat treatment → machining.",
+    "Presses from 1,600 t to 16,500 t; ring rollers; high-pressure moulding lines (DISA Flex, KW, Sinto); core shooters (Loramendi); induction melting (Inductotherm, ABP, Electrotherm); sand plant and reclamation; robotic pouring and inoculation.",
+    "Digital layer is arriving: DISA's Monitizer and NoriGate connect machines, quality data and ERP, and export customers increasingly require that traceability for audit."
+   ]
+  },
+  {
+   "h": "Market & growth",
+   "bullets": [
+    "Forging: 4.8% nominal CAGR over FY15–FY25, 2.6% volume [CALCULATED from AIFI]. Castings: projections of 6.0% (Credence, 2025–35) to 9.4% (IIF, 2024–29) — different scopes, shown as a range. [CONFLICTING DATA]",
+    "Growth in 2026–27 is price and mix rather than volume at the bottom of the market: pig iron, scrap and resin inflation inflate nominal revenue while tonnage grows slowly.",
+    "The volume drivers are Indian CV and tractor cycles (FY26 auto production +11.8%, tractor sales above 1 mn for the first time), the North American Class 8 recovery, railway and defence indigenisation, and EV structural castings.",
+    "The drag is 60% forging utilisation and a foundry base that cannot pass costs through inside a 5–6 month order cycle."
+   ]
+  },
+  {
+   "h": "Watch items",
+   "bullets": [
+    "US trade regime: Section 232 duties of 25% on specified auto parts continue; USTR proposed up to 25% (17% with a reciprocal deal) in December 2026. Bharat Forge guided exports to nearly double to US$800 mn in FY27 on an expected ~18% regime. [LIVE, as of 4 Dec 2026]",
+    "QCO churn: the Aluminium and Aluminium Alloys QCO 2023 was withdrawn; steel QCOs moved from DPIIT to the Ministry of Steel in January 2026, and a QCO on cast iron products is under consultation.",
+    "Input cycle: pig iron, scrap and resin after the West Asia conflict — watch whether the April 2026 spike unwinds.",
+    "Capacity announcements: Ramkrishna's 8,000-t press, Happy Forgings' 10,000-t and 4,000-t lines, MM Forgings' 16,500-t press in Q4 FY27, HAL's 10,000-t aerospace press EoI, PTC's 4,500/5,100-t press."
+   ]
+  },
+  {
+   "h": "Coverage gaps",
+   "bullets": [
+    "NDT, metrology and certification services — no NSE/BSE pure-play; TIC majors are foreign-listed.",
+    "Tooling and die-making — fragmented and unlisted; Jyoti CNC and Kalyani Steels are proxies only.",
+    "Foundry equipment OEMs — the largest (DISA India, Inductotherm India, Sinto, Loramendi) are unlisted or foreign-parented; Electrotherm is the only listed Indian melting-equipment maker.",
+    "Skills and training institutions — not investable through a listed company."
+   ]
+  }
+ ],
+ "diagram": "graph TD\n  FC[\"Forgings &amp; castings — India<br/>Forging ₹443 bn FY25 · 2.9 mn t<br/>Castings 15.86 mn t · US$22 bn · exports US$4.31 bn\"]\n  FC --> CDF[\"Closed-die forging — auto powertrain\"]\n  FC --> ODF[\"Open-die &amp; heavy forging · BOTTLENECK\"]\n  FC --> RING[\"Seamless rolled rings\"]\n  FC --> ALF[\"Aluminium forging\"]\n  FC --> GI[\"Grey &amp; ductile iron castings\"]\n  FC --> STC[\"Steel castings\"]\n  FC --> HPDC[\"Aluminium die casting / structural\"]\n  FC --> INV[\"Investment casting\"]\n  FC --> MACH[\"Machining &amp; sub-assembly · margin pool\"]\n  FC --> TOOL[\"Tooling, dies &amp; die steels · BOTTLENECK\"]\n  FC --> RMM[\"Steel &amp; alloy input · BOTTLENECK\"]\n  FC --> MELT[\"Melting, heat treatment, energy · BOTTLENECK\"]\n  FC --> CONS[\"Foundry consumables · BOTTLENECK\"]\n  FC --> EQ[\"Equipment &amp; automation · BOTTLENECK\"]\n  FC --> NDT[\"Testing, NDT, certification\"]\n  FC --> SCR[\"Scrap &amp; recycling\"]\n  FC --> SKL[\"Skills &amp; workforce\"]\n  FC --> AFT[\"Aftermarket &amp; exports\"]\n  ODF --> ODF1[\"600-t ingot rotor forgings — imported\"]\n  ODF --> ODF2[\"Ti / superalloy aero discs — imported\"]\n  ODF --> ODF3[\"Wind main shafts — 100% imported\"]\n  CONS --> CONS1[\"Furan / phenolic binders — China\"]\n  CONS --> CONS2[\"Zircon sand — Australia, S. Africa\"]\n  CONS --> CONS3[\"Refractories &amp; graphite\"]\n  EQ --> EQ1[\"Presses 1,600–16,500 t — global oligopoly\"]\n  EQ --> EQ2[\"Moulding lines — DISA, KW, Sinto\"]\n  RMM --> RMM1[\"SBQ forging bars — domestic\"]\n  RMM --> RMM2[\"Heavy ingots 9Cr-1Mo — imported\"]\n  RMM --> RMM3[\"Ti sponge, Ni alloys — imported\"]\n  GI --> GI1[\"Auto &amp; tractor housings\"]\n  GI --> GI2[\"DI pipes &amp; fittings\"]\n  HPDC --> H1[\"EV structural &amp; e-axle housings\"]\n  MACH --> M1[\"CNC, grinding, balancing\"]\n  M1 --> M2[\"Machine tools — partly imported\"]\n",
+ "ladder": [
+  {
+   "tier": "Raw material",
+   "body": "Iron ore, coking coal, scrap, sponge iron, manganese and chrome ore, silica sand, zircon sand, phenol and methanol for binders, aluminium ingot, titanium sponge and nickel for superalloys.",
+   "suppliers": "NMDC, SAIL, Tata Steel, JSW, MOIL for ore and iron; scrap domestic and imported; zircon from Australia and South Africa; titanium sponge and nickel largely imported."
+  },
+  {
+   "tier": "Refining and special steel",
+   "body": "EAF/BOF steelmaking with secondary refining and vacuum degassing to hit inclusion limits, then rolling to SBQ bar, billet or ingot. Cleanliness decides fatigue life, and it is the grade most often imported.",
+   "suppliers": "JSW Steel, Tata Steel, SAIL, Kalyani Steels, Sunflag, Mukand; heavy forging ingots from Japan Steel Works, Doosan, Saarschmiede."
+  },
+  {
+   "tier": "Forging and casting (Tier 2)",
+   "body": "Billet heating, impression or open-die pressing, ring rolling, sand and die casting, heat treatment, fettling and NDT — the tier this entry analyses.",
+   "suppliers": "Bharat Forge, Ramkrishna, Happy Forgings, MM Forgings, Sansera, Kirloskar Ferrous, Nelcast, Alicon, Endurance, AIA Engineering."
+  },
+  {
+   "tier": "Machining and sub-assembly (Tier 1)",
+   "body": "CNC machining, grinding, balancing, assembly of crankshaft and e-axle modules, and increasingly surface treatment and friction-stir welding for EV structures.",
+   "suppliers": "Happy Forgings, Sansera, Craftsman Automation, Sona Comstar, Sundram Fasteners; the margin sits here."
+  },
+  {
+   "tier": "OEM and system integrator",
+   "body": "Passenger car, CV, tractor, two-wheeler, railway, defence and power-equipment builders who approve each part number and set the price.",
+   "suppliers": "Maruti Suzuki, Tata Motors, M&M, Ashok Leyland, TVS, Bajaj, Indian Railways, BHEL, HAL, wind OEMs."
+  },
+  {
+   "tier": "Distribution and aftermarket",
+   "body": "OEM dealer spares, independent aftermarket, DI pipe project sales, and export channels into the US, Europe and the Middle East.",
+   "suppliers": "OEM networks, Electrosteel project sales, export distributors; the US takes 27.8% of casting exports."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "fc",
+   "name": "Forgings & castings — India (closed-die, open-die, iron, steel and aluminium)",
+   "level": 0,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Shapes metal by deformation (forging) or by pouring liquid metal into a mould (casting) to near-final geometry: crankshafts, connecting rods, axle beams, gear blanks, hubs, knuckles, turbine and generator rotors, aero-engine discs, wind main shafts, railway bogies and couplers, pump and valve bodies, pipe fittings, grinding media, motor housings and EV structural parts.",
+   "importDep": "Net exporter at the commodity end (forging exports ₹124 bn and casting exports US$4.31 bn in FY25) and a heavy importer at the hard end — 100% of large wind-turbine main-shaft forgings, the majority of 600 MW-class steam-turbine rotor forgings, and most aerospace titanium and superalloy forgings.",
+   "concentration": "Two different structures in one industry: ~10 listed forging groups hold most of the organised forging capacity, while castings sit in ~5,000 units of which ~90% are MSMEs and only ~5% large.",
+   "companies": [
+    {
+     "name": "Bharat Forge",
+     "ticker": "NSE: BHARATFORG",
+     "exposure": "direct",
+     "metrics": "Consolidated sales ₹16,812 cr, OPM 17.2%, PAT ₹1,099 cr; standalone FY26 ₹8,396 cr with the Americas at ~30% (₹2,519 cr). Market cap ₹88,156 cr, P/E 102–127 on 4 Dec 2026.",
+     "evidence": "[REPORTED-T1] FY26 annual report and Q2 FY27 results; [REPORTED-T2] ETMoney/concall peer tables, 4 Dec 2026."
+    },
+    {
+     "name": "Ramkrishna Forgings",
+     "ticker": "NSE: RKFORGE",
+     "exposure": "direct",
+     "metrics": "Q2 FY27 revenue ₹1,405 cr, +54.9% YoY; exports ₹424 cr against ₹277 cr. 8,000-t press at Plant V, Jharkhand added 40,000 t from March 2026, taking capacity to 311,400 t/yr.",
+     "evidence": "[REPORTED-T1] Q2 FY27 results and earnings call, Oct 2026; AIFI/industry-report note on the Plant V press line."
+    },
+    {
+     "name": "Happy Forgings",
+     "ticker": "NSE: HAPPYFORGE",
+     "exposure": "direct",
+     "metrics": "Q2 FY27 revenue ₹501 cr +32.7%, EBITDA margin 30.6%, PAT ₹98 cr; forging capacity 158,000 t at 60% utilisation, machining 77–82%; 89% of FY26 output machined.",
+     "evidence": "[REPORTED-T1] Q2 FY27 results and Q4 FY26 call transcript, May 2026."
+    },
+    {
+     "name": "MM Forgings",
+     "ticker": "NSE: MMFL",
+     "exposure": "direct",
+     "metrics": "FY26 EBITDA margin 17.8%; installed capacity 146,000 t at ~48% utilisation; 4,000-t press commissioned, 16,500-t press due Q4 FY27; machining mix 54% in FY26 targeted at 65–70%.",
+     "evidence": "[REPORTED-T2] Anand Rathi earnings note, 19 Aug 2026."
+    },
+    {
+     "name": "CIE Automotive India",
+     "ticker": "NSE: CIEINDIA",
+     "exposure": "direct",
+     "metrics": "Sales ₹9,406 cr, OPM 14.3%, ROCE 14.8%; forging plus casting mix inside a global Spanish parent.",
+     "evidence": "[REPORTED-T2] ETMoney peer table, 4 Dec 2026."
+    },
+    {
+     "name": "Balu Forge Industries",
+     "ticker": "NSE: BALUFORGE",
+     "exposure": "direct",
+     "metrics": "Market cap ₹6,286 cr, P/E 22.5, ROCE 23.0% — small-cap with a heavy-forging and rail/defence mix.",
+     "evidence": "[REPORTED-T2] concall.in peer table, 4 Dec 2026."
+    },
+    {
+     "name": "Kalyani Forge",
+     "ticker": "NSE: KALYANIFRG",
+     "exposure": "direct",
+     "metrics": "Market cap ₹318 cr, P/E 25.7, ROCE 12.2%; the small-cap end of the same customer base.",
+     "evidence": "[REPORTED-T2] concall.in peer table, 4 Dec 2026."
+    }
+   ]
+  },
+  {
+   "id": "cdf",
+   "name": "Closed-die (impression) forging — automotive powertrain and chassis",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Hot, warm and cold impression forging of crankshafts, connecting rods, front axle beams, steering knuckles, gear blanks, transmission shafts, hubs and bearing races on 1,600–16,500-t presses, followed by heat treatment, shot blast and inspection.",
+   "importDep": "Largely domestic for Indian OEM programmes; import exposure is the reverse direction — exports are ~30% of forging output, so the US tariff regime and North American CV cycle matter more than imports do.",
+   "concentration": "~10 organised groups plus a long MSME tail; customer approval per part number keeps the top tier sticky.",
+   "companies": [
+    {
+     "name": "Bharat Forge",
+     "ticker": "NSE: BHARATFORG",
+     "exposure": "direct",
+     "metrics": "Largest single forging base; Q2 FY27 sales +20.8% YoY.",
+     "evidence": "[REPORTED-T2] Sector Alpha peer comparison, Nov 2026."
+    },
+    {
+     "name": "Ramkrishna Forgings",
+     "ticker": "NSE: RKFORGE",
+     "exposure": "direct",
+     "metrics": "Domestic 68% of revenue in FY26, guided back to 60:40 domestic:export.",
+     "evidence": "[REPORTED-T1] Q4 FY26 call, May 2026."
+    },
+    {
+     "name": "Happy Forgings",
+     "ticker": "NSE: HAPPYFORGE",
+     "exposure": "direct",
+     "metrics": "CV 37% and farm equipment 32% of FY26 revenue; 32% share of the Indian MHCV forging market.",
+     "evidence": "[REPORTED-T1] Q4 FY26 call, May 2026."
+    },
+    {
+     "name": "MM Forgings",
+     "ticker": "NSE: MMFL",
+     "exposure": "direct",
+     "metrics": "CV-led; FY27 revenue guided ₹18–19 bn, +18%.",
+     "evidence": "[REPORTED-T2] Anand Rathi, Aug 2026."
+    },
+    {
+     "name": "Kalyani Forge",
+     "ticker": "NSE: KALYANIFRG",
+     "exposure": "direct",
+     "metrics": "Small-cap impression forging.",
+     "evidence": "[REPORTED-T2] peer table, Dec 2026."
+    }
+   ]
+  },
+  {
+   "id": "odf",
+   "name": "Open-die and heavy forging — power, oil & gas, aerospace, wind",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Presses of 4,000–15,000 t working from 20–600-t ingots to produce turbine and generator rotors, discs, shafts, tube sheets, wind main shafts, pressure-vessel shells and aero-engine discs in titanium and nickel superalloys.",
+   "importDep": "The deepest import gap in the chain: 100% of wind-turbine main-shaft forgings, the majority of large steam-turbine rotor forgings, and most aerospace titanium/superalloy discs. Japan, Korea, Germany, Czech Republic and China supply.",
+   "concentration": "Global supply of 600-t-class rotor forgings is five countries; Japan Steel Works alone claims ~80% of the large forged nuclear components market.",
+   "companies": [
+    {
+     "name": "Bharat Forge",
+     "ticker": "NSE: BHARATFORG",
+     "exposure": "direct",
+     "metrics": "Supplies rotor shafts, fully machined rotors and discs for thermal, hydro and wind; landing-gear machining line in Pune; ring mill at Baramati due H1 CY2027.",
+     "evidence": "[REPORTED-T1] FY26 annual report; [REPORTED-T2] IndiaBUILD capability note."
+    },
+    {
+     "name": "L&T",
+     "ticker": "NSE: LT",
+     "exposure": "indirect",
+     "metrics": "L&T Special Steel & Heavy Forgings (Hazira, JV with NPCIL, JSW partnership) handles 600-t ingots and has supplied reactor pressure vessels for Kudankulam.",
+     "evidence": "[REPORTED-T2] IndiaBUILD, Jul 2026."
+    },
+    {
+     "name": "BHEL",
+     "ticker": "NSE: BHEL",
+     "exposure": "indirect",
+     "metrics": "Builds complete steam turbines including rotors, but largely machines and assembles forgings that are imported or made under GE/Siemens licence.",
+     "evidence": "[REPORTED-T2] IndiaBUILD, Jul 2026."
+    },
+    {
+     "name": "PTC Industries",
+     "ticker": "NSE: PTCIL",
+     "exposure": "direct",
+     "metrics": "Aerolloy 4,500/5,100-t open-die press hot- and cold-commissioned at Lucknow on 31 Mar 2026, alongside VIM and VAR melting.",
+     "evidence": "[REPORTED-T2] industry-report.net, 13 Oct 2026."
+    },
+    {
+     "name": "MIDHANI",
+     "ticker": "NSE: MIDHANI",
+     "exposure": "direct",
+     "metrics": "Titanium and superalloy melting; near-isothermal forging technology from DRDO demonstrated on a 2,000-t press.",
+     "evidence": "[REPORTED-T2] IndiaBUILD capability note, Jul 2026."
+    },
+    {
+     "name": "HAL",
+     "ticker": "NSE: HAL",
+     "exposure": "indirect",
+     "metrics": "Foundry & Forge Division, Bengaluru; issued a global EoI in Aug 2026 for a 10,000-t aerospace forging press for discs, shafts and rings.",
+     "evidence": "[REPORTED-T2] Indian Defence News, 3 Aug 2026."
+    },
+    {
+     "name": "Walchandnagar Industries",
+     "ticker": "NSE: WALCHANNAG",
+     "exposure": "direct",
+     "metrics": "Heavy engineering with in-house castings and forgings for power and defence.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    }
+   ]
+  },
+  {
+   "id": "ring",
+   "name": "Seamless rolled rings and ring rolling",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Radial-axial ring rolling of bearing races, gear rims, flanges, slewing rings and aero-engine rings from cut billet.",
+   "importDep": "Largely domestic for bearing races and flanges; large rings above ~3 m remain imported.",
+   "concentration": "Fragmented at the small end, concentrated in bearing-grade rings.",
+   "companies": [
+    {
+     "name": "Rolex Rings",
+     "ticker": "NSE: ROLEXRINGS",
+     "exposure": "direct",
+     "metrics": "Bearing rings ~45% of turnover; 52–53% of output exported (carried from the bearings-india registry entry).",
+     "evidence": "[REPORTED-T2] prior registry analysis of bearings-india, Nov 2026."
+    },
+    {
+     "name": "Bharat Forge",
+     "ticker": "NSE: BHARATFORG",
+     "exposure": "direct",
+     "metrics": "Ring mill at Baramati due to commission in H1 CY2027.",
+     "evidence": "[REPORTED-T1] FY26 annual report."
+    }
+   ]
+  },
+  {
+   "id": "alforg",
+   "name": "Aluminium forging",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Forged aluminium steering knuckles, control arms, suspension links and EV structural parts, substituting cast or iron parts for weight.",
+   "importDep": "Domestic capacity is being built now; the forging presses are imported.",
+   "concentration": "Few players; the same forging groups adding aluminium lines.",
+   "companies": [
+    {
+     "name": "Bharat Forge",
+     "ticker": "NSE: BHARATFORG",
+     "exposure": "direct",
+     "metrics": "Aluminium forging included in the 311,400-t total capacity.",
+     "evidence": "[REPORTED-T1] FY26 annual report."
+    },
+    {
+     "name": "Ramkrishna Forgings",
+     "ticker": "NSE: RKFORGE",
+     "exposure": "direct",
+     "metrics": "Management flagged rising customer interest in aluminium forgings and castings in the Q2 FY27 call.",
+     "evidence": "[REPORTED-T1] Q2 FY27 transcript, Oct 2026."
+    }
+   ]
+  },
+  {
+   "id": "gi",
+   "name": "Grey and ductile (SG) iron castings — sand casting",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Cylinder blocks and heads, housings, brake drums and discs, differential carriers, bogie brackets, manifolds, pump bodies and DI pipes, poured on high-pressure moulding lines with green-sand or chemically bonded moulds.",
+   "importDep": "Domestic; China is a price-setter at the commodity end and a BIS QCO on cast iron products (IS 210) has been in force since Sept 2024 to curb sub-standard imports.",
+   "concentration": "Fragmented — ~5,000 foundries, ~90% MSMEs; ferrous castings are 83.8% of Indian output and grey iron alone ~68%.",
+   "companies": [
+    {
+     "name": "Kirloskar Ferrous",
+     "ticker": "NSE: KIRLFER",
+     "exposure": "direct",
+     "metrics": "FY26 standalone revenue ₹6,784 cr; castings 140,245 t at ₹1.25 lakh/t, pig iron 513,043 t at ₹38,032/t.",
+     "evidence": "[REPORTED-T1] Q4 FY26 investor presentation."
+    },
+    {
+     "name": "Nelcast",
+     "ticker": "NSE: NELCAST",
+     "exposure": "direct",
+     "metrics": "FY26 revenue ₹1,342 cr +5.8%, EBITDA ₹124.5 cr (9.3%), PAT ₹48.4 cr, ROE 8.1%; 160,000 t/yr across DISA, KW, Sinto and Loramendi lines.",
+     "evidence": "[REPORTED-T1] Q4 FY26 press release, May 2026."
+    },
+    {
+     "name": "Electrosteel Castings",
+     "ticker": "NSE: ELECTCAST",
+     "exposure": "direct",
+     "metrics": "DI pipes and fittings; FY26 consolidated income ₹6,133 cr, EBITDA margin 9.4%, PAT down 77% on weak water-infrastructure spend.",
+     "evidence": "[REPORTED-T1] Q4 FY26 press release, May 2026."
+    },
+    {
+     "name": "AIA Engineering",
+     "ticker": "NSE: AIAENG",
+     "exposure": "direct",
+     "metrics": "High-chrome grinding media and mill internals; FY26 consolidated revenue ₹4,420 cr, ROCE 18.7–21.1%.",
+     "evidence": "[REPORTED-T1] FY26 annual report; [REPORTED-T2] peer table."
+    },
+    {
+     "name": "Brakes India",
+     "ticker": "unlisted (TVS group)",
+     "exposure": "direct",
+     "metrics": "~150,000 t/yr of iron castings from 11 high-pressure moulding lines in India plus 36,000 t in Oman.",
+     "evidence": "[REPORTED-T2] foundry-planet.com, Mar 2026."
+    }
+   ]
+  },
+  {
+   "id": "stcast",
+   "name": "Steel castings — carbon, low-alloy, high-chrome, manganese",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Railway bogies, couplers, wheels and crossings, crusher and mill liners, valve and pump bodies, hydro-turbine runners and heavy machinery frames.",
+   "importDep": "Largely domestic; high-integrity castings for supercritical power and large hydro remain partly imported.",
+   "concentration": "Fragmented, with a handful of specialists holding railway and export approvals.",
+   "companies": [
+    {
+     "name": "Steelcast",
+     "ticker": "NSE: STEELCAS",
+     "exposure": "direct",
+     "metrics": "Railway and industrial steel castings; ROCE 28.5%, ROE 21.1% — the best returns in the listed casting set.",
+     "evidence": "[REPORTED-T2] Upstox peer table, Dec 2026."
+    },
+    {
+     "name": "AIA Engineering",
+     "ticker": "NSE: AIAENG",
+     "exposure": "indirect",
+     "metrics": "High-chrome castings overlap this node at the wear-parts end.",
+     "evidence": "[REPORTED-T1] FY26 annual report."
+    },
+    {
+     "name": "Mukand",
+     "ticker": "NSE: MUKANDLTD",
+     "exposure": "indirect",
+     "metrics": "Alloy and stainless long products with a casting and heavy-engineering footprint.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Walchandnagar Industries",
+     "ticker": "NSE: WALCHANNAG",
+     "exposure": "direct",
+     "metrics": "Heavy steel castings for power, cement and defence.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    }
+   ]
+  },
+  {
+   "id": "hpdcc",
+   "name": "Aluminium die casting and structural castings (HPDC)",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "High-pressure die casting of gearbox and motor housings, e-axle casings, structural nodes, shock towers, subframes and two-wheeler alloy wheels on 800–4,400-t machines, plus vacuum HPDC and friction-stir welding for EV structures.",
+   "importDep": "Domestic for automotive housings; large structural and giga-cast parts are not yet made in India at scale.",
+   "concentration": "Consolidating fast — auto component groups are the main builders, and capacity announcements cluster in Hosur, Chennai, Bawal and Chhatrapati Sambhajinagar.",
+   "companies": [
+    {
+     "name": "Endurance Technologies",
+     "ticker": "NSE: ENDURANCE",
+     "exposure": "direct",
+     "metrics": "Commissioned a ₹401 cr greenfield aluminium die-casting plant at AURIC Shendra on 25 Sep 2026 — 900 t/month, expandable to 1,100 t.",
+     "evidence": "[REPORTED-T1] exchange filing, 25 Sep 2026."
+    },
+    {
+     "name": "Uno Minda",
+     "ticker": "NSE: UNOMINDA",
+     "exposure": "direct",
+     "metrics": "Aluminium die casting +65% YoY in Q2 FY27; ₹510 cr Hosur greenfield lifts capacity from ~13,000 t to 30,000 t by FY29.",
+     "evidence": "[REPORTED-T1] Q2 FY27 investor presentation and 15 Sep 2026 board release."
+    },
+    {
+     "name": "Craftsman Automation",
+     "ticker": "NSE: CRAFTSMAN",
+     "exposure": "direct",
+     "metrics": "Aluminium products segment ₹1,820 cr in Q2 FY27, +51% YoY, 62% of consolidated revenue.",
+     "evidence": "[REPORTED-T1] Q2 FY27 results, Oct 2026."
+    },
+    {
+     "name": "Alicon Castalloy",
+     "ticker": "NSE: ALICON",
+     "exposure": "direct",
+     "metrics": "FY26 total income ₹1,784 cr +3.5%, EBITDA ₹203 cr (11.4%), PAT ₹34 cr; 95% automotive, 80% domestic.",
+     "evidence": "[REPORTED-T1] FY26 results presentation, May 2026."
+    },
+    {
+     "name": "Rico Auto",
+     "ticker": "NSE: RICOAUTO",
+     "exposure": "direct",
+     "metrics": "Aluminium and ferrous auto components including die-cast housings.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Sundaram Clayton",
+     "ticker": "unlisted (subsidiary of TVS Holdings, NSE: TVSHLTD)",
+     "exposure": "direct",
+     "metrics": "Aluminium die casting for two- and four-wheelers — the exposure sits inside an unlisted subsidiary of a listed parent.",
+     "evidence": "[REPORTED-T2] group disclosures."
+    },
+    {
+     "name": "Jaya Hind Industries",
+     "ticker": "unlisted",
+     "exposure": "direct",
+     "metrics": "₹200 cr Chennai expansion to ~20,000 t/yr, installing HPDC machines of 1,400–4,400 t.",
+     "evidence": "[REPORTED-T2] Times of India, Dec 2025."
+    }
+   ]
+  },
+  {
+   "id": "inv",
+   "name": "Investment casting and precision casting",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Lost-wax casting of aero-engine blades and vanes, turbocharger wheels, orthopaedic implants, pump impellers and firearm parts in superalloys, stainless and titanium.",
+   "importDep": "Partially imported for aerospace superalloy parts; India has growing capacity for smaller precision parts.",
+   "concentration": "Few qualified players; aerospace qualification is the barrier.",
+   "companies": [
+    {
+     "name": "PTC Industries",
+     "ticker": "NSE: PTCIL",
+     "exposure": "direct",
+     "metrics": "Investment casting plus VIM/VAR melting at Lucknow; market cap ₹43,782 cr on a P/E of 221–311.",
+     "evidence": "[REPORTED-T2] industry-report.net Oct 2026; Upstox peer table Dec 2026."
+    },
+    {
+     "name": "MIDHANI",
+     "ticker": "NSE: MIDHANI",
+     "exposure": "direct",
+     "metrics": "Superalloy and titanium melting feeding precision casting and forging.",
+     "evidence": "[REPORTED-T2] IndiaBUILD capability note."
+    }
+   ]
+  },
+  {
+   "id": "mach",
+   "name": "Machining, finishing and sub-assembly (the value-add layer)",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "CNC turning, milling, grinding, honing and balancing that turn a raw forging or casting into a finished, assembled, ready-to-fit module — where the margin in this industry actually sits.",
+   "importDep": "Domestic capability is good and improving; the machine tools doing it are partly imported (see cnc-machine-india).",
+   "concentration": "Concentrated in the better forging groups, which are deliberately raising the machined share of output.",
+   "companies": [
+    {
+     "name": "Happy Forgings",
+     "ticker": "NSE: HAPPYFORGE",
+     "exposure": "direct",
+     "metrics": "Machined share of output 89% in FY26 against 73% in FY21; EBITDA margin 30.6% — the direct evidence that machining carries the margin.",
+     "evidence": "[REPORTED-T1] Q4 FY26 and Q2 FY27 calls."
+    },
+    {
+     "name": "Sansera Engineering",
+     "ticker": "NSE: SANSERA",
+     "exposure": "direct",
+     "metrics": "Q2 FY27 revenue ₹1,091.5 cr +32.3%, EBITDA 19.4%; non-auto (aerospace, defence, chip-machine parts) +206.5% YoY and 14.9% of product sales.",
+     "evidence": "[REPORTED-T1] Q2 FY27 results, 5 Nov 2026."
+    },
+    {
+     "name": "Craftsman Automation",
+     "ticker": "NSE: CRAFTSMAN",
+     "exposure": "direct",
+     "metrics": "Machining plus aluminium; Q2 FY27 revenue ₹2,945 cr +47%.",
+     "evidence": "[REPORTED-T1] Q2 FY27 results."
+    },
+    {
+     "name": "Sona BLW Precision Forgings (Sona Comstar)",
+     "ticker": "NSE: SONACOMS",
+     "exposure": "direct",
+     "metrics": "Forged and precision-machined driveline parts; sales ₹4,449 cr, OPM 23.7%.",
+     "evidence": "[REPORTED-T2] ETMoney peer table, Dec 2026."
+    },
+    {
+     "name": "Sundram Fasteners",
+     "ticker": "NSE: SUNDRMFAST",
+     "exposure": "direct",
+     "metrics": "Cold and warm forged, machined fasteners and transmission parts.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "MM Forgings",
+     "ticker": "NSE: MMFL",
+     "exposure": "direct",
+     "metrics": "Machining mix 54% in FY26, targeted at 65–70%.",
+     "evidence": "[REPORTED-T2] Anand Rathi, Aug 2026."
+    }
+   ]
+  },
+  {
+   "id": "tool",
+   "name": "Tooling — dies, patterns, moulds and die steels",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": true,
+   "fn": "Impression die sets, die inserts, patterns, core boxes and permanent moulds; die life and die cost decide forging economics, and die lead time gates every new part programme.",
+   "importDep": "Hot-work die steels and large die blocks are imported; die-making itself is domestic but thinly capitalised.",
+   "concentration": "Fragmented tool rooms plus in-house die shops at the large forgers; no listed pure-play.",
+   "companies": [
+    {
+     "name": "Jyoti CNC Automation",
+     "ticker": "NSE: JYOTICNC",
+     "exposure": "supplier",
+     "metrics": "Supplies the CNC machining capacity that die and mould shops run on — a proxy, not a die-maker.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Kalyani Steels",
+     "ticker": "NSE: KSL",
+     "exposure": "supplier",
+     "metrics": "Alloy and die steel grades for tooling.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    }
+   ]
+  },
+  {
+   "id": "rmm",
+   "name": "Steel and alloy input — billets, bars, ingots, pig iron, ferroalloys",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Forging-quality SBQ bars and billets, alloy steel, spring and bearing grades, heavy forging ingots, pig iron, foundry-grade and steel-grade scrap, and ferroalloys of silicon, manganese and chrome.",
+   "importDep": "Standard forging-quality steel is domestic; the specification-sensitive end is imported — heavy forging ingots (9Cr-1Mo, 316LN, 3.5NiCrMoV) from Japan Steel Works, Doosan, Saarschmiede and China, aerospace titanium and nickel alloys, hot-work die steels, and the cleanest bearing grades. Ferroalloys are also imported from China.",
+   "concentration": "Domestic steel is an oligopoly of five mills; heavy forging ingots are a five-country global oligopoly.",
+   "companies": [
+    {
+     "name": "JSW Steel",
+     "ticker": "NSE: JSWSTEEL",
+     "exposure": "supplier",
+     "metrics": "Alloy steel and SBQ supply to forgers; also partners L&T Special Steel & Heavy Forgings.",
+     "evidence": "[REPORTED-T2] IndiaBUILD; speciality-steels-india registry entry."
+    },
+    {
+     "name": "Tata Steel",
+     "ticker": "NSE: TATASTEEL",
+     "exposure": "supplier",
+     "metrics": "Auto-grade and alloy long products.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "SAIL",
+     "ticker": "NSE: SAIL",
+     "exposure": "supplier",
+     "metrics": "Alloy steel and pig iron supply to the foundry clusters.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Kalyani Steels",
+     "ticker": "NSE: KSL",
+     "exposure": "supplier",
+     "metrics": "Forging-quality and bearing-grade alloy steel — the closest listed proxy for the clean-steel gap.",
+     "evidence": "[REPORTED-T2] speciality-steels-india registry entry."
+    },
+    {
+     "name": "Mukand",
+     "ticker": "NSE: MUKANDLTD",
+     "exposure": "supplier",
+     "metrics": "Alloy and stainless long products.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Kirloskar Ferrous",
+     "ticker": "NSE: KIRLFER",
+     "exposure": "supplier",
+     "metrics": "513,043 t of pig iron in FY26 — a captive and merchant pig-iron source for the foundry clusters.",
+     "evidence": "[REPORTED-T1] Q4 FY26 presentation."
+    }
+   ]
+  },
+  {
+   "id": "melt",
+   "name": "Melting, heat treatment and energy",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Induction and arc melting, ladle treatment, normalising, quenching and tempering, carburising, induction hardening and stress relief — plus the electricity, furnace oil, LPG and gas that drive them.",
+   "importDep": "Process is domestic; furnaces, quench systems and atmosphere controls are supplied by foreign and MNC-owned OEMs (Inductotherm, ABP, Electrotherm, SECO/WARWICK).",
+   "concentration": "Melting and heat-treat equipment is a handful of global OEMs with Indian manufacturing arms.",
+   "companies": [
+    {
+     "name": "Electrotherm (India)",
+     "ticker": "NSE: ELECTHERM",
+     "exposure": "direct",
+     "metrics": "Induction melting furnaces and heat-treatment equipment for foundries and steel plants.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Kirloskar Ferrous",
+     "ticker": "NSE: KIRLFER",
+     "exposure": "indirect",
+     "metrics": "Captive power and coke-based pig iron — energy integration is a stated cost lever.",
+     "evidence": "[REPORTED-T1] Q4 FY26 presentation."
+    }
+   ]
+  },
+  {
+   "id": "cons",
+   "name": "Foundry consumables — sand, binders, resins, coatings, refractories, gases",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Silica and zircon sand, furan and phenolic binders, furfuryl alcohol, phenol and formaldehyde, foundry coke, low-ash coal, refractory linings, graphite electrodes, coatings, fluxes, inoculants and industrial gases (argon, nitrogen, oxygen).",
+   "importDep": "The hidden import dependency of the whole industry: furfuryl alcohol, phenol and formaldehyde largely from China; zircon sand from Australia and South Africa; low-ash coal from Indonesia and Australia; ferroalloys from China; specialty refractories partly imported. Resin prices went from ₹100/kg to over ₹160/kg between January and April 2026.",
+   "concentration": "Chemical and refractory supply is concentrated in a few global and Indian houses; the binding constraint is imported feedstock, not the formulation.",
+   "companies": [
+    {
+     "name": "Vesuvius India",
+     "ticker": "NSE: VESUVIUS",
+     "exposure": "direct",
+     "metrics": "Refractories and foundry consumables, including flow control and crucibles.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "IFGL Refractories",
+     "ticker": "NSE: IFGLEXPOR",
+     "exposure": "direct",
+     "metrics": "Specialty refractories for foundry and steel applications.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "RHI Magnesita India",
+     "ticker": "NSE: RHIM",
+     "exposure": "direct",
+     "metrics": "Basic and shaped refractories for melting and ladle applications.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Graphite India",
+     "ticker": "NSE: GRAPHITE",
+     "exposure": "direct",
+     "metrics": "Graphite electrodes and carbon products used in melting.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "HEG",
+     "ticker": "NSE: HEG",
+     "exposure": "direct",
+     "metrics": "Graphite electrodes for arc melting.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Deepak Nitrite",
+     "ticker": "NSE: DEEPAKNTR",
+     "exposure": "supplier",
+     "metrics": "Phenol — the upstream feedstock for phenolic binders and resins.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Maithan Alloys",
+     "ticker": "NSE: MAITHANALL",
+     "exposure": "supplier",
+     "metrics": "Ferroalloys including ferromanganese and ferrosilicon.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "MOIL",
+     "ticker": "NSE: MOIL",
+     "exposure": "supplier",
+     "metrics": "Manganese ore feeding domestic ferroalloy production.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    }
+   ]
+  },
+  {
+   "id": "eq",
+   "name": "Equipment and automation — presses, moulding lines, sand plant, robots",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Forging presses from 1,600 t to 16,500 t, hammers, ring rollers, high-pressure moulding lines, sand plants and mixers, core shooters, pouring and inoculation systems, shot blast, robots, and the digital layer that runs them.",
+   "importDep": "The most under-appreciated import dependency: large presses and moulding lines come from a handful of global OEMs. DISA India reports that more than 60% of the systems it deploys are now manufactured locally, and its Tumkur greenfield plant began production on 1 June 2026 — so localisation is real but recent and partial.",
+   "concentration": "A global oligopoly — Norican (DISA, Wheelabrator, Simpson), Sinto, KW, Loramendi, ABP, Inductotherm, SMS, Schuler — with Indian manufacturing arms.",
+   "companies": [
+    {
+     "name": "Electrotherm (India)",
+     "ticker": "NSE: ELECTHERM",
+     "exposure": "direct",
+     "metrics": "Induction melting and heating equipment manufactured in India.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "Jyoti CNC Automation",
+     "ticker": "NSE: JYOTICNC",
+     "exposure": "supplier",
+     "metrics": "CNC machines for die and mould making and post-cast machining.",
+     "evidence": "[INFERENCE] from disclosed product lines."
+    },
+    {
+     "name": "DISA India (Norican)",
+     "ticker": "unlisted",
+     "exposure": "direct",
+     "metrics": "Moulding lines and sand plant; >60% of systems deployed locally; Tumkur greenfield live from 1 June 2026.",
+     "evidence": "[REPORTED-T2] Norican release, 8 Jun 2026; foundry-planet.com, Mar 2026."
+    }
+   ]
+  },
+  {
+   "id": "ndt",
+   "name": "Testing, NDT, metrology and certification",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Ultrasonic, magnetic-particle, dye-penetrant and radiographic inspection, CT scanning, spectrometers for chemistry, tensile and impact testing, fatigue rigs, CMM metrology, and the certification regime — BIS, IATF 16949, AS9100, PED, NABL.",
+   "importDep": "Test equipment is largely imported; NABL-accredited labs exist but capacity is thin at the top end, and aerospace NDT approval is a genuine gate.",
+   "concentration": "Fragmented labs plus in-house QA at large forgers.",
+   "companies": [
+    {
+     "name": "No listed pure-play in the NSE/BSE universe",
+     "ticker": "—",
+     "exposure": "conglomerate",
+     "metrics": "Coverage gap: NDT and metrology services are provided by in-house QA, NABL labs, and foreign-listed TIC majors (TÜV SÜD, Bureau Veritas, Intertek) whose India operations are unlisted.",
+     "evidence": "[INFERENCE]"
+    }
+   ]
+  },
+  {
+   "id": "scrap",
+   "name": "Scrap, recycling and circularity",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": true,
+   "fn": "Ferrous scrap collection and processing (CR busheling, plate cuttings, HMS), LPG gas-cutting and processing, melting of returns and swarf, recovery of alloying elements, and sand reclamation.",
+   "importDep": "Scrap imports rise and fall with EAF capacity; the binding constraint in 2026 was processed prime-grade scrap, not scrap in general — domestic processed-scrap prices rose ~₹3,000/t from February to mid-May 2026.",
+   "concentration": "Fragmented and informal; price-taking.",
+   "companies": [
+    {
+     "name": "MSTC",
+     "ticker": "NSE: MSTC",
+     "exposure": "indirect",
+     "metrics": "Government e-auction platform handling scrap and metal trade.",
+     "evidence": "[INFERENCE] from disclosed business."
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "name": "Skilled workforce — moulders, die designers, metallurgists, NDT inspectors",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": true,
+   "fn": "Pattern and die designers, foundry process engineers, metallurgists, heat-treatment and NDT-certified technicians, CNC setters and maintenance fitters — the constraint that cannot be bought quickly at any price.",
+   "importDep": "Not tradable. The industry's own commentary names skilled-labour shortage and high attrition as a driver of automation, and labour availability at scrap yards and foundries moved prices in 2026.",
+   "concentration": "Diffuse; training capacity sits with ITIs, the IIF and in-house programmes.",
+   "companies": [
+    {
+     "name": "No listed pure-play",
+     "ticker": "—",
+     "exposure": "conglomerate",
+     "metrics": "Coverage gap: skills supply is institutional (ITIs, IIF training, in-house academies), not investable through a listed company.",
+     "evidence": "[INFERENCE]"
+    }
+   ]
+  },
+  {
+   "id": "aft",
+   "name": "Aftermarket, job-work and export channels",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Replacement crankshafts, hubs, brake drums, mill liners, DI pipe fittings, spares through OEM dealer networks, plus job-work forging and casting for other component makers, and export channels into the US, Europe and the Middle East.",
+   "importDep": "Export-facing; the US took 26% (~US$6.24 bn) of India's US$24 bn auto-component exports in FY26, and castings exports were US$4.31 bn in FY24-25 with the US at 27.8%.",
+   "concentration": "Fragmented aftermarket; export relationships concentrated on a few large customers.",
+   "companies": [
+    {
+     "name": "Bharat Forge",
+     "ticker": "NSE: BHARATFORG",
+     "exposure": "direct",
+     "metrics": "Aftermarket and industrial spares sit alongside the OE book.",
+     "evidence": "[INFERENCE] from disclosed segments."
+    },
+    {
+     "name": "Electrosteel Castings",
+     "ticker": "NSE: ELECTCAST",
+     "exposure": "direct",
+     "metrics": "DI pipe and fittings network — the most aftermarket-like listed business in the industry.",
+     "evidence": "[REPORTED-T1] FY26 results."
+    }
+   ]
+  }
+ ],
+ "matrix": {
+  "columns": [
+   {
+    "id": "cdf",
+    "short": "Closed-die"
+   },
+   {
+    "id": "odf",
+    "short": "Heavy/open-die"
+   },
+   {
+    "id": "ring",
+    "short": "Rings"
+   },
+   {
+    "id": "gi",
+    "short": "Iron castings"
+   },
+   {
+    "id": "stcast",
+    "short": "Steel castings"
+   },
+   {
+    "id": "hpdcc",
+    "short": "Alu die cast"
+   },
+   {
+    "id": "inv",
+    "short": "Investment cast"
+   },
+   {
+    "id": "mach",
+    "short": "Machining"
+   },
+   {
+    "id": "cons",
+    "short": "Consumables"
+   },
+   {
+    "id": "eq",
+    "short": "Equipment"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Bharat Forge",
+    "cells": {
+     "cdf": "D",
+     "odf": "D",
+     "ring": "D",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "D",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Ramkrishna Forgings",
+    "cells": {
+     "cdf": "D",
+     "odf": "I",
+     "ring": "I",
+     "gi": "I",
+     "stcast": "-",
+     "hpdcc": "I",
+     "inv": "-",
+     "mach": "D",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Happy Forgings",
+    "cells": {
+     "cdf": "D",
+     "odf": "I",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "D",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "MM Forgings",
+    "cells": {
+     "cdf": "D",
+     "odf": "I",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "D",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Sansera Engineering",
+    "cells": {
+     "cdf": "D",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "D",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Sona Comstar",
+    "cells": {
+     "cdf": "D",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "D",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Craftsman Automation",
+    "cells": {
+     "cdf": "I",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "D",
+     "inv": "-",
+     "mach": "D",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Endurance Technologies",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "D",
+     "inv": "-",
+     "mach": "I",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Uno Minda",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "D",
+     "inv": "-",
+     "mach": "I",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Alicon Castalloy",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "D",
+     "inv": "-",
+     "mach": "I",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Kirloskar Ferrous",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "D",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Nelcast",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "D",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "I",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Electrosteel Castings",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "D",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "AIA Engineering",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "D",
+     "stcast": "I",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Steelcast",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "D",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "PTC Industries",
+    "cells": {
+     "cdf": "-",
+     "odf": "I",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "D",
+     "mach": "I",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "MIDHANI",
+    "cells": {
+     "cdf": "-",
+     "odf": "I",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "I",
+     "mach": "-",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Rolex Rings",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "D",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "I",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Kalyani Steels",
+    "cells": {
+     "cdf": "S",
+     "odf": "S",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "JSW Steel",
+    "cells": {
+     "cdf": "S",
+     "odf": "S",
+     "ring": "S",
+     "gi": "-",
+     "stcast": "S",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "-",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Vesuvius India",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "D",
+     "eq": "-"
+    }
+   },
+   {
+    "name": "Electrotherm (India)",
+    "cells": {
+     "cdf": "-",
+     "odf": "-",
+     "ring": "-",
+     "gi": "-",
+     "stcast": "-",
+     "hpdcc": "-",
+     "inv": "-",
+     "mach": "-",
+     "cons": "-",
+     "eq": "D"
+    }
+   }
+  ]
+ },
+ "bottlenecks": [
+  {
+   "title": "Heavy and open-die forgings — the capability India has not built",
+   "risk": "YEARS. A 600-t-class rotor forging needs a 14,000–15,000-t press, clean heavy ingots, isothermal or near-isothermal control and full volumetric NDT — a stack, not a machine. Only the US, UK, Germany, Japan and China do it at scale, and Japan Steel Works alone claims ~80% of large forged nuclear components.",
+   "oppTitle": "Opportunity: the highest-value substitution in Indian engineering",
+   "opp": "Three live attempts are converting the gap into capacity: PTC's Aerolloy 4,500/5,100-t press at Lucknow (commissioned March 2026) with VIM/VAR melting on the same site; HAL's August 2026 EoI for a 10,000-t aerospace forging press; and L&T Special Steel & Heavy Forgings at Hazira, which already handles 600-t ingots. Every tonne of wind main shaft, rotor forging and aero disc brought home is a pool at import parity plus freight, not a commodity price. The binding constraint is not money — it is metallurgical qualification time with the OEM, which is why the first movers get a durable position."
+  },
+  {
+   "title": "Foundry consumables — the invisible import bill",
+   "risk": "MONTHS. Furfuryl alcohol, phenol and formaldehyde come largely from China; zircon sand from Australia and South Africa; low-ash coal from Indonesia and Australia. In 2026 resin went from ~₹100/kg to over ₹160/kg in four months while foundries were mid-order-cycle.",
+   "oppTitle": "Opportunity: domestic chemistry for a 5,000-unit customer base",
+   "opp": "The customer base is already there — every one of ~5,000 foundries buys binders, coatings and refractories — and the value is in formulation, not in mining. Domestic phenol capacity (Deepak Nitrite and others) covers part of the chain; furfuryl alcohol and specialty coatings do not. A domestic binder and coating industry would capture a pool that currently leaks to China, with the qualification barrier on the foundry side being far lower than in aerospace."
+  },
+  {
+   "title": "Input cost volatility with no pass-through",
+   "risk": "WEEKS on availability, STRUCTURAL on margin. Pig iron rose 13% and resin 60% between January and April 2026; foundry order cycles run 5–6 months from sample approval to delivery, so the spike lands on the foundry's margin, not the OEM's price.",
+   "oppTitle": "Opportunity: integration and the machined mix",
+   "opp": "Two responses are already visible and both are investable: backward integration into pig iron (Kirloskar Ferrous) and a deliberate shift of the revenue mix toward machining, where the price is negotiated per part rather than per tonne. Happy Forgings' 30.6% EBITDA margin against Nelcast's 9.3% is the whole argument for the second route, and it is available to any forger with the balance sheet to buy CNC capacity."
+  },
+  {
+   "title": "Equipment — a global oligopoly above the industry",
+   "risk": "MONTHS to YEARS by class. Large presses and high-pressure moulding lines come from Norican (DISA, Wheelabrator, Simpson), Sinto, KW, Loramendi, ABP, Inductotherm and SMS. DISA India localises more than 60% of what it deploys and opened a Tumkur greenfield plant on 1 June 2026, so the position is improving — but the technology rent still leaves India.",
+   "oppTitle": "Opportunity: the equipment and automation layer",
+   "opp": "Every capacity announcement in 2026–27 — Ramkrishna's 8,000-t press, Happy Forgings' 10,000-t and 4,000-t lines, MM Forgings' 16,500-t press, Endurance's and Uno Minda's die-casting cells — is an equipment order. Indian manufacturing of moulding lines, sand plants and melting furnaces (Electrotherm, DISA India's Tumkur plant) captures that order flow; the automation and digital-traceability layer is where export customers now demand proof."
+  },
+  {
+   "title": "Skilled labour — the constraint money cannot buy quickly",
+   "risk": "YEARS. Moulders, die designers, metallurgists and NDT-certified inspectors are named by the foundry associations and by DISA India as the reason automation adoption stays slow, and labour availability at scrap yards moved prices in 2026.",
+   "oppTitle": "Opportunity: automation substituting for scarce skill",
+   "opp": "The skills gap is the demand driver for the equipment pool. Every robotic pouring system, automatic core setter and in-cycle tool changer installed substitutes for a skill that takes years to build, which is why automation adoption is the industry's own stated answer to the shortage — and why it accelerates even when volumes are flat."
+  }
+ ],
+ "valuePools": [
+  {
+   "name": "Closed-die automotive forging",
+   "share": 20,
+   "node": "cdf",
+   "leaks": false,
+   "note": "The largest pool by revenue and the most contested: ~60% industry utilisation and a 5–6 month order cycle keep it a commodity pass-through. Bharat Forge consolidated OPM 17.2%, Ramkrishna 15.1%, MM Forgings 17.8% — decent, not exceptional. [INFERENCE] on the profit share."
+  },
+  {
+   "name": "Machining and value-added finishing",
+   "share": 18,
+   "node": "mach",
+   "leaks": false,
+   "note": "The best-quality pool in the industry and the one Indian firms are deliberately expanding into. Happy Forgings at 30.6% EBITDA on 89% machined output against Nelcast's 9.3% on raw iron is the cleanest evidence in the sector. Sansera's 19.4% EBITDA with 14.9% non-auto is the second. [REPORTED-T1] margins; [INFERENCE] on the pool share."
+  },
+  {
+   "name": "Aluminium die casting and structural castings",
+   "share": 14,
+   "node": "hpdcc",
+   "leaks": false,
+   "note": "The growth pool. Craftsman's aluminium segment at ₹1,820 cr in a single quarter, Uno Minda +65% YoY, Endurance's new 900 t/month plant — capacity is being added faster than in any other node. Margins are mid-teens (Alicon 11.4% EBITDA) because aluminium price is passed through and the value is in machining and assembly. [INFERENCE]"
+  },
+  {
+   "name": "Grey and ductile iron castings",
+   "share": 11,
+   "node": "gi",
+   "leaks": false,
+   "note": "The volume pool and the thinnest: Nelcast 9.3% EBITDA, Electrosteel 9.4% (and a 77% PAT fall in FY26), against AIA Engineering's 18.7–21.1% ROCE in the high-chrome niche. Fragmented across ~5,000 units with almost no pricing power. [INFERENCE]"
+  },
+  {
+   "name": "Steel and alloy input",
+   "share": 9,
+   "node": "rmm",
+   "leaks": true,
+   "note": "The largest leak. Standard forging steel is domestic; heavy forging ingots, die steels, clean bearing grades and aerospace titanium/nickel are imported from Japan, Korea, Germany, the Czech Republic and China. Every tonne substituted is a full-margin steel pool retained in India. [INFERENCE]"
+  },
+  {
+   "name": "Foundry consumables and refractories",
+   "share": 6,
+   "node": "cons",
+   "leaks": true,
+   "note": "Small in revenue, large in leverage: resin nearly doubled in price in four months of 2026, and furfuryl alcohol, phenol, zircon and low-ash coal are imported. Refractory and graphite suppliers (Vesuvius India, IFGL, RHI Magnesita, Graphite India, HEG) hold real pricing power over a fragmented customer base. [INFERENCE]"
+  },
+  {
+   "name": "Equipment and automation",
+   "share": 6,
+   "node": "eq",
+   "leaks": true,
+   "note": "High-margin, technology-rent pool captured mostly outside India. DISA India's >60% localisation and Tumkur plant are the visible counter-trend; Electrotherm is the listed Indian melting-equipment play. Every capacity announcement in 2026–27 feeds this pool. [INFERENCE]"
+  },
+  {
+   "name": "Heavy, open-die and aerospace forgings",
+   "share": 4,
+   "node": "odf",
+   "leaks": true,
+   "note": "Smallest pool today, highest value per tonne and the one that leaks almost entirely — 100% of wind main shafts and most rotor and aero-disc forgings are imported. PTC, HAL and L&T are building the capacity; the pool is worth more than its current share because the import bill is counted in the buyer's country, not here. [INFERENCE]"
+  },
+  {
+   "name": "Scrap and recycling",
+   "share": 5,
+   "leaks": false,
+   "note": "Commodity, fragmented and informal, but it moves the whole cost base: processed prime-grade scrap rose ~₹3,000/t from February to mid-May 2026 and foundries could not pass it on. Sand reclamation and alloy recovery are the value-added edges. [INFERENCE]"
+  },
+  {
+   "name": "Aftermarket, job-work and export channels",
+   "share": 7,
+   "leaks": false,
+   "note": "Export channels are the swing factor rather than a stable pool: forging exports are ~30% of turnover and the US took 27.8% of casting exports, so the tariff regime moves this pool by double digits in a year. [INFERENCE]"
+  }
+ ],
+ "valueCapture": [
+  {
+   "node": "mach",
+   "params": {
+    "op_share": 4,
+    "pricing_power": 3,
+    "roic": 4,
+    "barriers": 3,
+    "bottleneck": 3,
+    "pool_growth": 4,
+    "cash_conversion": 3,
+    "switching": 4
+   },
+   "basis": "Happy Forgings earns 30.6% EBITDA and 18.2% ROCE on 89% machined output, Sansera 19.4% EBITDA with non-auto at 14.9% of sales — the highest and most stable margins in the industry. Barriers are the CNC fleet and process know-how, not a licence; switching costs are real because the part is qualified at the machined geometry."
+  },
+  {
+   "node": "odf",
+   "params": {
+    "op_share": 2,
+    "pricing_power": 4,
+    "roic": 2,
+    "barriers": 5,
+    "bottleneck": 5,
+    "pool_growth": 5,
+    "cash_conversion": 1,
+    "switching": 5
+   },
+   "basis": "Almost entirely imported today, so the pool is small but priced at import parity plus freight. Barriers are the highest in the industry — a 10,000–15,000-t press plus clean ingot plus NDT plus OEM qualification. Cash conversion is poor: multi-year qualification, heavy capex, and PTC trades at 221–311× earnings precisely because the market is pricing this optionality, not current profit."
+  },
+  {
+   "node": "cdf",
+   "params": {
+    "op_share": 5,
+    "pricing_power": 2,
+    "roic": 3,
+    "barriers": 3,
+    "bottleneck": 3,
+    "pool_growth": 4,
+    "cash_conversion": 3,
+    "switching": 4
+   },
+   "basis": "Largest revenue pool with ~60% industry utilisation, so pricing power is weak and pass-through is delayed by a 5–6 month order cycle. Bharat Forge 17.2% consolidated OPM, MM Forgings 17.8%, Ramkrishna 15.1%. Part-number approval gives real switching cost once designed in — the reason utilisation is low but margins are not zero."
+  },
+  {
+   "node": "hpdcc",
+   "params": {
+    "op_share": 4,
+    "pricing_power": 2,
+    "roic": 3,
+    "barriers": 3,
+    "bottleneck": 3,
+    "pool_growth": 5,
+    "cash_conversion": 3,
+    "switching": 3
+   },
+   "basis": "Fastest-growing pool — Craftsman's aluminium segment at ₹1,820 cr in Q2 FY27, Uno Minda +65%, Endurance's new 900 t/month plant. Alicon's 11.4% EBITDA shows the aluminium price pass-through caps margin; value is added in machining, assembly and friction-stir welding. Barriers are the HPDC machine size and die-making, both imported."
+  },
+  {
+   "node": "cons",
+   "params": {
+    "op_share": 2,
+    "pricing_power": 4,
+    "roic": 4,
+    "barriers": 4,
+    "bottleneck": 4,
+    "pool_growth": 4,
+    "cash_conversion": 4,
+    "switching": 3
+   },
+   "basis": "Small revenue share, disproportionate leverage: resin nearly doubled to ₹160/kg in four months of 2026 and foundries absorbed it. Refractory and graphite suppliers sell into a fragmented 5,000-unit base with formulation and application engineering as the barrier. Imported feedstock (furfuryl alcohol, phenol, zircon) caps the domestic margin — which is precisely why the substitution is worth having."
+  },
+  {
+   "node": "eq",
+   "params": {
+    "op_share": 2,
+    "pricing_power": 5,
+    "roic": 4,
+    "barriers": 5,
+    "bottleneck": 4,
+    "pool_growth": 4,
+    "cash_conversion": 3,
+    "switching": 5
+   },
+   "basis": "A global oligopoly (Norican/DISA, Sinto, KW, Loramendi, ABP, Inductotherm, SMS) selling into every capacity announcement in 2026–27. Switching costs are very high — a moulding line is a 20-year decision with service and spares attached — and DISA India localises >60% of what it sells, which is the only part of the rent India currently keeps."
+  },
+  {
+   "node": "gi",
+   "params": {
+    "op_share": 4,
+    "pricing_power": 1,
+    "roic": 2,
+    "barriers": 2,
+    "bottleneck": 2,
+    "pool_growth": 3,
+    "cash_conversion": 2,
+    "switching": 2
+   },
+   "basis": "The volume pool and the weakest economics: Nelcast 9.3% EBITDA and 8.1% ROE, Electrosteel 9.4% EBITDA with PAT down 77% in FY26. ~5,000 units, ~90% MSMEs, Chinese imports setting the price at the commodity end, and a QCO on cast iron products as the only protection. AIA's 18.7–21.1% ROCE is the exception that proves the rule — it sells a wear-part consumable, not a casting."
+  },
+  {
+   "node": "rmm",
+   "params": {
+    "op_share": 3,
+    "pricing_power": 2,
+    "roic": 3,
+    "barriers": 3,
+    "bottleneck": 4,
+    "pool_growth": 3,
+    "cash_conversion": 2,
+    "switching": 2
+   },
+   "basis": "The steel input is where the largest leak sits — heavy forging ingots, die steels and clean bearing grades imported from Japan, Korea, Germany and the Czech Republic — but the domestic mills that could substitute are commodity steelmakers whose returns are set by the steel cycle, not by this niche. Kalyani Steels and JSW are the closest positioned; switching requires a metallurgical qualification programme measured in months."
+  }
+ ],
+ "scores": {
+  "economics": 3,
+  "opportunity": 4,
+  "competitive": 3,
+  "value_chain": 3,
+  "capital": 2,
+  "technology": 3,
+  "cycle": 4,
+  "valuation": 2,
+  "risk": 3
+ },
+ "scoreBasis": {
+  "economics": "Structurally thin and pass-through. Nelcast earns 9.3% EBITDA on ₹1,342 cr, Electrosteel 9.4% on ₹6,133 cr, Alicon 11.4%; the forging tier does better (Bharat Forge 17.2% consolidated OPM, MM Forgings 17.8%, Ramkrishna 15.1%) and only the machining-heavy model reaches 30% (Happy Forgings). Raw material is 50–60% of revenue, order cycles run 5–6 months so input spikes land on the producer, and 60% forging utilisation removes pricing power. 3, not 2, because the better forging and machining businesses earn ROCE in the mid-to-high teens (Happy 18.2%, AIA 18.7–21.1%, Steelcast 28.5%).",
+  "opportunity": "A substitution runway rather than a growth story: 100% of wind main-shaft forgings, most large rotor forgings and most aerospace titanium forgings are imported, and the foundry base imports its binders, zircon and refractories. Aluminium structural castings for EV are being built now (Endurance, Uno Minda, Craftsman). Growth is real but modest at the tonnage level — 4.8% nominal and 2.6% volume over FY15–FY25 — so 4, not 5.",
+  "competitive": "Two structures. The forging tier is an oligopoly of ~10 groups with part-number approvals and long qualification, which is a real moat; the casting base is ~5,000 units, ~90% MSMEs, with Chinese imports setting the price at the commodity end and no pricing power in a 5–6 month order cycle. Entry into the top tier is gated by customer approval, entry into the bottom tier is nearly free. 3 — the moat exists but only at the top.",
+  "value_chain": "India holds the middle of the chain strongly (forging, casting, machining) and is weak at both ends that carry the rent: heavy ingots and clean alloy steel above, and the largest presses, binders and refractories as inputs. Position is improving — PTC's open-die press, HAL's 10,000-t EoI, DISA's localisation — but the value still leaks upward. 3.",
+  "capital": "High capex per tonne, long gestation, and heavy working capital. A forging press line is a multi-hundred-crore commitment against a demand cycle that leaves 40% of capacity idle; foundries are working-capital machines with 5–6 month cycles and 60–90 day receivables. Debt is manageable (Ramkrishna D/E 0.64–0.72, Happy 0.14) but returns are hostage to utilisation. 2.",
+  "technology": "Conventional process technology with a visible migration: automated moulding and robotic pouring, digital traceability demanded by export customers (DISA Monitizer, NoriGate), vacuum HPDC and friction-stir welding for EV structures, near-isothermal forging and VIM/VAR for superalloys. R&D spend is low and innovation is bought from equipment OEMs rather than developed. 3.",
+  "cycle": "Recovering on both legs at once. Domestic: FY26 auto production +11.8%, tractor sales above 1 mn for the first time, MHCV mid-teens growth. Export: North American Class 8 destocking is ending (order books up sharply into 2026), Bharat Forge guided exports to nearly double to US$800 mn in FY27, Ramkrishna's exports rose from ₹277 cr to ₹424 cr YoY. Tariff uncertainty is easing toward a ~17–18% regime. 4, not 5, because input costs spiked in the same period.",
+  "valuation": "Priced for the recovery and more. On 4 December 2026 Bharat Forge traded at ₹1,804 on a P/E of 102–127 and EV/EBITDA of 29–36; Happy Forgings 51×, Ramkrishna 79–80×, PTC Industries 221–311×, against an industry P/E of ~47× and a 12% ROE at Bharat Forge. Cheaper end: AIA Engineering 23–26×, Balu Forge 22.5×, MM Forgings 16.7×, CIE India 19.5×. 2 — the quality is real but the entry price assumes the heavy-forging transition succeeds.",
+  "risk": "Three live exposures: the US trade regime (Section 232 at 25% continues; USTR proposed up to 25% in December 2026, with a reciprocal deal pointing to ~17%), input cost spikes with no pass-through (pig iron +13%, resin +60% inside four months of 2026), and cyclicality that leaves 40% of forging capacity idle. Resilience is mixed: commodity castings re-route in weeks, qualified forgings take months, heavy forgings and aerospace years. 3."
+ },
+ "scoreAsOf": "2026-12-06",
+ "footnote": "Method: industry-level figures come from the Association of Indian Forging Industry (AIFI, International Forging Congress, October 2025, and its FY15–FY25 series), the Institute of Indian Foundrymen via the Bharat Foundry 360° Insight 2025–2047 report (IFC/IFEX, February 2026) and the IIF Foundry Informatics Centre, with CII's renewable-manufacturing white paper for wind-component import dependence and industry trade press for consumable and equipment supply. Company figures are [REPORTED-T1] from filings and calls and are never summed into an industry total. Market size is shown as a range with its scope where credible sources disagree, because Indian forging and casting estimates are drawn on different perimeters (merchant vs captive, ferrous vs all metals, equipment included or excluded). Prices quoted are point-in-time and dated.",
+ "derived_from": null,
+ "drill_downs": [],
+ "related": [
+  {
+   "slug": "speciality-steels-india",
+   "name": "Speciality steels"
+  },
+  {
+   "slug": "bearings-india",
+   "name": "Bearings"
+  },
+  {
+   "slug": "gear-train-india",
+   "name": "Gear train"
+  },
+  {
+   "slug": "cnc-machine-india",
+   "name": "CNC machines"
+  }
+ ]
+}
