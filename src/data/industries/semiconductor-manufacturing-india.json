@@ -820,43 +820,63 @@
       "name": "Wafer fabrication (front end)",
       "share": 20,
       "note": "The largest pool by value in any chip industry, and in India today a construction site. Dholera's 50,000 wpm at 28-110nm is aimed at mainstream nodes where global prices are already commoditising, so the eventual pool is real but margin-thin.",
-      "leaks": true
+      "leaks": true,
+      "node": "fab"
     },
     {
-      "name": "Materials, chemicals & gases",
-      "share": 18,
-      "note": "The most import-heavy pool relative to revenue and the explicit target of Semicon 2.0 Pillar 2. Domestic presence today: photoresist chemicals (Acutaas, 1.8 KL), semiconductor-grade AHF (Navin Fluorine), electronic chemicals (Anupam Rasayan) and gases at site stage (Linde, INOX, Waaree).",
-      "leaks": true
+      "name": "Industrial & specialty gases",
+      "share": 8,
+      "node": "gases",
+      "leaks": true,
+      "note": "Split out of the combined 18-point materials, chemicals and gases pool; the split pools sum to the same 18. A fab consumes about 46 gases and all are imported today. Linde India is building inside Dholera on an invest-ahead-of-demand basis and Waaree's subsidiary entered specialty gases at GIDC Saykha, Dahej in September 2026 - UHP ammonia purification, silane, N2O, BCl3, TMA, germane mixes, HBr and fluorinated gases."
+    },
+    {
+      "name": "Electronic-grade wet chemicals",
+      "share": 5,
+      "node": "wetchem",
+      "leaks": true,
+      "note": "Split out of the combined 18-point materials pool. Navin Fluorine began semiconductor-grade AHF supply in Q4 FY26 at a 32.6% EBITDA margin, Tanfac holds about Rs 1,068 cr of dilute-HF contracts to FY2028-29, and Tanfac, Anupam Rasayan and Navin sit on the same anhydrous-HF chemistry. Qualification at parts-per-billion purity, not synthesis, is the barrier."
+    },
+    {
+      "name": "Photoresist, CMP slurry, precursors and targets",
+      "share": 5,
+      "leaks": true,
+      "note": "The remainder of the combined 18-point materials pool, left unscored because it is pre-commercial in India: photoresist chemicals exist only at Acutaas' Baba Fine Chemicals (1.8 KL, and chemicals rather than formulated resist), Japanese suppliers hold about 60.5% of global photoresist, and CMP slurry and deposition precursors have no Indian producer at all."
     },
     {
       "name": "Equipment & capital goods",
       "share": 16,
       "note": "Almost fully imported. Listed Indian exposure is engineering services (ASM Technologies) and machine-tool backward integration (Jyoti CNC under ECMS), neither of which is fab-tool manufacture. Pillar 2's 10/8/6/4/2% PLI on local BoM value is the mechanism designed to move this pool.",
-      "leaks": true
+      "leaks": true,
+      "node": "equip"
     },
     {
       "name": "OSAT / ATMP packaging & test",
       "share": 14,
       "note": "The only chip-making pool earning revenue in India, across five operating plants. It earns it at negative segment EBITDA — CG Semi lost Rs 43 crore on Rs 94 crore of segment revenue in Q1 FY27 — and at volumes in millions of units a day against a global baseline of billions.",
-      "leaks": false
+      "leaks": false,
+      "node": "osat"
     },
     {
       "name": "Advanced packaging & substrates",
       "share": 9,
       "note": "Where AI-era packaging value is migrating (flip-chip, fan-out, 2.5D/3D, glass). India has approvals but no capability; Tata's Jagiroad OSAT and the 3D Glass Solutions and ASIP projects are the only footholds. Imported ABF substrates and glass cores capture the value.",
-      "leaks": true
+      "leaks": true,
+      "node": "advpkg"
     },
     {
       "name": "Compound semiconductors (SiC / GaN)",
       "share": 7,
       "note": "The one node where India can enter near the technology frontier rather than seven years behind. SiCSem (Archean) and RIR Power are building integrated SiC capability against a domestic customer base in EV, rail, grid and defence — so this pool can stay domestic rather than leak.",
-      "leaks": false
+      "leaks": false,
+      "node": "compoundfab"
     },
     {
       "name": "Fab infrastructure & utilities",
       "share": 8,
       "note": "Cleanroom, UPW, power, HVAC, gas distribution and abatement. Civil and electrical EPC is genuinely domestic; the high-purity subsystems are imported. Long-duration O&M contracts are the recurring slice.",
-      "leaks": true
+      "leaks": true,
+      "node": "infra"
     },
     {
       "name": "Engineering & equipment services",
@@ -869,6 +889,120 @@
       "share": 3,
       "note": "Spent acid and HF reclaim, copper-bearing sludge, scrap wafer and packaging recovery. Negligible today because volumes are; scales with the OSATs. Announced entrants are unlisted.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "fab",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 1,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 1,
+        "switching": 4
+      },
+      "basis": "The largest pool by value at 20%, and in India today a construction site: Dholera's 50,000 wafer-starts-a-month at 28-110nm is aimed at mainstream nodes where global prices are already commoditising, inside a Rs 91,526 cr project with the first wafer guided to mid-2028 [REPORTED]. That 20% is prospective rather than earned, so op_share is 4 and not 5; capital intensity, depreciation and the absence of any operating return make ROIC 1 and cash conversion 1; the barrier is total - capital, process know-how and no Indian team having run a volume fab - and customer qualification keeps switching at 4."
+    },
+    {
+      "node": "osat",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 1,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The only chip-making pool earning revenue in India, across five operating plants, and it earns it at negative segment EBITDA - CG Semi lost Rs 43 cr on Rs 94 cr of Q1 FY27 segment revenue, a Rs 108 cr loss on Rs 503 cr for FY26 [REPORTED]. Kaynes guides about Rs 450 cr from OSAT plus PCB in FY27 with nothing booked at Q1, and SPEL's factory operations are suspended with a going-concern qualification. Barriers sit below a fab's - ISM approval and technology partners, not process integration - so ROIC is 1."
+    },
+    {
+      "node": "compoundfab",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The one node where India can enter near the technology frontier: SiCSem (Archean, about 22.24% of Clas-SiC) is building a Rs 2,067 cr integrated SiC fab and ATMP at 60,000 wafers a year with a fiscal support agreement signed 11 May 2026, and RIR Power installed SiC epitaxial reactors in September 2026 for a planned Rs 618 cr facility [REPORTED]. The 7-point pool can stay domestic because the customers are EV, rail, grid and defence; Archean's semiconductor revenue was nil in FY26 and RIR's project is pre-commercial, so ROIC and cash conversion are null rather than imputed."
+    },
+    {
+      "node": "wetchem",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Specialty-chemistry margins are the evidence: Navin Fluorine earned a 32.6% EBITDA margin on Rs 3,313.9 cr of FY26 revenue with net profit up 130% and specialty chemicals 38% of revenue, and began semiconductor-grade AHF supply in Q4 FY26 [REPORTED]. Parts-per-billion purity qualification is the barrier and locks customers in, but the pool is 5 points of the 18-point materials total and Navin's semiconductor slice is not disclosed, so ROIC is null."
+    },
+    {
+      "node": "gases",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "A fab consumes about 46 gases and every one of them is imported today [REPORTED]. Linde India is building inside Dholera on an invest-ahead-of-demand basis and Waaree's subsidiary entered specialty gases at Saykha in September 2026 with UHP ammonia, silane, N2O, BCl3, TMA and germane mixes; on-site plants and long supply contracts make switching slow, but no contract value, commissioning date or segment return is disclosed, so ROIC is null."
+    },
+    {
+      "node": "equip",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "16% of industry value and almost fully imported, with ASML a single supplier for leading-edge lithography and export controls deciding what India can buy [REPORTED]. The listed Indian exposure is engineering services (ASM Technologies, ROCE 27.0% at a P/E of 132) and machine-tool backward integration (Jyoti CNC's Rs 1,020.65 cr ECMS project), neither of which is fab-tool manufacture, so Indian op_share is 2 and ROIC is null - the 27% ROCE is a services return, not a tool return."
+    },
+    {
+      "node": "advpkg",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Where AI-era packaging value is migrating - flip-chip, fan-out, 2.5D/3D and glass - and India has approvals but no capability; imported ABF substrates and glass cores capture the value, with Tata's Jagiroad OSAT and the 3D Glass Solutions and ASIP projects the only footholds [REPORTED]. Nothing is in production, so op_share is 2 on a 9-point pool that leaks, and ROIC and cash conversion are null rather than imputed."
+    },
+    {
+      "node": "infra",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "Civil and electrical EPC is genuinely domestic while the high-purity subsystems are imported; Ion Exchange (ultrapure water, ion-exchange resins) and Thermax (chillers, boilers, water and air-pollution control) are addressable but neither discloses a semiconductor contract, so the mapping is [INFERENCE] from business description. Long-duration O&M contracts are the recurring slice, but EPC-style milestone billing makes cash conversion 2 and no segment return is disclosed, so ROIC is null."
     }
   ],
   "scores": {

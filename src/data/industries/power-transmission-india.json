@@ -1522,28 +1522,53 @@
   ],
   "valuePools": [
     {
-      "name": "EHV and HVDC equipment (transformers, GIS, converter stations, valves)",
-      "share": 30,
-      "note": "Captured by four to six qualified OEMs - Hitachi Energy India, Siemens Energy India, GE Vernova T&D India, CG Power, BHEL - at 16-27% EBITDA margins and 22-57% ROE. The Indian arms manufacture locally but pay technology and royalty to foreign parents, and the valve, core and control content still crosses a border.",
-      "leaks": true
+      "name": "EHV power and converter transformers, reactors",
+      "share": 14,
+      "node": "transformer",
+      "leaks": true,
+      "note": "Split out of the combined 30-point equipment pool; the three split pools sum to the same 30. The largest slice of it: Siemens Energy India at a 21.7% EBIT margin on Rs 10,243 cr of FY26 revenue, GE Vernova T&D India at 27.1% EBITDA, Hitachi Energy India at 16.4% EBITDA in Q4 FY26 with a Rs 29,555 cr backlog up 53.5%. Four to six qualified vendors, 85-91% utilisation, and CRGO core steel - 32-35% of input cost - imported behind a 30% domestic shortfall."
+    },
+    {
+      "name": "GIS and AIS switchgear, circuit breakers",
+      "share": 9,
+      "node": "switchgear",
+      "leaks": true,
+      "note": "Split out of the combined 30-point equipment pool. Capacity is the constraint: CG Power's EHV GIS line at 91% utilisation on 228 equivalent units, being doubled to 468, plus a Rs 748 cr greenfield switchgear plant; Siemens Energy doubling high-voltage switchgear capacity at Chhatrapati Sambhajinagar. GIS and AIS are assembled in India, the interrupter and mechanism technology is licensed."
+    },
+    {
+      "name": "HVDC converter stations, valves and control",
+      "share": 7,
+      "node": "hvdc",
+      "leaks": true,
+      "note": "Split out of the combined 30-point equipment pool. Four qualified vendors and a zero-localisation requirement on VSC: the Bhadla-Raigarh award, about Rs 33,500 cr with VSC at 50-55% of value, is decided on that basis. GE Vernova assembles LCC valves at Pallavaram and BHEL builds converter transformers, but the thyristor stack and control logic cross a border, which is where this slice of the pool leaks."
     },
     {
       "name": "Transmission asset ownership (TBCB and RTM annuities)",
       "share": 15,
       "note": "The most durable pool: 35-year transmission service agreements with fixed charges, held by POWERGRID at a 44% cumulative TBCB tariff share, with Adani Energy Solutions, IndiGrid and PGInvIT as the other vehicles. Returns are regulated and low-risk, and the pool grows with every award.",
-      "leaks": false
+      "leaks": false,
+      "node": "dev"
     },
     {
       "name": "EPC and construction",
       "share": 18,
       "note": "The largest revenue pool and the thinnest margin pool - working-capital heavy, milestone-billed, exposed to commodity escalation and RoW delay. Consolidating into KEC, Kalpataru, Skipper, Transrail and Techno Electric.",
-      "leaks": false
+      "leaks": false,
+      "node": "epc"
     },
     {
-      "name": "Conductors and cable",
-      "share": 14,
-      "note": "India's genuine export strength: APAR is the world's largest aluminium conductor maker at Rs 12,712 cr of FY26 conductor revenue, and EHV cable has moved from import dependence to a domestic club. Value is real but aluminium and copper pass through as commodity.",
-      "leaks": false
+      "name": "Overhead conductors (ACSR, AL-59, HTLS)",
+      "share": 9,
+      "node": "conductor",
+      "leaks": false,
+      "note": "Split out of the combined 14-point conductor-and-cable pool; the two split pools sum to the same 14. India's genuine export strength - APAR at Rs 12,712 cr of FY26 conductor revenue and a 34.2% five-year CAGR, 46% of it HTLS and AL-59. Real value, but aluminium passes through as a commodity."
+    },
+    {
+      "name": "EHV and HVDC cable, OPGW",
+      "share": 5,
+      "node": "cable",
+      "leaks": false,
+      "note": "Split out of the combined 14-point conductor-and-cable pool. Moved from import dependence to a domestic club: Universal Cables at 400 kV on vertical continuous vulcanisation exporting to Europe, Polycab with Rs 1,480 cr of FY26 capex and Rs 6,000-8,000 cr of Project Spring capex, type-tested to IEC 62067 behind a 700 kV test ecosystem."
     },
     {
       "name": "Towers and structures",
@@ -1561,13 +1586,128 @@
       "name": "Protection, automation and grid digital",
       "share": 5,
       "note": "High value per unit and high switching cost, but the platform layer is foreign: SEL, Siemens, ABB, GE Vernova and Hitachi Energy hold the protection logic, with Indian firms confined to mid-voltage relays and systems integration.",
-      "leaks": true
+      "leaks": true,
+      "node": "protection"
     },
     {
       "name": "O&M, spares and refurbishment",
       "share": 3,
       "note": "Small today and growing with the installed base: services were 23.9% of Hitachi Energy India's Q4 FY26 order intake, and relay retrofit and transformer repair are increasingly contracted rather than done in-house.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "transformer",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "The largest slice of the equipment pool: Siemens Energy India earned a 21.7% EBIT margin on Rs 10,243 cr of FY26 revenue, GE Vernova T&D India 27.1% EBITDA on Rs 6,210 cr and Hitachi Energy India 16.4% EBITDA in Q4 FY26, with Hitachi's backlog up 53.5% to Rs 29,555 cr [REPORTED]. Four to six qualified vendors, 400-765 kV lines at 85-91% utilisation and a performance-record gate keep entrants out, while CRGO at 32-35% of input cost against a 30% shortfall caps the margin at the input end. ROIC is scored 4 [INFERENCE] from the 22-57% ROE band reported for these OEMs, since the entry carries no capital-employed figure."
+    },
+    {
+      "node": "switchgear",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Capacity, not demand, sets the pace: CG Power's EHV GIS line ran at 91% utilisation on 228 equivalent units and is being doubled to 468, with a Rs 748 cr greenfield switchgear plant and a Rs 44.62 cr brownfield including an 800 kV test system, while Siemens Energy doubles high-voltage switchgear capacity at Chhatrapati Sambhajinagar [REPORTED]. Margins sit inside the same 16-27% EBITDA band as transformers but the segment is not separately disclosed, so ROIC is 4 [INFERENCE] from that group ROE band rather than from a segment figure, and op_share is 3 because GIS sits behind transformers in the 30-point equipment pool."
+    },
+    {
+      "node": "hvdc",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "Four qualified vendors, and VSC HVDC still carries a zero-localisation requirement; the next award - Bhadla-Raigarh, about Rs 33,500 cr, with VSC at 50-55% of value - is decided on that basis, and every bidder sources the semiconductor stack and much of the control logic abroad [REPORTED]. The 33 GW of HVDC bipole in the National Electricity Plan makes this the fastest-growing equipment pool, but the technology royalty and imported valve content pull ROIC below the transformer band, scored 3 [INFERENCE]."
+    },
+    {
+      "node": "dev",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "35-year transmission service agreements with fixed charges make this the most durable pool: POWERGRID holds a 44% cumulative TBCB tariff share and guides Rs 37,000-40,000 cr of FY27 capex against Rs 39,967 cr spent in FY26, with Adani Energy Solutions, IndiGrid and PGInvIT as the other vehicles [REPORTED]. Returns are set by regulation rather than by market pricing power, hence 3; the entry carries no equity-return or capital-employed figure for the regulated assets, so ROIC is left null rather than imputed."
+    },
+    {
+      "node": "epc",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 1,
+        "switching": 3
+      },
+      "basis": "The largest revenue pool and the thinnest margin pool - milestone-billed, working-capital heavy, exposed to commodity escalation and right-of-way delay, with only 16% of TBCB projects commissioned on schedule [REPORTED]. Order books are large (KEC Rs 34,409 cr at 30 June 2025, Kalpataru Rs 65,475 cr) but five listed contractors and dozens of fabricators bid against each other, so ROIC is 2 [INFERENCE] from the stated thin margin and working-capital burden; no capital-employed figure is carried."
+    },
+    {
+      "node": "conductor",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "APAR's Rs 12,712 cr of FY26 conductor revenue at a 34.2% five-year CAGR, with 46% from HTLS and AL-59, is the strongest growth record in the chain, and Transrail supplied 31,000 km in FY26 [REPORTED]. Aluminium passes through as a commodity, so pricing is 2 and cash conversion 2 on metal working capital; HTLS capability is the only real gate, and no capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "cable",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "EHV cable has moved from import dependence to a domestic club: Universal Cables runs 400 kV on vertical continuous vulcanisation and exports to Europe with an in-house 700 kV test ecosystem, Polycab carries Rs 1,480 cr of FY26 capex plus Rs 6,000-8,000 cr of Project Spring capex over five years, and type testing to IEC 62067 is the entry gate [REPORTED]. Small in profit relative to the equipment pool - 5 of the 14-point conductor-and-cable pool - and no capital-employed figure is carried, so ROIC is null."
+    },
+    {
+      "node": "protection",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "High value per unit and high switching cost, but the platform layer is foreign - SEL, Siemens, ABB, GE Vernova and Hitachi Energy hold the protection logic, with Indian firms confined to mid-voltage relays and systems integration [REPORTED]. ABB's expanded Vadodara digital substation factory exports to 50-plus countries, and relay requalification with IEC 61850 integration makes switching slow; the pool is only 5% of industry profit and no capital-employed figure is carried, so ROIC is null."
     }
   ],
   "scores": {

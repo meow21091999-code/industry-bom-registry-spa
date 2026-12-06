@@ -1047,31 +1047,36 @@
       "name": "EMS & system assembly",
       "share": 26,
       "note": "Largest revenue pool and the thinnest margin: Dixon 3.8% EBITDA on Rs 48,873 cr FY26, Syrma 11.3%, Amber 7.1%. Stays in India; the moat is customer relationships and scale, not technology.",
-      "leaks": false
+      "leaks": false,
+      "node": "ems"
     },
     {
       "name": "Electronic components & modules",
       "share": 22,
       "note": "Passives, connectors, display and camera modules. The pool ECMS is buying into existence; today it leaks because 54% of component imports come from China and Hong Kong.",
-      "leaks": true
+      "leaks": true,
+      "node": "components"
     },
     {
       "name": "Fabless design & engineering services",
       "share": 18,
       "note": "Highest-margin domestic pool and export-earning: MosChip 16% PBT margin on Rs 585 cr, Axiro about Rs 500 cr. Does not reduce the import bill, but it is where Indian engineering captures value today.",
-      "leaks": false
+      "leaks": false,
+      "node": "design"
     },
     {
       "name": "OSAT / ATMP packaging & test",
       "share": 10,
       "note": "Newest pool and subsidy-financed: CG Semi lost Rs 108 cr on Rs 503 cr of semiconductor revenue in FY26 and Kaynes' OSAT is still ramping. Value accrues only after utilisation and yield are proven.",
-      "leaks": false
+      "leaks": false,
+      "node": "osat"
     },
     {
       "name": "PCB & copper-clad laminate",
       "share": 9,
       "note": "Capital-heavy, thin-margin, duty-protected. Laminate is about 30% of PCB bill of materials and was imported until the ECMS approvals; that is the piece of the pool worth owning.",
-      "leaks": true
+      "leaks": true,
+      "node": "pcb"
     },
     {
       "name": "Distribution, logistics & aftermarket",
@@ -1083,7 +1088,8 @@
       "name": "Materials, chemicals & gases",
       "share": 4,
       "note": "Small today (about 57% imported by value) but the highest-quality localisation prize because the molecule is often already made in India and only qualification is missing.",
-      "leaks": true
+      "leaks": true,
+      "node": "materials"
     },
     {
       "name": "Recycling & material recovery",
@@ -1095,7 +1101,108 @@
       "name": "Equipment & capital goods",
       "share": 2,
       "note": "Under 2% of profit and almost entirely imported; the ECMS capital-goods tranche is the first domestic rung and will stay small for years.",
-      "leaks": true
+      "leaks": true,
+      "node": "equipment"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "design",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": 4,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The highest-margin domestic pool: MosChip earned a 16% PBT margin (Rs 41.6 cr) on Rs 585 cr of FY26 revenue, 80% of it silicon engineering, with about 100 tapeouts and 25.3% growth; Axiro added about Rs 500 cr [REPORTED]. It is export-earning services priced per engineer against global design houses, hence pricing 3; asset-light delivery supports ROIC 4 [INFERENCE], but the entry carries no cash-flow or working-capital figure, so cash conversion is null."
+    },
+    {
+      "node": "ems",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 1,
+        "roic": 3,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The largest pool at 26% of industry profit and the thinnest margin: Dixon earned 3.8% EBITDA on Rs 48,873 cr in FY26, Syrma 11.3% and Amber 7.1% [REPORTED]. Returns on capital are real but dispersed - Dixon ROCE 29.2%, Syrma 16.8%, Amber 10.3% - and cash conversion is weak: Kaynes carried 154 debtor days and cumulative CFO/PAT of -0.71x. Growth is the fastest in the entry (Dixon +25.8%, Kaynes +33.2%, Syrma +27.3%)."
+    },
+    {
+      "node": "components",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "Takes the biggest share of component profit at 22% of industry profit, but 54% of component imports still originate in China and Hong Kong, which caps pricing at 2 until ECMS plants qualify [REPORTED]. Entry is subsidy-financed and capital-gated - Dixon's Rs 1,100 cr display and camera module approval, Syrma's coils and flex PCB - and passives are fungible at the customer end, so switching is 2. No margin, capital-employed or cash-flow figure is disclosed for the Indian component plants, so ROIC and cash conversion are null."
+    },
+    {
+      "node": "pcb",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "Capital-heavy, thin-margin and duty-protected; laminate is about 30% of a PCB bill of materials and was imported until the ECMS approvals [REPORTED]. Capability is being bought rather than earned - Syrma's about Rs 1,600 cr across PCB, flex PCB and laminate, Ratnaveer's Rs 338 cr for laminate, Amber's Ascent Circuits MoU with Korea Circuit for HDI and substrates - so pricing is 2 and cash conversion 2 on plant capital. No segment margin or capital-employed figure is disclosed, so ROIC is null."
+    },
+    {
+      "node": "osat",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": 1,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The newest pool and subsidy-financed: CG Semi lost about Rs 108 cr on Rs 503 cr of semiconductor revenue in FY26, and Kaynes' OSAT was still ramping with nothing booked at Q1 FY27 [REPORTED]. Barriers are real - ISM approval, technology partners (Renesas, Stars Microelectronics) and capital - but the pool is 10% of industry profit and currently negative, so op_share is 2 and ROIC 1."
+    },
+    {
+      "node": "materials",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "About 4% of industry profit and 57% imported by value, but the highest-quality localisation prize because qualification, not synthesis, is the missing step: Tanfac holds about Rs 1,068 cr of dilute-HF contracts to FY2028-29, and Tata Chemicals and Deepak Nitrite are scaling etch and clean chemistry without disclosed semiconductor revenue [REPORTED]. Photoresist and CMP slurry are too small in absolute value - under USD 20 mn by 2035 on the base case - to justify a standalone Indian plant, which caps op_share at 1. No segment margin, capital-employed or cash figure is disclosed, so ROIC and cash conversion are null."
+    },
+    {
+      "node": "equipment",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Under 2% of industry profit and almost entirely imported, with ASML, Applied Materials, Lam and TEL holding the front end [REPORTED]. The listed Indian exposure is services and machine-tool backward integration rather than fab tools - ASM Technologies' Rs 565 cr ECMS capital-goods project and Jyoti CNC's ECMS approval - so Indian pricing power is 2 even though the global sellers are price-setters. ASM's 27.0% ROCE is an engineering-services return, not a tool return, so ROIC is left null."
     }
   ],
   "scores": {
