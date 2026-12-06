@@ -1255,7 +1255,12 @@
   "scoreAsOf": "2026-12-03",
   "footnote": "Phase 1 of a phased dissection: breadth-first, India scope, NSE/BSE universe, materiality floor of 5% of revenue or a disclosed material capacity commitment, context players outside the universe shown separately. Industry-level figures come from industry and official sources — Frost & Sullivan, CRISIL (via the INOX Air Products DRHP of April 2026), Motilal Oswal, S&P Global Energy, IEA, MNRE/PIB, the Ministry of Steel, PESO, and company annual reports — and are dated in the metric bullets. Market size is shown as a range because the credible estimates differ in scope: Frost & Sullivan counts outsourced supply at USD 1.31 bn CY2024, CRISIL counts the non-captive market at Rs 13,516 crore FY26 and the total including captive at Rs 16,091 crore, and the wider figures in circulation (USD 3.81-5.06 bn) appear to include captive production and equipment revenue, which is a different market. The two largest participants, INOX Air Products (DRHP filed 2026) and Air Water India, are unlisted or foreign-owned, so the listed universe covers the merchant, packaged, equipment and specialty layers well and the on-site layer poorly. Every company-node claim carries its evidence basis in prose; where a link could not be verified it is marked [INFERENCE] and the check that would settle it is named. Valuation is scored 2 on a single-stock proxy and should be read as a caution, not an industry multiple. Sources are named in prose, never as citation markers.",
   "derived_from": null,
-  "drill_downs": [],
+  "drill_downs": [
+    {
+      "slug": "green-hydrogen-electrolysers-india",
+      "label": "Green Hydrogen & Electrolysers — India (promoted from the Hydrogen & syngas and Electrolysers & SMR nodes)"
+    }
+  ],
   "related": [
     {
       "slug": "semiconductor-manufacturing-india",
