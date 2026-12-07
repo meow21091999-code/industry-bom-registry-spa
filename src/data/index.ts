@@ -85,7 +85,9 @@ export const SECTORS: SectorGroup[] = (() => {
   }
   return [...map.entries()]
     .map(([sector, industries]) => ({ sector, industries }))
-    .sort((a, b) => b.industries.length - a.industries.length || a.sector.localeCompare(b.sector))
+    // alphabetical: the list is navigated by name, and count-ordering moved a
+    // sector every time an entry was added
+    .sort((a, b) => a.sector.localeCompare(b.sector))
 })()
 
 /* ---------------------------------------------------------------- ranking */
