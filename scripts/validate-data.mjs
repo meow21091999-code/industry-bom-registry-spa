@@ -140,6 +140,27 @@ for (const file of files) {
   industries.push(data)
 }
 
+// sector drift: "Electronics & semiconductors" and "Semiconductors & power
+// electronics" are one family, but they render as two groups at opposite ends
+// of the registry grid
+const SECTOR_STOP = new Set(['and', 'the', 'of', 'for'])
+const sectorWords = (s) =>
+  new Set(
+    String(s).toLowerCase().replace(/&/g, ' ').split(/[^a-z0-9]+/).filter((w) => w && !SECTOR_STOP.has(w)),
+  )
+const sectorNames = [...new Set(industries.map((i) => i.sector))]
+for (let i = 0; i < sectorNames.length; i++) {
+  for (let j = i + 1; j < sectorNames.length; j++) {
+    const a = sectorWords(sectorNames[i])
+    const b = sectorWords(sectorNames[j])
+    const shared = [...a].filter((w) => b.has(w)).length
+    const union = new Set([...a, ...b]).size
+    if (shared >= 2 && shared / union >= 0.5) {
+      warnings.push(`sectors "${sectorNames[i]}" and "${sectorNames[j]}" overlap — use one name`)
+    }
+  }
+}
+
 // cross-entry links
 for (const ind of industries) {
   if (ind.derived_from && !slugs.has(ind.derived_from.slug)) {
