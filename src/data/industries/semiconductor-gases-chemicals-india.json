@@ -78,6 +78,16 @@
         "Sputtering targets are the most accessible Indian entry: a metallurgy problem with Rs 15-50 crore of capital, 18-30 months of qualification and no domestic competitor.",
         "Incentive capture is material at this scale - 30% of capex from a Rs 50 crore threshold, plus a 2-10% BoM-linked PLI from FY29 - and is the reason a plant can be built before its customer signs."
       ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Closest scope to this entry, chemicals and gases only: the India semiconductor chemicals and gas supply-readiness market is put at USD 0.95 bn in 2025, growing 18.7% a year to USD 3.25 bn by 2032. [REPORTED-T3] Market Research Outlook, Feb 2026 — a single source, not corroborated by a second.",
+        "Wider 'semiconductor materials' scopes, which include silicon wafers, photomasks and packaging and are therefore not comparable with the figure above: USD 2.44 bn in 2024 (Nexdigm), USD 4.1 bn in 2025 (Mobility Foresights), USD 5.2 bn in 2025 (PS Market Research, Dec 2025), USD 5.3 bn in 2025 (IMARC, 27 Mar 2026). [REPORTED-T3]. [CONFLICTING DATA] — a 2.2x spread in the same year, driven by scope rather than volatility; the figures are listed, not reconciled and not added.",
+        "Last-year growth: +4.3% in value, 2023 USD 2.34 bn to 2024 USD 2.44 bn, on the Nexdigm materials series. [CALCULATED] from the reported pair. Five-year and three-year historical growth are [UNAVAILABLE] — every published India figure is a forward CAGR from a 2025 or 2026 base (5.02% over 2026–2034 IMARC; 6.1% over 2026–2032 PS Market Research; 12.1% Mobility Foresights; 6.6% to 2030 Nexdigm), and no 2020–2025 or 2022–2025 series is published.",
+        "Volume growth is [UNAVAILABLE]: every India figure above is revenue, and no source publishes a tonnage series for electronic gases or wet chemicals in India, so value and volume cannot be separated for this scope.",
+        "Price versus physical is [UNAVAILABLE] for the same reason. The only disclosed demand driver is physical rather than price — Tata Electronics' Dholera fab and the Sanand and Jagiroad OSATs commissioning — which is why the 2025-based forecasts sit below the capacity under construction. [INFERENCE] from the fab and OSAT pipeline recorded in this entry's nodes."
+      ]
     }
   ],
   "diagram": "graph TD\n  A[Semiconductor gases &amp; wet chemicals<br/>&gt;90% imported] --> B[Bulk UHP gases<br/>N2, O2, Ar, H2]\n  A --> C[Specialty process gases<br/>NF3, silane, BCl3, SF6, WF6]\n  A --> D[Wet chemicals<br/>IPA, acetone, TMAH, acids]\n  A --> E[Photoresist &amp; developers]\n  A --> F[CMP slurry]\n  A --> G[Sputtering targets<br/>Cu, W, Ti, Al at 5N+]\n  B --> B1[Air separation unit<br/>200 tpd at Dholera]\n  B --> B2[Purification to ppb]\n  C --> C1[Synthesis &amp; cryogenic distillation]\n  C --> C2[Cylinder filling &amp; packaging]\n  A --> H[Analytical lab<br/>APIMS, GC-DID, FTIR]\n  A --> I[Customer: Tata Dholera fab<br/>OSATs at Sanand, Jagiroad]\n  G -.-> J[No Indian producer<br/>18-30 months to qualify]",

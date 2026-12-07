@@ -78,6 +78,16 @@
         "Metal conversion (oxide to metal) is a smaller pool with a real technology edge: NFTDC's molten-salt electrolysis route is indigenous and already licensed to a magnet producer.",
         "Recycling of end-of-life magnets is the only route to non-mined Dy and Tb, and sits under the Rs 1,500 crore recycling scheme rather than the separation budget."
       ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "No published series measures India's rare-earth separation and oxide-refining revenue on its own; the nearest measured scopes are one step upstream or wider. Ken Research sizes India rare-earth MINING at USD 54 mn in 2025 on 2,900 t of REO-equivalent output at a USD 18,621/t mine-gate value, and states that the figure excludes downstream oxide refining, metals, magnets, imports and recycling. Grand View Horizon has India rare-earth ELEMENTS at USD 42.7 mn in 2025; BlueWeave has India rare-earth METALS at USD 50.93 mn in 2025. [REPORTED-T3] Ken Research, 30 Jul 2026; Grand View Research Horizon India rare-earth elements outlook; BlueWeave, Dec 2025. [CONFLICTING DATA] — three scopes shown side by side, not reconciled and not added.",
+        "Growth on the mining series, the only one published with a year-by-year history: 9.06% a year over five years, 2020 USD 35 mn to 2025 USD 54 mn; −0.6% a year over three years, 2022 USD 55 mn to 2025 USD 54 mn; +8.0% in the last year, 2024 USD 50 mn to 2025 USD 54 mn. [CALCULATED] from the Ken Research series, 30 Jul 2026.",
+        "Price versus physical: REO-equivalent mine output was flat at 2,900 t in 2022, 2023, 2024 and 2025, so the whole of the 2025 value rise was price — mine-gate value fell from USD 18,966/t in 2022 to USD 17,241/t in 2024 on unchanged tonnage, then recovered to USD 18,621/t in 2025. Volume growth 2022–2025 is 0.0%; last-year value growth is 100% price and 0% physical. [CALCULATED] from the same series.",
+        "Forecast, mining scope: 12.25% a year over 2026–2031, USD 54 mn to USD 108 mn, on output rising from 2,900 t to 5,200 t REO. Elements: 8.15% a year over 2026–2033, USD 42.7 mn to USD 79.4 mn. Metals: 10.94% a year over 2026–2032, USD 50.93 mn to USD 105.33 mn. [REPORTED-T3] Ken Research, 30 Jul 2026; Grand View Research Horizon; BlueWeave, Dec 2025.",
+        "Separation-stage growth itself is [UNAVAILABLE]: IREL's 400–500 t/yr NdPr figure is installed capacity, not a market value, and no source publishes a separation-stage revenue or tonnage series for India. The pool Indian separation would sell into is global — NdPr oxide USD 5.6 bn in 2025, 9.2% a year to USD 12.36 bn by 2034, base year 2025. [REPORTED-T3] Dataintelo, revised 29 Sep 2026."
+      ]
     }
   ],
   "diagram": "graph TD\n  A[Rare earth separation &amp; oxide refining<br/>400-500 t NdPr/yr · no Dy or Tb] --> B[Monazite &amp; beach-sand mining<br/>IREL only - Atomic Energy Act]\n  A --> C[Cracking to mixed RE chloride<br/>OSCOM 11,200 t/yr]\n  A --> D[Solvent-extraction separation<br/>hundreds of stages]\n  D --> D1[NdPr oxide<br/>400-500 t/yr]\n  D --> D2[Dy / Tb oxide<br/>not produced in India]\n  D --> D3[La, Ce, Gd, Y oxides]\n  A --> E[Metal conversion<br/>molten-salt electrolysis]\n  E --> F[Magnet alloy]\n  D2 -.-> G[Import: Myanmar, Australia, Brazil]\n  A --> H[Thorium handling &amp; effluent<br/>regulatory gate]",
