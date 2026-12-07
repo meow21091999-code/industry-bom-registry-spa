@@ -601,36 +601,49 @@
   "valuePools": [
     {
       "name": "Open cell / OLED panel",
+      "node": "opencell",
       "share": 40,
       "note": "The largest pool and the one India holds none of. Share of industry operating profit is an estimate: the panel is 55–70% of module cost but the profit pool is thinner than the revenue share because Chinese panel makers run on capacity discipline rather than pricing power. Label: [INFERENCE].",
       "leaks": true
     },
     {
-      "name": "Optical materials — glass, polariser, films, ACF/OCA",
-      "share": 15,
-      "note": "High-margin, qualification-gated, and almost entirely Japanese and Korean. The only Indian beachhead is finished cover glass (Corning–Optiemus). Label: [DERIVED] from material cost shares and supplier margins.",
+      "name": "Display glass substrate and finished cover glass",
+      "node": "glass",
+      "share": 8,
+      "note": "8 of the 15 points of the optical-materials pool after the split [INFERENCE]; high-margin, qualification-gated and almost entirely Japanese and Korean — a single melting furnace costs US$500mn-1bn and qualifying a new source takes 12-24 months. The one Indian beachhead is finished cover glass (Corning-Optiemus).",
+      "leaks": true
+    },
+    {
+      "name": "Polariser, optical films, ACF and OCA",
+      "node": "films",
+      "share": 7,
+      "note": "7 of the 15 points after the split [INFERENCE]; polariser, optical films, ACF and OCA come from Japan, Korea and China with no Indian capacity and no announced project.",
       "leaks": true
     },
     {
       "name": "Display driver ICs and driver electronics",
+      "node": "ddic",
       "share": 12,
       "note": "Wafer value leaks; back-end packaging moves onshore from 2028. Small in revenue share, disproportionate in margin per gram. Label: [INFERENCE].",
       "leaks": true
     },
     {
       "name": "Module sub-assembly",
+      "node": "module",
       "share": 10,
       "note": "The pool India actually holds, and it is thin and captive-heavy — Dixon's line is sized to its own phone output, Minda's to its own clusters. Merchant third-party volume is the open question. Label: [INFERENCE].",
       "leaks": false
     },
     {
       "name": "Device assembly and system integration",
+      "node": "systems",
       "share": 15,
       "note": "The largest revenue pool and the thinnest margin: Dixon earned 3.8% EBITDA on ₹48,873 crore in FY26. Value stays in India; the margin does not. Label: [REPORTED] for the margin, [INFERENCE] for the profit share.",
       "leaks": false
     },
     {
       "name": "Equipment, consumables and services",
+      "node": "equip",
       "share": 5,
       "note": "Bonders, laminators, AOI, spare parts and calibration — imported end to end, with no Indian entrant. Label: [INFERENCE].",
       "leaks": true
@@ -640,6 +653,106 @@
       "share": 3,
       "note": "Real volume, informal channels, no measured pool. Indium and glass recovery remain theoretical in India. Label: [INFERENCE].",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "opencell",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "40% of operating profit [INFERENCE] and 55-70% of module cost, but 100% imported and priced by Chinese panel makers running on capacity discipline rather than pricing power — hence pricing_power 3 against op_share 5. barriers 5 and bottleneck 5 (resilience STRUCTURAL): a Gen-6+ fab is US$3-5bn and 4-6 years, two bids died in 2022-23 and none has been approved since [REPORTED]. switching 4 because a panel source is qualified device by device. roic and cash_conversion left null — no Indian panel P&L exists to measure."
+    },
+    {
+      "node": "glass",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "8% of the optical-materials pool after it was split from films [INFERENCE]; a single display-glass melting furnace costs US$500mn-1bn and qualifying a new source takes 12-24 months, so pricing_power, barriers and bottleneck all score 5 [REPORTED]. pool_growth 4 rests on the one domestic beachhead — Corning-Optiemus, 70:30, Rs 1,003 crore, 30mn pieces a year, trials from November 2026, customer onboarding guided to Q1 FY28. roic and cash_conversion left null; the 8/7 split of the 15% pool is an [INFERENCE], not a reported figure."
+    },
+    {
+      "node": "films",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": null,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "7% of the optical-materials pool after the split [INFERENCE]; polariser, ACF and OCA come from Japan, Korea and China with no Indian capacity and no announced project, so pricing_power, barriers and bottleneck score 5 [REPORTED]. pool_growth left null deliberately: with no domestic line and no announced project there is no Indian pool to grow — demand growth accrues to the incumbents. roic and cash_conversion left null."
+    },
+    {
+      "node": "ddic",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "12% of operating profit [INFERENCE] and disproportionate margin per gram, but every driver chip is imported: the only approved plant is the HCL-Foxconn OSAT at Jewar, Rs 3,706 crore, 36mn chips a month, ~40% of demand, opening 2028 and packaging imported die [REPORTED]. barriers 5 and bottleneck 5 (resilience YEARS) follow from that single plant; pricing_power 4 because Novatek/Himax-class suppliers price proprietary silicon. roic and cash_conversion left null."
+    },
+    {
+      "node": "module",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "10% of operating profit [INFERENCE] and the pool India actually holds — cell cleaning, ACF pre-bond, COG/COF bonding, backlight and test add roughly 15-25% of module cost [REPORTED]. pricing_power 2 and barriers 3 because the lines are thin and captive-heavy: Dixon's JV is sized mostly to its own phone output and Minda's to its own clusters, so merchant third-party volume is still small. roic and cash_conversion left null."
+    },
+    {
+      "node": "systems",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "15% of operating profit [INFERENCE] — the largest revenue pool and the thinnest margin: Dixon earned 3.8% EBITDA on Rs 48,873 crore in FY26 [REPORTED], which is why pricing_power scores 1. barriers 2 and bottleneck 1: 106 ECMS projects and Rs 69,548 crore of approved component investment by 17 August 2026 show how easily assembly capacity is entered. roic and cash_conversion left null."
+    },
+    {
+      "node": "equip",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "5% of operating profit [INFERENCE]; ACF bonders, OCA laminators, AOI and Mura inspection are imported end to end with no Indian entrant, and equipment lead times run 6-12 months [REPORTED]. pricing_power 4 and barriers 5 rest on that vendor concentration; pool_growth 3 because the pool grows only as fast as module lines are built. roic and cash_conversion left null."
     }
   ],
   "scores": {

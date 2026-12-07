@@ -816,42 +816,49 @@
   "valuePools": [
     {
       "name": "Bearing manufacture and sale",
+      "node": "brg",
       "share": 45,
       "note": "The largest pool, and the least defensible at the low end: Chinese imports set the price for standard ball bearings. Margin is set by mix — Schaeffler earns 16.9% PBT margin, Timken 12.3% net, SKF Automotive 11.7% PBT. [INFERENCE] on the profit share.",
       "leaks": false
     },
     {
       "name": "Aftermarket and distribution",
+      "node": "aft",
       "share": 15,
       "note": "Specification-locked, priced off the OEM part and sold through controlled channels. Schaeffler's Vehicle Lifetime Solutions is 12% of revenue at above-group margin; SKF Industrial has named lifecycle services a growth pillar. [INFERENCE] on the profit share.",
       "leaks": false
     },
     {
       "name": "Bearing rings and forgings",
+      "node": "rings",
       "share": 12,
       "note": "The deepest domestic component pool that leaks least — Rolex Rings at 45% of turnover in bearing rings, exporting 52–53%. Global majors increasingly outsource rings because the lines are low-margin and capital-heavy, which is a structural tailwind for Indian ring makers. [INFERENCE]",
       "leaks": false
     },
     {
       "name": "Bearing steel",
+      "node": "steel",
       "share": 8,
       "note": "35–40% of 700–750 kt demand is imported (JPC FY25), so a third of this pool leaks today. JSW Salem and Kalyani are the domestic recipients; cleanest grades still come from Japan and Germany. [INFERENCE]",
       "leaks": true
     },
     {
       "name": "Cages",
+      "node": "cage",
       "share": 6,
       "note": "India's one genuinely global franchise in this chain: Harsha Engineers holds 50–60% of the domestic organised market and ~6.5% globally, supplying all top six bearing makers from plants in India, China and Romania. [INFERENCE]",
       "leaks": false
     },
     {
       "name": "Large, precision and ceramic bearings",
+      "node": "cer",
       "share": 6,
       "note": "The high-value end — 6 MW wind, metro and railway axlebox, ceramic-hybrid, sensorised — is imported. Small in revenue share, large in margin share, and the single biggest localisation opportunity. [INFERENCE]",
       "leaks": true
     },
     {
       "name": "Machinery and consumables",
+      "node": "grindmach",
       "share": 5,
       "note": "Grinders, superfinishers, furnaces, metrology, abrasives and coolant — the capital goods value of every capacity expansion leaves the country. Grind Master is the first crack. [INFERENCE]",
       "leaks": true
@@ -861,6 +868,106 @@
       "share": 3,
       "note": "Alloy value in bearing scrap and grinding sludge is recovered by secondary steelmakers; used serviceable bearings feed the unorganised aftermarket. No EPR regime, no formal measurement. [INFERENCE]",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "brg",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "45% of industry operating profit [INFERENCE] and the largest single pool, but the least defensible at the low end: Schaeffler India earns a 16.9% PBT margin, Timken 12.3% net and SKF Automotive 11.7% PBT, while Chinese imports set the price for standard ball bearings [REPORTED]. roic scored 3 on the reported mid-teens ROE at the MNC subsidiaries (used as a proxy — no ROIC is disclosed); switching 4 because re-validating a safety-critical part is what supports 44-53x multiples on 5-6% volume growth. cash_conversion left null: the entry carries no working-capital or cash-cycle data for bearing makers."
+    },
+    {
+      "node": "aft",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "15% of operating profit [INFERENCE], specification-locked and priced off the OEM part: Schaeffler's Vehicle Lifetime Solutions is ~12% of revenue at above-group margin and grew 9.9% YoY in Q2 CY26, and SKF Industrial names lifecycle services a growth pillar [REPORTED]. barriers 3, not 5, because Chinese and grey-market bearings dominate the price-sensitive unorganised tier the QCO is aimed at. roic and cash_conversion left null — no segment-level capital or cash-cycle disclosure."
+    },
+    {
+      "node": "rings",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "12% of operating profit [INFERENCE] and the deepest domestic component pool that leaks least — Rolex Rings carries bearing rings at 45% of turnover, exports 52-53%, FY25 revenue Rs 1,154.8 cr with PAT Rs 174 cr [REPORTED]. pricing_power 2 because the majors outsource rings precisely because the lines are low-margin and capital-heavy; pool_growth 4 on that same outsourcing trend. bottleneck 3: forged ring capacity is strong domestically but the cleanest steel and some large rings are imported. roic and cash_conversion left null — no ring-maker return or cash-cycle figure in the entry."
+    },
+    {
+      "node": "steel",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "8% of operating profit [INFERENCE]; 35-40% of 700-750 kt demand imported (JPC FY25) and the cleanest grades still come from Japan and Germany, which is why bottleneck scores 4 [REPORTED]. pricing_power 2 — alloy long steel passes through at commodity spreads, with raw materials 58-60% of bearing-maker revenue. barriers 3 on cleanliness and inclusion rating rather than on capacity, since JSW Salem, Kalyani and Saarloha already supply. roic and cash_conversion left null — no mill-level return for the bearing-steel line."
+    },
+    {
+      "node": "cage",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "6% of operating profit [INFERENCE], but India's one genuinely global franchise: Harsha Engineers holds 50-60% of the domestic organised cage market and ~6.5% globally, supplying all top six bearing makers from plants in India, China and Romania [REPORTED]. barriers 4 and switching 4 rest on that six-customer global qualification; pricing_power only 3 because a cage is a low-value part. roic and cash_conversion left null."
+    },
+    {
+      "node": "cer",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "6% of operating profit [INFERENCE] — small in revenue, large in margin share, and imported almost entirely: silicon-nitride powder, ball grinding and finished hybrid bearings all come in, no listed Indian manufacturer exists, and wind is ~90% import-dependent [REPORTED]. pricing_power 5, barriers 5 and bottleneck 5 all rest on the same fact — no domestic supply and the longest qualification clock in the chain. The pool also carries large-diameter wind, metro and railway bearings, which sit at this node's high-value end. roic and cash_conversion left null."
+    },
+    {
+      "node": "grindmach",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "5% of operating profit [INFERENCE] — the capital-goods value of every capacity expansion leaves the country: raceway grinders and superfinishers come from Supfina, Thielenhaus, Bryant, Heald, Landis, WMW and Mikrosa, with Grind Master the first credible Indian entrant (2025 BRV superfinisher) [REPORTED]. pricing_power 4 and barriers 5 rest on that vendor concentration and on metrology being imported almost entirely; op_share only 1 because the pool is 5% of profit. roic and cash_conversion left null."
     }
   ],
   "scores": {

@@ -909,42 +909,49 @@
   "valuePools": [
     {
       "name": "Services and drone-as-a-service",
+      "node": "services-daas",
       "share": 22,
       "note": "Agri spraying at Rs 400-750 a hectare, survey, inspection and analytics. The largest pool by operating profit and the most Indian-held, because it needs pilots and local presence rather than imported components. Under-penetrated: 5.6% of surveyed farmers have paid for a service. Share is an analytical estimate of operating profit, [DERIVED], not a reported figure.",
       "leaks": false
     },
     {
       "name": "Defence platform integration",
+      "node": "loitering-munitions",
       "share": 20,
       "note": "UAVs, loitering munitions and EW-resilient ISR, where the customer pays for certified performance. ideaForge's 58% gross margin and Zen's 36% operational EBITDA show the margin structure; the Rs 1,577 crore loitering-munition order and record order books show the volume. Stays in India as long as Buy (Indian) and 60% indigenous-content floors hold. [DERIVED].",
       "leaks": false
     },
     {
       "name": "Counter-drone systems",
+      "node": "counter-drone",
       "share": 14,
       "note": "The fastest-growing system pool and the most self-sufficient: RF, radar and software rather than precision hardware. Paras, Zen and BEL supply it, and Paras has exported jammers to France. Priced on urgency, not on bill of materials. [DERIVED].",
       "leaks": false
     },
     {
       "name": "Payloads and EO/IR",
+      "node": "payloads",
       "share": 12,
       "note": "Camera cores, gimbals and LiDAR leak to China, Israel and the US; spray systems and structures are Indian. The optical core is the highest-value single imported item inside a civil drone after the battery. [DERIVED].",
       "leaks": true
     },
     {
       "name": "Propulsion — motors, ESCs, propellers",
+      "node": "propulsion",
       "share": 9,
       "note": "70-80% of motors and most ESCs are imported, and the magnet inside them is Chinese. Propeller moulding is the only domestic slice. This pool is the localisation prize and currently a pure import leak. [DERIVED].",
       "leaks": true
     },
     {
       "name": "Power and batteries",
+      "node": "power-batteries",
       "share": 8,
       "note": "Cell value leaks almost entirely to China; BMS, packaging and chargers stay. Roughly a fifth of the pack value is capturable today without a cell line. [DERIVED].",
       "leaks": true
     },
     {
       "name": "Flight control and avionics",
+      "node": "flight-control-avionics",
       "share": 8,
       "note": "Board assembly and firmware are increasingly Indian; the silicon, IMUs and GNSS modules are imported. The most strategically important leak after magnets, and the one export controls target directly. [DERIVED].",
       "leaks": true
@@ -957,9 +964,124 @@
     },
     {
       "name": "Test, certification and training",
+      "node": "test-certification",
       "share": 3,
       "note": "Small but policy-created and defensible: DGCA certification, QCI indigenisation assessment, accredited labs and 274 RPTOs. Grows mechanically with every new model and pilot. [DERIVED].",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "services-daas",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "22% of industry operating profit [DERIVED] and the most Indian-held pool — the service layer is Indian by construction and needs pilots, not magnets. pricing_power 2: hundreds of operators, village-level and SHG models, and per-hectare agri pricing converging at Rs 400-750. pool_growth 5 on penetration — an estimated 29,500 agri drones over 30 lakh hectares against 1,410 lakh hectares of net sown area, under 2%. barriers 2 because 169 type certificates are spread across many operators. roic and cash_conversion left null — no services margin or cash-cycle data in the entry."
+    },
+    {
+      "node": "loitering-munitions",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "20% of operating profit [DERIVED] and now the largest single contract category in Indian defence procurement — Rs 1,577 crore for 840 munitions signed 14 Aug 2026, Rs 300 crore to Bharat Forge, against a modernisation pipeline reported at over Rs 20,000 crore across ~80 system types [REPORTED]. pricing_power 4 on certified-performance buying (ideaForge 58% gross margin, Zen 36% operational EBITDA); barriers 5 and switching 5 because Army trials gate entry and a 60% indigenous-content floor applies. bottleneck 3: airframes and integration are Indian, seekers and some electronics are imported or licence-derived. cash_conversion left null — the order-book-to-revenue gap (Raphe Rs 6,124 crore booked against 9MFY26 revenue of Rs 12.67 crore) measures delivery, not the cash cycle."
+    },
+    {
+      "node": "counter-drone",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "14% of operating profit [DERIVED] and the fastest-growing system pool, priced on urgency rather than on bill of materials. pricing_power 4 and barriers 4 because services trials and urgency concentrate supply among a few qualified Indian vendors — Zen (order book Rs 1,375.70 crore at 30 Sep 2026), Paras (Rs 35.68 crore MoD order, Rs 22 crore CHIMERA jammer export to France) and BEL. bottleneck 2: RF jammers, detection and C2 software are Indian, only some radar and EO cores are imported. roic and cash_conversion left null."
+    },
+    {
+      "node": "payloads",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "12% of operating profit [DERIVED]; spray systems, tanks and structures are domestic while camera cores, gimbals and LiDAR are imported, and China supplies about 38% of India's camera imports [REPORTED]. bottleneck 4 on that payload-level import exposure; barriers 3 because gimbal and stabilisation engineering is harder than the tank-and-pump work India already does. pricing_power 3: Paras is the nearest listed optics supplier (order book ~Rs 928 crore at June 2026, only part drone-linked). roic and cash_conversion left null."
+    },
+    {
+      "node": "propulsion",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "9% of operating profit [DERIVED] against 21-30% of bill-of-materials cost — the widest gap in the chain, which is why pricing_power scores 2 despite the pool's strategic weight: 70-80% of brushless motors are imported and China supplies ~56% of India's small-motor imports and restricted drone motors in October 2026 [REPORTED]. bottleneck 5 (the NdFeB magnet inside every motor is Chinese); barriers 4 because motor winding and magnet bonding is the missing step and requalifying a motor is a 12-18 month cycle; pool_growth 5 as the localisation prize. roic and cash_conversion left null."
+    },
+    {
+      "node": "power-batteries",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "8% of operating profit [DERIVED] against 11-20% of bill-of-materials cost; cell value leaks almost entirely (about 84-91% of India's lithium-ion cell imports come from China and drone-grade high-C-rate cells are not made in India), while BMS, packaging and chargers stay [REPORTED]. pricing_power 2 and barriers 3 on that split; bottleneck 5 because endurance and turnaround both depend on the imported cell. roic and cash_conversion left null."
+    },
+    {
+      "node": "flight-control-avionics",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "8% of operating profit [DERIVED] against 15% of the Kisan-drone indigenisation weight and the node where sovereignty lives: 80-90% of flight controllers and 90-95% of GNSS modules are imported, 39% of small-drone controllers come from China, and China's October 2026 controls cover autopilots [REPORTED]. pricing_power 3 because board assembly and firmware are increasingly Indian while the silicon is not; barriers 4 and switching 4 on firmware integration, EW-resilience and Army jamming trials (ideaForge, 58% gross margin). bottleneck 5. roic and cash_conversion left null."
+    },
+    {
+      "node": "test-certification",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "3% of operating profit [DERIVED] — small but policy-created: DGCA holds a certification monopoly (169 type certificates by 15 July 2026), no imported drone can be sold without one, and 274 RPTOs plus 48,748 pilots sit inside the same gate [REPORTED]. pricing_power 4 and switching 5 because there is no alternative to DGCA certification; barriers 4 on thin accredited flight-test and EMI/EMC capacity. pool_growth 4 as every new model and pilot passes through. roic and cash_conversion left null."
     }
   ],
   "scores": {
