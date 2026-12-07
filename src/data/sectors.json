@@ -1,0 +1,17 @@
+{
+  "note": "The registry's sector vocabulary. An entry's sector MUST be one of these. A genuinely new sector is added here deliberately, in the same commit that introduces it — never invented per entry.",
+  "sectors": [
+    "Aerospace & defence",
+    "Automotive & mobility",
+    "Battery & energy-storage materials",
+    "Capital goods & machine tools",
+    "Chemicals & process industries",
+    "Consumer durables & HVAC",
+    "Critical minerals & advanced materials",
+    "Digital infrastructure & telecom",
+    "Electronics & semiconductors",
+    "Nuclear power",
+    "Pharma & medical technology",
+    "Power & energy infrastructure"
+  ]
+}

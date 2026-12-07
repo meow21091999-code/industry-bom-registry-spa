@@ -9,6 +9,8 @@ import { fileURLToPath } from 'node:url'
 const root = join(dirname(fileURLToPath(import.meta.url)), '..')
 const dir = join(root, 'src/data/industries')
 const weights = JSON.parse(readFileSync(join(root, 'src/data/weights.json'), 'utf8'))
+const sectorVocab = JSON.parse(readFileSync(join(root, 'src/data/sectors.json'), 'utf8')).sectors
+const sectorSet = new Set(sectorVocab)
 const files = readdirSync(dir).filter((f) => f.endsWith('.json'))
 
 const errors = []
@@ -37,6 +39,17 @@ for (const file of files) {
 
   for (const key of ['title', 'scope', 'sector', 'analysis_date', 'summary']) {
     if (!data[key]) errors.push(at(`missing "${key}"`))
+  }
+
+  // sector is a controlled vocabulary: a near-duplicate name splits the grid,
+  // which is how "Electrical & electronics", "Electronics & semiconductors" and
+  // "Semiconductors & power electronics" all ended up in one registry
+  if (data.sector && !sectorSet.has(data.sector)) {
+    errors.push(
+      at(
+        `sector "${data.sector}" is not in src/data/sectors.json — reuse one of the ${sectorVocab.length} sectors there, or add this one deliberately`,
+      ),
+    )
   }
   // AGENT.md §22.5: a "Market & growth" digest card is mandatory — an entry
   // without one has no growth read at all
