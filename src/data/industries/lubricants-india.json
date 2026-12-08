@@ -1325,43 +1325,150 @@
       "name": "Branded automotive finished lubricants",
       "share": 32,
       "note": "The largest pool and fully domestic — Castrol at 23.6% EBITDA and 54% ROE, Gulf at 13.2% EBITDA. Protected by brand, mechanic loyalty and distribution depth, not by technology.",
-      "leaks": false
+      "leaks": false,
+      "node": "auto"
     },
     {
       "name": "Industrial and process oils",
       "share": 21,
       "note": "Transformer oil, rubber process oil, white oil, hydraulic and metalworking. Higher margin per litre, specification-driven, and the only large pool with no EV exposure.",
-      "leaks": false
+      "leaks": false,
+      "node": "indus"
     },
     {
       "name": "Additive packages",
       "share": 18,
       "note": "Roughly ₹2,871 cr a year of import value at high gross margin, earned by four foreign firms. The single largest profit pool India does not keep.",
-      "leaks": true
+      "leaks": true,
+      "node": "additives"
     },
     {
       "name": "Base oil refining and trading margin",
       "share": 15,
       "note": "Split between refinery-integrated producers (IOCL, BPCL, HPCL) and import traders (Savita, Apar). Cyclical and largely a pass-through of crude.",
-      "leaks": true
+      "leaks": true,
+      "node": "baseoil"
     },
     {
       "name": "Distribution and aftermarket service",
       "share": 8,
       "note": "40,000+ rural customers, five lakh mechanics, branded workshop chains. Thin margin but it is what defends the brand pool above it.",
-      "leaks": false
+      "leaks": false,
+      "node": "channel"
     },
     {
       "name": "Synthetic base stocks",
       "share": 4,
       "note": "The fastest-growing pool by value and entirely imported — no Indian PAO or ester capacity exists.",
-      "leaks": true
+      "leaks": true,
+      "node": "synth"
     },
     {
       "name": "Re-refining and EPR certificates",
       "share": 2,
       "note": "A legislated market from FY25 reaching 0.85–1.00 MMT of certificates by FY31. Small today, with a demand curve written into law.",
-      "leaks": false
+      "leaks": false,
+      "node": "rerefine"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "auto",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 5,
+        "barriers": 3,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "32 points, the largest pool and fully domestic: Castrol earned 23.6% EBITDA and a 54% ROE in CY2025 and Gulf 13.2% EBITDA with ₹362 cr PAT on ₹3,554 cr, while GP Petroleums made only a 5.8% PBT margin [REPORTED]. ROIC 5 follows from that reported ROE on an asset-light base. Pricing 4 and barriers 3 because the layer is low-barrier — 15+ meaningful brands and no player above a quarter — with brand and mechanic loyalty doing the defending rather than technology. Cash conversion 4 is [INFERENCE] from the asset-light, high-ROE structure, since the entry carries no working-capital figure. Bottleneck 1: nothing here constrains the industry."
+    },
+    {
+      "node": "indus",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "21 points and the fastest-growing pool: transformer oil, rubber process oil, white oil and hydraulic oils carry higher margin per litre, and Apar holds ~50% of Indian transformer oil as the third-largest producer in the world with over 49% of it sold overseas [REPORTED]. Apar's specialty oils were 27% of revenue but 23% of EBITDA, so the segment is margin-accretive [REPORTED]; ROIC 4 is [INFERENCE] from that mix, as no capital-employed figure is carried. Barriers 4 rest on specification and pharmacopoeial qualification, switching 4 on OEM approval and oil-analysis service. Cash conversion 3 is [INFERENCE] — the export-heavy transformer oil book carries working capital the entry does not quantify."
+    },
+    {
+      "node": "additives",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "18 points, and the largest profit pool India does not keep: roughly ₹2,871 cr of additive imports in FY26 supplied by four firms with over 80% of world capacity across 31 plants [REPORTED]. Pricing 5 and barriers 5 because owning the package means owning the specification; switching 5 because an unapproved chemistry cannot be sold into a warranted engine. ROIC and cash conversion are null — no financials for the licensors are carried, and the only Indian margin evidence (IAL's 3-12% PBILDT) belongs to the manufacturing node, not this rent."
+    },
+    {
+      "node": "baseoil",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "15 points split between refinery-integrated producers and import traders: domestic output has been flat since 2021 while imports exceed 3 MMT a year, and Group I's share of the Indian base-stock market is forecast to fall from 35-40% to 15-20% by FY30 [REPORTED]. Pricing 2 and ROIC 2 because base oil is a refinery by-product for IOCL, BPCL and HPCL rather than a business, and the traders' margin is an arbitrage on crude. Bottleneck 4 — the node is flagged and 3 MMT is imported. Cash conversion 3 is [INFERENCE] from a working-capital-heavy import trade in which Apar is building a ₹200 cr JNPT terminal; switching 2 because the grade is a tradeable commodity."
+    },
+    {
+      "node": "channel",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "8 points that defend the pool above them rather than earn much themselves: Castrol reaches 40,000+ rural customers and over five lakh mechanics through 400+ distributors, and Gulf's B2C is about 54% of revenue [REPORTED]. Barriers 4 because that reach is the moat a cheaper oil cannot buy; pricing 2 and op_share 2 because the entry records the pool as real but low-margin. ROIC and cash conversion are null — the entry carries no capital or working-capital figure for distribution."
+    },
+    {
+      "node": "synth",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "4 points and entirely imported: there is no Indian PAO or ester capacity, and the stock is bought from ExxonMobil, Chevron Phillips, Ineos, Neste and a handful of others [REPORTED]. Pricing 5 and barriers 5 from that oligopoly and the total absence of domestic supply; pool_growth 5 because it is the fastest-growing pool by value as the synthetic mix rises. ROIC and cash conversion are null — no financials for the producers are carried."
+    },
+    {
+      "node": "rerefine",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "2 points today with a demand curve written into law: EPR certificates reach 0.85-1.00 MMT by FY31 from a market created in FY25, while under 25% of India's ~565 authorised facilities can currently re-refine to BIS spec [REPORTED]. Pool growth 5 and bottleneck 4 follow from that; barriers 4 because hydrofinishing and wiped-film technology is licensed by a few international suppliers. Pricing 3 — statutory demand against fragmented MSME supply. Cash conversion 3 and switching 3 are [INFERENCE], as certificate trading and offtake terms are not disclosed. ROIC is null — no financials for the re-refiners are carried."
     }
   ],
   "scores": {

@@ -553,19 +553,22 @@
       "name": "DI package formulation and specification rent",
       "share": 38,
       "note": "The richest pool in the lubricant chain — a third of material cost from a tenth of the mass, earned by four firms on formulation IP and approval history. Almost entirely captured offshore.",
-      "leaks": true
+      "leaks": true,
+      "node": "di"
     },
     {
       "name": "Individual additive components",
       "share": 24,
       "note": "Detergents, dispersants, ZDDP, VI improvers and friction modifiers. The big four make most captively, but over 20 merchant suppliers worldwide sell into them — the one opening for a new entrant.",
-      "leaks": true
+      "leaks": true,
+      "node": "comp"
     },
     {
       "name": "Specialty chemical intermediates",
       "share": 16,
       "note": "Polyisobutylene, alkyl phenols, phosphorus and molybdenum chemistry. Mostly imported into India, with PIB the single domestic bright spot through a listed supplier.",
-      "leaks": true
+      "leaks": true,
+      "node": "chem"
     },
     {
       "name": "Technology licensing and royalties",
@@ -577,13 +580,87 @@
       "name": "Indian manufacturing margin",
       "share": 8,
       "note": "What actually stays: IAL's 3–12% PBILDT and Lubrizol India's local blending margin. Thin, volatile, and hostage to fixed-price tenders.",
-      "leaks": false
+      "leaks": false,
+      "node": "plants"
     },
     {
       "name": "Testing, approval and technical services",
       "share": 5,
       "note": "Bench testing, OEM trials, condition monitoring and formulation support — small in revenue, decisive in lock-in, and being localised by Lubrizol through its Mumbai technology centre.",
-      "leaks": false
+      "leaks": false,
+      "node": "rnd"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "di",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "38 of 100 points — a third of a lubricant's material cost from a tenth of its mass, earned by four firms holding over 80% of world capacity across 31 plants [REPORTED]. Pricing is 4 rather than 5 because the four compete with each other and licence local filling (IAL sells under Chevron Oronite's brand at Manali), but barriers and switching are 5: the approval history travels with the package and an unapproved chemistry cannot be sold into a warranted engine [REPORTED]. ROIC and cash conversion are null — the entry carries no capital-employed, return or working-capital figure for the four licensors, only the statement that the global additive business is high-margin."
+    },
+    {
+      "node": "comp",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "24 points, and the one opening for a new entrant: the big four make most components captively, but over 20 merchant suppliers worldwide sell into them [REPORTED]. Barriers are 3 because some components are already Indian — detergents at Indian Additives, polyisobutylene through Kothari's 48,000 MTPA plant — while VI improvers and friction modifiers are imported. Bottleneck 4 reflects the components node's flagged constraint. ROIC and cash conversion are null: no financials for merchant component suppliers are carried."
+    },
+    {
+      "node": "chem",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "16 points on the feedstock beneath the components — polyisobutylene, alkyl phenols, phosphorus pentasulphide, molybdenum and boron chemistry — and the single biggest reason Indian Additives imports 55-60% of its raw material [REPORTED]. Pricing power is 2 because these are petrochemical derivatives with merchant supply, and PIB is already made domestically at 48,000 MTPA. ROIC and cash conversion are null: the entry carries no financials for the intermediates layer."
+    },
+    {
+      "node": "plants",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "The 8-point pool that actually stays in India: Indian Additives' gross margin ranged 17-28% and PBILDT 3-12% over the five years to FY24, with about 32% of sales to government-owned customers on 9-15 month fixed-price tenders against crude-linked inputs [REPORTED]. That is why pricing, ROIC and cash conversion all score 2 and op_share 1. Barriers 3 from a two-player domestic market and a ₹274.4 cr Manali expansion still at initial checks long after its 14 May 2025 application; pool_growth 4 because IAL ran at 85% utilisation in H1 FY25 against 57,000 MTPA installed [REPORTED]."
+    },
+    {
+      "node": "rnd",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "5 points — small in revenue and decisive in lock-in: India's bench capacity is thin, so most engine sequence testing is bought offshore and the approval travels with the imported package [REPORTED]. Barriers 5 and bottleneck 4 follow from that concentration; pricing 4 because approval work is sold by a handful of global laboratories. ROIC and cash conversion are null — the entry carries no financials for test houses — and op_share is 1 because the pool is 5% of profit."
     }
   ],
   "scores": {

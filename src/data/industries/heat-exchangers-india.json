@@ -1059,25 +1059,29 @@
       "name": "Shell & tube engineered process exchangers",
       "share": 26,
       "note": "Refining, petrochemical, fertiliser and hydrogen service. India genuinely competes here: Anup earns 21.2% EBITDA on ₹822 cr of FY26 revenue with 48% exports. Protected by code stamps and vendor enlistment, not by brand.",
-      "leaks": false
+      "leaks": false,
+      "node": "shelltube"
     },
     {
       "name": "Automotive radiators, charge-air coolers and AC condensers",
       "share": 20,
       "note": "Consolidated and platform-locked: Banco holds ~21% of Indian radiators with 3.33 mn units a year, Subros 42% of passenger-car AC. Margin is set by aluminium price pass-through and OEM annual price-downs, not by scarcity.",
-      "leaks": false
+      "leaks": false,
+      "node": "aircooled"
     },
     {
       "name": "Finned-tube HVAC&R coils",
       "share": 18,
       "note": "High-volume, low-differentiation, and levered to room-AC units: KRN grew 39.6% in FY26 to ₹600 cr on 18.7% EBITDA. The pool is real but cyclical — FY25 was a record 12.5–13 mn units, FY26 fell 10–15%.",
-      "leaks": false
+      "leaks": false,
+      "node": "fintube"
     },
     {
       "name": "Plate & brazed-plate exchangers",
       "share": 14,
       "note": "The largest pool that exists in India's market but not in India's P&L — plate packs are imported, and Alfa Laval India delisted in 2012, leaving no listed domestic competitor.",
-      "leaks": true
+      "leaks": true,
+      "node": "plate"
     },
     {
       "name": "Upstream material conversion — tube, fin stock, plate",
@@ -1095,7 +1099,80 @@
       "name": "Aftermarket, retubing and service",
       "share": 4,
       "note": "The smallest pool and the highest-ROCE one. Anup's new service module and Banco's NRF aftermarket network (13,000 SKUs) are the only listed attempts at it; the rest is unorganised.",
-      "leaks": false
+      "leaks": false,
+      "node": "aftermarket"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "shelltube",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "The largest single pool at 26 of 100 points, and the one place India genuinely competes: Anup earned 21.2% EBITDA and a 13.4% PAT margin on ₹822.3 cr of FY26 revenue with 48% exports, and HLE's heat-transfer segment made ₹23.6 cr EBIT on ₹122.2 cr [REPORTED]. Barriers are procedural and hard to buy: ASME U/U2, IBR, PED and EIL enlistment, with requalification of a new shop running 18-36 months, so a shop with identical machinery cannot bid at any price [REPORTED]. ROIC scored 4 [INFERENCE] from ₹1,200 cr of revenue potential on ₹50 cr-per-phase Kheda capex and working capital at 3.6 turns, since the entry carries no capital-employed figure. Cash conversion is 3 because fixed-price contracts against volatile steel and aluminium shift input risk onto the fabricator, and Patels Airtemp's FY26 revenue fell 35%."
+    },
+    {
+      "node": "aircooled",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Second-largest pool at 20 points, consolidated at the top — Banco holds ~21% of Indian radiators on 3.33 mn units a year and Subros 42% of passenger-car AC — but priced rather than scarce: margin is set by aluminium pass-through and annual OEM price-downs [REPORTED]. Platform lock-in gives switching 4; pricing power is 2 and bottleneck 2 because the node is neither flagged as a constraint nor in short supply. ROIC 3 is [INFERENCE] from Banco's 19.35% PBILDT. Cash conversion is null: the entry carries no working-capital figure for the automotive node."
+    },
+    {
+      "node": "fintube",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "An 18-point pool levered to room-AC units: KRN grew 39.6% to ₹600.1 cr in FY26 on 18.7% EBITDA and a 12.5% PAT margin, but Daikin alone was 36.5% of FY25 sales [REPORTED]. High volume and low differentiation, and cyclical — FY25 was a record 12.5-13 mn units and FY26 fell 10-15% — which is why pricing power is 2 and op_share 3 despite the volume. ROIC 3 is [INFERENCE] from the 12.5% PAT margin on a ₹342 cr IPO-funded expansion. Cash conversion is null: no working-capital figure is carried for the coil node."
+    },
+    {
+      "node": "plate",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "A 14-point pool that exists in India's market but not in India's P&L: pressed plate-packs and most brazed units are imported, and Alfa Laval India delisted in 2012, leaving no listed domestic competitor [REPORTED]. The value sits with Alfa Laval, Danfoss, SWEP, Sondex and Kelvion, which is why barriers score 5 and pricing 4 on a mid-sized pool. ROIC and cash conversion are null — there is no Indian P&L in this segment to observe."
+    },
+    {
+      "node": "aftermarket",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": 5,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "The smallest pool at 4 points and the highest-return one: the entry records retubing and service as the highest-ROCE part of the chain, and Anup's New Technical Services module is executing ~10 POs with management describing it as higher-margin and higher-ROCE, while Banco's NRF network covers 13,000 SKUs [REPORTED]. ROIC 5 rests on that management characterisation rather than an audited segment return [INFERENCE]. op_share is 1 because the pool is only 4% of profit today; cash conversion is null because no working-capital figure is carried for service work."
     }
   ],
   "scores": {
