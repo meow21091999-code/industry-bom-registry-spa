@@ -926,3 +926,10 @@ section.block[id] { scroll-margin-top: 104px; }
   .mm__plot, .mm__axl, .mm__axis { display: none; }
   .mm__legend { margin-top: 14px; }
 }
+
+/* a 7-column table is not readable at 390px: the sector is context you already
+   have from the grid, so it drops out and the rows stay compact */
+@media (max-width: 700px) {
+  .col-sector, .col-gap { display: none; }
+  .cov-gaps { display: block; }
+}

@@ -223,6 +223,11 @@ export interface IndustrySummary {
   scores: Record<string, number | null>
   scoreBasis?: Record<string, string>
   scoreAsOf?: string
+  /** nodes in the tree, and how many of them carry at least one company */
+  nodesTotal: number
+  nodesMapped: number
+  /** first few unmapped node names — the research to-do list */
+  emptyNodes?: string[]
 }
 
 export interface RegistryIndex {

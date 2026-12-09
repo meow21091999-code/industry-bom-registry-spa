@@ -100,6 +100,12 @@ export default function Home() {
                     <div className="row__desc">{i.summary}</div>
                     <div className="row__meta">
                       <span className="chip chip--gold">{fmtDate(i.analysis_date)}</span>
+                      <span
+                        className={`chip${i.nodesMapped / Math.max(i.nodesTotal, 1) < 0.6 ? ' chip--high' : ''}`}
+                        title={`${i.nodesMapped} of ${i.nodesTotal} nodes have a listed company mapped`}
+                      >
+                        {i.nodesMapped}/{i.nodesTotal} nodes mapped
+                      </span>
                       {i.universe ? <span className="chip">{i.universe}</span> : null}
                       {i.interest ? <span className="chip">{i.interest}</span> : null}
                       {i.depth ? <span className="chip">{i.depth}</span> : null}

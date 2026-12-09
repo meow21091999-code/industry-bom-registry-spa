@@ -46,6 +46,15 @@ const industries = entries.map((i) => ({
   scores: i.scores ?? {},
   scoreBasis: i.scoreBasis,
   scoreAsOf: i.scoreAsOf,
+  // node coverage: how much of the tree has a company mapped. `emptyNodes` is
+  // capped — enough to name the gaps on the coverage view without carrying the
+  // whole tree into the index.
+  nodesTotal: (i.nodes ?? []).length,
+  nodesMapped: (i.nodes ?? []).filter((n) => (n.companies ?? []).length > 0).length,
+  emptyNodes: (i.nodes ?? [])
+    .filter((n) => (n.companies ?? []).length === 0)
+    .slice(0, 5)
+    .map((n) => n.name),
 }))
 
 /* --------------------------------------------------------------- companies */

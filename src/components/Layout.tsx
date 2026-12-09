@@ -8,6 +8,7 @@ const NAV = [
   { to: '/', label: 'Registry', end: true },
   { to: '/ranked', label: 'Ranked' },
   { to: '/companies', label: 'Companies' },
+  { to: '/coverage', label: 'Coverage' },
 ]
 
 export default function Layout({ children }: { children: React.ReactNode }) {
