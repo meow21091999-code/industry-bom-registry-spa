@@ -887,31 +887,36 @@
       "name": "Processor, modem and RF front end",
       "share": 22,
       "note": "The single largest profit pool and entirely offshore: Qualcomm, MediaTek, Apple and Samsung LSI design it, TSMC and Samsung Foundry make it. The SoC is 18.6% of the iPhone Air BOM and 28.0% of the Galaxy S25 Edge BOM in TechInsights teardowns. Share of industry operating profit is an analytical estimate. Label: [INFERENCE].",
-      "leaks": true
+      "leaks": true,
+      "node": "soc"
     },
     {
       "name": "Memory and storage",
       "share": 20,
       "note": "A three-player oligopoly that has just re-priced itself: memory is now 30–40% of the BOM against 10–15% historically, and roughly fourfold higher in price by Q2 2026. The pool is larger in 2026 than in any prior year and none of it is Indian. Label: [DERIVED] from TrendForce and Counterpoint BOM shares.",
-      "leaks": true
+      "leaks": true,
+      "node": "memory"
     },
     {
       "name": "Display panel",
       "share": 13,
       "note": "A Chinese-Korean oligopoly supplying a component India assembles but does not make; the panel is 55–70% of module cost. Label: [INFERENCE] from module cost structure and panel-maker margins.",
-      "leaks": true
+      "leaks": true,
+      "node": "display"
     },
     {
       "name": "Camera — sensor, lens and module",
       "share": 12,
       "note": "Split between a three-player sensor oligopoly (Sony, Samsung, OmniVision) and module assembly, of which India holds only the assembly. Camera is 15.1–15.5% of BOM in recent teardowns. Label: [DERIVED].",
-      "leaks": true
+      "leaks": true,
+      "node": "camera"
     },
     {
       "name": "Brand, retail and channel margin",
       "share": 10,
       "note": "Captured by the brand and the channel, not the factory. Domestic in the sense that retail, distribution and financing happen in India and employ Indians, but the brand equity and pricing power sit with foreign owners. Label: [INFERENCE].",
-      "leaks": false
+      "leaks": false,
+      "node": "brand"
     },
     {
       "name": "Passives, connectors, PCB and substrates",
@@ -923,13 +928,15 @@
       "name": "Assembly, SMT and test (EMS)",
       "share": 6,
       "note": "The largest Indian revenue line and the thinnest pool. Dixon earned 3.9% EBITDA and a 2.5% mobile segment margin in FY26; low-end assembly runs at 2–3% operating margin by the company's own account. Label: [REPORTED-T1] Dixon FY26 results and Q2 FY27 disclosure.",
-      "leaks": false
+      "leaks": false,
+      "node": "fatp"
     },
     {
       "name": "Battery, power and charging",
       "share": 5,
       "note": "Packs, chargers and cables are localised at 95%, so this pool is partly Indian; the cell is not, and the cell is where the margin sits. Label: [INFERENCE].",
-      "leaks": true
+      "leaks": true,
+      "node": "battery"
     },
     {
       "name": "Aftermarket, refurbishment and repair",
@@ -974,6 +981,106 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (process gases and consumables in phone manufacturing)"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "soc",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "The single largest profit pool at 22 points and an entirely offshore one: Qualcomm, MediaTek, Apple and Samsung LSI design it and TSMC and Samsung Foundry make it, with the SoC at 18.6% of the iPhone Air BOM and 28.0% of the Galaxy S25 Edge BOM in TechInsights teardowns. A three-way design oligopoly against a foundry duopoly is the basis for pricing power 5, and a phone platform is designed around its SoC, so switching is 5. Barriers are 5 because US$30bn of ICs were imported in FY26 and Tata's Dholera fab targets automotive and computing, not leading-edge phone silicon. ROIC 4 is inference from the fabless model — the entry reports no return figure. Pool growth is 3: SoC content per handset rises but Indian volumes fall 13-20% in 2026, and the memory shock compresses the SoC's share of the BOM."
+    },
+    {
+      "node": "memory",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "A three-player oligopoly that has just re-priced itself: AI data-centre demand pushed DRAM and NAND roughly fourfold by Q2 2026, memory went from 10-15% to 30-40% of a smartphone BOM, and a low-end device's total BOM rose 25% in a single quarter. That is pricing power 5 and the industry's binding constraint in 2026 — resilience YEARS, with no Indian fab or OSAT supplying mobile memory. Barriers 5 follow from the same three-player structure. ROIC 4 is inference from the current upcycle; the segment's history is one of capital destruction in downcycles, which is why it is not scored 5. Switching 4: memory is qualified per platform and allocation is contractual."
+    },
+    {
+      "node": "display",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 2,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "A Chinese-Korean oligopoly supplying a component India assembles but does not make: the panel is 55-70% of module cost and India's display module is only about 25% localised, because the open cell, the driver IC and the cover glass are imported. Pricing power is 3 rather than 4 because panel prices are cyclical and Chinese capacity is subsidised, and ROIC 2 is inference from that same subsidised-capacity dynamic — the entry reports no panel-maker return. Barriers 4 sit with the panel and driver IC, not with the module assembly Dixon and HKC are building, which is why the bottleneck score is 3: the constraint is being relieved at the assembly rung, not at the panel rung."
+    },
+    {
+      "node": "camera",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "Split between a three-player sensor oligopoly — Sony, Samsung, OmniVision — and module assembly, of which India holds only the assembly: about 25% of module value is local, and the CMOS sensor, lens and voice-coil motor all leave the country. The 4 on pricing power belongs to the sensor makers, not to the module houses, which is why barriers and ROIC are only 3 — module assembly is the reachable rung and Dixon's expansion to 180-190mn units by FY28 is evidence it is being built. Pool growth 4: camera is 15.1-15.5% of BOM and MPMS pays 0.30% of eligible sales to localise it."
+    },
+    {
+      "node": "brand",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Ten points of profit captured by the brand and the channel rather than the factory, and domestic only in the sense that retail, distribution and financing happen in India — the brand equity and pricing power sit with foreign owners, which is the 4. Barriers are brand building, channel reach and demand financing, not capital equipment, and switching is 4 because an ecosystem locks a buyer in. Pool growth is 2: 2026 is the first annual revenue decline in a decade, with IDC forecasting 125-127mn units, down 16-18%. ROIC 3 is inference — no brand or channel return is reported in the entry."
+    },
+    {
+      "node": "fatp",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 1,
+        "roic": 2,
+        "barriers": 1,
+        "bottleneck": 1,
+        "pool_growth": 2,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "The largest Indian revenue line and the thinnest pool: Dixon, the largest listed EMS, earned 3.9% EBITDA and a 2.5% mobile segment margin in FY26, and low-end assembly runs at 2-3% operating margin by the company's own account — a cost-plus tolling business, hence pricing power 1. Barriers are the lowest in the chain and the state pays to lower them further: MPMS and its predecessor exist precisely to add assembly capacity, and customers multi-source across Dixon, Tata, Foxconn and others, so switching is 2. Pool growth is 2 because Indian volumes fall 13-20% in 2026 even as capacity rises. ROIC and cash conversion are inference from the reported margin and the working-capital shape of EMS."
+    },
+    {
+      "node": "battery",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "Packs, chargers and cables are localised at 95%, so this pool is partly Indian — but the cell is not, and the cell is where the margin sits, which caps pricing power and ROIC at 2 on inference. Barriers are 2 for the same reason: pack assembly is a reachable rung, cell manufacturing is not. Bottleneck 3 because cell supply is a genuine constraint on the localised layer even though the node as a whole is not strategic. Pool growth 3: MPMS pays 0.20% of eligible sales each for batteries and USB cables, so the pool grows with policy rather than with price."
     }
   ]
 }

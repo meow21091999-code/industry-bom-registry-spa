@@ -1385,37 +1385,49 @@
       "name": "Cell fabrication (domestic, DCR-compliant)",
       "share": 26,
       "leaks": false,
-      "note": "The largest pool in 2026 because ALMM List-II manufactured scarcity: 36.9 GW listed against 228 GW of modules, about 90% utilisation, and a 70-75% DCR premium. Premier's 30.5% operating margin is the marker. Imported wafers and paste take a large slice of the gross value, so the domestic value-add is narrower than the revenue suggests - and the pool has a visible expiry as cell capacity scales toward 100 GW."
+      "note": "The largest pool in 2026 because ALMM List-II manufactured scarcity: 36.9 GW listed against 228 GW of modules, about 90% utilisation, and a 70-75% DCR premium. Premier's 30.5% operating margin is the marker. Imported wafers and paste take a large slice of the gross value, so the domestic value-add is narrower than the revenue suggests - and the pool has a visible expiry as cell capacity scales toward 100 GW.",
+      "node": "cell"
     },
     {
       "name": "Module assembly & integration",
       "share": 18,
       "leaks": false,
-      "note": "About a fifth of profit on by far the largest revenue base, but the pool most at risk: 272 GW of capacity against 65-70 GW of demand, 54% utilisation at the leaders and 35-40% across the base, and operating margins already compressing (Waaree 23.2% to 17.8% year on year). New entrants without captive cells are the most exposed."
+      "note": "About a fifth of profit on by far the largest revenue base, but the pool most at risk: 272 GW of capacity against 65-70 GW of demand, 54% utilisation at the leaders and 35-40% across the base, and operating margins already compressing (Waaree 23.2% to 17.8% year on year). New entrants without captive cells are the most exposed.",
+      "node": "module"
     },
     {
       "name": "Power generation, PPA & O&M equity returns",
       "share": 16,
       "leaks": false,
-      "note": "The most durable pool - 25-year PPAs, and FDRE/RTC tariffs of Rs 5.25-6.28/kWh that pay for firmness rather than electrons. Captured by IPPs and PSUs, not by manufacturers, and it grows with the installed base rather than with new-build."
+      "note": "The most durable pool - 25-year PPAs, and FDRE/RTC tariffs of Rs 5.25-6.28/kWh that pay for firmness rather than electrons. Captured by IPPs and PSUs, not by manufacturers, and it grows with the installed base rather than with new-build.",
+      "node": "ipp"
     },
     {
-      "name": "BOM components — glass, encapsulant, frame, ribbon, junction box",
-      "share": 13,
+      "name": "Solar glass",
+      "share": 6,
+      "node": "glass",
       "leaks": true,
-      "note": "The best-margin manufacturing pool in India: Borosil earns about 30.5% operating margin on glass while its customers earn 17-18% on modules. Junction boxes (153 GW), frames (66 GW) and ribbon (54 GW) are largely localised; glass (20 GW) and encapsulant resin still leak to China, Malaysia, Vietnam and Thailand. Total domestic BOM market about US$3.6 bn, forecast US$7.8 bn by March 2028."
+      "note": "Split out of the 13-point BOM pool. Glass is 0.0292 US$/Wp, the largest single BOM line after the cell, and the best-margin manufacturing node in India: Borosil earned about a 30.5% operating margin on 46 days of net working capital in FY26 while its customers earned 17-18%. Domestic capacity of 2,600 TPD covers roughly a third of 11,000 TPD of demand, so most of the pool is still imported from China (66%) and Malaysia (22%). Share of 6 within the 13 is [DERIVED] from glass being the largest BOM line by value per Wp."
+    },
+    {
+      "name": "BOM components — encapsulant, frame, ribbon, junction box",
+      "share": 7,
+      "leaks": true,
+      "note": "The remainder of the 13-point BOM pool after glass was split out. Junction boxes (153 GW), frames (66 GW) and ribbon (54 GW) are largely localised; encapsulant resin still leaks to China, Malaysia, Vietnam and Thailand. Total domestic BOM market about US$3.6 bn, forecast US$7.8 bn by March 2028. Share of 7 is [DERIVED] as 13 less the 6 attributed to glass."
     },
     {
       "name": "Inverters & power electronics",
       "share": 9,
       "leaks": true,
-      "note": "Captured offshore by Sungrow, TBEA and Sineng - 65% of shipments, 87% of central inverters. Indian assembly is thin-margin and import-dependent, and the IGBT/SiC content leaves the country entirely. The clearest unclaimed localisation pool in the chain."
+      "note": "Captured offshore by Sungrow, TBEA and Sineng - 65% of shipments, 87% of central inverters. Indian assembly is thin-margin and import-dependent, and the IGBT/SiC content leaves the country entirely. The clearest unclaimed localisation pool in the chain.",
+      "node": "inverter"
     },
     {
       "name": "EPC & construction",
       "share": 7,
       "leaks": false,
-      "note": "Domestic and competitive, with thin margins and heavy working capital. The pool absorbs module price swings and is the layer that actually converts policy into steel in the ground."
+      "note": "Domestic and competitive, with thin margins and heavy working capital. The pool absorbs module price swings and is the layer that actually converts policy into steel in the ground.",
+      "node": "epc"
     },
     {
       "name": "O&M, spares & aftermarket services",
@@ -1466,6 +1478,92 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (ultra-high-purity nitrous oxide and ammonia for cell lines)"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "cell",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 3,
+        "bottleneck": 5,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The largest pool in the chain — roughly a quarter of industry operating profit — and the one place where pricing power is real: ALMM List-II made domestic cells mandatory from 1 June 2026, only 36.9 GW is listed against 228 GW of modules, and the scarcity produced a 70-75% DCR premium and about 90% utilisation. Premier ran cells at 99% utilisation on a 30.5% operating margin while its module lines ran at 55%, which is the reported evidence behind the ROIC score [INFERENCE from that margin and utilisation]. Barriers are money plus a listed line rather than technology, and they are visibly passable: cell capacity went from 32 GW to 57 GW in nine months and Mercom flagged oversupply risk in November 2026, so the pool is scored 2 on growth because the premium is a 2026-28 window. Cash conversion is null — the entry reports no receivables or working-capital figure for cell makers."
+    },
+    {
+      "node": "module",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 1,
+        "roic": 2,
+        "barriers": 1,
+        "bottleneck": 1,
+        "pool_growth": 1,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "About a fifth of profit on the largest revenue base, and the pool most at risk. 272 GW of nameplate capacity against 65-70 GW of demand is 3.5x, utilisation is 54% at the leaders and 35-40% across the base, and Waaree's operating margin fell from 23.2% to 17.8% year on year — a price taker on a capital base it cannot fill. New entrants added 38% of Q3 2026 additions, which is the evidence for the lowest possible barrier score, and the US export door closing (3 GW of Waaree orders deemed cancelled under Section 232) is why pool growth is scored 1 rather than 3. Cash conversion null — no working-capital disclosure in the entry."
+    },
+    {
+      "node": "ipp",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Generation takes about a sixth of profit and is the most durable pool in the entry: 25-year PPAs, and FDRE/RTC tariffs of Rs 5.25-6.28/kWh that pay for firmness rather than electrons. Those tariffs are discovered competitively, hence 3 rather than higher on pricing power, but a signed 25-year PPA is the strongest switching cost in the chain. Barriers are capital, land, grid connectivity and the PPA itself, and the pool grows with the 135-163 GW installed base rather than with new-build. ROIC and cash conversion are both null: the entry states durability but carries no return or discom-payment evidence, and discom receivables are exactly what would decide those two."
+    },
+    {
+      "node": "glass",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "A component maker out-earning its customers: Borosil Renewables earned about a 30.5% operating margin on 46 days of net working capital in FY26 while module makers earned 17-18% — reported evidence for both the ROIC and cash-conversion scores. Domestic capacity is 2,600 TPD against 11,000 TPD of demand, an 8,400 TPD gap with China at 66% and Malaysia at 22% of imports, and a solar glass furnace is an 18-24 month high-thermal-capital build that cannot be switched on for a demand spike: that is the barrier and the bottleneck. Pool growth is 5 because the domestic base is forecast to reach 7,900 TPD (50 GW) by March 2027 against US$3.6 bn of BOM market growing to US$7.8 bn by March 2028. Op. share is scored 2 because glass is only about 6 points of the industry's 100 despite being the best-margin manufacturing node."
+    },
+    {
+      "node": "inverter",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "Captured offshore by Sungrow, TBEA and Sineng — 65% of shipments and 87% of the central-inverter segment — with no ALMM-equivalent rule, so Indian procurement defaults to price and Indian assembly earns a thin margin on imported IGBT/SiC content. The 4s are strategic, not financial: this is the clearest unclaimed localisation pool in the chain and a local-content rule would re-price it, which is also why pool growth is scored 4 on potential rather than on anything contracted. Barriers are scored 2 because assembly is easy and only the semiconductor content is hard. Cash conversion null — the entry reports no working-capital figure for inverter assembly."
+    },
+    {
+      "node": "epc",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": 2,
+        "switching": 1
+      },
+      "basis": "Domestic and competitive with thin margins and heavy working capital — the entry's own words, and the basis for scoring pricing power, ROIC and cash conversion all at 2. EPC absorbs module price swings rather than passing them on, and its only structural advantage is that it is the layer that converts policy into steel in the ground, which is why pool growth is 3 against a 7-point pool. Switching is 1: solar EPC is tendered on price with a long list of qualified contractors."
     }
   ]
 }

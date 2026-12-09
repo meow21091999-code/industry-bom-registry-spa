@@ -619,31 +619,36 @@
       "name": "EPR certificates",
       "share": 34,
       "note": "The purest pool in the chain — a legislated demand curve, administratively rationed supply, and a regulated band of ₹3.60–12.00/kg with certificates currently clearing near ₹10/kg. Earned only by CPCB-registered recyclers.",
-      "leaks": false
+      "leaks": false,
+      "node": "epr"
     },
     {
       "name": "RRBO production margin",
       "share": 28,
       "note": "400–500 KT required by FY31, priced against virgin base oil. The spread over used-oil feedstock is the operating margin and it moves with crude, so this pool is cyclical even though the demand is not.",
-      "leaks": false
+      "leaks": false,
+      "node": "rrbo"
     },
     {
       "name": "Collection and aggregation",
       "share": 17,
       "note": "₹3/kg of the ₹12/kg compensation formula, on a volume legislated to rise. Currently dominated by the informal sector, which is why formalising it is the cheapest route to scale.",
-      "leaks": false
+      "leaks": false,
+      "node": "collect"
     },
     {
       "name": "Re-refining technology and equipment",
       "share": 12,
       "note": "Hydrotreaters, wiped-film evaporators, catalyst and hydrogen systems — imported from a short list of foreign licensors. India builds the plant but buys the process.",
-      "leaks": true
+      "leaks": true,
+      "node": "equip"
     },
     {
       "name": "Residue and by-product recovery",
       "share": 6,
       "note": "Asphalt flux and fuel oil from the 10–20% of input that leaves as residue. Small, local, and often the difference between a viable and an unviable small plant.",
-      "leaks": false
+      "leaks": false,
+      "node": "residue"
     },
     {
       "name": "Testing, certification and compliance services",
@@ -680,5 +685,77 @@
     "slug": "lubricants-india",
     "label": "Lubricants & Lubricant Base Oils — India"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "valueCapture": [
+    {
+      "node": "epr",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "The purest pool in the chain and the largest at 34 points: demand is written into law (5% of prior-year volume in FY25 stepping to 50% by FY31), supply is administratively rationed to roughly 33 CPCB-registered recyclers against 565 authorised facilities, and the band is ₹3.60-12.00/kg with certificates clearing near ₹10/kg. Pricing power is 4 rather than 5 because Rule 29(8) caps the certificate at 30-100% of the ₹12/kg compensation and at no more than the market value of base oil — a hard ceiling on a commodity certificate. Barriers are registration plus verified capacity, not technology, and returns need almost no asset base beyond the plant that earns the certificate, hence ROIC 4. Switching is 2: any registered recycler's certificate discharges an obligor's duty, so buyers shop on price and the June filing deadline concentrates their buying, which is also why cash conversion is 3 [INFERENCE from that deadline pattern]."
+    },
+    {
+      "node": "rrbo",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The volume pool — 400-500 KT required by FY31 against under 80 KT in FY25 — but priced against virgin base oil, so the spread over used-oil feedstock is the operating margin and it moves with crude: the entry calls this pool cyclical even though the demand is not. A re-refiner is a fixed-cost plant that must hold feedstock before it can process it, and used-oil prices rise as obligations rise while the certificate band caps pass-through, which is the basis for ROIC 2 and cash conversion 2 [INFERENCE — no plant-level return is reported]. Barriers are real: under 25% of authorised capacity can meet BIS 18722 and hydroprocessing for Group II barely exists in India. Switching is 3 because a blender that approves a Group II RRBO specification tends to stay, which is Fluxon's position in 60/150/600 grades."
+    },
+    {
+      "node": "collect",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "₹3/kg of the ₹12/kg compensation formula on a volume legislated to rise from 1.50-1.55 MMT to 1.70-2.00 MMT by FY31 — a regulated margin rather than market power, hence pricing power 3. It is the binding constraint of the whole chain (35-45% of garage used oil never enters the formal system) and the one layer an Indian entrant can reach with capital and logistics rather than process technology: collection agents must now register on the CPCB portal, and garage relationships plus registered-agent status are the switching cost. ROIC and cash conversion are 3 on inference only — the entry carries no return or cycle data for collection businesses."
+    },
+    {
+      "node": "equip",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Hydrotreaters, wiped-film evaporators, catalyst and hydrogen systems come from a short list of foreign licensors — India builds the plant but buys the process — which is a 5 on barriers and 4 on pricing power for whoever owns that licence. The pool is small in profit terms (12 points, and it leaks) but it grows with the 10x compliant capacity the FY31 obligation requires. ROIC and cash conversion are null: the entry identifies the licensor structure but reports no equipment-maker margin or return. Switching is 4 because a licensed process is embedded in the plant design and in the BIS specification the plant is built to meet."
+    },
+    {
+      "node": "residue",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "Asphalt flux and fuel oil from the 10-20% of input that leaves as residue — 6 points of profit, small and local, but the entry calls it the difference between a viable and an unviable small plant. Priced as a commodity by-product, so pricing power 2 and barriers 2; pool growth 3 follows throughput rather than an independent driver. ROIC and cash conversion are null — the entry carries no evidence on either, and the whole point of this segment is that it rescues a marginal plant rather than earning a return of its own."
+    }
+  ]
 }
