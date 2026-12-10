@@ -1200,5 +1200,15 @@
   "scoreAsOf": "2026-12-01",
   "footnote": "Method: recursive BOM decomposition of the Indian heat-exchanger industry, breadth-first Phase 1, India localisation lens ON, NSE/BSE company map. Industry-level figures come from industry sources first — Dun & Bradstreet's commissioned Indian Heat Exchanger Industry assessment (August 2024), Grand View Research, MarketsandMarkets, ICRA room-AC volumes, CEPII BACI/UN Comtrade HS 841950 trade data, DPIIT/PIB PLI White Goods releases and the Union Budget customs notifications — with company filings used only for company-level facts. Scope boundaries are stated beside every market-size figure: the USD 1.45 bn (GVR) and USD 1.65 bn (M&M) series are wider than the USD 0.85–0.90 bn (MarkNtel, IMARC) series, so they are shown side by side and never added, averaged or CAGR-linked. Trade figures are customs value for HS 841950 (non-domestic heat exchange units) and exclude automotive radiators (HS 8708) and household units. Data labels: [REPORTED] directly reported by a named source and date, suffixed T1 (filings, official statistics), T2 (research houses, established media) or T3 (commentary); [CALCULATED] arithmetic shown; [DERIVED] logically derived; [INFERENCE] analytical inference; [UNAVAILABLE] no reliable figure. Every company in the map is listed on NSE, BSE or NSE Emerge as of 1 December 2026. Materiality floor: a node counts as direct or indirect exposure where it is at least ~5% of the listed entity's revenue or where a material committed capacity is disclosed; below that the company is marked conglomerate. Company-node exposures are [REPORTED] where a filing discloses the segment and [INFERENCE] where attribution is estimated. Correction carried forward from the 2022 policy record: the widely cited claim that India levies zero duty on copper tubes is stale — the current BCD is 7.5% on copper tubes and pipes against 5% on refined copper, so the inversion has narrowed, though FTA concessions still erode it. Nothing here is investment advice.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "data-centres-india",
+      "label": "Compute & Storage Infrastructure — Data Centres, Power Train & AI Compute — INDIA"
+    },
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — Air Separation, Specialty Gases & Cryogenic Distribution — INDIA"
+    }
+  ]
 }

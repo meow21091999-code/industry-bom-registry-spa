@@ -1244,6 +1244,14 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (specialty and rare gas demand across the component chain)"
+    },
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals — INDIA"
+    },
+    {
+      "slug": "semiconductor-gases-chemicals-india",
+      "label": "Semiconductor Gases & Wet Chemicals — INDIA"
     }
   ]
 }

@@ -1280,5 +1280,23 @@
     "slug": "machine-tools-india",
     "label": "Machine tools — India"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "gear-train-india",
+      "label": "Gear Train — INDIA (10 companies mapped in both)"
+    },
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals — INDIA"
+    },
+    {
+      "slug": "forgings-castings-india",
+      "label": "Forgings & castings — INDIA"
+    },
+    {
+      "slug": "magnet-line-equipment-india",
+      "label": "Magnet & Materials Process Equipment — INDIA"
+    }
+  ]
 }

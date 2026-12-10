@@ -1007,5 +1007,11 @@
       "slug": "6g-india",
       "label": "6G"
     }
+  ],
+  "related": [
+    {
+      "slug": "data-centres-india",
+      "label": "Compute & Storage Infrastructure — Data Centres, Power Train & AI Compute — INDIA"
+    }
   ]
 }

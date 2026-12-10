@@ -933,5 +933,11 @@
     "slug": "fertilisers-india",
     "label": "Fertilisers, Phosphoric Acid & Potash"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "gsfc-india",
+      "label": "GSFC — Integrated Fertiliser & Industrial Chemicals Complex — INDIA (8 companies mapped in both)"
+    }
+  ]
 }

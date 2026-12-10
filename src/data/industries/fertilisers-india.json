@@ -1421,5 +1421,11 @@
       "slug": "gsfc-india",
       "label": "GSFC — Integrated Fertiliser & Industrial Chemicals Complex"
     }
+  ],
+  "related": [
+    {
+      "slug": "green-hydrogen-electrolysers-india",
+      "label": "Green Hydrogen & Electrolysers — INDIA (8 companies mapped in both)"
+    }
   ]
 }

@@ -1478,6 +1478,18 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (ultra-high-purity nitrous oxide and ammonia for cell lines)"
+    },
+    {
+      "slug": "bess-india",
+      "label": "Battery Energy Storage Systems (BESS) — INDIA"
+    },
+    {
+      "slug": "green-hydrogen-electrolysers-india",
+      "label": "Green Hydrogen & Electrolysers — INDIA"
+    },
+    {
+      "slug": "pumped-hydro-storage-india",
+      "label": "Pumped Hydro Storage (PSP) — INDIA"
     }
   ],
   "valueCapture": [

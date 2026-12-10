@@ -1199,6 +1199,10 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (argon and nitrogen cover gas for sodium systems)"
+    },
+    {
+      "slug": "phwr-india",
+      "label": "PHWR — pressurised heavy water reactor — INDIA (5 node names in common)"
     }
   ]
 }

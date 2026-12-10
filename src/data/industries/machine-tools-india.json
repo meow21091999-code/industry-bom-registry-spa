@@ -1461,5 +1461,19 @@
       },
       "basis": "The smallest pool at 2% and the most under-monetised: spares and service were about 4.3% of Jyoti's FY26 revenue against about 45% at Makino India, on a 10-20 year installed base [REPORTED-T1]. Fragmented independent reconditioners keep barriers low (2), but retrofit and reconditioning are cash-billed against capital orders, so cash conversion is 4 [INFERENCE], and pool growth is 4 because the gap to international annuity ratios is the opportunity rather than a mature market. No capital-employed figure is carried, so ROIC is null."
     }
+  ],
+  "related": [
+    {
+      "slug": "gear-train-india",
+      "label": "Gear Train — INDIA (10 companies mapped in both)"
+    },
+    {
+      "slug": "data-centres-india",
+      "label": "Compute & Storage Infrastructure — Data Centres, Power Train & AI Compute — INDIA"
+    },
+    {
+      "slug": "magnet-line-equipment-india",
+      "label": "Magnet & Materials Process Equipment — INDIA"
+    }
   ]
 }

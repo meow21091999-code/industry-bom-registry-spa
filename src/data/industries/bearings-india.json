@@ -998,5 +998,11 @@
     "slug": "machine-tools-india",
     "label": "Machine tools — India"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "forgings-castings-india",
+      "label": "Forgings & castings — INDIA"
+    }
+  ]
 }

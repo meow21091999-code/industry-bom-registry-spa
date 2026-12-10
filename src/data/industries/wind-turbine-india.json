@@ -1371,5 +1371,11 @@
   "scoreAsOf": "2026-12-06",
   "footnote": "Scope: onshore and offshore wind-turbine manufacturing and services in India; utility-scale plus C&I. Company map universe: NSE/BSE listed only, all exposures including minor conglomerate segments; outside-universe players (Envision, Sany, Siemens Gamesa, Vestas, GE Vernova, Winergy/Flender, ZF, LM Wind Power, TPI) are context only and are not mapped to nodes. Industry-level figures come from MNRE/PIB/Lok Sabha, SECI auction results, IEA Wind and the CIIE-MNRE manufacturing white paper; company figures from FY26 filings and investor presentations. No company revenue was summed to derive an industry size. Coverage gaps in the listed universe: blades, gearboxes, pitch and yaw bearings, converters, NdFeB magnets, composites, wind-specific machinery, certification bodies and blade recycling have no listed Indian pure-play. Data labels: reported figures carry their source and date; derived orderings are marked as such.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "forgings-castings-india",
+      "label": "Forgings & castings — INDIA"
+    }
+  ]
 }

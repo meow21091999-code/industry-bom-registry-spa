@@ -1435,5 +1435,15 @@
     "slug": "fertilisers-india",
     "label": "Fertilisers, Phosphoric Acid & Potash"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "dap-npk-complex-india",
+      "label": "DAP & NPK Complex Fertilisers — INDIA (8 companies mapped in both)"
+    },
+    {
+      "slug": "green-hydrogen-electrolysers-india",
+      "label": "Green Hydrogen & Electrolysers — INDIA (9 companies mapped in both)"
+    }
+  ]
 }

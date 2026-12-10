@@ -696,5 +696,23 @@
     "risk": "Five independent risks stack: a Chinese equipment-licence regime suspended only to 10 January 2027; no BIS standard or lab scope, so no registration pathway; no domestic hard carbon; demand concentrated in one project (Reliance Jamnagar) whose sodium-ion chemistry is unconfirmed; and a technology with almost no operating history outside China, where the best-funded Western developer ceased operations in September 2025. 2, because resilience depends on decisions in Beijing and on one Indian conglomerate."
   },
   "scoreAsOf": "2026-12-02",
-  "footnote": "Phase 1 of a phased dissection, India scope, NSE/BSE universe. Data labels follow the house convention: [REPORTED-T1] regulatory, exchange and official statistics; [REPORTED-T2] established media, research houses and consultancies; [REPORTED-T3] market commentary and trade sources; [CALCULATED], [DERIVED], [INFERENCE], [UNAVAILABLE]. Industry-level figures come from industry sources — customs data, ministry releases, CEA and NITI Aayog, industry association and consultancy work — never from summing listed-company revenue. Value-pool shares are an [INFERENCE] of where operating profit accrues in a scaled domestic industry, not a measurement of today's Indian industry, which has no sodium-ion cell revenue at all; they are not additive to any market-size figure. The Na-ion market estimate quoted is scoped to electric three-wheeler traction packs only and is never added to India-wide lithium-ion or battery market figures, which have a different scope. No NSE/BSE-listed company is a sodium-ion pure-play; every company entry states its exposure type and materiality so that conglomerate optionality is not mistaken for an earnings exposure. No regulatory calendar is maintained on this page by design — dated decisions sit inside Watch items and the bottlenecks that depend on them."
+  "footnote": "Phase 1 of a phased dissection, India scope, NSE/BSE universe. Data labels follow the house convention: [REPORTED-T1] regulatory, exchange and official statistics; [REPORTED-T2] established media, research houses and consultancies; [REPORTED-T3] market commentary and trade sources; [CALCULATED], [DERIVED], [INFERENCE], [UNAVAILABLE]. Industry-level figures come from industry sources — customs data, ministry releases, CEA and NITI Aayog, industry association and consultancy work — never from summing listed-company revenue. Value-pool shares are an [INFERENCE] of where operating profit accrues in a scaled domestic industry, not a measurement of today's Indian industry, which has no sodium-ion cell revenue at all; they are not additive to any market-size figure. The Na-ion market estimate quoted is scoped to electric three-wheeler traction packs only and is never added to India-wide lithium-ion or battery market figures, which have a different scope. No NSE/BSE-listed company is a sodium-ion pure-play; every company entry states its exposure type and materiality so that conglomerate optionality is not mistaken for an earnings exposure. No regulatory calendar is maintained on this page by design — dated decisions sit inside Watch items and the bottlenecks that depend on them.",
+  "related": [
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals — INDIA"
+    },
+    {
+      "slug": "battery-recycling-india",
+      "label": "Battery Recycling — INDIA"
+    },
+    {
+      "slug": "bess-india",
+      "label": "Battery Energy Storage Systems (BESS) — INDIA"
+    },
+    {
+      "slug": "lfp-cathode-material-india",
+      "label": "LFP Cathode Active Material — INDIA"
+    }
+  ]
 }

@@ -1591,5 +1591,19 @@
   "scoreAsOf": "2026-11-29",
   "footnote": "Phase 1 of a phased dissection, breadth-first: Levels 0–2 in full with HIGH-priority nodes expanded. The target is the gear train as a machine sub-system, so the analysis covers both the sub-system's own BOM and the Indian industry that makes it. Industry-level figures come from industry sources first — Frost & Sullivan work prepared for the Bonfiglioli RHP, ACMA's FY26 performance review, NITI Aayog's wind manufacturing report, IMTMA and DGCI&S/UN Comtrade trade data — with company filings used only for company-level facts and, where explicitly framed as an industry estimate, as corroboration. Market-size figures with different scopes are shown side by side and never averaged: the industrial gearbox series covers units above 15 kNm, the gearmotor series below 15 kNm, and IMARC's India gear market covers all gears including automotive. Where a company figure appears (Elecon's 18.8% gear EBIT, Sona Comstar's 8.7% global share) it is labelled as a company disclosure, not an industry number. Figures dated CY2025 or FY26 are as reported at those dates; market shares move quarterly and should be re-checked before acting. All company-level investment implications are inference, not advice.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "cnc-machine-india",
+      "label": "CNC machines — India (10 companies mapped in both)"
+    },
+    {
+      "slug": "machine-tools-india",
+      "label": "Machine tools — India (10 companies mapped in both)"
+    },
+    {
+      "slug": "forgings-castings-india",
+      "label": "Forgings & castings — INDIA"
+    }
+  ]
 }

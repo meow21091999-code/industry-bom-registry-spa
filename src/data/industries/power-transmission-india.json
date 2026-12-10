@@ -1740,5 +1740,27 @@
       "slug": "speciality-steels-india",
       "label": "Electrical & speciality steels"
     }
+  ],
+  "related": [
+    {
+      "slug": "bess-india",
+      "label": "Battery Energy Storage Systems (BESS) — INDIA"
+    },
+    {
+      "slug": "data-centres-india",
+      "label": "Compute & Storage Infrastructure — Data Centres, Power Train & AI Compute — INDIA"
+    },
+    {
+      "slug": "green-hydrogen-electrolysers-india",
+      "label": "Green Hydrogen & Electrolysers — INDIA"
+    },
+    {
+      "slug": "industrial-gases-india",
+      "label": "Industrial Gases — Air Separation, Specialty Gases & Cryogenic Distribution — INDIA"
+    },
+    {
+      "slug": "pumped-hydro-storage-india",
+      "label": "Pumped Hydro Storage (PSP) — INDIA"
+    }
   ]
 }

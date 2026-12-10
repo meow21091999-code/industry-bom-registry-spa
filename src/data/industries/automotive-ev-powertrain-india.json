@@ -1770,5 +1770,15 @@
   "scoreAsOf": "2026-12-04",
   "footnote": "Phase 1 breadth-first dissection. Scope: India, NSE/BSE universe, India/localisation lens on, investment-research interest. Industry-level figures are taken from industry sources before company disclosures: ACMA Industry Performance Review FY2025-26 (7 July 2026), ACMA-McKinsey report (September 2025), BCG-ACMA 'Beyond Resilience' (September 2026), SIAM FY26 data, FADA FY26 retail data, IESA EV components report (July 2026), IEEFA 'Beyond battery packs' (June 2026), ICCT e-bus readiness (July 2026), Ministry of Heavy Industries Lok Sabha answers and PM E-DRIVE gazette notifications, PIB CAFE III notification (30 September 2026), MoRTH BS-VII draft (13 October 2026), Department of Commerce HS 85076000 trade data, and NSE index data (26 November – 3 December 2026). Company financials are FY26 reported figures from company releases and results coverage. Market sizes are nominal INR unless stated. Shares of industry operating profit in valuePools are analyst estimates derived from the component cost structure and are labelled accordingly; they are not reported statistics. Node-level localisation percentages are 2025 base-year estimates from IESA and IEEFA and will move.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "bess-india",
+      "label": "Battery Energy Storage Systems (BESS) — INDIA (4 companies mapped in both)"
+    },
+    {
+      "slug": "forgings-castings-india",
+      "label": "Forgings & castings — INDIA (9 companies mapped in both)"
+    }
+  ]
 }

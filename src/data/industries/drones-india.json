@@ -1109,5 +1109,15 @@
   "scoreAsOf": "2026-12-01",
   "footnote": "Analysis date 1 December 2026. Scope INDIA; listed universe NSE/BSE only, with unlisted and foreign players shown as context and never mixed into the matrix. Materiality floor: all exposures, including minor conglomerate segments, with [INFERENCE] labels where segment disclosure does not exist. Industry-level figures come from industry sources (CareEdge Advisory, Drone Federation of India, FICCI-EY, Exim Bank, PIB and ministry replies, DGCA), never from summing listed-company revenues. Market size is contested because scopes differ — Rs 4,500 crore, Rs 5,720 crore and Rs 12,000-14,000 crore estimates exist for the same industry and are shown side by side, never averaged. Company figures are from filings and press releases dated in the text. Labels: [REPORTED-T1] regulatory or official, [REPORTED-T2] established media or research house, [REPORTED-T3] trade or commentary, [CALCULATED], [DERIVED], [INFERENCE], [UNAVAILABLE], [CONFLICTING DATA], [LIVE] for facts that may move within weeks.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals — INDIA"
+    },
+    {
+      "slug": "ndfeb-magnets-india",
+      "label": "Sintered NdFeB Magnets — INDIA"
+    }
+  ]
 }

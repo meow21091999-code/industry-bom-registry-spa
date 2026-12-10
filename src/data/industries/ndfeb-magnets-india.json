@@ -468,6 +468,10 @@
     {
       "slug": "drones-india",
       "label": "Drones - India (a downstream consumer of NdFeB magnets in every brushless motor)"
+    },
+    {
+      "slug": "battery-recycling-india",
+      "label": "Battery Recycling — INDIA"
     }
   ]
 }

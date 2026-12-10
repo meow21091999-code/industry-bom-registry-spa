@@ -1150,6 +1150,22 @@
     {
       "slug": "data-centres-india",
       "label": "Data Centres — India (the other large buyer of on-site battery storage and of the same electrical equipment)"
+    },
+    {
+      "slug": "automotive-ev-powertrain-india",
+      "label": "Automotive & EV Powertrain — INDIA (4 companies mapped in both)"
+    },
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals — INDIA"
+    },
+    {
+      "slug": "battery-recycling-india",
+      "label": "Battery Recycling — INDIA"
+    },
+    {
+      "slug": "pumped-hydro-storage-india",
+      "label": "Pumped Hydro Storage (PSP) — INDIA"
     }
   ]
 }

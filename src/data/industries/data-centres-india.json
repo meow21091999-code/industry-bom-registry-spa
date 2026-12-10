@@ -2095,6 +2095,10 @@
     {
       "slug": "machine-tools-india",
       "label": "Machine Tools — India (the equipment that makes the equipment)"
+    },
+    {
+      "slug": "bess-india",
+      "label": "Battery Energy Storage Systems (BESS) — INDIA"
     }
   ]
 }

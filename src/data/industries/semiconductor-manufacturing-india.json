@@ -1042,6 +1042,22 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (the 46 process gases a fab consumes, 40 of them imported)"
+    },
+    {
+      "slug": "advanced-materials-critical-minerals-india",
+      "label": "Advanced Materials & Critical Minerals — INDIA"
+    },
+    {
+      "slug": "data-centres-india",
+      "label": "Compute & Storage Infrastructure — Data Centres, Power Train & AI Compute — INDIA"
+    },
+    {
+      "slug": "gallium-germanium-india",
+      "label": "Gallium & Germanium Recovery — INDIA"
+    },
+    {
+      "slug": "semiconductor-gases-chemicals-india",
+      "label": "Semiconductor Gases & Wet Chemicals — INDIA"
     }
   ]
 }

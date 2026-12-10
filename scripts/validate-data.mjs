@@ -174,6 +174,24 @@ for (let i = 0; i < sectorNames.length; i++) {
   }
 }
 
+// related[] is a sideways link: it must point at a written entry and be
+// symmetric, or one page shows a link the other does not return
+for (const ind of industries) {
+  for (const r of ind.related ?? []) {
+    if (!r.slug) errors.push(`${ind.slug}: related entry without a slug`)
+    else if (r.slug === ind.slug) errors.push(`${ind.slug}: related points at itself`)
+    else if (!slugs.has(r.slug)) errors.push(`${ind.slug}: related "${r.slug}" does not exist`)
+  }
+}
+for (const ind of industries) {
+  for (const r of ind.related ?? []) {
+    const other = industries.find((x) => x.slug === r.slug)
+    if (other && !(other.related ?? []).some((x) => x.slug === ind.slug)) {
+      errors.push(`${ind.slug} → ${r.slug}: related link is one-way (${r.slug} does not link back)`)
+    }
+  }
+}
+
 // cross-entry links
 for (const ind of industries) {
   if (ind.derived_from && !slugs.has(ind.derived_from.slug)) {
