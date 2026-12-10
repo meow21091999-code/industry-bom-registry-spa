@@ -932,45 +932,152 @@
   "valuePools": [
     {
       "name": "Routing, switching and data-centre fabric",
+      "node": "routing",
       "share": 26,
       "note": "Largest pool and largest leak. Cisco holds ~55% of India ethernet switches and 62-68% of routers; Nvidia now leads global DC ethernet revenue. Huawei and ZTE are excluded by trusted-source rules, so substitution flows to US and European brands rather than to Indian ones. [INFERENCE] on the profit share.",
       "leaks": true
     },
     {
       "name": "Optical transport, DWDM and transceivers",
+      "node": "transport",
       "share": 21,
       "note": "Tejas and STL build shelves; the coherent DSP, lasers and high-speed modules inside them are imported. Transceiver assembly begins in India only from FY27. [INFERENCE] on the share.",
       "leaks": true
     },
     {
       "name": "Optical fibre, cable and preform",
+      "node": "optical",
       "share": 20,
       "note": "The pool India genuinely owns: HFCL 34-43 mn fkm cable and 28-34 mn fkm fibre, STL ~50 mn fkm fibre and the only preform line, plus Birla Furukawa, Finolex, Vindhya and Paramount. Preform is the remaining imported slice. [INFERENCE] on the share.",
       "leaks": false
     },
     {
       "name": "Broadband access and CPE",
+      "node": "access",
       "share": 11,
       "note": "ONT, GPON, Wi-Fi and FWA now largely domestic — which is why margins are thin and competition is on price. Dixon's telecom segment went from ~₹700 cr to ₹5,000 cr in two years at EMS margins. [INFERENCE] on the share.",
       "leaks": false
     },
     {
       "name": "Network EPC, integration and O&M",
+      "node": "epc",
       "share": 10,
       "note": "BharatNet Phase-III DBOM contracts, BSNL rollout, DC fit-out. Indian contractors capture it, but it is working-capital-heavy and milestone-payment-exposed. [INFERENCE] on the share.",
       "leaks": false
     },
     {
       "name": "Structured copper cabling and connectivity",
+      "node": "cabling",
       "share": 8,
       "note": "Polycab, Finolex, KEI, Paramount, Birla Cable. Domestic and competitive; high-density optical connectivity (MPO/MTP, VSFF) is still imported from CommScope, Corning and Panduit. [INFERENCE] on the share.",
       "leaks": false
     },
     {
       "name": "Test, certification and aftermarket",
+      "node": "test",
       "share": 4,
       "note": "MTCTE certification, field metrology, RMA and repair. Small but gated and recurring; instruments themselves are imported. [INFERENCE] on the share.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "routing",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "The largest pool at 26% and the largest leak: Cisco holds ~55% of India ethernet switches and 62-68% of routers, Huawei and ZTE are excluded by trusted-source rules, and Nvidia now leads global data-centre ethernet revenue [REPORTED]. pricing_power 5, barriers 5 and switching 5 on that installed base plus the switch ASIC underneath it — Broadcom holds ~70-80% of merchant switch silicon, so even a domestically box-built switch is built around imported silicon [REPORTED]. bottleneck 5: the node and its silicon are both flagged. pool_growth 4 on India's data-centre build from 1.79 GW to 5.6-7.5 GW by 2030. roic and cash_conversion left null — the pool's economics sit with global OEMs that do not disclose an India segment, so no return or cash-cycle figure exists to score."
+    },
+    {
+      "node": "transport",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 1,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "21% of operating profit: Tejas and STL build the shelves, while the coherent DSP, lasers and high-speed modules inside them are imported and Indian transceiver assembly begins only from FY27 [REPORTED]. pricing_power 2 and roic 1 on Tejas Networks' FY26 — Rs 1,103 crore of revenue against a Rs 909 crore loss and a Rs 1,514 crore order book [REPORTED]: the domestic shelf-builder competes with Ciena, Nokia, Infinera and Cisco on a product whose value content it does not own. barriers 4 and switching 4 on carrier qualification and network-integration lock-in. bottleneck 4 — the node is flagged, and the coherent DSP inside it is the harder constraint. cash_conversion left null — no cash-cycle figure for the transport line."
+    },
+    {
+      "node": "optical",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "20% of operating profit and the pool India genuinely owns: HFCL at 34-43 mn fkm of cable and 28-34 mn fkm of fibre, STL at ~50 mn fkm with the only preform line, plus Birla Furukawa, Finolex, Vindhya and Paramount [REPORTED]. pricing_power 2 — global fibre is ~60% Chinese and anti-dumping on fibre, not brand, is what prices imports out, while domestic cable is fragmented [REPORTED]. barriers 3, not 4, because the barrier sits one node up: ~53% of silica preform is imported, with germanium tetrachloride, silicon tetrachloride and liquid helium 100% imported [REPORTED]. switching 2 — fibre is a qualified but substitutable commodity. roic and cash_conversion left null — the entry gives revenue (STL's Rs 4,486 crore optical networking in FY26, +20%) but no margin, return or cash cycle for the fibre business."
+    },
+    {
+      "node": "access",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "11% of operating profit and largely domestic, which is exactly why margins are thin: near self-reliance in GPON ONT and CPE is reported, with access chipsets still imported [REPORTED]. pricing_power 1 and switching 1 — Dixon, Syrma, ITI and HFCL compete with unlisted VVDN and GX and with Chinese brands on price. roic 2 on Syrma's FY26 Rs 4,819 crore of revenue at a 7.1% operating margin [REPORTED] — an EMS return on a commoditised box. barriers 2: SMT capacity and ECMS/PLI eligibility, not technology. pool_growth 4 — Dixon's telecom segment went from ~Rs 700 crore to Rs 5,000 crore in two years, guided to Rs 7,500-8,000 crore in FY27 [REPORTED]. bottleneck 1 — not flagged. cash_conversion left null — no working-capital figure for the access line."
+    },
+    {
+      "node": "epc",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 1,
+        "switching": 2
+      },
+      "basis": "10% of operating profit on the DBOM contracts behind BharatNet Phase-III and BSNL's rural rollout, with 16 Phase-III packages spread across a dozen bidders [REPORTED]. pricing_power 2 and barriers 2: fragmented but project-concentrated, won on price and balance-sheet capacity. cash_conversion 1 — the pool is working-capital-heavy and milestone-payment-exposed, the entry's own characterisation [REPORTED]. roic left null — ITI and Vindhya report consolidated numbers, not EPC-segment returns. pool_growth 4 on the BharatNet and BSNL pipeline; bottleneck 2, since the node is not flagged."
+    },
+    {
+      "node": "cabling",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 4,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "8% of operating profit: copper LAN cable is domestic and competitive — Polycab, Finolex, KEI, Paramount and Birla Cable — while high-density optical connectivity (MPO/MTP, VSFF) is imported from CommScope, Corning and Panduit [REPORTED]. roic 4 and cash_conversion 3 on Polycab's FY26 wires-and-cables business: Rs 25,179 crore of revenue at 13.8% EBIT and ~30-31% organised share [REPORTED] — a high-return, cash-generative cable franchise. pricing_power 2 and barriers 2 because copper drawing and jacketing are replicable; switching 2 as cable is specified by category, not brand. bottleneck 1 — not flagged."
+    },
+    {
+      "node": "test",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The smallest pool at 4% of operating profit, but a legal gate: MTCTE certification under TEC Essential Requirements and ITSAR security testing are required to sell any notified product in India [REPORTED]. pricing_power 4 and barriers 4 on that statutory position and a limited set of TEC-designated conformity-assessment bodies; the instruments themselves (VNA, BERT, spectrum analysers) are imported from Keysight, Anritsu, Spirent and Rohde & Schwarz, which caps the capital return. bottleneck 4 — the node is flagged as a gating step. pool_growth 3: recurring and gated, but sized by the number of notified products. roic and cash_conversion left null — no lab-level financials in the entry."
     }
   ],
   "scores": {

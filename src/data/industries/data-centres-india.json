@@ -1996,57 +1996,209 @@
   "valuePools": [
     {
       "name": "Colocation & built-to-suit rent",
+      "node": "colo",
       "share": 26,
-      "note": "The largest pool by operating profit: 75-80% segment EBITDA margins before depreciation. But it is the most leveraged layer in the industry (4.6-4.7×), the returns arrive after a three-year build, and foreign-owned platforms take a large share of the rent.",
-      "leaks": false
+      "leaks": false,
+      "note": "The largest pool by operating profit: 75-80% segment EBITDA margins before depreciation. But it is the most leveraged layer in the industry (4.6-4.7×), the returns arrive after a three-year build, and foreign-owned platforms take a large share of the rent."
     },
     {
-      "name": "Electrical train: transformers, switchgear, UPS, gensets, cables",
-      "share": 22,
-      "note": "The largest pool that stays domestic, and the one where India has genuinely global manufacturers. UPS and HV GIS are the imported parts of an otherwise localised package.",
-      "leaks": false
+      "name": "Power transformers",
+      "node": "transformers",
+      "share": 3,
+      "leaks": false,
+      "note": "Split out of the electrical train at its ~5% share of capex: small in profit, decisive in timing, since 66-220 kV units at 25 MVA and above run 12-24 months. Hitachi Energy, T&R, CG Power, Voltamp and Siemens serve it domestically; the test capacity and CRGO steel behind it are the gap. [INFERENCE] on the profit share."
+    },
+    {
+      "name": "MV/LV and HV switchgear",
+      "node": "switchgear",
+      "share": 3,
+      "leaks": false,
+      "note": "Split out at its ~6% share of capex. LV/MV is domestic and fast (ABB, Schneider, Siemens, L&T); HV GIS above 66 kV is largely imported at 12-20 months, so part of this pool leaks. [INFERENCE] on the profit share."
+    },
+    {
+      "name": "UPS, batteries and critical power",
+      "node": "ups",
+      "share": 7,
+      "leaks": false,
+      "note": "Split out at its ~15% share of capex — the largest single electrical sub-pool. UPS systems are assembled in India and VRLA batteries are domestic; the lithium cell underneath is imported. The top three hold 65-70% of critical power. [INFERENCE] on the profit share."
+    },
+    {
+      "name": "Diesel and gas generator sets",
+      "share": 5,
+      "leaks": false,
+      "note": "Split out at its ~9% share of capex. The most localised electrical node at the 60-litre engine size India actually buys, and highly concentrated: Cummins holds the majority of data-centre gensets with Kirloskar Oil Engines the credible second. [INFERENCE] on the profit share."
+    },
+    {
+      "name": "LV/MV/EHV cables, busway and wiring",
+      "share": 4,
+      "leaks": false,
+      "note": "Split out at its 8-10% share of capex — higher than ordinary infrastructure because N+1 redundancy doubles the runs. The most localised node in the build: Polycab, KEI, Finolex, Apar and RR Kabel, with only some EHV and specialty items imported. [INFERENCE] on the profit share."
     },
     {
       "name": "Compute hardware: GPUs, servers, memory",
+      "node": "gpu",
       "share": 14,
-      "note": "The biggest pool by revenue and the smallest by domestic capture — the margin leaves the country with the accelerator. Domestic value is confined to assembly and integration.",
-      "leaks": true
+      "leaks": true,
+      "note": "The biggest pool by revenue and the smallest by domestic capture — the margin leaves the country with the accelerator. Domestic value is confined to assembly and integration."
     },
     {
-      "name": "Cooling & mechanical",
-      "share": 10,
-      "note": "Second-largest equipment pool at 15-20% of capex. Chillers, cooling towers and MEP execution are domestic; precision cooling and nearly all liquid cooling are imported.",
-      "leaks": true
+      "name": "Chillers, CRAH/CRAC and cooling towers",
+      "node": "chillers",
+      "share": 7,
+      "leaks": true,
+      "note": "Split out of the 10% cooling pool. Water-cooled centrifugal and screw chillers and cooling towers are domestic (Blue Star, Voltas, Thermax); precision CRAH/CRAC is dominated by imported brands assembled here, so part of the pool leaks. [INFERENCE] on the profit share."
+    },
+    {
+      "name": "Liquid cooling: CDUs, cold plates and immersion",
+      "node": "liquidcool",
+      "share": 3,
+      "leaks": true,
+      "note": "Split out of the 10% cooling pool. The fastest-moving technology node and the one with the least Indian manufacturing — almost entirely imported, with domestic CDU lines only now starting. [INFERENCE] on the profit share."
+    },
+    {
+      "name": "Construction, civil & fit-out EPC",
+      "node": "epc",
+      "share": 8,
+      "leaks": false,
+      "note": "20-28% of capex at 6-9% EPC margins — a large revenue pool with a contractor's return. Almost entirely domestic, including design at the smaller end."
     },
     {
       "name": "Connectivity, fibre & data-centre interconnect",
       "share": 8,
-      "note": "DCI is a USD 1 bn+ market by 2030 on Tata Communications' estimate, and it is served domestically by fibre makers, an optical OEM and the carriers that own the landing stations.",
-      "leaks": false
-    },
-    {
-      "name": "Construction, civil & fit-out EPC",
-      "share": 8,
-      "note": "20-28% of capex at 6-9% EPC margins — a large revenue pool with a contractor's return. Almost entirely domestic, including design at the smaller end.",
-      "leaks": false
+      "leaks": false,
+      "note": "DCI is a USD 1 bn+ market by 2030 on Tata Communications' estimate, and it is served domestically by fibre makers, an optical OEM and the carriers that own the landing stations."
     },
     {
       "name": "Cloud & GPU-as-a-service",
       "share": 6,
-      "note": "The highest-value-add layer and currently the worst-performing: E2E Networks earned Rs 126 crore of EBITDA on Rs 246 crore of revenue in FY26 and still lost Rs 16 crore after depreciation on imported GPUs.",
-      "leaks": false
+      "leaks": false,
+      "note": "The highest-value-add layer and currently the worst-performing: E2E Networks earned Rs 126 crore of EBITDA on Rs 246 crore of revenue in FY26 and still lost Rs 16 crore after depreciation on imported GPUs."
     },
     {
       "name": "O&M, spares, commissioning & refresh",
       "share": 4,
-      "note": "The recurring pool that grows with the installed base. Under-modelled by most analysts because it never appears in a capex table, and it recurs roughly every three to four years on the compute side.",
-      "leaks": false
+      "leaks": false,
+      "note": "The recurring pool that grows with the installed base. Under-modelled by most analysts because it never appears in a capex table, and it recurs roughly every three to four years on the compute side."
     },
     {
       "name": "Land & real-estate value capture",
       "share": 2,
-      "note": "Anant Raj is the clearest case of a landowner converting cheap land into a data-centre rent roll; the pool is small in operating-profit terms but it is where the entry barrier is lowest.",
-      "leaks": false
+      "leaks": false,
+      "note": "Anant Raj is the clearest case of a landowner converting cheap land into a data-centre rent roll; the pool is small in operating-profit terms but it is where the entry barrier is lowest."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "colo",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "The largest pool at 26% of industry operating profit [INFERENCE] and the highest gross margin in the chain — 75-80% segment EBITDA before depreciation at Anant Raj, with Techno Electric targeting ~80% [REPORTED]. pool_growth 5 on capacity running from 1.25 GW FY25 to 2.3-2.5 GW FY28 at ~30%/yr revenue CAGR [REPORTED]. roic 2 and cash_conversion 2 because the return arrives after a three-year build and the layer is levered 4.6-4.7×, with L&T guiding only 13-14% at optimal occupancy and Techno 15.5% IRR [REPORTED]. pricing_power 3: rent is ~USD 88/kW/month with pre-leasing doubling to 1.15 GW, but 33 operators compete [REPORTED]. bottleneck 2 — the node is not the constraint, power is. barriers 3 on capital, land and a power connection rather than technology."
+    },
+    {
+      "node": "transformers",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "About 5% of capex and 3% of operating profit after the split [INFERENCE] — small in share, decisive in timing: 66-220 kV units at 25 MVA and above run 12-24 months and the node is one of the two named bottlenecks. pricing_power 4 and switching 4 rest on that queue: T&R is deliberately moderating new orders to protect an 18-24 month delivery schedule, holding a Rs 5,000 crore order book on Rs 2,509 crore of FY26 revenue [REPORTED]. roic 3 on T&R's FY26 EBITDA of Rs 444 crore (17.7%) and PAT of Rs 272 crore (10.8%) [CALCULATED]. barriers 4 because the oligopoly is five deep and CRGO steel is imported until JSW's Nashik line ramps around FY2028 [REPORTED]. cash_conversion left null — the entry carries no receivables or cash-cycle figure for transformer makers."
+    },
+    {
+      "node": "switchgear",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "About 6% of capex and 3% of operating profit [INFERENCE]: LV/MV is domestic and fast while HV GIS above 66 kV is largely imported at 12-20 months, which is why the largest campuses order switchgear before breaking ground [REPORTED]. pricing_power 3 — an oligopoly of ABB, Schneider, Siemens, L&T and Hitachi Energy, but the LV/MV end is genuinely competitive and price-visible. barriers 4 and switching 4 on HV GIS specification and type-testing. roic and cash_conversion left null — the entry gives order-book exposure (data centres ~a fifth of ABB India's Rs 12,927 crore book) but no segment margin or cash-cycle figure."
+    },
+    {
+      "node": "ups",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The largest single electrical sub-pool at ~15% of capex and 7% of operating profit [INFERENCE]. pricing_power 3 — the top three hold 65-70% of critical power, but assembly is competitive and the lithium cell under the UPS is imported [REPORTED]. barriers 3 for the same reason: domestic assembly is strong, the cell is not. bottleneck 2 — the node is not flagged; the constraint sits upstream in HV equipment and cells. roic and cash_conversion left null — the entry carries no UPS-maker segment financials."
+    },
+    {
+      "node": "gpu",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "14% of operating profit and the largest pool by revenue, with essentially none of it captured domestically — ~70% of a high-end AI hall's capex, rising to ~90% of recurring spend as accelerators are replaced every three to four years [REPORTED]. pricing_power 5 and barriers 5 on Nvidia's effective monopoly, US export controls, and India having no accelerator programme and no announced plan for one; the bottleneck is classed STRUCTURAL [REPORTED]. switching 5 because no substitution path exists at any capital scale available domestically. roic and cash_conversion left null — the entry carries no vendor return or cash-cycle figure, and importing the vendor's global financials would not describe this pool."
+    },
+    {
+      "node": "chillers",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "7% of operating profit after the cooling split [INFERENCE], inside a cooling package that is 15-20% of capex. pricing_power 3: precision CRAH/CRAC is dominated by Vertiv, Schneider, Stulz, Johnson Controls and Trane, while Indian firms compete on chillers and cooling towers [REPORTED]. barriers 3 — chiller manufacture is accessible (Blue Star, Voltas, Thermax) and cooling towers are almost entirely domestic. bottleneck 3: chillers above 500 TR take 6-10 months and the node is bottleneck-flagged, but it is the cooling item with the most domestic capacity. roic and cash_conversion left null — no segment return or cash-cycle data in the entry."
+    },
+    {
+      "node": "liquidcool",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "3% of operating profit today [INFERENCE] — small now, and the fastest-moving node in the industry: the only way to run 100 kW-plus racks, with density moving past 30 kW toward 100 kW [REPORTED]. pricing_power 4 and barriers 4 on an emerging oligopoly (Vertiv, Motivair/Schneider, Boyd, CoolIT) and almost no Indian manufacturing — domestic CDU lines are only now starting, with Blue Star guiding commercial readiness in about 12 months and Aeroflex building skids under a five-year exclusive Indian contract [REPORTED]. bottleneck 5 as the node with the least Indian manufacturing. roic and cash_conversion left null — the domestic business is pre-revenue on this node."
+    },
+    {
+      "node": "epc",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "8% of operating profit on 20-28% of capex, at 6-9% EPC margins — a large revenue pool on a contractor's return [REPORTED]. pricing_power 2 and roic 2 on those margins, with three large players plus international design firms chasing the same packages. barriers 3, not 1, because few Indian designers carry deep AI-hall design capability and design is the imported part [REPORTED]. bottleneck 2 — the node is not flagged, though EPC capacity sets delivery dates. switching 2: each project is re-tendered. cash_conversion left null — the entry carries no working-capital figure for the EPC line."
     }
   ],
   "scores": {

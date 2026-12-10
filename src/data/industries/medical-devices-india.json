@@ -896,33 +896,38 @@
   "valuePools": [
     {
       "name": "Implants — orthopaedic and cardiac, including exports",
+      "node": "impl",
       "share": 22,
-      "leaks": false,
-      "note": "The pool India has actually captured. Orthopaedic and cardiac implants were US$2.4-2.7 bn in FY24 including exports, heading to US$4.5-5.0 bn by FY28; domestic makers grew 28% a year (37% in exports) against 12% for MNCs. Margins are real because the product is regulated, surgeon-influenced and price-capped only at the knee. Meril's FY26 mix — 47% cardiac, 36% orthopaedic, 61% of sales exported — is the shape of a value-capturing Indian medtech business."
+      "note": "The pool India has actually captured. Orthopaedic and cardiac implants were US$2.4-2.7 bn in FY24 including exports, heading to US$4.5-5.0 bn by FY28; domestic makers grew 28% a year (37% in exports) against 12% for MNCs. Margins are real because the product is regulated, surgeon-influenced and price-capped only at the knee. Meril's FY26 mix — 47% cardiac, 36% orthopaedic, 61% of sales exported — is the shape of a value-capturing Indian medtech business.",
+      "leaks": false
     },
     {
       "name": "Imaging equipment and its service annuity",
+      "node": "img",
       "share": 20,
-      "leaks": true,
-      "note": "The largest pool India does not capture. Five companies hold 98% of CT sales and over 91% of MRI revenue, and the tube, detector, generator and magnet behind them are imported too — so the pool leaks twice, once on the box and again on every replacement part for a decade. Indian assembly adds cabinet, harness and integration, which the Department of Pharmaceuticals has itself characterised as assembly-line value."
+      "note": "The largest pool India does not capture. Five companies hold 98% of CT sales and over 91% of MRI revenue, and the tube, detector, generator and magnet behind them are imported too — so the pool leaks twice, once on the box and again on every replacement part for a decade. Indian assembly adds cabinet, harness and integration, which the Department of Pharmaceuticals has itself characterised as assembly-line value.",
+      "leaks": true
     },
     {
       "name": "IVD reagents and consumables",
+      "node": "ivd",
       "share": 16,
-      "leaks": false,
-      "note": "The best recurring economics in the sector: reagents are 65-70% of IVD revenue and 75-80% of the cost of a test, so an installed analyser base is an annuity. Partly captured — Molbio, Transasia, Agappe and J Mitra hold real domestic share in reagents and point-of-care — but the antibodies and enzymes under them leak abroad, which is why this pool sits at 16 rather than higher."
+      "note": "The best recurring economics in the sector: reagents are 65-70% of IVD revenue and 75-80% of the cost of a test, so an installed analyser base is an annuity. Partly captured — Molbio, Transasia, Agappe and J Mitra hold real domestic share in reagents and point-of-care — but the antibodies and enzymes under them leak abroad, which is why this pool sits at 16 rather than higher.",
+      "leaks": false
     },
     {
       "name": "Consumables and disposables",
+      "node": "cons",
       "share": 14,
-      "leaks": false,
-      "note": "Volume, not margin. India exports US$1,863 mn of consumables (46% of the device export basket) and supplies about 10% of the US disposables market against China's 20%. The February 2026 tariff reset — 18% on Indian goods against 30-34% on Chinese — is worth roughly 12 percentage points of landed cost in a category where 2% decides a tender. Thin, competitive, and entirely dependent on export market access."
+      "note": "Volume, not margin. India exports US$1,863 mn of consumables (46% of the device export basket) and supplies about 10% of the US disposables market against China's 20%. The February 2026 tariff reset — 18% on Indian goods against 30-34% on Chinese — is worth roughly 12 percentage points of landed cost in a category where 2% decides a tender. Thin, competitive, and entirely dependent on export market access.",
+      "leaks": false
     },
     {
       "name": "Electromedical, monitoring and critical care",
+      "node": "em",
       "share": 10,
-      "leaks": false,
-      "note": "US$1,483 mn of exports in FY25, a third of the basket, built on domestic assembly of monitors, ventilators and dialysis machines. Value is partly captured, but the sensors, pumps, valves and PCBA inside are imported, so the pool is assembly margin plus service rather than product margin."
+      "note": "US$1,483 mn of exports in FY25, a third of the basket, built on domestic assembly of monitors, ventilators and dialysis machines. Value is partly captured, but the sensors, pumps, valves and PCBA inside are imported, so the pool is assembly margin plus service rather than product margin.",
+      "leaks": false
     },
     {
       "name": "Distribution, channel and financing",
@@ -932,15 +937,117 @@
     },
     {
       "name": "Aftermarket — service, spares and calibration",
+      "node": "aft",
       "share": 6,
-      "leaks": true,
-      "note": "The most defensible pool and almost entirely OEM-captured: an installed CT or MRI earns its maker more in tubes, detectors and service over ten years than in the sale. India has no independent service industry of scale, and CDSCO's January 2025 prohibition on importing refurbished devices closed the low-cost route into the same annuity."
+      "note": "The most defensible pool and almost entirely OEM-captured: an installed CT or MRI earns its maker more in tubes, detectors and service over ten years than in the sale. India has no independent service industry of scale, and CDSCO's January 2025 prohibition on importing refurbished devices closed the low-cost route into the same annuity.",
+      "leaks": true
     },
     {
       "name": "Sterilisation, testing and contract manufacturing services",
+      "node": "ster",
       "share": 4,
-      "leaks": false,
-      "note": "Small, capacity-constrained, unlisted and subsidised at the cluster level by the parks scheme. Recurring revenue with no device liability and no brand requirement — the profile of a services pool that has not yet been consolidated."
+      "note": "Small, capacity-constrained, unlisted and subsidised at the cluster level by the parks scheme. Recurring revenue with no device liability and no brand requirement — the profile of a services pool that has not yet been consolidated.",
+      "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "impl",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "The largest pool at 22% of operating profit and the one India has captured: orthopaedic and cardiac implants were US$2.4-2.7 bn in FY24 including exports, heading to US$4.5-5.0 bn by FY28, with domestic makers growing 28% a year against 12% for the multinationals [REPORTED]. pricing_power 4 and switching 4 because the product is regulated, surgeon-influenced and price-capped only at the knee [REPORTED]. roic 3 on Sahajanand's FY26 EBITDA margin of about 14% — Rs 69 crore of PAT on Rs 1,210 crore of revenue [REPORTED] — a real but not exceptional return. barriers 4: implant-grade CoCr and UHMWPE and mill-certified bar are still imported, so the metallurgy below is the next entrant's real hurdle. bottleneck 2 — the node is not flagged; the components under it are. cash_conversion left null — the entry carries no receivables or cash-cycle figure for the implant makers."
+    },
+    {
+      "node": "img",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": 2,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 3,
+        "cash_conversion": 2,
+        "switching": 5
+      },
+      "basis": "20% of operating profit and the largest pool India does not capture: a Rs 20,968 crore market growing 9.8% a year, about 80% imported, with five companies holding 98% of CT sales and over 91% of MRI revenue [REPORTED]. pricing_power 5 and barriers 5 on that oligopoly plus the tube, detector, magnet and generator behind it — all imported, so the pool leaks twice, once on the box and again on every replacement part for a decade [REPORTED]. roic 2 and cash_conversion 2 on the only disclosed Indian data point: Fischer Medical, the sole listed MRI assembler, earns Rs 31 crore of PAT on Rs 308 crore of revenue with 342 debtor days and negative operating cash flow [REPORTED]. switching 5 on the ten-year service annuity. pool_growth 3, below the implant pool, on a 9.8% market CAGR."
+    },
+    {
+      "node": "ivd",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "16% of operating profit and the best recurring economics in the sector: reagents are 65-70% of IVD revenue and 75-80% of the cost of a test, so an installed analyser base is an annuity [REPORTED]. roic 4 and cash_conversion 4 on Molbio's disclosed numbers — Rs 138.5 crore of PAT on Rs 1,020 crore of FY25 revenue (13.6% net), with FY26 revenue at Rs 1,446 crore [REPORTED]. switching 5 and pricing_power 4 on the closed-reagent model: once the analyser is installed, the reagent is specified. barriers 4, not 5, because Transasia, Agappe, Molbio and J Mitra already hold real reagent and point-of-care share — the antibodies and enzymes beneath them are what leaks. bottleneck 3 on that upstream chemistry."
+    },
+    {
+      "node": "cons",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 1,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "14% of operating profit on volume, not margin: India exports US$1,863 mn of consumables, 46% of the device export basket, and supplies about 10% of the US disposables market against China's 20% [REPORTED]. pricing_power 1 and switching 1 — hundreds of licensed plants, tender-driven, and the February 2026 tariff reset (18% on Indian goods against 30-34% on Chinese) is worth roughly 12 points of landed cost in a category where 2% decides a tender [REPORTED]. barriers 1: polymer granules and labour are effectively the whole input. bottleneck 1 — not flagged. roic and cash_conversion left null — the entry names Poly Medicure's scale (Rs 1,662 crore FY26 revenue, 15 plants, 125+ countries) but discloses no margin, return or cash cycle, so scoring either would be a guess."
+    },
+    {
+      "node": "em",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "10% of operating profit on US$1,483 mn of electromedical exports in FY25, a third of the basket [REPORTED] — but assembly margin plus service rather than product margin, since the sensors, pumps, valves and PCBA inside are imported. pricing_power 2 and barriers 2: global OEMs sit at the top and Indian assemblers compete below them, with the differentiated content imported. pool_growth 3 reflects export momentum rather than domestic pricing. bottleneck 1 — not flagged. roic and cash_conversion left null — the entry names no listed electromedical pure-play with disclosed segment returns."
+    },
+    {
+      "node": "aft",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "6% of operating profit and the most defensible pool in the sector: an installed CT or MRI earns its maker more in tubes, detectors and service over ten years than in the sale, and CDSCO's January 2025 ban on importing refurbished devices closed the low-cost route into that annuity [REPORTED]. pricing_power 5, barriers 5 and switching 5 all rest on that OEM capture — there is no independent service industry of scale in India, and spares are OEM-sourced. bottleneck 3: the X-ray tube is the single most replaced part in an imaging fleet. op_share only 2 because the pool is small today. roic and cash_conversion left null — no service-business financials in the entry."
+    },
+    {
+      "node": "ster",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The smallest pool at 4% of operating profit, but recurring, capacity-constrained, largely unlisted and subsidised at cluster level by the parks scheme [REPORTED]. bottleneck 4: EO and gamma chambers are a shared queue every new plant joins, the equipment and the Co-60 source are imported, and the node is bottleneck-flagged [REPORTED]. barriers 3 on licensing and capital rather than technology; pricing_power 3 because a queue supports price while the parks scheme funding common facilities caps it. roic and cash_conversion left null — the pool is mostly unlisted and the entry carries no financials for it."
     }
   ],
   "scores": {
