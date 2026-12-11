@@ -980,6 +980,10 @@
     {
       "slug": "led-lighting-india",
       "label": "LED Lighting — India (resistors sit in every driver and control circuit)"
+    },
+    {
+      "slug": "capacitor-india",
+      "label": "Capacitors — India (sister passive; shares buyers and the same import deficit)"
     }
   ]
 }
