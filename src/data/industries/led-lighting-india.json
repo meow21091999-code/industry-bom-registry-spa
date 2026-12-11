@@ -1247,6 +1247,10 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (industrial and specialty gases used in lamp and die assembly)"
+    },
+    {
+      "slug": "resistors-india",
+      "label": "Resistors — India (the passives that set current in every LED driver)"
     }
   ]
 }

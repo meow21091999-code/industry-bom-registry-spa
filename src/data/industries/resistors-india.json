@@ -1,0 +1,985 @@
+{
+  "slug": "resistors-india",
+  "title": "Resistors — India",
+  "sector": "Electronics & semiconductors",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-11",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research (company mapping)",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India imports about US$480 mn of resistors a year (HS 8533, CY2025) and makes very little of them: domestic chip-resistor lines meet perhaps a fifth to a quarter of demand, and every one of them prints resistive paste onto alumina substrates bought from Japan, Germany and China. This is the highest-volume, lowest-value node in the electronics bill of materials — a 0603 chip resistor sells for about a tenth of a cent — so the money sits not in assembly but in three upstream chokepoints: ruthenium, a South African platinum-group by-product consumed by essentially every thick-film resistor made; the resistor paste formulated from it; and the 96% alumina substrate. India's one genuinely competitive position is current-sense metal-strip shunts, where Shivalik Bimetal Controls is a global electron-beam-welded supplier riding EV battery-management demand and the 14.6 crore smart meters still to be installed under RDSS. The cycle has turned: after two years of glut, chip-resistor prices rose 15-20% in February 2026 and were up about 24% year on year by Q3 2026.",
+  "metrics": [
+    {
+      "val": "US$481.5 mn",
+      "label": "INDIA RESISTOR IMPORTS · HS 8533 · CY2025",
+      "sub": "against US$58.1 mn exported · net deficit US$423 mn · China 51.6% of imports",
+      "tone": "gold",
+      "bullets": [
+        "UN Comtrade customs data for calendar 2025: imports US$481.54 mn, up 15.8% on US$415.66 mn in 2024; exports US$58.10 mn, up 23.5% on US$47.03 mn. [REPORTED-T2] as compiled in the Corplox India HS 8533 trade report, published September 2026.",
+        "Scope boundary: HS 8533 covers all electrical resistors including rheostats and potentiometers but excluding heating resistors. It is a trade measure, not a market size — it excludes domestically produced resistors and does not capture resistors imported inside populated boards.",
+        "Product split: variable resistors 45.2% (US$217.8 mn), other fixed ≤20 W 20.7% (US$99.7 mn), other fixed >20 W 15.9% (US$76.5 mn), fixed carbon 13.1% (US$63.2 mn), resistor parts 1.9% (US$9.0 mn), wirewound variable 3.2% (US$15.3 mn).",
+        "Origin: China US$248.7 mn (51.6%), Japan US$53.4 mn (11.1%), South Korea US$35.0 mn (7.3%), Germany US$16.8 mn, Thailand US$14.8 mn, Singapore US$13.9 mn, USA US$13.4 mn, Malaysia US$10.0 mn, Czechia US$7.6 mn. [REPORTED-T2]"
+      ]
+    },
+    {
+      "val": "~20–25%",
+      "label": "SHARE OF INDIA'S CHIP-RESISTOR DEMAND MADE DOMESTICALLY",
+      "sub": "balance imported · substrates and ruthenium paste almost entirely imported",
+      "tone": "high",
+      "bullets": [
+        "IndexBox's India chip-resistor study puts local fabrication at under 20-25% of consumption, concentrated in thick-film assembly: imported ceramic substrates and conductive paste, then local screen printing, laser trimming and termination plating. [REPORTED-T3] — a market-research estimate; no official Indian production series exists for this product.",
+        "It is consistent with the trade data: imports of a component this cheap grew 15.8% in a year when Indian electronics assembly grew faster, which would be hard if domestic output were meeting a large share of demand.",
+        "The same study reports 3-5 new chip-resistor assembly lines announced or commissioning as of 2025, targeting standard 0603/0805/1206 sizes, and an import share falling from roughly 80% toward 65-70% by 2030. [REPORTED-T3]"
+      ]
+    },
+    {
+      "val": "+24% YoY",
+      "label": "CHIP-RESISTOR PRICE INDEX · Q3 2026",
+      "sub": "after a 15–20% increase from 1 Feb 2026 · November +6.99% month on month · availability 87.6%",
+      "tone": "default",
+      "bullets": [
+        "Epignosis Insights' Asia passive-components price index (Q3 2025 = 100) puts chip resistors at 124 in Q3 2026, +3.3% QoQ and +24% YoY, after Yageo and other Taiwanese suppliers raised prices roughly 15-20% from 1 February 2026. [REPORTED-T3]",
+        "Lytica's November 2026 component index shows resistor prices +6.99% month on month — the sharpest reversal in its basket — with resistor availability at 87.6% and Yageo lead times lengthening. [REPORTED-T3]",
+        "The driver is AI-server and networking demand absorbing capacity, not a consumer recovery: Yageo ran at about 95% utilisation on both commodity and specialty lines in Q3 2026 and plans 10-15% capacity addition during 2027. [REPORTED-T2]"
+      ]
+    },
+    {
+      "val": "53–60%",
+      "label": "TOP-FIVE SHARE OF GLOBAL CHIP-RESISTOR REVENUE · 2025",
+      "sub": "Yageo, Vishay, KOA, Rohm, Panasonic · Yageo alone above 600 bn units a year",
+      "tone": "default",
+      "bullets": [
+        "QYResearch puts the 2025 top-five share at about 53% on a US$3.81 bn chip-resistor market; GlobalInfoResearch puts it at about 54% on US$3.97 bn. Both name the same five leaders. [REPORTED-T3]",
+        "Yageo is the largest, with installed capacity above 600 bn chip resistors a year across Taiwan, China and Europe. Japanese and Taiwanese makers hold the high end; mainland Chinese makers (Fenghua Advanced Technology, Uni-Royal/Uniohm) are taking the mid and low end. [REPORTED-T3]",
+        "No Indian company appears in any published top-10 list for chip resistors. At the commodity end the Indian share of this node is close to zero."
+      ]
+    },
+    {
+      "val": "US$0.7–2.2 bn",
+      "label": "GLOBAL SHUNT / CURRENT-SENSE RESISTOR MARKET · 2025",
+      "sub": "CONFLICTING DATA — five estimates, four different scopes, shown side by side and not reconciled",
+      "tone": "default",
+      "bullets": [
+        "2025 estimates: US$0.72 bn (PW Consulting, 'current shunt resistors'), US$0.94 bn (Strategic Market Research, shunt resistors; PW also sizes the automotive metal current-sensing chip segment at US$0.94 bn), US$1.31 bn (Bosson, alloy SMD shunts), US$1.84 bn (Dataintelo, metal current-sensing resistors), US$2.23 bn (TechSci, shunt resistors). [REPORTED-T3]",
+        "The spread is scope, not disagreement about direction — bare metal-strip shunts, versus all alloy SMD shunts, versus every current-sensing resistor including thick-film low-ohm chips, versus automotive only. Averaging them would invent a number none of the sources supports.",
+        "Demand driver is not in dispute: a BEV is estimated to carry 35-60 shunt resistors against 12-20 in an ICE vehicle, and battery management is the largest single application at roughly 37-40% of the pool. [REPORTED-T3]"
+      ]
+    },
+    {
+      "val": "₹7,104 cr",
+      "label": "ECMS 4th TRANCHE · 30 MAR 2026",
+      "sub": "the round that first approved a resistor project · Vishay Precision Transducers India",
+      "tone": "default",
+      "bullets": [
+        "MeitY's fourth ECMS tranche approved 29 proposals worth ₹7,104 cr. Among them: 'Resistors and Transducers' for Vishay Precision Transducers India Pvt Ltd, an Oragadam (Kancheepuram) SEZ subsidiary of NYSE-listed Vishay Precision Group. [REPORTED-T1]",
+        "Across five tranches (Oct 2025 – Aug 2026) ECMS has approved 106 applications and ₹69,548 cr of investment covering 30 products. Resistors appear once, in tranche four. Tranches one, two, three and five approved PCBs, camera and display modules, laminates, connectors, relays, capacitors, inductors and magnets — not resistors. [REPORTED-T1]",
+        "Incentive structure for SMD passives: minimum ₹250 cr investment, turnover-linked incentive of 5/5/4/4/3/3% over six years plus a 25% capex incentive; non-SMD passives get a lower ₹50 cr threshold and 8/7/7/6/5/4%. Scheme outlay ₹22,919 cr, FY2025-26 to FY2031-32. [REPORTED-T1]"
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "A US$480 mn-a-year import bill for components that sell for fractions of a cent: India's resistor industry is the thinnest value step in the electronics BOM. Three families carry the economics — commodity thick-film chip resistors (volume, near-zero margin, no Indian scale), precision thin-film and metal-foil (imported, high margin, qualification-gated), and current-sense metal-strip shunts (the one node where an Indian company is globally competitive). Chip resistors are 53-62% of the chip-resistor pool depending on the source; variable resistors, including trimmers and potentiometers, are 45% of India's imports by value, which is a reminder that this is not one market."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Ruthenium — the resistive element in essentially every thick-film resistor made, sourced almost entirely as a South African PGM by-product. Resilience STRUCTURAL: no substitute exists at thick-film volumes, and nickel-based thin-film alternatives run at a fraction of the scale.",
+        "Resistive paste — DuPont, Heraeus, Sumitomo Metal Mining, Tanaka and Shoei hold the formulations, and OEM qualification runs 12-24 months. Resilience MONTHS to YEARS.",
+        "96% alumina substrates — imported by every Indian thick-film line; CUMI is the only Indian maker of metallized ceramics and does not serve chip-resistor volumes. Resilience MONTHS.",
+        "Process equipment — screen printers, belt furnaces, laser trimmers, sputter and plating lines come from Japan, Germany and China; no Indian supplier was identified. Resilience MONTHS.",
+        "Qualification and scale — AEC-Q200 for automotive and discom approval for meter shunts each take 12-24 months; a new entrant cannot buy its way past this. Resilience YEARS."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Commodity thick-film chip resistors carry about 30% of industry operating profit on the largest revenue base, and the pool leaks almost entirely to imports — China alone supplies 51.6% of India's resistor imports.",
+        "Precision thin-film and metal-foil take about 15% of profit at far higher margin; India has no thin-film deposition capability at this node, so the pool is wholly imported.",
+        "Current-sense metal-strip shunts take about 18% and are the one pool India captures: Shivalik Bimetal's shunt line did ₹72.2 cr in Q2 FY27 with realisations up 46% as it moved from selling alloy strip to selling finished resistors.",
+        "Resistive paste (~9%) and ceramic substrates (~4%) are the upstream pools where pricing power actually sits — qualification-protected margins on a paste that is 8-15% precious metal by weight.",
+        "Variable resistors, networks and trimmers take about 12% and leak entirely; resistor parts (HS 853390) are US$9.0 mn of imports on their own."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Global resistor market, value and nominal: US$10.57 bn in 2025 to US$14.19 bn by 2031 at 5.03% CAGR (Mordor Intelligence), against US$10.85 bn in 2025 to US$12.84 bn by 2030 at 3.5% CAGR (The Business Research Company). CONFLICTING DATA — different base years and product scope; not averaged.",
+        "Chip-resistor sub-segment, 2025 base: US$3.2 bn (Dataintelo, 6.4% CAGR to 2034), US$3.81 bn (QYResearch, 10.08% to 2032), US$3.97 bn (GlobalInfoResearch, 10.3% to 2032). CALCULATED CAGRs from each publisher's own base and forecast.",
+        "India: HS 8533 imports grew 15.8% in 2025 and 11.3% in 2024 — mid-teens value growth. No reliable Indian domestic market size or unit-volume series exists [UNAVAILABLE], and none is estimated here.",
+        "Growth in 2026 is price-led: chip-resistor prices rose about 24% year on year by Q3 2026 on flat-to-modest physical demand, so most of the current value growth is price and mix rather than units. [REPORTED-T3]"
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "Ruthenium spot — the single number that moves thick-film resistor cost; every US$1,000/t oz adds about US$190 per billion 0603 parts. [REPORTED-T3]",
+        "Yageo and Taiwanese price notices into Q4 2026 and the 2027 capacity additions (+10-15% planned) — the signal for when this passives upcycle peaks. [REPORTED-T2]",
+        "ECMS tranche six, and whether any domestic chip-resistor line is approved; resistors have had one approval out of 106.",
+        "RDSS smart-meter installation pace — 30.4 lakh a month against the 69.6 lakh a month needed to finish the remaining 14.6 crore meters by 31 March 2028. [REPORTED-T1]",
+        "US tariff re-routing in shunts: Shivalik said on 4 November 2026 that tariff pressure accelerated conversion of its US customers to direct supply, with shipments re-routed to other regions."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Commodity thick-film chip resistors, thin-film precision resistors, resistor networks and trimmers: NO LISTED INDIAN MAKER. Nearest exposure is foreign and unlisted in India — Vishay Components India (Loni, Pune), TDK India (Nashik, Kalyani), and the ECMS-approved Vishay Precision Transducers India (Oragadam).",
+        "Domestic but unlisted: Cermet Resistronics (Pune — high-voltage thick film, wirewound, film), Watts Electronics (Cochin — about 1 bn resistors a year across metal-film, carbon-film, metal-oxide and wirewound).",
+        "Resistive paste: Arraycom (India) Ltd, Gandhinagar, formulates RuO2 resistor paste from 10 Ω to 20 MΩ plus Ag/Pd/Pt conductors — real domestic formulation capability, but the company is unlisted.",
+        "Listed coverage in the selected universe is one direct maker (Shivalik Bimetal Controls), one ceramic-substrate supplier (CUMI), and upstream metal and gas suppliers (Hindustan Zinc, Hindalco, NALCO, Vedanta, Hindustan Copper, Linde India)."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  RES[\"Resistors — India<br/>imports US$481.5 mn CY25 · China 51.6%<br/>~20–25% of chip-resistor demand made locally\"]\n  RES --> THICK[\"Thick-film chip resistors<br/>53–62% of the chip-resistor pool\"]\n  RES --> THIN[\"Thin-film and metal-foil precision\"]\n  RES --> SHUNT[\"Current-sense metal-strip shunts<br/>the one node India wins\"]\n  RES --> WIRE[\"Wirewound, power, metal-oxide, high-voltage\"]\n  RES --> NET[\"Networks, arrays, trimmers, pots<br/>45.2% of imports by value\"]\n  RES --> MFG[\"Manufacturing ecosystem\"]\n  RES --> DEM[\"Downstream demand\"]\n  RES --> AFT[\"Distribution, aftermarket, recovery\"]\n  MFG --> SUBS[\"96% alumina substrates — imported\"]\n  MFG --> PASTE[\"RuO2 resistive paste — imported\"]\n  MFG --> EQUIP[\"Printers, furnaces, laser trimmers — imported\"]\n  MFG --> TEST[\"TCR, load-life, AEC-Q200 qualification\"]\n  MFG --> INFRA[\"Power, nitrogen, DI water, effluent\"]\n  MFG --> SW[\"Trim algorithms, SPC, MES\"]\n  MFG --> STD[\"IEC 60115 · AEC-Q200 · IS 17012 / CRS\"]\n  PASTE --> RUT[\"Ruthenium — South Africa PGM by-product\"]\n  PASTE --> SILVER[\"Silver and palladium powders\"]\n  SHUNT --> ALLOY[\"CuMn / NiCr / Constantan strip\"]\n  SHUNT --> EBW[\"Electron-beam welding\"]\n  THICK --> TRIM[\"Laser trim to value\"]\n  THICK --> TERM[\"Ag termination, Ni barrier, Sn plate\"]\n  DEM --> METER[\"Smart meters — 14.6 cr still to install\"]\n  DEM --> EV[\"EV and ESS battery management\"]\n  DEM --> APPL[\"LED drivers, RAC, appliances, phones\"]\n  style RES fill:#1f2937,color:#fff\n  style RUT fill:#7f1d1d,color:#fff\n  style SUBS fill:#7f1d1d,color:#fff\n  style PASTE fill:#7f1d1d,color:#fff\n  style SHUNT fill:#14532d,color:#fff",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "Alumina powder, ruthenium and PGM sponge, silver and palladium, nickel, tin, copper, manganese, chromium, silica and the oxides that make glass frit, organic solvents and resins for paste vehicles.",
+      "suppliers": "Alumina from Hindalco (Utkal), NALCO and Vedanta; ruthenium from South African PGM producers — no Indian source exists; silver as a by-product of Hindustan Zinc's zinc smelters; copper from Hindalco and Hindustan Copper; nickel, tin and palladium entirely imported."
+    },
+    {
+      "tier": "Refining and powder",
+      "body": "Ruthenium sponge milled to sub-micron RuO2; silver and palladium flake; low-soda alumina calcined and sintered to 96% or 99.6% substrate blanks, then lapped and laser-scribed; glass frit melted and milled; CuMn and NiCr alloys melted, cast and rolled to strip.",
+      "suppliers": "Sumitomo Metal Mining, Tanaka, Heraeus, DuPont and Shoei for powders and frit; CUMI, INCERAM and BEAT for Indian substrate capability; Shivalik for EBW-ready clad strip."
+    },
+    {
+      "tier": "Specialty material",
+      "body": "Resistive paste — RuO2 cermet plus lead-free glass frit plus organic vehicle, 8-15% precious metal by weight, three-roll milled; conductor paste (Ag, Ag-Pd, Pt); overglaze and dielectric; 96% alumina substrate blanks; NiCr and Manganin strip; plating chemistries.",
+      "suppliers": "DuPont, Heraeus, Sumitomo Metal Mining, Tanaka, Shoei Chemical, Koartan, Chaozhou Three-Circle, LEED. Arraycom (India) formulates RuO2 resistor paste and Ag/Pd/Pt conductors domestically. The global thick-film resistor paste market was about 439 tonnes at roughly US$1,080/kg in 2024, a US$425 mn market."
+    },
+    {
+      "tier": "Component",
+      "body": "Screen print and fire the resistive and conductor layers at about 850 °C, laser-trim to value, dice, terminate (Ag, then nickel barrier, then tin), mark, tape and reel — or EBW-weld alloy strip into SMD shunts, or wind Nichrome and Constantan wire on ceramic cores for wirewound types.",
+      "suppliers": "Yageo, Vishay, KOA, Rohm, Panasonic, Samsung Electro-Mechanics, Walsin, Ta-I, Fenghua, Uniohm, Susumu and Isabellenhütte outside the selected universe; Shivalik Bimetal Controls in India for EBW shunts; Vishay Components India (Pune) for leaded fixed-film resistors."
+    },
+    {
+      "tier": "Subassembly",
+      "body": "Resistor networks and arrays, trimmer potentiometers, fusible and surge resistors, and resistor-plus-board modules — a shunt mounted on a PCBA becomes a plug-and-play current sensor.",
+      "suppliers": "Vishay, Bourns, Panasonic and TT Electronics globally; Shivalik's smart DC current sensor is the Indian example of forward integration from component to module."
+    },
+    {
+      "tier": "System",
+      "body": "The board or module the resistor protects or measures: LED driver, smart meter, battery management system, inverter, charger, appliance control board, telecom line card, industrial drive.",
+      "suppliers": "EMS and Tier-1 — Dixon, Kaynes, Syrma, Centum and Avalon in India; resistor content per board is high in count and tiny in value."
+    },
+    {
+      "tier": "Final product",
+      "body": "Smart meter, EV or storage pack, LED lamp, air-conditioner, mobile phone, inverter, industrial drive, switchgear.",
+      "suppliers": "Meter makers and AMISPs under RDSS; appliance and lighting OEMs; automotive OEMs and their Tier-1s."
+    },
+    {
+      "tier": "Distribution",
+      "body": "Franchised broadline and catalogue distribution with design-in support and vendor-managed inventory; a large share of Indian demand is bought through distribution rather than direct from the maker.",
+      "suppliers": "Rashi Peripherals and other Indian distributors; Arrow, Avnet and Future Electronics carry the global design-in chain."
+    },
+    {
+      "tier": "Aftermarket",
+      "body": "Board-level repair and spares, meter refurbishment, and end-of-life recovery. Resistors are not repaired, but the boards and meters they sit on are, and silver, palladium and ruthenium in thick-film and termination layers make scrapped electronics a genuine precious-metal stream.",
+      "suppliers": "Eco Recycling and the informal e-waste sector; formal precious-metal recovery from Indian boards remains small and largely exported for refining."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "res",
+      "name": "Resistors — India (all families)",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Limit current, divide voltage, set bias and convert current into a measurable voltage. Families: thick-film chip, thin-film precision, metal-strip current-sense shunts, wirewound and power, metal-oxide and carbon film, networks and arrays, trimmers and potentiometers.",
+      "importDep": "US$481.5 mn imported in CY2025 against US$58.1 mn exported; China 51.6% of imports; domestic chip-resistor supply about 20-25% of demand",
+      "concentration": "Global chip-resistor top five at 53-60% of revenue. India has one globally competitive maker, in shunts, and no scale chip-resistor producer.",
+      "companies": [
+        {
+          "name": "Shivalik Bimetal Controls Ltd",
+          "ticker": "NSE: SBCL · BSE: 513097",
+          "exposure": "direct",
+          "metrics": "The only NSE/BSE-listed resistor maker of substance. Shunt resistors were ₹72.18 cr of Q2 FY27 standalone revenue, about 50% of the core product mix, and ₹140.39 cr in H1 FY27; consolidated Q2 FY27 revenue ₹197.79 cr, EBITDA ₹50.20 cr, PAT ₹33.53 cr. Market capitalisation roughly ₹6,000-7,250 cr in late 2026.",
+          "evidence": "Q2/H1 FY27 results and investor presentation, 4 November 2026 (NSE/BSE filings); FY25 annual report; Screener and Trendlyne market-cap screens, December 2026."
+        },
+        {
+          "name": "Carborundum Universal Ltd",
+          "ticker": "NSE: CUMI · BSE: 506373",
+          "exposure": "supplier",
+          "metrics": "Industrial Ceramics supplies 94-99.6% alumina thick- and thin-film substrates. Ceramics is a minority of group revenue, so this is a minor segment exposure [INFERENCE] on the share.",
+          "evidence": "CUMI Ceramic Substrates product page, accessed December 2026."
+        }
+      ]
+    },
+    {
+      "id": "thick",
+      "name": "Thick-film chip resistors (SMD, 01005–2512)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "RuO2 cermet paste screen-printed on 96% alumina, fired, laser-trimmed to value, terminated and plated. The highest-volume electronic component in the world, counted in trillions of pieces a year.",
+      "importDep": "Almost entirely imported at chip-resistor grade; Indian lines assemble from imported substrates and paste",
+      "concentration": "Yageo, Vishay, KOA, Rohm, Panasonic, Samsung Electro-Mechanics, Walsin, Ta-I, Fenghua, Uniohm; top five about 53-60%",
+      "companies": [
+        {
+          "name": "Incap Ltd",
+          "ticker": "BSE: 517370",
+          "exposure": "conglomerate",
+          "metrics": "Registered activity is manufacture of electronic capacitors, resistors, chokes, coils and transformers; revenue ₹31.67 cr in FY26 and market capitalisation about ₹30 cr. No resistor revenue is disclosed, so this is a nominal classification link, not a verified resistor business [INFERENCE].",
+          "evidence": "Exchange company master data and FY26 revenue as reported by CNBC-TV18 company page, December 2026."
+        }
+      ]
+    },
+    {
+      "id": "thinfilm",
+      "name": "Thin-film and metal-foil precision resistors",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Sputtered NiCr or TaN films on silicon or ceramic, photolithographically patterned and etched: 0.01-0.1% tolerance and 5-25 ppm/°C for instrumentation, medical, aerospace and precision current sensing. Bulk metal foil serves the highest-stability end.",
+      "importDep": "100% imported — India has no thin-film deposition, patterning and trim capability at this node",
+      "concentration": "Vishay Precision Group (foil), Susumu, KOA, Panasonic, TE Connectivity, Isabellenhütte — highly concentrated",
+      "companies": []
+    },
+    {
+      "id": "shunt",
+      "name": "Current-sense metal-strip shunts",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Ultra-low-ohmic resistors — EBW-welded CuMn or NiCr alloy strip, or low-ohm thick film — that turn pack, phase or load current into a millivolt signal for battery management, meters, inverters and chargers.",
+      "importDep": "India is a net exporter here: Shivalik ships about 53% of output abroad. Commodity low-ohm chips are still imported.",
+      "concentration": "Isabellenhütte, Vishay, Rohm, KOA, Yageo, Panasonic and TT Electronics globally; Shivalik is one of few electron-beam-welding-focused makers",
+      "companies": [
+        {
+          "name": "Shivalik Bimetal Controls Ltd",
+          "ticker": "NSE: SBCL · BSE: 513097",
+          "exposure": "direct",
+          "metrics": "Shunt revenue ₹72.18 cr in Q2 FY27 (+22.4% YoY) on volumes down 16.3%, because average realisation rose 46% as the mix moved from alloy strip to finished resistors. India shunt sales ₹27.16 cr (+27.1%), Asia ex-India ₹27.87 cr (+94.3%), Europe ₹8.37 cr (+30.3%), Americas ₹8.02 cr (-47.4%). Five-year shunt CAGR 20.5%.",
+          "evidence": "Q2/H1 FY27 investor presentation and earnings-call transcript, 4 November 2026; FY25 annual report. Management attributes the volume-value divergence to customers who bought thick wide strip now buying finished parts, and to US tariff-driven re-routing of supply."
+        }
+      ]
+    },
+    {
+      "id": "wire",
+      "name": "Wirewound, power, metal-oxide and high-voltage resistors",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Cement and vitreous-enamel wirewound power resistors, metal-oxide and carbon film, high-voltage thick film on ceramic for capacitor discharge, and fusible and surge types — mostly leaded and axial formats.",
+      "importDep": "Partly domestic: Vishay's Pune plant is its largest leaded fixed-film resistor factory worldwide; Cermet and Watts supply high-voltage, wirewound and film types",
+      "concentration": "Fragmented; Indian producers are small and unlisted",
+      "companies": []
+    },
+    {
+      "id": "net",
+      "name": "Networks, arrays, trimmers and potentiometers",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Resistor networks and arrays, SIP and chip arrays, trimmer potentiometers, presets and rheostats — the variable-resistor line of HS 8533, which is 45.2% of India's resistor imports by value.",
+      "importDep": "US$217.8 mn of variable resistors imported in CY2025, the largest single HS6 line in the heading",
+      "concentration": "Bourns, Vishay, Panasonic, Alps Alpine, TT Electronics, Copal; Chinese and Taiwanese trimmers at the low end",
+      "companies": [
+        {
+          "name": "Incap Ltd",
+          "ticker": "BSE: 517370",
+          "exposure": "conglomerate",
+          "metrics": "Registered activity spans resistors, chokes and coils; no disclosed network or trimmer revenue, so this is a classification link only [INFERENCE].",
+          "evidence": "Exchange company master data, December 2026."
+        }
+      ]
+    },
+    {
+      "id": "mfg",
+      "name": "Manufacturing ecosystem",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Substrate and paste supply, screen printing and firing, laser trimming, dicing, termination plating, EBW welding, taping and reeling, and the metrology and qualification that gate shipment.",
+      "importDep": "Capital equipment almost entirely imported; both key consumables imported",
+      "concentration": "Equipment concentrated in Japan, Germany and China",
+      "companies": []
+    },
+    {
+      "id": "subs",
+      "name": "96% alumina ceramic substrates",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Alumina substrate blanks at 0.25-1.0 mm, laser-scribed and sometimes metallized, on which every thick-film resistor is printed. Surface finish, camber and thermal conductivity decide resistor tolerance and TCR.",
+      "importDep": "Imported at chip-resistor volume from Japan, Germany and China; Indian capability exists but not at chip-resistor scale",
+      "concentration": "Kyocera, NGK/NTK, Maruwa, CoorsTek and Chaozhou Three-Circle globally; CUMI, INCERAM and BEAT in India",
+      "companies": [
+        {
+          "name": "Carborundum Universal Ltd",
+          "ticker": "NSE: CUMI · BSE: 506373",
+          "exposure": "supplier",
+          "metrics": "Supplies 94-99.6% alumina thick- and thin-film substrates from Hosur and describes itself as the only Indian manufacturer of metallized ceramics. Ceramics sits inside a diversified abrasives and electro-minerals group, so resistor-substrate revenue is a minor segment [INFERENCE].",
+          "evidence": "CUMI Ceramic Substrates product page and IndiaMART product listing, accessed December 2026."
+        },
+        {
+          "name": "Hindalco Industries Ltd",
+          "ticker": "NSE: HINDALCO · BSE: 500440",
+          "exposure": "supplier",
+          "metrics": "Utkal alumina refinery supplies metallurgical-grade alumina. Electronics-grade low-soda alumina for substrates needs further refining, so this is a feedstock link one processing step upstream [INFERENCE], not a qualified substrate input.",
+          "evidence": "Company disclosures on the Utkal alumina business; the substrate-grade qualification gap is analytical."
+        },
+        {
+          "name": "National Aluminium Company Ltd",
+          "ticker": "NSE: NATIONALUM",
+          "exposure": "supplier",
+          "metrics": "Alumina producer, same one-step-upstream caveat as Hindalco: smelter-grade alumina, not substrate-grade [INFERENCE].",
+          "evidence": "Company disclosures on alumina capacity and product grades."
+        },
+        {
+          "name": "Vedanta Ltd",
+          "ticker": "NSE: VEDL",
+          "exposure": "supplier",
+          "metrics": "Alumina from its Lanjigarh refinery, again metallurgical grade and one processing step from a substrate input [INFERENCE].",
+          "evidence": "Company disclosures on the Lanjigarh alumina refinery."
+        }
+      ]
+    },
+    {
+      "id": "paste",
+      "name": "Resistive and conductor pastes",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Resistive paste (RuO2 or ruthenate cermet plus lead-free glass frit plus organic vehicle), conductor paste (Ag, Ag-Pd, Pt), overglaze and dielectric. Formulation sets sheet resistance, TCR and noise — the highest-value input after the substrate.",
+      "importDep": "Imported; Arraycom (India) is the one domestic formulator, at small scale",
+      "concentration": "DuPont, Heraeus, Sumitomo Metal Mining, Tanaka, Shoei, Ferro, Koartan, Chaozhou Three-Circle, LEED; qualification 12-24 months",
+      "companies": [
+        {
+          "name": "Hindustan Zinc Ltd",
+          "ticker": "NSE: HINDZINC",
+          "exposure": "supplier",
+          "metrics": "Silver recovered as a by-product of its zinc and lead smelters is the conductive phase in termination and conductor pastes. No resistor-chain revenue is disclosed, so the exposure is [INFERENCE] and immaterial at company level.",
+          "evidence": "Company disclosures on silver as a by-product revenue stream."
+        }
+      ]
+    },
+    {
+      "id": "rut",
+      "name": "Ruthenium metal and RuO2 powder",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The resistive phase in essentially every thick-film chip resistor and network made worldwide. Mined almost exclusively as a by-product of South African platinum-group metal operations, then milled to sub-micron RuO2.",
+      "importDep": "No Indian source whatsoever — 100% imported",
+      "concentration": "South African PGM producers (Anglo American Platinum, Sibanye-Stillwater, Impala) supply the metal; Sumitomo Metal Mining, Tanaka, Heraeus and DuPont convert it to powder and paste",
+      "companies": []
+    },
+    {
+      "id": "alloy",
+      "name": "Resistance and shunt alloys",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "CuMn (Manganin), CuMnNi, NiCr (Nichrome), CuNi (Constantan), NiCrAl and FeCrAl — melted, cast, rolled and clad to strip, then EBW- or diffusion-bonded into shunts and thermostatic bimetal.",
+      "importDep": "Partly domestic: Shivalik makes its own clad strip; most NiCr and Manganin strip is imported",
+      "concentration": "Isabellenhütte, VDM Metals, Kanthal globally; Shivalik vertically integrated in India",
+      "companies": [
+        {
+          "name": "Shivalik Bimetal Controls Ltd",
+          "ticker": "NSE: SBCL · BSE: 513097",
+          "exposure": "supplier",
+          "metrics": "Makes its own EBW-ready clad strip and increasingly sells finished resistors instead of strip. Management said on 4 November 2026 that customers who used to buy wide, thick strip as raw material now buy the finished part, which is why shunt volume fell 16.3% while shunt revenue rose 22.4%.",
+          "evidence": "Q2 FY27 earnings-call transcript, 4 November 2026."
+        }
+      ]
+    },
+    {
+      "id": "silver",
+      "name": "Silver and palladium powders",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Silver and palladium powders and flakes for conductor, termination and inner-electrode pastes — the conductive phase that carries current into and out of the resistive layer.",
+      "importDep": "India produces silver as a zinc by-product but imports most electronics-grade silver powder",
+      "concentration": "Hindustan Zinc is India's largest producer, as a by-product; paste-grade powders come from Japan, Germany and the US",
+      "companies": []
+    },
+    {
+      "id": "term",
+      "name": "Terminations, plating and leads",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Silver or Ag-Pd end termination, electrolytic nickel barrier, tin or lead-free finish; tinned copper leads for leaded types; solder for board attachment.",
+      "importDep": "Plating chemicals and solder imported; copper and aluminium strip partly domestic",
+      "concentration": "Fragmented; plating chemistry from Atotech, MacDermid and Uyemura",
+      "companies": [
+        {
+          "name": "Hindalco Industries Ltd",
+          "ticker": "NSE: HINDALCO · BSE: 500440",
+          "exposure": "supplier",
+          "metrics": "Birla Copper and the aluminium rolling business supply copper and aluminium strip used for leads and busbars. No resistor-chain revenue is disclosed [INFERENCE].",
+          "evidence": "Company disclosures on the copper and aluminium downstream businesses."
+        },
+        {
+          "name": "Hindustan Copper Ltd",
+          "ticker": "NSE: HINDCOPPER",
+          "exposure": "supplier",
+          "metrics": "Mined and refined copper, two steps upstream of resistor lead wire [INFERENCE]; a commodity supplier with no disclosed electronics exposure.",
+          "evidence": "Company disclosures on mining and refined copper output."
+        }
+      ]
+    },
+    {
+      "id": "equip",
+      "name": "Production equipment",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Screen printers, belt and box furnaces firing at about 850 °C, laser trimmers with in-line measurement, dicing and scribing lasers, plating lines, electron-beam welders, sputtering systems for thin film, photolithography and wet benches, taping and reel machines, AOI.",
+      "importDep": "Almost wholly imported; no Indian maker of resistor process equipment was identified",
+      "concentration": "Printers and mounters from ASM, Besi, Hanwha and Yamaha; furnaces from Despatch and Japanese and German lines; laser trim from ESI and Electro Scientific. GAP: plant-level vendor mapping in India is not verifiable from public sources — routes tried were equipment-OEM press releases, ECMS capital-goods approvals and plant-commissioning coverage.",
+      "companies": []
+    },
+    {
+      "id": "testqc",
+      "name": "Test, metrology and qualification",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Resistance and TCR measurement, load-life and moisture-resistance testing, thermal shock, surge and pulse, solderability, the AEC-Q200 qualification suite, X-ray and AOI. Meter shunts additionally need discom approval and reference-meter calibration.",
+      "importDep": "Test equipment imported; Indian accredited lab capacity is limited",
+      "concentration": "Keysight, Fluke, Keithley, Espec and Thermotron for instruments; BIS-recognised Indian labs for CRS testing",
+      "companies": []
+    },
+    {
+      "id": "infra",
+      "name": "Utilities and infrastructure",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Stable power, nitrogen for inert firing atmospheres, compressed air, chilled and deionised water, low-humidity assembly space, effluent treatment for plating lines, and secure storage for precious-metal powders.",
+      "importDep": "Domestic — industrial gases from Linde India and INOX Air Products",
+      "concentration": "Linde India and INOX dominate Indian industrial gases",
+      "companies": [
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Nitrogen and process gases for inert firing and sputtering atmospheres. Resistor plants are a very small slice of its merchant gases book [INFERENCE].",
+          "evidence": "Company disclosures on product gases and merchant customers."
+        }
+      ]
+    },
+    {
+      "id": "sw",
+      "name": "Software and control",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Laser-trim algorithms and cut optimisation, SPC and MES on the line, print-and-paste simulation, and the design-side layer where resistors are selected — EDA libraries and distributor parametric search decide which part gets designed in.",
+      "importDep": "Foreign software; negligible Indian content",
+      "concentration": "MES from Siemens, AVEVA and Rockwell; EDA from Cadence, Synopsys and Siemens EDA",
+      "companies": []
+    },
+    {
+      "id": "std",
+      "name": "Standards and certification",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "IEC 60115 series (generic and sectional, including 60115-8 for chip resistors), AEC-Q200 for automotive passives, MIL-PRF-55342 for established-reliability chip resistors, IS 17012 in the Indian CRS list, and discom meter approval for shunts.",
+      "importDep": "Standards are international; the Indian gate is BIS CRS testing and discom approval",
+      "concentration": "IEC TC 40, the AEC council, BIS",
+      "companies": []
+    },
+    {
+      "id": "dem",
+      "name": "Downstream demand",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Smart meters (the largest single Indian pull for shunts), EV and storage battery management, LED drivers, air-conditioners and appliances, mobile phones and IT hardware, telecom and networking, industrial drives, switchgear, defence and space.",
+      "importDep": "Not applicable — demand node",
+      "concentration": "EMS concentrated in Dixon, Kaynes, Syrma, Centum and Avalon, alongside MNC EMS",
+      "companies": [
+        {
+          "name": "Dixon Technologies (India) Ltd",
+          "ticker": "NSE: DIXON",
+          "exposure": "indirect",
+          "metrics": "Buyer, not maker: India's largest EMS assembles the boards that consume resistors. No resistor manufacturing is disclosed.",
+          "evidence": "Company disclosures and ECMS approval records, 2025-26."
+        },
+        {
+          "name": "Kaynes Technology India Ltd",
+          "ticker": "NSE: KAYNES",
+          "exposure": "indirect",
+          "metrics": "Buyer, not maker: EMS and PCB capability under ECMS; resistor content enters through its boards, not its own production.",
+          "evidence": "ECMS tranche-one and tranche-five approval records, October 2025 and August 2026."
+        },
+        {
+          "name": "Syrma SGS Technology Ltd",
+          "ticker": "NSE: SYRMA",
+          "exposure": "indirect",
+          "metrics": "Buyer, not maker: approved under ECMS for coils and flexible PCBs, not resistors.",
+          "evidence": "ECMS tranche-five approval record, 17 August 2026."
+        }
+      ]
+    },
+    {
+      "id": "aft",
+      "name": "Distribution, aftermarket and recovery",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Franchised distribution and design-in support, board-level repair and spares, meter refurbishment, and end-of-life recovery — resistors are not repaired, but scrapped boards and meters carry recoverable silver, palladium and ruthenium.",
+      "importDep": "Not applicable",
+      "concentration": "Fragmented distribution; the informal e-waste sector dominates recovery",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "shunt",
+        "short": "Shunts"
+      },
+      {
+        "id": "thick",
+        "short": "Chip R"
+      },
+      {
+        "id": "net",
+        "short": "Networks"
+      },
+      {
+        "id": "subs",
+        "short": "Substrates"
+      },
+      {
+        "id": "paste",
+        "short": "Paste"
+      },
+      {
+        "id": "alloy",
+        "short": "Alloys"
+      },
+      {
+        "id": "term",
+        "short": "Terminals"
+      },
+      {
+        "id": "infra",
+        "short": "Gases"
+      },
+      {
+        "id": "dem",
+        "short": "Demand"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Shivalik Bimetal Controls",
+        "cells": {
+          "shunt": "D",
+          "thick": "I",
+          "net": "-",
+          "subs": "-",
+          "paste": "-",
+          "alloy": "S",
+          "term": "-",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Carborundum Universal",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "S",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Hindustan Zinc",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "-",
+          "paste": "S",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Hindalco Industries",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "S",
+          "paste": "-",
+          "alloy": "-",
+          "term": "S",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "National Aluminium",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "S",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Vedanta",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "S",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Hindustan Copper",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "-",
+          "paste": "-",
+          "alloy": "-",
+          "term": "S",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Linde India",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "-",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "S",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Incap",
+        "cells": {
+          "shunt": "-",
+          "thick": "C",
+          "net": "C",
+          "subs": "-",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Dixon Technologies",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "-",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "I"
+        }
+      },
+      {
+        "name": "Kaynes Technology",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "-",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "I"
+        }
+      },
+      {
+        "name": "Syrma SGS Technology",
+        "cells": {
+          "shunt": "-",
+          "thick": "-",
+          "net": "-",
+          "subs": "-",
+          "paste": "-",
+          "alloy": "-",
+          "term": "-",
+          "infra": "-",
+          "dem": "I"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Ruthenium — one metal, one country, no substitute",
+      "risk": "STRUCTURAL. Every thick-film chip resistor made worldwide consumes ruthenium, produced almost exclusively as a by-product of South African platinum mining. There is no qualified substitute at thick-film volumes; the nickel-based thin-film alternative runs at a small fraction of the scale. A supply interruption cannot be designed around in a qualification cycle.",
+      "oppTitle": "Opportunity: thrifting, recycling and the thin-film pivot",
+      "opp": "The same facts create three markets: paste formulations that cut ruthenium loading (Panasonic has trialled composite pastes cutting ruthenium consumption materially), ruthenium recovery from scrapped thick-film boards and from plating and trim waste, and the nickel-based thin-film route that wins share whenever ruthenium spikes. India's entry point is the last of these only if thin-film deposition capability is built — otherwise the country stays exposed without participating in the hedge."
+    },
+    {
+      "title": "Resistive paste — five formulators, 12–24 month qualifications",
+      "risk": "MONTHS to YEARS. DuPont, Heraeus, Sumitomo Metal Mining, Tanaka and Shoei hold the formulations and the OEM qualification history; a new paste source must be re-qualified through the customer's part approval, which runs 12-24 months and can force a full resistor requalification. Paste is 8-15% precious metal by weight, so cost is also hostage to metal prices.",
+      "oppTitle": "Opportunity: India already formulates — scale it",
+      "opp": "Arraycom (India) Ltd in Gandhinagar already sells RuO2 resistor paste across 10 Ω to 20 MΩ plus Ag, Pd and Pt conductor pastes, with in-house powder capability. That is a real, if small, domestic formulation base at the exact chokepoint. Under ECMS's supply-chain tier (₹10 cr minimum investment, 25% capex incentive) a paste plant is one of the cheapest entries into the chain — and it is the pool with the highest pricing power in the entire industry."
+    },
+    {
+      "title": "Alumina substrates — every Indian line imports its base",
+      "risk": "MONTHS. Substrate supply is concentrated in Kyocera, NGK/NTK, Maruwa and CoorsTek, with Chaozhou Three-Circle at the low end. Indian capability exists — CUMI supplies 94-99.6% alumina substrates and metallized ceramics, INCERAM and BEAT serve prototype and hybrid volumes — but not at the panel volumes a chip-resistor line needs.",
+      "oppTitle": "Opportunity: the substrate is a ceramic problem, and India makes ceramics",
+      "opp": "India produces alumina and has a ceramic-substrate industry; what is missing is the low-soda, fine-particle grade and the tape-cast, sintered, laser-scribed panel capacity at chip-resistor economics. CUMI is the obvious incumbent to scale, and the ECMS supply-chain tier covers exactly this. Substrate is ~4% of industry profit but it gates 100% of thick-film output — the leverage is far larger than the pool."
+    },
+    {
+      "title": "Process equipment — no Indian supplier at any step",
+      "risk": "MONTHS. Screen printers, 850 °C belt furnaces, laser trimmers with in-line measurement, dicing lasers, plating lines and sputter tools all come from Japan, Germany and China. Lead times for a new line are measured in quarters, and a single delayed trimmer gates a whole line. GAP: plant-level vendor mapping in India could not be verified from public sources — routes tried were equipment-OEM releases, ECMS capital-goods approvals and trade-press commissioning coverage.",
+      "oppTitle": "Opportunity: ECMS capital goods is the cheapest entry in the chain",
+      "opp": "ECMS tranche five put ₹1,451 cr into capital goods across five applicants, and the scheme's capital-goods tier needs only ₹10 cr of investment for a 25% capex incentive. A furnace or laser-trim station built for Indian passive-component lines would serve every new resistor, MLCC and hybrid-circuit plant at once — the equipment node is small in revenue and decisive in control."
+    },
+    {
+      "title": "Qualification and scale — the barrier that cannot be bought",
+      "risk": "YEARS. AEC-Q200 for automotive, discom approval for meter shunts, and each customer's own part approval each take 12-24 months, and they are sequential, not parallel. Meanwhile commodity chip resistors sell at roughly a tenth of a cent, so a line that is not running at scale cannot cover its fixed cost. Shivalik's own position rests on EBW process know-how and discom approvals built over a decade.",
+      "oppTitle": "Opportunity: buy the qualification, not the capacity",
+      "opp": "The cheapest route into Indian resistor manufacturing is a partnership with an already-qualified maker — which is exactly the shape of the one ECMS resistor approval: Vishay Precision Transducers India, an existing Oragadam SEZ plant of a NYSE-listed parent, not a greenfield Indian entrant. For Indian capital the realistic entry is upstream (paste, substrate, alloys, equipment), where qualification is shorter and pricing power higher."
+    },
+    {
+      "title": "Customer and geography concentration in the one Indian winner",
+      "risk": "MONTHS. Shivalik's shunt book is 53% export and its Americas shunt revenue fell 47.4% in Q2 FY27 on US tariff re-routing and inventory recalibration, while Asia ex-India rose 94.3%. Growth is currently carried by Indian smart meters and Asian customers, both of which can pause.",
+      "oppTitle": "Opportunity: the domestic meter is the ballast",
+      "opp": "RDSS has 14.6 crore smart meters still to install by 31 March 2028, against a run-rate of 30.4 lakh a month and a required 69.6 lakh. Every meter carries a current-sense element, and discom approval is a barrier that already-qualified Indian makers hold. The domestic programme is the hedge against exactly the export volatility that hit Q2 FY27."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Commodity thick-film chip resistors (01005–2512)",
+      "node": "thick",
+      "share": 30,
+      "note": "The largest revenue pool and the thinnest margin: a 0603 part trades around US$0.0011, and Chinese and Taiwanese capacity sets the price. 53-62% of the chip-resistor pool by type depending on source. Almost entirely imported into India — China alone is 51.6% of HS 8533 imports. [INFERENCE] on the profit share.",
+      "leaks": true
+    },
+    {
+      "name": "Current-sense metal-strip shunts",
+      "node": "shunt",
+      "share": 18,
+      "note": "The one pool India captures. Shivalik earns a 45.5% consolidated gross margin and 25.4% EBITDA margin in Q2 FY27 on a shunt book growing 22.4% in value on falling volume, because it moved from selling alloy strip to selling finished resistors. Global pool size is contested (US$0.7-2.2 bn depending on scope). [INFERENCE] on the profit share.",
+      "leaks": false
+    },
+    {
+      "name": "Precision thin-film and metal-foil",
+      "node": "thinfilm",
+      "share": 15,
+      "note": "Highest margin per unit in the industry and wholly imported into India: no thin-film deposition, patterning or trim capability exists at this node. Vishay Precision Group, Susumu and Isabellenhütte hold it. [INFERENCE] on the profit share.",
+      "leaks": true
+    },
+    {
+      "name": "Networks, arrays, trimmers and potentiometers",
+      "node": "net",
+      "share": 12,
+      "note": "45.2% of India's resistor imports by value (US$217.8 mn in CY2025) but a smaller share of profit, because trimmers and presets are low-margin commodity. Bourns, Vishay and Japanese makers hold the design-ins. [INFERENCE] on the profit share.",
+      "leaks": true
+    },
+    {
+      "name": "Wirewound, power and high-voltage",
+      "node": "wire",
+      "share": 10,
+      "note": "The one legacy segment where India has real production depth — Vishay's Pune plant is its largest leaded fixed-film resistor factory worldwide, and Cermet and Watts supply high-voltage and wirewound types. Modest margins, long product lives, low growth. [INFERENCE] on the profit share.",
+      "leaks": false
+    },
+    {
+      "name": "Resistive and conductor paste",
+      "node": "paste",
+      "share": 9,
+      "note": "A US$425 mn global market in 2024 at roughly US$1,080/kg for about 439 tonnes, with 8-15% precious-metal content and 12-24 month qualifications. This is where pricing power actually lives, and it leaks entirely to DuPont, Heraeus, Sumitomo and Tanaka. [INFERENCE] on the profit share.",
+      "leaks": true
+    },
+    {
+      "name": "Alumina ceramic substrates",
+      "node": "subs",
+      "share": 4,
+      "note": "Small in profit, decisive in control: it gates 100% of thick-film output. Kyocera, NGK/NTK and Maruwa hold chip-resistor volumes; CUMI is the only Indian maker of metallized ceramics. [INFERENCE] on the profit share.",
+      "leaks": true
+    },
+    {
+      "name": "Distribution, aftermarket and recovery",
+      "node": "aft",
+      "share": 2,
+      "note": "Design-in distribution margin plus board-level spares and precious-metal recovery from scrapped boards and meters. Small, fragmented, and the informal sector takes most of the recovery value. [INFERENCE] on the profit share.",
+      "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "thick",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 1,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "The largest pool by revenue and profit share, and the weakest by every other measure: a 0603 part trades near US$0.0011, Chinese capacity sets the price, and pricing power is nil — Yageo's 15-20% February 2026 increase was a capacity-allocation move, not brand power. Barriers are scale and capital, not technology. Switching scored 2 because a standard chip resistor is a catalogue part with many qualified second sources; the qualification cost sits with the automotive grades, not the commodity ones."
+    },
+    {
+      "node": "thinfilm",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "Priced on performance, not on cost: 0.01-0.1% tolerance and 5-25 ppm/°C cannot be substituted by a cheaper part, so pricing power and switching costs are both high. Barriers scored 5 because the node needs sputter deposition, photolithography and precision trim — capability India does not have at all, which is why the pool leaks entirely. Cash conversion 3: these are long-life, low-volume parts with design-in cycles that tie up working capital."
+    },
+    {
+      "node": "shunt",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 4,
+        "switching": 4
+      },
+      "basis": "The best-scoring segment on growth: a BEV carries 35-60 shunts against 12-20 in an ICE vehicle, and India still has 14.6 crore smart meters to install. Shivalik's Q2 FY27 shows the pricing power in practice — realisations up 46% while volumes fell 16.3%, with gross margin at 45.5% and PAT margin 17.0% on consolidated revenue up 43.9%. Barriers 4, not 5: EBW know-how and discom approvals are real, but Isabellenhütte, Vishay and Rohm compete at the top and thick-film low-ohm chips at the bottom."
+    },
+    {
+      "node": "paste",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "Highest pricing power in the chain, and the highest strategic bottleneck: five formulators, 12-24 month customer qualifications, and a product that is 8-15% precious metal by weight so cost passes through with a lag while margin holds. Barriers and switching both 5 — once a paste is qualified into a resistor part number, changing it forces requalification of the part. Cash conversion 3 because precious-metal inventories and paste buffers tie up working capital."
+    },
+    {
+      "node": "subs",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Small pool, high leverage: substrate gates every thick-film line, so bottleneck is 4 despite a ~4% profit share. Barriers 4 on the ceramic process — tape casting, sintering, lapping, laser scribing at panel scale — which is why Indian capability exists but not at chip-resistor volumes. Pricing power 3: substrates are specified into a line and requalification is slow, but Japanese and Chinese suppliers set the reference price."
+    },
+    {
+      "node": "wire",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "The legacy pool where India actually manufactures — Vishay's Pune plant is its largest leaded fixed-film resistor factory worldwide. Steady rather than attractive: leaded and power resistors are mature, price-competitive against Chinese imports, and grow with industrial and appliance demand rather than with any technology shift. Scores 3 across the middle because nothing here is either scarce or collapsing."
+    },
+    {
+      "node": "net",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "45.2% of India's resistor imports by value but a smaller share of profit: trimmers, presets and arrays are catalogue commodity with many Asian sources. Design-in creates some stickiness for networks in industrial and instrumentation boards, which is why switching scores 3, but nothing here is scarce. The size of the import line is a substitution opportunity, not evidence of an attractive pool."
+    },
+    {
+      "node": "aft",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 4,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "Distribution earns a design-in margin on someone else's product with little capital, so ROIC and cash conversion score well; but barriers are low, there is no bottleneck, and the recovery stream — silver, palladium and ruthenium from scrapped boards and meters — is taken mostly by the informal sector and exported for refining. A small, real, low-barrier pool."
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 2,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Mixed by node, and the mix is the point. Commodity chip resistors sell near US$0.0011 a part with Chinese capacity setting price, and raw materials are the largest variable cost — ruthenium alone adds about US$190 per billion 0603 parts for every US$1,000/t oz move. Against that, Yageo posted August 2026 revenue up 51.8% year on year at ~95% utilisation, and Shivalik earned a 45.5% gross margin and 25.4% EBITDA margin in Q2 FY27. 3, not 4, because the Indian position sits at the assembly step where the margin is thinnest and the inputs are imported.",
+    "opportunity": "A US$481.5 mn import bill growing 15.8% a year against US$58.1 mn of exports is a substitution runway, and the domestic demand pull is dated: 14.6 crore smart meters still to install under RDSS by 31 March 2028, and 35-60 shunts per BEV against 12-20 per ICE vehicle. ECMS exists with a specific SMD-passives line (₹250 cr minimum, 25% capex incentive). 4, not 5, because the addressable import pool is concentrated in products — commodity chips, thin film, trimmers — where Indian volumes would be structurally sub-scale for years.",
+    "competitive": "Global chip-resistor revenue is 53-60% held by five companies, with Yageo alone above 600 bn units of annual capacity; no Indian company appears in any published top-10. The one exception proves the rule: Shivalik competes globally in EBW shunts because it built process know-how and discom approvals over a decade, not because India has a cost advantage. 2, not 3, because outside that single niche the Indian industry has neither scale, nor IP, nor qualified capacity.",
+    "value_chain": "India's step in the chain is assembly of imported substrates and imported paste, with ruthenium sourced from one country and paste from five formulators — so the value added domestically is a printing, trimming and plating operation. The pools with pricing power (paste ~9% of profit, substrates ~4%) are exactly the ones that leak abroad. 2, not 3, because even the domestic content that exists is a processing step on imported material.",
+    "capital": "Not a capital-intensive industry at the component step — a thick-film line is printers, furnaces and trimmers, not a fab — but scale economics are brutal and working capital is heavy: precious-metal paste inventories, AEC-Q200 paste buffers, and 12-24 month qualification before revenue. ECMS sets the SMD-passives threshold at ₹250 cr of investment and the non-SMD threshold at ₹50 cr. 3, because capital is a moderate barrier while working capital and qualification time are the real ones.",
+    "technology": "Mature at the commodity end — thick-film printing and firing has changed little in two decades — and the value migration is to thin-film, metal-foil and metal-strip constructions that need sputter deposition, photolithography and precision trim. India has none of that capability, so the technology transition moves value away from the only place India participates. 2, not 3, because the innovation frontier is precisely where the country is absent.",
+    "cycle": "A clear upcycle, dated. After a correction through 2024 and most of 2025, Yageo and other Taiwanese suppliers raised chip-resistor prices 15-20% from 1 February 2026; the Epignosis index shows chip resistors at 124 in Q3 2026, +24% year on year; Lytica recorded resistor prices +6.99% month on month in November 2026 with availability at 87.6% and utilisation near 95%. 4, not 5, because the driver is AI-server demand pulling capacity rather than broad end-demand, and Yageo has 10-15% capacity coming in 2027.",
+    "valuation": "There is effectively one listed pure-play and it is not cheap. Shivalik Bimetal traded around ₹6,000-7,250 cr market capitalisation in late 2026 on H1 FY27 consolidated revenue of ₹380 cr and PAT of ₹66.5 cr — roughly 45-55× annualised earnings for a business growing revenue 38.7% but with 53% export exposure and a segment that fell 47% in the Americas last quarter. The upstream names in this map (CUMI, Hindustan Zinc, Hindalco, NALCO, Vedanta) carry no resistor-specific valuation. 2, because the entry price already assumes the shunt story works.",
+    "risk": "Concentrated and structural: ruthenium from a single country with no substitute at thick-film volumes, paste from five formulators on 12-24 month qualifications, substrates and equipment wholly imported, and 51.6% of the import bill sourced from China. Add a cycle that has already run 24% in a year and one listed name carrying the entire investable exposure. 2, not 1, because the demand side is anchored by a dated domestic programme and the one Indian winner holds real, if narrow, process barriers."
+  },
+  "scoreAsOf": "2026-12-11",
+  "footnote": "Method: industry-level figures come first from primary and regulatory sources — UN Comtrade customs data for HS 8533 as compiled in the Corplox India trade report (September 2026), MeitY and PIB releases for ECMS tranches one to five (October 2025 to August 2026), and the Ministry of Power's Rajya Sabha replies on RDSS smart metering (27 July 2026). Market-size and price figures come second, from established research houses and specialist trade press — Mordor Intelligence, The Business Research Company, QYResearch, GlobalInfoResearch, Epignosis Insights, Lytica, Paumanok via Passive Components Europe — and are labelled [REPORTED-T3] where they are single-publisher estimates. Company figures are [REPORTED-T1] from exchange filings and earnings calls and are never summed into an industry total. Where publishers disagree on a market size, the estimates are listed side by side with their scopes rather than averaged; the shunt-resistor market in particular spans US$0.7-2.2 bn across five sources with four different definitions. Value-capture scores are [INFERENCE] built on the reported margins, market shares and qualification cycles cited in each basis line. Private and foreign players — Cermet Resistronics, Watts Electronics, Arraycom (India), Vishay Components India, TDK India, Vishay Precision Transducers India, Yageo, KOA, Rohm and the rest — appear in prose only and are not mapped as listed exposure.",
+  "derived_from": null,
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "led-lighting-india",
+      "label": "LED Lighting — India (resistors sit in every driver and control circuit)"
+    }
+  ]
+}
