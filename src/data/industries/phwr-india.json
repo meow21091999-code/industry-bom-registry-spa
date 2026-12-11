@@ -1600,52 +1600,85 @@
   ],
   "valuePools": [
     {
-      "name": "Nuclear island equipment — SG, end shields, calandria, headers, pressurisers, forgings",
-      "share": 24,
-      "note": "The largest addressable pool and the one India genuinely owns: three to four qualified shops, a 36-48 month cycle, and repeat fleet orders. L&T delivered 7 of 12 fleet steam generators ahead of schedule; BHEL has supplied 44 steam generators lifetime. Protected by ASME III qualification, not by brand.",
-      "leaks": false
+      "name": "Calandria, end shields and lattice tubes",
+      "share": 8,
+      "node": "core",
+      "leaks": false,
+      "note": "The reactor-assembly slice of the former 24% nuclear-island pool, split 8:8:4:4 across calandria and end shields, steam generators, headers and pressurisers, and heavy forgings [DERIVED]. Two 107-tonne end shields per reactor, bi-junction welded with distortion control and machined at every lattice location, held by three qualified shops (L&T Hazira, Walchandnagar, Godrej & Boyce) plus MTAR as a newly qualified entrant, with a 36-48 month cycle and repeat fleet orders."
+    },
+    {
+      "name": "Steam generators and tube sheets",
+      "share": 8,
+      "node": "sg",
+      "leaks": false,
+      "note": "Steam-generator slice of the former 24% nuclear-island pool [DERIVED]. L&T delivered 7 of 12 fleet steam generators ahead of schedule and BHEL has supplied 44 steam generators lifetime — the most proven repeat scope in the Indian chain, and the one where a listed contender actually exists."
+    },
+    {
+      "name": "Reactor headers, pressurisers and safety heat exchangers",
+      "share": 4,
+      "node": "hdr",
+      "leaks": false,
+      "note": "Header, pressuriser and heat-exchanger slice of the former 24% nuclear-island pool [DERIVED]. Two qualified fabricators on the headers, with seamless stainless pipe above 10 inch and specialised fittings still imported."
+    },
+    {
+      "name": "Nuclear-grade heavy forgings — SG shells, cones, dished ends, pressuriser shells",
+      "share": 4,
+      "node": "forg",
+      "leaks": true,
+      "note": "Forging slice of the former 24% nuclear-island pool [DERIVED]. One domestic nuclear-qualified source plus imports: L&T Special Steels & Heavy Forgings now supplies SG and pressuriser forgings, while turbine rotors and stator forgings are still imported. Historically the deepest import dependency in Indian nuclear manufacturing, and still partly leaking."
     },
     {
       "name": "Civil construction and EPC",
       "share": 18,
-      "note": "The biggest single cheque — Rs 28,000 crore for four Mahi Banswara units, Rs 12,800 crore for Kaiga 5 and 6 — but competitive and low-margin, and where schedule risk sits. L&T, Megha Engineering, HCC, Power Mech.",
-      "leaks": false
+      "node": "epc",
+      "leaks": false,
+      "note": "The biggest single cheque — Rs 28,000 crore for four Mahi Banswara units, Rs 12,800 crore for Kaiga 5 and 6 — but competitive and low-margin, and where schedule risk sits. L&T, Megha Engineering, HCC, Power Mech."
     },
     {
       "name": "Turbine island — TG set, condenser, MSR",
       "share": 16,
-      "note": "Roughly 12% of unit capex and effectively a BHEL monopoly in India, with nuclear rotor technology under GE licence and three of six fleet turbines built at GE Sanand. Azad supplies blades into the same chain.",
-      "leaks": false
+      "node": "tg",
+      "leaks": false,
+      "note": "Roughly 12% of unit capex and effectively a BHEL monopoly in India, with nuclear rotor technology under GE licence and three of six fleet turbines built at GE Sanand. Azad supplies blades into the same chain."
     },
     {
-      "name": "Pumps, valves, instruments and electrical",
-      "share": 12,
-      "note": "Split down the middle: primary coolant and feedwater pumps are now Indian (KSB, Kirloskar Brothers), while safety-relief valves, analysers, transmitters, snubbers and nuclear cable still leak abroad.",
-      "leaks": true
+      "name": "Primary coolant pumps",
+      "share": 5,
+      "node": "pcp",
+      "leaks": false,
+      "note": "Pump slice of the former 12% pumps-valves-instruments pool, split 5:7 against the still-imported valve, instrument and cable scope [DERIVED]. The largest pumps in the plant, delivered about 48 months after order, and effectively a domestic duopoly in qualification terms (KSB, Kirloskar Brothers) — largely localised, with KSB having begun on German-supplied pumps."
+    },
+    {
+      "name": "Safety-relief valves, instruments, analysers, snubbers and nuclear cable",
+      "share": 7,
+      "leaks": true,
+      "note": "The imported slice of the former 12% pumps-valves-instruments pool, split 5:7 [DERIVED]. Safety-relief valves, analysers, transmitters, snubbers and nuclear cable still leak abroad — the pool where localisation has made the least progress."
     },
     {
       "name": "Fuel fabrication and heavy water",
       "share": 10,
-      "note": "Large, stable and entirely unavailable to listed investors: NFC makes all fuel and tubes, the Heavy Water Board makes all D2O, and the SHANTI Act keeps both plus enrichment and spent fuel under government control.",
-      "leaks": false
+      "leaks": false,
+      "note": "Large, stable and entirely unavailable to listed investors: NFC makes all fuel and tubes, the Heavy Water Board makes all D2O, and the SHANTI Act keeps both plus enrichment and spent fuel under government control."
     },
     {
       "name": "Refurbishment and aftermarket — EMCCR, EMFR, spares, life extension",
       "share": 9,
-      "note": "The best-quality pool: unavoidable, three or four qualified players, and a 25-year life extension per campaign. Tarapur 3 and 4 begin EMCCR and EMFR from June 2027; MTAR books Rs 126.7 crore for RAPS-4 and MAPS-2; KSB's aftermarket gross margin is 2-3x its equipment margin.",
-      "leaks": false
+      "node": "refurb",
+      "leaks": false,
+      "note": "The best-quality pool: unavoidable, three or four qualified players, and a 25-year life extension per campaign. Tarapur 3 and 4 begin EMCCR and EMFR from June 2027; MTAR books Rs 126.7 crore for RAPS-4 and MAPS-2; KSB's aftermarket gross margin is 2-3x its equipment margin."
     },
     {
       "name": "Core components and fuel handling — fuelling machine, coolant channels, end fittings",
       "share": 8,
-      "note": "MTAR's home ground: 15 nuclear-island products, capacity for four reactors at once, and a nuclear order book of Rs 775-820 crore. Concentrated because NPCIL qualification is the barrier.",
-      "leaks": false
+      "node": "fmach",
+      "leaks": false,
+      "note": "MTAR's home ground: 15 nuclear-island products, capacity for four reactors at once, and a nuclear order book of Rs 775-820 crore. Concentrated because NPCIL qualification is the barrier."
     },
     {
       "name": "Engineering, design and regulatory services",
       "share": 3,
-      "note": "NPCIL and BARC hold the design authority and the architect-engineer role in-house; the 700 MWe design IP is Indian, which is why the licence fee that would otherwise leak abroad does not.",
-      "leaks": false
+      "leaks": false,
+      "note": "NPCIL and BARC hold the design authority and the architect-engineer role in-house; the 700 MWe design IP is Indian, which is why the licence fee that would otherwise leak abroad does not."
     }
   ],
   "scores": {
@@ -1678,6 +1711,119 @@
     {
       "slug": "pfbr-india",
       "label": "PFBR — prototype fast breeder reactor — INDIA (5 node names in common)"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "core",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "8% of profit on two 107-tonne end shields per reactor, bi-junction welded with distortion control and then machined at every lattice location — the job that gates the whole reactor assembly. Three qualified shops (L&T Hazira, Walchandnagar, Godrej & Boyce) plus MTAR as a new entrant: concentrated enough to hold price, not so concentrated that it is a monopoly, which is why the node is not flagged as a bottleneck. Qualification is the barrier, and a 700 MWe repeat order repeats the same drawing. No segment margin or ROIC is disclosed, so roic and cash_conversion are null."
+    },
+    {
+      "node": "sg",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "8% of profit and the most proven repeat scope in the chain: L&T delivered 7 of 12 fleet steam generators ahead of schedule and BHEL has supplied 44 lifetime, so execution risk is demonstrably low. Three to four qualified shops and a 36-48 month cycle support price, but the segment depends on nuclear-grade forgings — the pool's own binding input — for shells, cones and tube sheets. Growth is the first fleet of 10 x 700 MWe plus the 13,600 MW under construction or planning. No segment financials in the entry, so roic and cash_conversion are null."
+    },
+    {
+      "node": "forg",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "Only 4% of profit, but one domestic nuclear-qualified forging source plus imports — L&T Special Steels & Heavy Forgings supplies SG and pressuriser forgings while turbine rotors and stator forgings are still imported. A single qualified domestic source on a gating input is the strongest pricing position in the chain, and the entry names heavy forgings as the historic deepest import dependency. Every unit built consumes it, so growth tracks the fleet. No margin or ROIC disclosed, so roic and cash_conversion are null."
+    },
+    {
+      "node": "epc",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 2,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 2
+      },
+      "basis": "The largest single cheque — Rs 28,000 crore for four Mahi Banswara units and Rs 12,800 crore for Kaiga 5 and 6 — at 18% of profit, but explicitly competitive and low-margin, and where schedule risk sits. Rs 7.77/kWh levelised on a new 700 MWe unit against Rs 3.81/kWh realised on the existing fleet shows how much of the cost overrun lands on the owner rather than the contractor, while a 6-8 year build on fixed-price terms is still a working-capital and claims problem. L&T, Megha Engineering, HCC and Power Mech compete, so barriers are low. roic and cash_conversion are scored low [INFERENCE] from that margin and schedule record, not from disclosed segment financials."
+    },
+    {
+      "node": "tg",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "16% of profit and roughly 12% of unit capex, effectively a BHEL monopoly in India on a repeat 700 MWe design, with three of six fleet turbines built at GE Sanand and the nuclear rotor technology under GE licence. The monopoly is a procurement outcome on a licensed technology rather than an owned one, which caps the barrier score, but qualification on a nuclear TG set means a buyer does not switch mid-fleet. Growth is one set per unit across the 10-unit first fleet. No segment financials, so roic and cash_conversion are null."
+    },
+    {
+      "node": "pcp",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "5% of profit on the largest pumps in the plant, delivered about 48 months after order — a long lead time that gives pricing stability and makes the node schedule-critical. Effectively a domestic duopoly in qualification terms (KSB, Kirloskar Brothers) and largely localised, though KSB began on German-supplied pumps and some internals and mechanical seals were historically imported. Every unit takes a set, so growth tracks the fleet. No segment financials, so roic and cash_conversion are null."
+    },
+    {
+      "node": "refurb",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "The entry calls this the best-quality pool: unavoidable, three or four qualified players, and a 25-year life extension per campaign. Tarapur 3 and 4 begin EMCCR and EMFR from June 2027, MTAR books Rs 126.7 crore for RAPS-4 and MAPS-2, and KSB's aftermarket gross margin is 2-3x its equipment margin — the only segment in the entry with explicit margin evidence, which is why roic and cash_conversion score high. The work cannot be deferred and cannot be done by an unqualified shop."
+    },
+    {
+      "node": "fmach",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "8% of profit and MTAR's home ground: 15 nuclear-island products, capacity for four reactors at once, and a nuclear order book of Rs 775-820 crore. Concentrated because NPCIL qualification is the barrier, which supports price and locks in the incumbent once a fuelling machine is qualified. Growth is bounded by the 10-unit first fleet and then by the smaller refurbishment spares stream rather than by a repeat new-build cadence. No segment financials, so roic and cash_conversion are null."
     }
   ]
 }

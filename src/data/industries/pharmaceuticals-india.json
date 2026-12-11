@@ -1425,20 +1425,30 @@
     {
       "name": "Domestic branded formulations",
       "share": 32,
+      "node": "branded",
       "leaks": false,
       "note": "The largest pool and the highest-margin one, because the manufacturer sets the price on 82% of the market and the doctor-prescriber relationship is the moat. Roughly 5-6% of annual growth is price, 4-5% volume. It is also the pool most exposed to a permanent trade-margin regime — not through the ex-factory price, but through the channel economics that fund small-brand growth."
     },
     {
       "name": "US and regulated-market generics",
       "share": 19,
+      "node": "usgen",
       "leaks": false,
       "note": "About a fifth of profit on the largest export revenue base, and the most volatile: Dr Reddy's North America fell 23% YoY in Q2 FY27 on a single molecule's exclusivity ending, and Cipla's fell 19%. Complex generics and first-to-file exclusivities are where the excess return sits; commodity ANDAs are a price-erosion treadmill. The dated risk is the tariff cliff — generics are exempt now, but a 100% tariff from August 2028 and 200% from August 2029 has been announced."
     },
     {
-      "name": "API and custom synthesis (CDMO)",
-      "share": 16,
+      "name": "Custom synthesis and CRDMO services",
+      "share": 9,
+      "node": "cdmo",
       "leaks": false,
-      "note": "The fastest-growing pool and the one where India's position is strengthening rather than eroding. Divi's custom synthesis is 60% of revenue and grew 45% in Q1 FY27; Laurus's CDMO grew 75% in Q2 FY27 to 43% of revenue; Neuland's revenue rose 116% in Q1 FY27. ICRA puts the Indian CRDMO market at US$3.4-4 bn, 2-3% of the global total, growing 15-16% a year — the China+1 and BIOSECURE-driven reallocation is real but the base is small."
+      "note": "The custom-synthesis half of the former 16% API-and-CDMO pool, split 9:7 [DERIVED]. Divi's custom synthesis is 60% of revenue and grew 45% in Q1 FY27; Laurus's CDMO grew 75% in Q2 FY27 to 43% of revenue; Neuland's revenue rose 116% in Q1 FY27. This is the half where the margin sits, because the customer buys process chemistry and a qualified site rather than a molecule at a quoted price."
+    },
+    {
+      "name": "API manufacturing, including fermentation",
+      "share": 7,
+      "node": "api",
+      "leaks": false,
+      "note": "The manufacturing half of the former 16% API-and-CDMO pool, split 9:7 [DERIVED]. Domestic capacity now exists for 28 of the 41 PLI target products, and penicillin-G, clavulanic acid and rifampicin are produced domestically under PLI, but the price is set upstream by Chinese KSM scale leaders. Value added in India, priced as a commodity."
     },
     {
       "name": "Emerging-market and Africa branded",
@@ -1449,12 +1459,14 @@
     {
       "name": "Biosimilars and biologics",
       "share": 6,
+      "node": "bio",
       "leaks": false,
       "note": "The smallest pool relative to its narrative. Biocon's net margin was 1.4% on a trailing basis — the franchise is real, the current earnings are not. Value capture depends on winning regulated-market biosimilar approvals, where the development cost is high, the approval is binary, and the equipment base (bioreactors, resins, media) is imported. This is a 2030 pool being paid for in 2026 multiples."
     },
     {
       "name": "Trade and distribution margin",
       "share": 8,
+      "node": "chan",
       "leaks": false,
       "note": "Captured by stockists, wholesalers and chemists, not manufacturers — around 43% combined markup on common dosage forms. It is the pool NPPA is now targeting, and the reason a TMR notification can cut a patient's price by 70% without touching a manufacturer's ex-factory realisation."
     },
@@ -1465,10 +1477,18 @@
       "note": "The leakage pool: US$4.35 bn of API and intermediate imports (73.7% from China), imported excipients, pharmaceutical glass tubing, and US$708 mn of machinery imports in 2025. This is profit earned by foreign suppliers on Indian production, and it is the single clearest measure of how much of the 'Indian pharma' value chain is actually assembled rather than made."
     },
     {
-      "name": "Domestic packaging and equipment",
-      "share": 3,
+      "name": "Domestic oral-solid and packaging machinery",
+      "share": 1,
+      "node": "mach",
       "leaks": false,
-      "note": "Small but the most defensible domestic pool: cartons, labels, blister conversion, glass-lined reactors, oral-solid machinery. It grows with Schedule M remediation and with the shift to higher-value dosage forms, and it does not depend on any policy incentive to compete."
+      "note": "The equipment half of the former 3% domestic packaging-and-equipment pool, split 1:2 [DERIVED]. Indian makers are genuinely competitive in tablet presses, capsule fillers and oral-solid lines; the pool is small because the high-value sterile, bioprocessing and analytical equipment is imported, with machinery imports under HS 8479.90 rising from US$415 mn in 2022 to US$708 mn in 2025."
+    },
+    {
+      "name": "Domestic packaging — cartons, labels, blister conversion",
+      "share": 2,
+      "node": "pack",
+      "leaks": false,
+      "note": "The packaging half of the former 3% domestic packaging-and-equipment pool, split 1:2 [DERIVED]. Fragmented converters on cartons, labels and secondary packaging, with blister film, aluminium foil stock and speciality glass tubing still imported. Grows with Schedule M remediation and the shift to higher-value dosage forms, and needs no policy incentive to compete."
     }
   ],
   "scores": {
@@ -1496,5 +1516,105 @@
   "scoreAsOf": "2026-12-02",
   "footnote": "Phase 1 of a phased dissection; breadth-first, India scope, India localisation lens ON, NSE/BSE company map with the materiality floor at 5% of revenue or a disclosed committed capacity for the node — anything below that is marked a conglomerate or an indirect exposure in the company metrics. Industry-level figures come from official and industry sources worked in that order: PIB releases and parliamentary answers (Rajya Sabha 3 February 2026 on API imports; Lok Sabha 7 August 2026 and PIB 25 September 2026 on the PLI schemes), the Economic Survey 2025-26, NITI Aayog's PLI impact assessment, IBEF, CRISIL Ratings (24 September 2026), ICRA, ORF (18 September 2026), NSE index data and the Department of Pharmaceuticals. Company figures are as reported in Q2 FY27 filings unless a different period is named in the evidence line. Where sources conflict the range is shown and never averaged — most importantly the domestic market size (₹5.30 lakh crore per IBEF/PIB against ₹5.08 lakh crore of turnover per Informa Markets, which are different scopes: market value versus industry turnover) and the 2030 projection (US$130 bn, a 21% nominal CAGR) against the 9.2% actually realised over five years. Value pools are shares of sector operating profit and are [DERIVED] from CRISIL's margin structure and company segment disclosures, not a reported statistic. Data labels: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market research and commentary, [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [UNAVAILABLE], [CONFLICTING DATA]; time-sensitive facts carry [LIVE] with an as-of date. Coverage is 9 of 9 categories. Live-fact register: Section 232 generic tariff cliff (announced 21 July 2026, 100% from August 2028, 200% from August 2029); the ₹7,000 crore bulk-drug successor scheme (draft, 9 November 2026); permanent TMR in DPCO 2013 (under examination, 7 August 2026); Schedule M enforcement with no further gazetted extension (November 2026); Section 232 patented-drug tariff at 100% with India eligible for zero duty on specified specialty categories (29 September 2026).",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "valueCapture": [
+    {
+      "node": "branded",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 2
+      },
+      "basis": "32% of industry profit and the highest-margin pool, because the manufacturer sets the price on 82% of the market by value and the doctor-prescriber relationship is the moat — 5-6% annual price growth on non-scheduled medicines plus 4-5% volume. The barrier is brand and a six-lakh-chemist channel, not capital, and the whole pool sits one NPPA trade-margin notification away, which is why barriers and switching score low against that margin. roic and cash_conversion are [INFERENCE]: the entry evidences the pricing mechanism and the margin leadership but discloses no segment return or working-capital figure."
+    },
+    {
+      "node": "usgen",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "About a fifth of profit on the largest export revenue base, and the most volatile: Dr Reddy's North America fell 23% YoY in Q2 FY27 on a single molecule's exclusivity ending and Cipla's fell 19%. Excess return exists only in complex generics and first-to-file; commodity ANDAs are a price-erosion treadmill, and a 100% tariff from August 2028 with 200% from August 2029 is already announced. The barrier is the ANDA and cGMP approval, which is real but is also what every peer already holds. Returns and cash conversion are scored mid-range [INFERENCE] from that mix of exclusivity spikes and base erosion."
+    },
+    {
+      "node": "cdmo",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "The fastest-growing pool in the chain: ICRA puts Indian CRDMO at US$3.4-4 bn, 2-3% of the global total, growing 15-16% a year on China+1 and BIOSECURE reallocation, with Divi's custom synthesis up 45%, Laurus's CDMO up 75% and Neuland's revenue up 116% in the latest quarters. Customers qualify a site and then stay, and the barrier is process chemistry rather than feedstock, which supports pricing. The 30% margins the entry attributes to regulated chemistry-intensive nodes apply here [INFERENCE]. No cash-conversion or working-capital figure is carried, so cash_conversion is null."
+    },
+    {
+      "node": "api",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "7% of profit, fragmented in commodity synthesis and priced against Chinese scale leaders who supply 73.7% of India's US$4.35 bn bulk-drug import bill by value. Growth is import substitution rather than pricing: domestic capacity now covers 28 of the 41 PLI target products, and penicillin-G, clavulanic acid and rifampicin are made at home. Strategic weight is high because this is the industry's binding input, but the entry gives no commodity-API margin — only that regulated chemistry-intensive nodes earn about 30% — so roic and cash_conversion are null rather than assumed."
+    },
+    {
+      "node": "bio",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 1,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 1,
+        "switching": 4
+      },
+      "basis": "Only 6% of profit against the largest narrative: Biocon's net margin was 1.4% on a trailing basis, so the franchise is real and the current earnings are not. Approval is binary and development cost is high, while the equipment base — bioreactors, chromatography resins, cell-culture media, filters — is imported, so capital is absorbed before any return. The entry's own verdict is that this is a 2030 pool being paid for in 2026 multiples; roic and cash_conversion sit at the bottom on that 1.4% net margin."
+    },
+    {
+      "node": "chan",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "8% of profit, captured by stockists, wholesalers and chemists rather than manufacturers, at roughly 43% combined markup on common dosage forms. Thousands of stockists and about six lakh chemists mean no individual player holds pricing power, and NPPA is now targeting the pool directly — the reason a TMR notification can cut a patient's price by 70% without touching a manufacturer's ex-factory realisation. Returns are scored mid-range [INFERENCE] on a distribution markup; the entry carries no receivables or working-capital figure for the channel, so cash_conversion is null."
+    },
+    {
+      "node": "mach",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The smallest scored pool at 1%, and the fastest-growing demand: machinery imports under HS 8479.90 rose from US$415 mn in 2022 to US$708 mn in 2025, up 70.5%, with China, Germany and Japan about 63% of the top-ten total — so the growth is real and most of it currently accrues abroad. Indian makers hold oral-solid equipment and lose sterile lines, isolators and lyophilisers to a European/US oligopoly. Strategic weight is high because Schedule M remediation and the shift to sterile and biologics widen exactly this gap. No segment financials, so roic and cash_conversion are null."
+    }
+  ]
 }

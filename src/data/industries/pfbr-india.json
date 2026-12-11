@@ -1117,56 +1117,77 @@
     {
       "name": "Reactor assembly - main vessel, safety vessel, roof slab, inner vessel, grid plate, core support structure, core catcher",
       "share": 22,
-      "note": "The richest pool and the one India genuinely owns: three or four shops, first-of-a-kind fabrications now proven, and a repeat design in FBR-1&2. Captured by L&T Hazira, Walchandnagar, BHEL Trichy and MTAR. Protected by code qualification and AERB approval rather than by brand.",
-      "leaks": false
+      "node": "rass",
+      "leaks": false,
+      "note": "The richest pool and the one India genuinely owns: three or four shops, first-of-a-kind fabrications now proven, and a repeat design in FBR-1&2. Captured by L&T Hazira, Walchandnagar, BHEL Trichy and MTAR. Protected by code qualification and AERB approval rather than by brand."
     },
     {
       "name": "Fuel and core subassemblies - MOX pellets, D9 clad, hexcan, blanket, reflector, boron carbide",
       "share": 15,
-      "note": "High value, zero leakage and zero investability: AFFF Tarapur and NFC are DAE units, and the plutonium content puts the work outside private capital by law. The transferable part is tooling, robotics and NDT.",
-      "leaks": false
+      "node": "core",
+      "leaks": false,
+      "note": "High value, zero leakage and zero investability: AFFF Tarapur and NFC are DAE units, and the plutonium content puts the work outside private capital by law. The transferable part is tooling, robotics and NDT."
     },
     {
       "name": "Steam generators and secondary sodium circuit",
       "share": 14,
-      "note": "Eight once-through steam generators per unit, 547 tubes each, plus sodium piping and dump tanks. L&T built all eight PFBR units and Walchandnagar did the sodium piping - the pool where a repeat fleet order lands first and where a listed contender actually exists.",
-      "leaks": false
+      "node": "sec",
+      "leaks": false,
+      "note": "Eight once-through steam generators per unit, 547 tubes each, plus sodium piping and dump tanks. L&T built all eight PFBR units and Walchandnagar did the sodium piping - the pool where a repeat fleet order lands first and where a listed contender actually exists."
     },
     {
       "name": "Civil construction and EPC",
       "share": 12,
-      "note": "The biggest single cheque in any nuclear project, but competitive and low-margin. PFBR's civil contractor, Gammon India, is suspended from trading and in a one-time-settlement process, so the pool currently has no investable listed vehicle.",
-      "leaks": false
+      "node": "civil",
+      "leaks": false,
+      "note": "The biggest single cheque in any nuclear project, but competitive and low-margin. PFBR's civil contractor, Gammon India, is suspended from trading and in a one-time-settlement process, so the pool currently has no investable listed vehicle."
     },
     {
       "name": "Fast reactor fuel cycle - FRFCF reprocessing, fabrication and waste",
       "share": 12,
-      "note": "Rs 9,589 crore, Rs 4,904 crore already spent, commissioning now 2029. Closed to private capital: the SHANTI Act keeps reprocessing and spent-fuel management exclusively with the Central Government.",
-      "leaks": false
+      "node": "frfcf",
+      "leaks": false,
+      "note": "Rs 9,589 crore, Rs 4,904 crore already spent, commissioning now 2029. Closed to private capital: the SHANTI Act keeps reprocessing and spent-fuel management exclusively with the Central Government."
     },
     {
-      "name": "Turbine island and balance of plant",
-      "share": 10,
-      "note": "A single 500 MW tandem-compound set plus condenser, cooling water and switchyard. BHEL scope, conventional technology, competitive, and the part of the plant where imported auxiliaries concentrate.",
-      "leaks": false
+      "name": "Turbine island — TG set, condenser and circulating water",
+      "share": 7,
+      "node": "turb",
+      "leaks": false,
+      "note": "A single 500 MW tandem-compound set plus condenser and cooling water, all BHEL scope: conventional technology, competitive, and the part of the plant where imported auxiliaries concentrate. Share is [DERIVED] from the former 10% turbine-island-and-BOP pool, split 7:3 between the rotating plant and the balance of plant."
     },
     {
-      "name": "Control, instrumentation, fuel handling and rotating plugs",
-      "share": 9,
-      "note": "Rotating plugs from Godrej (unlisted), fuel transfer machine and control plug from MTAR, detectors and analysers largely imported. Small in value, decisive in schedule, and the clearest remaining import leak.",
-      "leaks": true
+      "name": "Balance of plant and grid interface — demineralisation, cover gas, fire protection, 230 kV evacuation",
+      "share": 3,
+      "node": "bop",
+      "leaks": false,
+      "note": "Conventional supply, PGCIL and TANTRANSCO transmission, and a single evacuation corridor that was charged only from the plant end in May 2026. Share is [DERIVED] from the former 10% turbine-island-and-BOP pool, split 7:3."
+    },
+    {
+      "name": "Rotating plugs, control plug and fuel transfer machine",
+      "share": 5,
+      "node": "fh",
+      "leaks": false,
+      "note": "Rotating plugs from Godrej and Boyce (unlisted), fuel transfer machine and control plug from MTAR. Small in revenue but single-sourced and schedule-decisive, and all of it fabricated in India for the first time. Share is [DERIVED] from the former 9% control-and-fuel-handling pool, split 5:4 between the mechanical handling scope and the instrumentation scope."
+    },
+    {
+      "name": "Control, instrumentation and neutron detectors",
+      "share": 4,
+      "node": "cni",
+      "leaks": true,
+      "note": "Fragmented, with ECIL and BARC as the domestic core; detectors, analysers and some transmitters are imported. Small in value, decisive in schedule, and the clearest remaining import leak in the chain. Share is [DERIVED] from the former 9% control-and-fuel-handling pool, split 5:4."
     },
     {
       "name": "Materials - D9, 316LN, Grade 91, sodium, boron carbide, cover gas",
       "share": 4,
-      "note": "Thin in revenue but gating in qualification: MIDHANI, NFC and HWB hold the grades, and argon, special heats and some nickel alloys still come from outside. A supplier pool that scales with every unit built.",
-      "leaks": true
+      "leaks": true,
+      "note": "Thin in revenue but gating in qualification: MIDHANI, NFC and HWB hold the grades, and argon, special heats and some nickel alloys still come from outside. A supplier pool that scales with every unit built."
     },
     {
       "name": "Aftermarket - in-service inspection, sodium component testing, refurbishment, training",
       "share": 2,
-      "note": "Almost nothing yet, because there is one unit and it has not generated revenue. It becomes real only when a fleet exists; the capability sits in IGCAR's sodium test facilities today.",
-      "leaks": false
+      "leaks": false,
+      "note": "Almost nothing yet, because there is one unit and it has not generated revenue. It becomes real only when a fleet exists; the capability sits in IGCAR's sodium test facilities today."
     }
   ],
   "scores": {
@@ -1203,6 +1224,120 @@
     {
       "slug": "phwr-india",
       "label": "PHWR — pressurised heavy water reactor — INDIA (5 node names in common)"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "rass",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "22% of the industry's operating profit, the largest pool, held by three or four qualified shops (L&T Hazira, Walchandnagar, BHEL Trichy, MTAR) on fabrications that were first-of-a-kind for India and are now proven. The barrier is AERB code qualification rather than brand, which is why switching is maximal, but a single state buyer contracting on a cost-plus basis caps pricing power [INFERENCE]. The repeat 2 x 500 MWe FBR-1&2 design at Kalpakkam, Rs 22,000 crore and pre-project approved, is the growth. No segment margin, ROIC or working-capital figure is disclosed in the entry, so roic and cash_conversion are null."
+    },
+    {
+      "node": "core",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "15% of profit and zero investability: AFFF Tarapur and NFC are DAE units and the plutonium content puts the work outside private capital by law. 181 fuel subassemblies of 217 pins each and 5.7 million MOX pellets from a single domestic source with no commercial alternative — barriers and switching are maximal. The 'price' is an intra-government transfer rather than a market price, so pricing power is weak in any commercial sense. Growth tracks unit count: one operating unit today, the twin FBR-1&2 still pre-project. No financials exist for the pool, so roic and cash_conversion are null."
+    },
+    {
+      "node": "sec",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "Eight once-through steam generators per unit, 42 t and 26 m each with 547 tubes per unit, plus the sodium piping and dump tanks — 14% of profit. L&T built all eight PFBR units and Walchandnagar did the sodium piping, and the modified 9Cr-1Mo tube has two DAE-linked sources and no commercial second source, so a repeat fleet order lands here first. Sodium-water reaction risk makes every tube-to-tubesheet weld a safety case, which is the barrier. No segment margin or ROIC is carried in the entry, so roic and cash_conversion are null."
+    },
+    {
+      "node": "civil",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 1,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 1,
+        "switching": 1
+      },
+      "basis": "12% of profit on the biggest single cheque in a nuclear project, but explicitly competitive and low-margin, with the schedule risk sitting on the contractor. The evidence for poor returns is direct: PFBR's civil contractor Gammon India is suspended from trading and in a one-time settlement, and a 22-year build against a 2.34x cost overrun is the outcome. Any competent civil contractor can bid, so barriers and switching are minimal. roic and cash_conversion are scored low [INFERENCE] from that margin and contractor-distress record rather than from disclosed segment financials."
+    },
+    {
+      "node": "frfcf",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "Rs 9,589 crore of facility with Rs 4,904 crore already spent and commissioning now 2029 — 12% of the industry's profit that no investor can own, because the SHANTI Act reserves reprocessing and spent-fuel management to the Central Government. Monopoly by law gives maximal barriers and switching, but there is no market price and no competitive tension. Growth is bounded by the fast-reactor fleet, which is one unit plus a pre-project twin. No financials, so roic and cash_conversion are null."
+    },
+    {
+      "node": "turb",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "7% of profit on a single 500 MW tandem-compound set, all BHEL scope. The technology is conventional, the entry calls the segment competitive, and imported auxiliaries concentrate here, so barriers are low despite the single-source award. The TG was overhauled by its OEM before synchronisation, which is where the schedule value sat. Growth is one set per reactor and nothing else. No segment financials in the entry, so roic and cash_conversion are null."
+    },
+    {
+      "node": "fh",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "Only 5% of profit, but single-sourced and schedule-decisive: rotating plugs up to 8 m in diameter and about 120 t combined from Godrej and Boyce, and the fuel transfer machine and control plug from MTAR, with no qualified alternative for either. First-of-a-kind fabrication in India and micron-level alignment give the highest barrier in the chain relative to pool size. Every FBR unit repeats the scope, so growth follows the fleet. No margin or ROIC is disclosed, so roic and cash_conversion are null."
+    },
+    {
+      "node": "cni",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The smallest scored pool at 4%, and the one that leaks: fission chambers, self-powered neutron detectors, cover-gas analysers and some transmitters come from a global detector oligopoly, with domestic development still at IGCAR and ECIL. Fragmented supply on the Indian side means little pricing power for anyone here, while the strategic weight is high because instrumentation gates commissioning. Growth follows unit count, and the sodium-instrumentation requirement repeats on every FBR. No segment financials, so roic and cash_conversion are null."
     }
   ]
 }
