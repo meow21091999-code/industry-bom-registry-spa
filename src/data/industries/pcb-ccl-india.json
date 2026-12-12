@@ -1,0 +1,875 @@
+{
+ "slug": "pcb-ccl-india",
+ "title": "PCB & Copper-Clad Laminate",
+ "sector": "Electronics & semiconductors",
+ "scope": "INDIA",
+ "analysis_date": "2026-12-12",
+ "universe": "INDIA — NSE / BSE listed",
+ "interest": "Investment research",
+ "depth": "Breadth-first Phase 1",
+ "summary": "India's PCB industry is a large, fast-growing demand pool sitting on almost no domestic base. FY25 demand was about Rs 35,000 crore (USD 4.2 bn) of which roughly 88% was imported, and bare boards alone imported USD 3.7 bn of a USD 4.2 bn requirement. The binding constraint is one layer upstream of the board: copper-clad laminate (CCL), which MeitY puts at about 30% of a PCB's bill of materials and which India imported in full until Wipro's Bengaluru plant went operational in November 2026. Behind CCL sit two harder imports - electronic-grade copper foil and glass fabric - which no Indian plant makes at scale. ECMS has approved roughly Rs 40,000 crore of outlay across PCB, CCL and, from November 2026, copper foil, so the next three years convert import dependence into domestic capacity; whether the profit stays in India depends on foil and glass, not on boards.",
+ "metrics": [
+  {
+   "val": "88%",
+   "label": "of bare-PCB demand imported",
+   "sub": "USD 3.7 bn of USD 4.2 bn, FY25",
+   "tone": "gold",
+   "bullets": [
+    "Scope: bare (unpopulated) PCBs only, FY2024-25, per the ELCINA-Feedback Advisory report reported by ETtech on 10 Nov 2025. Populated boards are excluded and classified elsewhere.",
+    "Locally made bare PCBs were about USD 600 mn, roughly 12-13% of demand; domestic sourcing has grown at a 27.3% CAGR over three years [REPORTED-T2].",
+    "Cross-check: HS 8534 imports were USD 1,676.5 mn in FY2025-26 against exports of USD 175.4 mn - a 9.6x gap that has barely moved in three years (ESC India PCB trade analysis, citing DGCIS/TradeStat)."
+   ]
+  },
+  {
+   "val": "~46%",
+   "label": "domestic bare-PCB CAGR, FY24-FY29E",
+   "sub": "USD 0.6 bn to ~USD 4 bn",
+   "tone": "default",
+   "bullets": [
+    "Avendus Capital (22 Dec 2025) projects domestic bare-PCB output at ~USD 4 bn by FY29 from ~USD 600 mn, on local penetration rising from ~13% to ~31% of demand.",
+    "[CALCULATED] the implied CAGR from USD 0.6 bn to USD 4 bn over five years is 46.1%, consistent with the ~45% Avendus states.",
+    "Assumes ~20% annual growth in bare-PCB consumption plus a 2.4x rise in the local share - a policy-dependent outcome, not a base case [SCENARIO]."
+   ]
+  },
+  {
+   "val": "30%",
+   "label": "of a PCB's bill of materials is CCL",
+   "sub": "MeitY's own figure, repeated in every ECMS release",
+   "tone": "default",
+   "bullets": [
+    "MeitY states this in its 2 Jan 2026 and 30 Mar 2026 ECMS approval releases when describing the laminate projects.",
+    "It is the single largest material line in a bare board, which is why CCL supply - not board capacity - gates the industry.",
+    "Ratnaveer's own management split of CCL raw material cost differs: copper foil ~27%, glass fabric ~32%, filler/epoxy/glue/chemicals ~22% (research note, 7 Oct 2026)."
+   ]
+  },
+  {
+   "val": "+300%",
+   "label": "CCL price rise in India over one year",
+   "sub": "IPCA, reported Aug 2026",
+   "tone": "high",
+   "bullets": [
+    "The Indian Printed Circuit Association reports CCL prices up more than 300% in the Indian market over the past year, with other inputs up to 200% in six months (ESC India trade analysis, 2026).",
+    "Driver is the AI-server board cycle pulling copper foil and electronic-grade glass cloth globally, not Indian demand.",
+    "Consequence: Amber reports PCB margins at ~12-13% against a long-term ~16-17% profile, with customer pass-through still being negotiated (Q4FY26 call, May 2026)."
+   ]
+  },
+  {
+   "val": "Rs 40,000 cr",
+   "label": "ECMS outlay, FY26-FY32",
+   "sub": "raised from Rs 22,919 cr in Budget 2026-27",
+   "tone": "default",
+   "bullets": [
+    "Scheme notified April 2025 with Rs 22,919 crore for FY2025-26 to FY2031-32; Union Budget 2026-27 raised the outlay to Rs 40,000 crore (MeitY factsheet, 17 Sep 2026).",
+    "Multilayer PCB needs a minimum Rs 50 crore cumulative investment and earns a turnover-linked 6% (up to 6 layers) or 10% (8+ layers); HDI, MSAP and flex carry a Rs 1,000 crore threshold plus a 25% capital incentive.",
+    "106 projects approved by 17 Aug 2026; MeitY said the approved PCB plants together would meet about 20% of domestic PCB demand."
+   ]
+  },
+  {
+   "val": "0%",
+   "label": "basic customs duty on imported bare PCBs",
+   "sub": "with a 30% anti-dumping duty on 6-layer-and-below from China/HK",
+   "tone": "high",
+   "bullets": [
+    "HS 8534 00 00 carries nil BCD, 18% IGST and a 10% social welfare surcharge on BCD (CBIC tariff via ICEGATE, 2026).",
+    "Anti-dumping duty of 30% of CIF (nil to 75.72% by origin and producer) has applied since March 2024 for five years, to 13 Mar 2029, on boards up to six layers from China and Hong Kong.",
+    "The scope excludes boards above six layers, mobile-phone boards and populated boards - the higher-value segments where import dependence is worst, and where CCL and its inputs still enter duty-bearing."
+   ]
+  }
+ ],
+ "digest": [
+  {
+   "h": "Snapshot",
+   "text": "India consumes about USD 4.2 bn of bare PCBs a year and makes roughly a tenth of it. The industry's real centre of gravity is one step upstream: copper-clad laminate, prepreg, copper foil and glass fabric. Until late 2026 there was no domestic CCL plant at all; Wipro's Bengaluru unit came online in November 2026, with Kaynes, Syrma, Ratnaveer and Amber's Ascent building behind it. Everything upstream of the laminate - foil, glass, resin chemistry, machinery - is imported."
+  },
+  {
+   "h": "Bottlenecks",
+   "bullets": [
+    "Copper foil - high. No Indian electronic-grade ED foil plant at scale; the first ECMS approval (Indo Asia Copper, Rs 3,546 cr, Amreli) came only on 6 Nov 2026. Resilience: YEARS, because qualification is board-level.",
+    "Electronic-grade glass fabric - high. 7628/2116/1080 E-glass cloth and low-Dk NE-glass are entirely imported; India has glass fibre capacity but not electronics-grade weaving. Resilience: YEARS.",
+    "CCL supply and price - high. Prices up >300% in a year, Chinese lead times of 9-12 months, and domestic capacity is only now commissioning. Resilience: MONTHS for standard FR-4, YEARS for high-Tg, low-Dk and high-CTI grades.",
+    "Machinery - high and invisible. Drilling, LDI, plating, AOI and press lines are all imported from Germany, Japan, Taiwan, Israel and China; this is the deepest unaddressed dependency in a 'localised' board industry. Resilience: MONTHS to YEARS depending on line.",
+    "Process skills - medium. Kaynes has publicly flagged a shortage of engineers experienced in advanced PCB fabrication; it cannot be bought at any price quickly."
+   ]
+  },
+  {
+   "h": "Value pools",
+   "bullets": [
+    "Bare-PCB fabrication keeps the smallest share of the chain's profit and leaks the most input cost: the board is ~30% CCL by BOM, and that CCL is bought at import parity plus freight plus duty.",
+    "Copper foil is the pool that leaks hardest - roughly a quarter of CCL raw-material cost, 100% imported, and the most concentrated link (a handful of Taiwanese, Japanese, Korean and Chinese producers).",
+    "Electronic-grade glass fabric is the second leak and the least contested locally: about a third of CCL material cost, with no Indian entrant announced.",
+    "CCL manufacturing is where the domestic margin is meant to land: Ratnaveer's management model implies ~30% gross margin at Rs 1,250/sheet with Rs 868 of material cost, before ECMS incentives.",
+    "HDI, flex and semiconductor-substrate boards are the pool that stays: the highest value-add boards carry the 25% capital incentive, a Rs 1,000 crore threshold, and technology that arrives only through JVs (Korea Circuit, Shinhyup).",
+    "The pool India is best placed to capture next is not the board but the laminate - and the pool that decides whether that sticks is foil."
+   ]
+  },
+  {
+   "h": "Market & growth",
+   "bullets": [
+    "Last year: India's PCB market grew +8.8% in nominal value in 2026, from USD 5.82 bn to USD 6.33 bn, after +8.7% in 2025 (N.T. Information/FMRI series, converted at Rs 87.13/USD, reported in PCB Technology, Jul 2026) [REPORTED-T3, CALCULATED].",
+    "Two-year: 8.78% nominal value CAGR, 2024 to 2026, from the same series [CALCULATED]. Five-year and three-year horizons are [UNAVAILABLE] - the series as published starts in 2024.",
+    "Volume: [UNAVAILABLE]. There is no published India PCB area or unit series; company-level square-metre disclosures (BCC Fuba 74,109 sq m FY25; BPL 2.87 lakh sq m FY26) are too narrow to aggregate into an industry volume.",
+    "Bare-PCB domestic manufacturing: ~46% CAGR FY24-FY29E to ~USD 4 bn, on local share rising 13% to 31% (Avendus, Dec 2025) [CALCULATED from stated endpoints]. Demand itself is put at ~20% CAGR.",
+    "Conflict, shown not averaged: for 2026, IMARC puts the Indian PCB market at USD 8.35 bn growing 13.79%, Mordor at USD 3.31 bn growing 5.76%, and the FMRI/N.T. Information series at USD 6.33 bn growing 8.8%. The scopes differ - IMARC and Mordor measure boards alone, FMRI includes assembled boards, ELCINA's USD 4.2 bn is bare boards only - so these are not comparable and are not reconciled here [CONFLICTING DATA].",
+    "Split of growth: essentially all of it is value, not physical. The 8.8% is a mix of AI-server and telecom board complexity (more layers, more expensive laminate) plus a genuine price rise in CCL and copper foil; underlying unit growth is not disclosed [INFERENCE]."
+   ]
+  },
+  {
+   "h": "Watch items",
+   "bullets": [
+    "Ratnaveer line 1: trial runs Dec 2026-Jan 2027, commercial targeted Feb 2027, with ~50% of planned capacity already under supply agreements (exchange update, 21 Nov 2026).",
+    "Kaynes PCB Unit 1 revenue from Q3 FY27, with one undisclosed global customer seeking the entire capacity and a vendor code already issued (Q2FY27 call, 16 Nov 2026).",
+    "Syrma's Naidupeta PCB/CCL: trial production Dec 2026 to early 2027, target Rs 2,500 crore annual revenue from FY28.",
+    "Anti-dumping duty on 6-layer-and-below boards from China/HK expires 13 Mar 2029 - a decision-dated cliff for the sub-6-layer fabricators.",
+    "ELCINA and IPCA asked the government in Aug 2026 for temporary duty relief on PCB materials and working-capital support for smaller fabricators; a decision either way resets input economics.",
+    "Copper foil: Indo Asia Copper's Rs 3,546 crore Amreli plant is the first ECMS copper-foil approval; its commissioning date sets whether India's CCL plants can ever run on domestic foil."
+   ]
+  },
+  {
+   "h": "Coverage gaps",
+   "bullets": [
+    "Electronic-grade glass fabric: NO COVERAGE IN SELECTED UNIVERSE. No NSE/BSE-listed company makes electronic-grade E-glass yarn or fabric; nearest proxies are unlisted (Owens Corning India, Goa Glass Fibre) or foreign-listed (Nittobo, Nan Ya, Taiwan Glass, CPIC).",
+    "Copper foil: only one listed exposure (Kiri Industries via Indo Asia Copper) and one prospective supplier (Hindalco, as a copper refiner) - both pre-revenue or uncommitted in this grade.",
+    "PCB process chemicals and surface-finish chemistry: NO COVERAGE IN SELECTED UNIVERSE. Atotech/MKS, Uyemura and MacDermid Alpha are foreign-listed only.",
+    "PCB and CCL manufacturing equipment: NO COVERAGE IN SELECTED UNIVERSE. Drilling, LDI, plating, AOI and press lines come from Schmoll, Hitachi Via Mechanics, Orbotech/KLA, Atochem-class plating houses and Burkle - all imported.",
+    "Wipro's CCL plant - the country's first - is NOT reachable through Wipro Ltd (NSE: WIPRO). It sits in Wipro Global Engineering and Electronic Materials Pvt Ltd, under Wipro Infrastructure Engineering, under Wipro Enterprises Pvt Ltd, which is unlisted and 99.5% promoter-held. No listed vehicle exists for India's first CCL plant.",
+    "Design and CAM services: no listed pure-play PCB design house in the selected universe; Cyient and Tata Elxsi do adjacent engineering work but not board CAM."
+   ]
+  }
+ ],
+ "diagram": "graph TD\n  I[\"PCB and copper-clad laminate - India\"]\n  I --> B[\"Bare PCB fabrication\"]\n  I --> L[\"Copper-clad laminate and prepreg\"]\n  I --> C[\"Process chemicals and consumables\"]\n  I --> E[\"Manufacturing equipment\"]\n  I --> S[\"Standards, qualification, skills\"]\n  I --> R[\"Scrap and copper recovery\"]\n  B --> HF[\"HDI, flex and rigid-flex\"]\n  B --> FP[\"Fabrication process train\"]\n  L --> F[\"Copper foil - ED and RA\"]\n  L --> G[\"Electronic-grade glass fabric\"]\n  L --> RS[\"Epoxy resin and FR-4 formulation\"]\n  FP --> D1[\"Imaging, DES, AOI\"]\n  FP --> D2[\"Lamination and registration\"]\n  FP --> D3[\"Mechanical and laser drilling\"]\n  FP --> D4[\"PTH and pattern plating\"]\n  FP --> D5[\"Solder mask and surface finish\"]\n  FP --> D6[\"Electrical test and reliability\"]\n  E --> E1[\"Drills, LDI, plating lines\"]\n  E --> E2[\"Press and treater lines\"]\n  E --> E3[\"AOI, X-ray, flying probe\"]\n  classDef hi fill:#fde68a,stroke:#b45309,stroke-width:2px,color:#111;\n  classDef mid fill:#e0f2fe,stroke:#0369a1,color:#111;\n  class B,L,F,G,C,E hi;\n  class HF,FP,RS,S,R mid;",
+ "ladder": [
+  {
+   "tier": "Raw material",
+   "body": "Copper cathode and rod, E-glass yarn, epoxy resin and hardener, aluminium sheet for metal-core boards, kraft paper, sulphuric acid and hydrogen peroxide.",
+   "suppliers": "Copper: Hindalco, Vedanta (domestic). E-glass yarn: imported. Epoxy resin: domestic and Chinese (Ratnaveer note, Oct 2026)."
+  },
+  {
+   "tier": "Refining and speciality material",
+   "body": "Electrodeposited copper foil (HTE, VLP, carrier), rolled-annealed foil for flex, woven glass fabric in 7628/2116/1080 styles, low-Dk NE-glass, FR-4 varnish and B-stage prepreg.",
+   "suppliers": "Foil: Taiwan Copper Foil, Nan Ya, Chang Chun, Furukawa, JX Nippon, Circuit Foil. Glass: Nittobo, Nan Ya, Taiwan Glass, CPIC. India: none at scale until Indo Asia Copper (approved Nov 2026)."
+  },
+  {
+   "tier": "Base material",
+   "body": "**Copper-clad laminate** in FR-4 (low/mid/high Tg), CEM-3, high-CTI, low-Dk/low-Df, metal-core (MCPCB), polyimide and FCCL for flex, plus matching prepreg. About 30% of a PCB's BOM.",
+   "suppliers": "Wipro Electronic Materials, Bengaluru (operational Nov 2026, >6 mn sheets/yr). Building: Kaynes Circuits 7 mn sq m/yr CCL plus 17 mn sq m/yr prepreg; Ratnaveer 79.2 lakh sheets/yr across five lines; Syrma Components. Incumbents: SAM Composites, Indian Laminates. Globally: Kingboard, Nan Ya, Taiwan Union, EMC, Shengyi, ITEQ, Isola, Rogers."
+  },
+  {
+   "tier": "Component",
+   "body": "**Bare PCB** - single-sided, double-sided, multilayer to 74 layers, HDI, flex and rigid-flex, metal-core, backplanes and high-frequency boards.",
+   "suppliers": "AT&S India (Nanjangud, HDI), BPL (Doddaballapura), BCC Fuba (Nalagarh), Fine-Line (Mumbai), Micropack and Hi-Q (Bengaluru/Hosur), CIPSA-TEC (Tumakuru), PCB Power and Ronak (Gandhinagar), Shogini (Pune), Ascent (Hosur), Kaynes Circuits (Chennai), Syrma (Naidupeta). Roughly 200 fabricators, most sub-scale."
+  },
+  {
+   "tier": "Sub-assembly (outside this boundary)",
+   "body": "PCBA - SMT, reflow, AOI, box build. This is where the board becomes a product, and where India's export surplus in mounted and populated boards sits.",
+   "suppliers": "Dixon, Kaynes, Syrma, Amber, Avalon, Cyient DLM, Centum, Elin, Vinyas, Aimtron."
+  },
+  {
+   "tier": "System",
+   "body": "Smartphones, telecom and networking gear, automotive and EV electronics, IT hardware and AI servers, defence and aerospace, medical devices, consumer durables, LED lighting."
+  },
+  {
+   "tier": "Distribution",
+   "body": "Authorised laminate distributors, quick-turn prototype brokers, design houses, and the imported-board channel that still supplies ~88% of demand."
+  },
+  {
+   "tier": "Aftermarket and circularity",
+   "body": "Board rework and repair, spare boards, and end-of-life recovery - copper, gold and palladium from scrap boards, plus spent-etchant and copper-bearing sludge under the E-Waste and Hazardous Waste rules."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "barepcb",
+   "name": "Bare PCB fabrication",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Etching, drilling, plating and finishing a circuit pattern onto laminate - single-sided through 74-layer multilayer, HDI, flex and rigid-flex. The node India is deliberately building out under ECMS.",
+   "importDep": "High on inputs, low on the board itself - about 88% of bare-board demand is still imported (ELCINA-Feedback, FY25), but the fabrication step is being localised fastest.",
+   "concentration": "Fragmented locally - roughly 200 fabricators, most small; the top domestic names are each well under 5% of the market. Globally concentrated in China, Taiwan and Korea.",
+   "companies": [
+    {
+     "name": "Kaynes Technology India Ltd",
+     "ticker": "NSE/BSE: KAYNES",
+     "exposure": "direct",
+     "metrics": "Kaynes Circuits, Chennai - 1.5 mn sq m/yr greenfield, PCB Unit 1 operational with revenue from Q3 FY27; ECMS approvals of Rs 3,280 cr across multilayer PCB, HDI, camera modules and CCL. PCB is pre-revenue in FY26, so immaterial to reported revenue today.",
+     "evidence": "Q2FY27 earnings call, 16 Nov 2026 (PCB Unit 1 revenue from Q3 FY27, vendor code issued to a global customer); FY26 annual report (74-layer HDI plant, first commercial shipments Q3 FY27); Motilal Oswal sector update, 24 Feb 2026 (Rs 32.8 bn ECMS approval)."
+    },
+    {
+     "name": "Amber Enterprises India Ltd",
+     "ticker": "NSE/BSE: AMBER",
+     "exposure": "direct",
+     "metrics": "Bare PCB via Ascent Circuits (60% acquired FY24, Hosur, multilayer) and Shogini Technoarts (80% acquired Nov 2025, Pune); bare PCB ~Rs 600 cr of Rs 12,186 cr consolidated FY26 revenue, inside an electronics division of Rs 3,268 cr (~5% of revenue, [REPORTED]).",
+     "evidence": "Amber Q4FY26 investor release, 16 May 2026 (electronics division Rs 3,268 cr, +49% YoY); ICICI Direct Q4FY26 note (revenue mix ~Rs 600 cr PCB, PCB margin ~12-13% vs 16-17% long-term); ICRA rating rationale for Ascent Circuits (60% stake FY24, 80% Shogini Nov 2025)."
+    },
+    {
+     "name": "Syrma SGS Technology Ltd",
+     "ticker": "NSE/BSE: SYRMA",
+     "exposure": "direct",
+     "metrics": "Naidupeta, Andhra Pradesh - integrated PCB, HDI, flex and CCL under a 51% JV with Shinhyup; ~Rs 1,600 cr committed, PCB capex ~Rs 800 cr; trial production Dec 2026 to early 2027, target Rs 2,500 cr annual revenue from FY28. PCB is pre-revenue; FY26 group revenue Rs 4,857 cr.",
+     "evidence": "Syrma FY26 results release, 11 May 2026 (revenue Rs 48,569 mn, +27%); Syrma FY26 call transcript (PCB capex ~USD 90 mn / Rs 800 cr); Communications Today, 31 Mar 2026 (Rs 1,600 cr, CCL/HDI/flex approvals, trial Dec 2026-Jan 2027); Motilal Oswal, 24 Feb 2026 (Rs 2,500 cr revenue target, 1-1.5x asset turnover, FY28)."
+    },
+    {
+     "name": "BPL Ltd",
+     "ticker": "NSE/BSE: BPL",
+     "exposure": "direct",
+     "metrics": "Doddaballapura, Karnataka - 6,00,000 sq m/yr installed, 2,86,814 sq m sold in FY26; loss-making on a trailing basis (net -Rs 19 cr) with ROCE 1.37%. ECMS approval for PCB received 2 Jan 2026.",
+     "evidence": "Screener.in company page and PCB peer table, 30 Nov 2026 (capacity, volumes, ROCE, TTM loss); PIB ECMS release, 2 Jan 2026 (BPL among nine PCB/HDI applicants approved)."
+    },
+    {
+     "name": "BCC Fuba India Ltd",
+     "ticker": "BSE: 517246",
+     "exposure": "direct",
+     "metrics": "Nalagarh, Himachal Pradesh - 1,20,000 sq m/yr installed, 74,109 sq m sold FY25; FY26 revenue Rs 726.5 mn, ROCE 19.2%; the most profitable listed pure-play board maker, but high customer concentration in automotive. Market cap ~Rs 740 cr at Rs 304 (30 Nov 2026).",
+     "evidence": "Screener.in company page and PCB peer table, 30 Nov 2026; stockanalysis.com BSE 517246 overview, 10 Dec 2026 (FY26 revenue Rs 726.54 mn, market cap Rs 5.61 bn); company profile (German JV heritage, IATF 16949 and UL certified)."
+    },
+    {
+     "name": "Fine-Line Circuits Ltd",
+     "ticker": "BSE: listed since 1989 (scrip code not verified)",
+     "exposure": "direct",
+     "metrics": "Mumbai (SEEPZ) - multilayer, RF/microwave, backplane and high-copper boards; FY25 revenue Rs 30.38 cr (+25%), near-zero PAT; ~64% of revenue exported across 14 countries. Micro-cap, no volume or capacity disclosure.",
+     "evidence": "Fliar company database, Oct 2026 (FY2024-25 revenue Rs 30.38 cr); Screener.in PCB peer table, 30 Nov 2026 (Rs 33 cr sales, near-zero PAT, export share)."
+    }
+   ]
+  },
+  {
+   "id": "ccl",
+   "name": "Copper-clad laminate and prepreg",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Bonding copper foil to a glass-fabric-and-epoxy substrate under heat and pressure to make the base material every PCB is built on; prepreg is the B-stage sheet used as the bonding layer between cores. MeitY puts CCL at ~30% of a PCB's BOM.",
+   "importDep": "Was 100% imported until November 2026, when Wipro's Bengaluru plant went operational. Still overwhelmingly imported in high-Tg, low-Dk, high-CTI and metal-core grades.",
+   "concentration": "Globally an oligopoly - Kingboard, Nan Ya, Taiwan Union, EMC, Shengyi, ITEQ, Isola and Rogers hold the bulk of capacity, mostly China and Taiwan. Domestically the entrant set is five groups, all commissioning between Nov 2026 and FY28.",
+   "companies": [
+    {
+     "name": "Ratnaveer Precision Engineering Ltd",
+     "ticker": "NSE/BSE: RATNAVEER",
+     "exposure": "direct",
+     "metrics": "Vadodara, Gujarat - India's first fully integrated high-volume FR-4 CCL project: Rs 338 cr under ECMS, five lines, 79.2 lakh sheets/yr at full scale (line 1: 15.84 lakh sheets). Line 1 trial Dec 2026-Jan 2027, commercial targeted Feb 2027; ~50% of planned capacity already under supply agreements. Project ~75% complete. Pre-revenue in CCL today.",
+     "evidence": "NSE investor presentation, 12 May 2026 (ECMS approval, Rs 338 cr, Gujarat first); exchange update reported 21 Nov 2026 (50% capacity covered, trial Dec 2026-Jan 2027, five lines to June 2028); DSIJ research note, 21 Aug 2026 (Phase 1 Rs 108 cr revenue / Rs 22 cr EBITDA; full scale Rs 750 cr / Rs 150 cr, management estimates); project ~75% complete per Nov 2026 update."
+    },
+    {
+     "name": "Kaynes Technology India Ltd",
+     "ticker": "NSE/BSE: KAYNES",
+     "exposure": "direct",
+     "metrics": "Kaynes Circuits Phase 2 - captive CCL 7 mn sq m/yr and prepreg 17 mn sq m/yr, ETA CY2026, under a separate ECMS approval; management expects self-sufficiency in CCL and prepreg for high-tech boards. Pre-revenue.",
+     "evidence": "Kaynes Circuits investor presentation, Nov 2025 (CCL 7 mn sq m/yr, prepreg 17 mn sq m/yr, IPC-4101/4103/4110 qualification, ETA CY2026); Kaynes FY26 annual report (Phase 2 approval for captive CCL and prepreg)."
+    },
+    {
+     "name": "Syrma SGS Technology Ltd",
+     "ticker": "NSE/BSE: SYRMA",
+     "exposure": "direct",
+     "metrics": "Syrma Components Pvt Ltd received an ECMS approval for CCL on 30 Mar 2026, as part of the integrated Naidupeta PCB/CCL complex; the group also holds a flexible-PCB approval through Syrma Strategic Electronics. Pre-revenue.",
+     "evidence": "PIB ECMS release, 30 Mar 2026 (Laminate (Copper Clad) to Syrma Components Pvt Ltd and Ratnaveer Precision Engineering; Flexible PCBs to Syrma Strategic Electronics)."
+    },
+    {
+     "name": "Amber Enterprises India Ltd",
+     "ticker": "NSE/BSE: AMBER",
+     "exposure": "indirect",
+     "metrics": "No CCL plant yet. Management said on the Q1FY27 call that Amber is in group-level discussions with prospective JV partners and expects its own CCL plants by 2029-30 - a stated intention, not a commitment.",
+     "evidence": "Amber Q1FY27 earnings call transcript, 14 Aug 2026 (CCL JV discussions; own CCL plants by 2029-30; notes Wipro's plant as the country's first, now operational)."
+    }
+   ]
+  },
+  {
+   "id": "hdiflex",
+   "name": "HDI, flex and rigid-flex boards",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Laser-via HDI, flexible and rigid-flex circuits built on polyimide or FCCL, plus semiconductor-substrate-class boards. The highest value-add board segment and the one carrying the 25% ECMS capital incentive.",
+   "importDep": "Very high - almost entirely imported today, including essentially all flex and substrate-class boards.",
+   "concentration": "Globally concentrated in Taiwan, Korea, Japan and China. India's capability is arriving only through JVs that bring the process technology.",
+   "companies": [
+    {
+     "name": "Amber Enterprises India Ltd",
+     "ticker": "NSE/BSE: AMBER",
+     "exposure": "direct",
+     "metrics": "Ascent-K Circuit Pvt Ltd - JV with Korea Circuit and ILJIN - building HDI, flex and semiconductor-substrate PCBs at YEIDA near Jewar, Uttar Pradesh: Rs 3,200 cr, 16 acres, construction from Jun 2026, trial production Q3 FY28.",
+     "evidence": "Amber Q4FY26 investor presentation, May 2026 (Rs 3,200 cr HDI application, 16-acre YEIDA allotment, trial Q3FY28); Amber Q1FY27 call, 14 Aug 2026 (groundbreaking completed, ~18 months to trial)."
+    },
+    {
+     "name": "Kaynes Technology India Ltd",
+     "ticker": "NSE/BSE: KAYNES",
+     "exposure": "direct",
+     "metrics": "Multilayer and HDI to 74 layers, flex to 16 layers, at Vallam Vadagal near Chennai; operational readiness mid-FY27, with a Rs 1,684 cr HDI project separately approved.",
+     "evidence": "Kaynes FY26 annual report (74-layer HDI, operational readiness mid-FY2026-27); EazyReach ECMS compilation, Oct 2026 (Rs 1,684 cr HDI project, Tamil Nadu)."
+    },
+    {
+     "name": "Syrma SGS Technology Ltd",
+     "ticker": "NSE/BSE: SYRMA",
+     "exposure": "direct",
+     "metrics": "Flexible PCB - the country's first flex PCB plant approval, to Syrma Strategic Electronics, and HDI within the Naidupeta complex. Pre-revenue.",
+     "evidence": "PIB ECMS release, 30 Mar 2026 (first Flexible PCB plant, to Syrma Strategic Electronics Pvt Ltd)."
+    }
+   ]
+  },
+  {
+   "id": "fabsteps",
+   "name": "Fabrication process train",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "The six process blocks every bare board passes through: inner-layer imaging and DES with AOI; lamination and registration; mechanical and laser drilling; PTH and pattern plating; solder mask, legend and surface finish (ENIG, OSP, immersion silver/tin); electrical test, X-ray and reliability. Each block has its own imported equipment and chemistry.",
+   "importDep": "High - every block depends on imported equipment and most on imported chemistry, even where the board itself is made in India.",
+   "concentration": "Equipment supply is a narrow global oligopoly; chemistry is three to four houses.",
+   "companies": []
+  },
+  {
+   "id": "foil",
+   "name": "Copper foil (ED and RA)",
+   "level": 3,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Electrodeposited copper foil (HTE, VLP, carrier-attached) deposited on a titanium drum, and rolled-annealed foil for flex circuits - the conductive layer of the laminate, ~27% of CCL raw-material cost.",
+   "importDep": "Effectively 100% imported for electronic grades, from China, Taiwan, South Korea and Japan. The first ECMS copper-foil approval came only on 6 Nov 2026.",
+   "concentration": "Highly concentrated globally - a handful of Taiwanese, Japanese, Korean and Chinese foil makers. Domestically there is one approved project and no operating plant.",
+   "companies": [
+    {
+     "name": "Kiri Industries Ltd",
+     "ticker": "NSE/BSE: KIRIINDUS",
+     "exposure": "direct",
+     "metrics": "Subsidiary Indo Asia Copper Ltd received ECMS approval on 6 Nov 2026 for a Rs 3,546 cr copper foil facility at Amreli, Gujarat - the largest project in that tranche and the first copper foil approval under ECMS. Pre-revenue; grade split between electronic and battery foil not disclosed.",
+     "evidence": "Electronics Manufacturing News, 25 Nov 2026 (Rs 3,546 cr Indo Asia Copper facility, Amreli, approved 6 Nov 2026, first ECMS copper foil approval, largest of 12 projects that day)."
+    },
+    {
+     "name": "Hindalco Industries Ltd",
+     "ticker": "NSE/BSE: HINDALCO",
+     "exposure": "supplier",
+     "metrics": "Named by CCL entrants as a prospective domestic source of ED copper foil, on the strength of its copper refining base. This is a stated prospect, not a committed facility - no electronic-grade foil capacity has been announced.",
+     "evidence": "Ratnaveer research note, 7 Oct 2026 (copper foil 'currently imported, with prospective domestic sourcing from players like Hindalco in the future')."
+    }
+   ]
+  },
+  {
+   "id": "glass",
+   "name": "Electronic-grade glass fabric and yarn",
+   "level": 3,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Woven E-glass cloth in 7628, 2116 and 1080 styles (and low-Dk NE-glass for high-speed boards) that reinforces the epoxy substrate - ~32% of CCL raw-material cost and the least substitutable input.",
+   "importDep": "100% imported. India has glass-fibre capacity but no electronics-grade yarn or weaving capability at laminate quality.",
+   "concentration": "Globally concentrated - Nittobo, Nan Ya, Taiwan Glass, CPIC and AGY dominate electronic-grade cloth.",
+   "companies": []
+  },
+  {
+   "id": "resin",
+   "name": "Epoxy resin, hardener and FR-4 formulation",
+   "level": 3,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Brominated or phosphorus-based flame-retardant epoxy, dicyandiamide hardeners, silica fillers and the varnish formulation that sets Tg, CTI, Dk and Df - ~22% of CCL raw-material cost including glue and chemicals.",
+   "importDep": "Partial - India produces epoxy resin in volume, but electronic-grade FR-4 formulations and low-Dk resins are imported or licensed.",
+   "concentration": "Resin supply is broad; the formulation IP is not.",
+   "companies": []
+  },
+  {
+   "id": "chem",
+   "name": "Process chemicals and surface-finish chemistry",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Plating baths (copper sulphate, sulphuric acid, HCl, hydrogen peroxide), permanganate desmear, palladium activation, ENIG chemistry (nickel sulphate, gold potassium cyanide, hypophosphite), OSP, immersion silver and tin, plus effluent treatment chemicals.",
+   "importDep": "High - the proprietary additive packages are imported even where the commodity acids are domestic.",
+   "concentration": "Three to four global houses - Atotech/MKS, Uyemura, MacDermid Alpha, Dow - supply the additive systems and the process know-how.",
+   "companies": []
+  },
+  {
+   "id": "consum",
+   "name": "Consumables - resist, mask, drills, tooling",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Dry-film photoresist, solder-mask and legend inks, carbide micro-drills and router bits, entry and exit backing sheets, lamination tooling, pumice and brushes. None of it stays in the board, all of it gates yield.",
+   "importDep": "High - dry film and solder mask are imported from Japan and Taiwan; carbide drills from Japan, Korea and China.",
+   "concentration": "Narrow - Asahi Kasei, Resonac, DuPont for resist; Taiyo and Tamura for mask; Union Tool and Kyocera for drills.",
+   "companies": []
+  },
+  {
+   "id": "equip",
+   "name": "PCB and CCL manufacturing equipment",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Mechanical and laser drilling, LDI and contact imaging, DES and plating lines, vacuum lamination presses, treater lines for prepreg and CCL, AOI, X-ray, flying-probe electrical test, and profiling and V-scoring. New lines carry 6-18 month lead times.",
+   "importDep": "Near total. No Indian manufacturer of PCB or CCL production equipment at line scale.",
+   "concentration": "Schmoll and Hitachi Via Mechanics (drilling), Orbotech/KLA (LDI, AOI), Burkle and Lauffer (presses), Atotech and Uyemura (plating), Takaya and Nidec-Read (test).",
+   "companies": []
+  },
+  {
+   "id": "design",
+   "name": "Design, CAM and test engineering",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "PCB layout, signal-integrity and DFM review, CAM tooling (Gerber to drill and rout programs), test-program generation and impedance modelling. Low capital, high skill, and the step that decides yield before a board is made.",
+   "importDep": "Low on tools, moderate on skills - CAM and simulation software is licensed from foreign vendors.",
+   "concentration": "Fragmented.",
+   "companies": []
+  },
+  {
+   "id": "std",
+   "name": "Standards, UL qualification and regulation",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "IPC-4101 for laminate, IPC-6012 and IPC-A-600 for rigid boards, IPC-6013 for flex, IPC-TM-650 test methods, UL 796 and UL 94 V-0 safety recognition, IATF 16949 and IPC-6012DA for automotive, AS9100 and MIL-PRF-31032 for defence and aerospace, ISO 13485 for medical, plus CPCB consent and E-Waste EPR obligations.",
+   "importDep": "Not an import issue; a time and credibility issue. UL recognition and automotive PPAP requalification take months and gate every customer switch.",
+   "concentration": "IPC and UL are the de facto gatekeepers; there is no Indian equivalent that a global OEM accepts in their place.",
+   "companies": []
+  },
+  {
+   "id": "skills",
+   "name": "Process engineering and skilled trades",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": true,
+   "fn": "Wet-process and plating engineers, lamination and registration specialists, CAM engineers, AOI and reliability technicians, NDT and quality staff. Kaynes has publicly flagged a shortage of engineers experienced in advanced PCB fabrication.",
+   "importDep": "Not imported - but also not available. The experience sits in Taiwan, Korea, China and Austria, which is why every new Indian plant is built with a technology partner.",
+   "concentration": "Tight for experienced hires; abundant for entry-level.",
+   "companies": []
+  },
+  {
+   "id": "recy",
+   "name": "Scrap, e-waste and copper recovery",
+   "level": 2,
+   "priority": "low",
+   "bottleneck": false,
+   "fn": "Copper, gold and palladium recovery from board scrap and end-of-life electronics; spent etchant and copper-bearing sludge treatment under the Hazardous Waste rules; internal laminate and prepreg trim recovery.",
+   "importDep": "Domestic - informal sector dominant, formal capacity thin.",
+   "concentration": "Fragmented and largely informal.",
+   "companies": []
+  }
+ ],
+ "matrix": {
+  "columns": [
+   {
+    "id": "ccl",
+    "short": "CCL"
+   },
+   {
+    "id": "barepcb",
+    "short": "Bare PCB"
+   },
+   {
+    "id": "hdiflex",
+    "short": "HDI / flex"
+   },
+   {
+    "id": "foil",
+    "short": "Cu foil"
+   },
+   {
+    "id": "glass",
+    "short": "Glass fabric"
+   },
+   {
+    "id": "chem",
+    "short": "Chemicals"
+   },
+   {
+    "id": "equip",
+    "short": "Equipment"
+   },
+   {
+    "id": "design",
+    "short": "Design"
+   },
+   {
+    "id": "recy",
+    "short": "Recovery"
+   }
+  ],
+  "rows": [
+   {
+    "name": "Kaynes Technology",
+    "cells": {
+     "ccl": "D",
+     "barepcb": "D",
+     "hdiflex": "D",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "I",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Amber Enterprises",
+    "cells": {
+     "ccl": "I",
+     "barepcb": "D",
+     "hdiflex": "D",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "I",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Syrma SGS",
+    "cells": {
+     "ccl": "D",
+     "barepcb": "D",
+     "hdiflex": "D",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "I",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Ratnaveer Precision",
+    "cells": {
+     "ccl": "D",
+     "barepcb": "-",
+     "hdiflex": "-",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "-",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Kiri Industries",
+    "cells": {
+     "ccl": "-",
+     "barepcb": "-",
+     "hdiflex": "-",
+     "foil": "D",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "-",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Hindalco",
+    "cells": {
+     "ccl": "-",
+     "barepcb": "-",
+     "hdiflex": "-",
+     "foil": "S",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "-",
+     "recy": "I"
+    }
+   },
+   {
+    "name": "BPL",
+    "cells": {
+     "ccl": "-",
+     "barepcb": "D",
+     "hdiflex": "-",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "-",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "BCC Fuba",
+    "cells": {
+     "ccl": "-",
+     "barepcb": "D",
+     "hdiflex": "-",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "-",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Fine-Line Circuits",
+    "cells": {
+     "ccl": "-",
+     "barepcb": "D",
+     "hdiflex": "I",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "I",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Centum Electronics",
+    "cells": {
+     "ccl": "-",
+     "barepcb": "-",
+     "hdiflex": "-",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "I",
+     "recy": "-"
+    }
+   },
+   {
+    "name": "Dixon Technologies",
+    "cells": {
+     "ccl": "-",
+     "barepcb": "-",
+     "hdiflex": "-",
+     "foil": "-",
+     "glass": "-",
+     "chem": "-",
+     "equip": "-",
+     "design": "-",
+     "recy": "-"
+    }
+   }
+  ]
+ },
+ "bottlenecks": [
+  {
+   "title": "Copper foil - no Indian electronic-grade capacity",
+   "risk": "Roughly a quarter of CCL raw-material cost and 100% imported. Global foil is being pulled into AI-server boards, so allocation, not price, is the constraint. Resilience: YEARS, because foil qualification is done at board and OEM level, not at the foil plant.",
+   "oppTitle": "The clearest open pool in the chain",
+   "opp": "Indo Asia Copper's Rs 3,546 cr Amreli plant is the first ECMS copper-foil approval (Nov 2026). A second and third entrant, plus a Hindalco entry into ED foil, would be the highest-value import substitution available to India in this chain - and would move roughly a fifth of the industry's operating profit onshore."
+  },
+  {
+   "title": "Electronic-grade glass fabric - entirely imported, no announced entrant",
+   "risk": "About a third of CCL raw-material cost, and the input with the fewest substitutes: NE-glass and 7628/2116 cloth cannot be replaced by Indian glass-fibre capacity without a full yarn and weaving line. Resilience: YEARS.",
+   "oppTitle": "An unclaimed localisation slot",
+   "opp": "No ECMS applicant has been approved for electronic-grade glass fabric. Whoever builds the first line - an existing glass-fibre maker moving up, or a JV with Nittobo or Taiwan Glass - supplies every Indian CCL plant that is commissioning now, with a two-to-three-year head start on the next entrant."
+  },
+  {
+   "title": "CCL supply, price and lead time",
+   "risk": "CCL prices in India rose more than 300% in a year; Chinese suppliers quote 9-12 month lead times. Domestic capacity arrives between Nov 2026 and FY28. Resilience: MONTHS for standard FR-4 once Ratnaveer and Kaynes ramp, YEARS for high-Tg, low-Dk, high-CTI and metal-core grades.",
+   "oppTitle": "A price umbrella for the first domestic CCL plants",
+   "opp": "Every commissioning CCL line sells into a market priced off a 300% import increase, with 2% cashback incentives for domestic purchasing. That is an unusually wide window for Ratnaveer, Kaynes and Syrma to qualify grades and hold margin before Chinese supply normalises."
+  },
+  {
+   "title": "Machinery - the deepest hidden import dependency",
+   "risk": "Drilling, LDI, plating, AOI, press and treater lines are all imported, with 6-18 month lead times. A single delayed press or laser-drill cell slips a whole plant's commissioning - which is exactly how Kaynes' CCL and PCB dates have moved. Resilience: MONTHS to YEARS.",
+   "oppTitle": "Capital goods is the next ECMS segment",
+   "opp": "MeitY has already approved 'capital goods and their parts' as an ECMS category, and Jyoti CNC took a Rs 1,021 cr approval in the Aug 2026 tranche. PCB-specific equipment - presses, treaters, plating lines - is the obvious next domestic slot, and the buyers are all being funded by the same scheme."
+  },
+  {
+   "title": "Duty structure works against the localiser",
+   "risk": "Bare PCBs enter at nil BCD while CCL and its inputs bear duty, and the 30% anti-dumping duty covers only boards up to six layers from China/HK - excluding the high-layer and populated boards where dependence is worst. ELCINA and IPCA asked for relief in Aug 2026. Resilience: STRUCTURAL until the duty structure changes.",
+   "oppTitle": "A duty inversion that is itself the opportunity",
+   "opp": "The moment CCL is made duty-free for actual users - the specific ask from ELCINA and IPCA - domestic laminate and board economics improve at a stroke, and the case for foil and glass capacity strengthens with them."
+  },
+  {
+   "title": "Experienced process talent",
+   "risk": "Kaynes has flagged a shortage of engineers experienced in advanced PCB fabrication. Every new plant therefore imports its process know-how through a JV or a technology partner, which caps the return that stays in India. Resilience: YEARS - it is a generational constraint, not a hiring one.",
+   "oppTitle": "Technology-partner JVs as the entry route",
+   "opp": "Korea Circuit, Shinhyup and Austria's AT&S are the templates: a JV buys the process recipe and the qualification path, and the domestic partner supplies land, capital and the ECMS application. Amber and Syrma have already chosen this route; it is the realistic model for the next ten plants."
+  }
+ ],
+ "valuePools": [
+  {
+   "name": "Copper foil",
+   "node": "foil",
+   "share": 18,
+   "leaks": true,
+   "note": "~27% of CCL raw-material cost, 100% imported, and the most concentrated link in the chain. All of this pool leaves India today."
+  },
+  {
+   "name": "Electronic-grade glass fabric",
+   "node": "glass",
+   "share": 12,
+   "leaks": true,
+   "note": "~32% of CCL raw-material cost with no Indian entrant announced. The second-largest leak and the one with the least competitive response."
+  },
+  {
+   "name": "CCL and prepreg manufacturing",
+   "node": "ccl",
+   "share": 20,
+   "leaks": false,
+   "note": "The pool the current ECMS wave is built to capture. Ratnaveer's management model implies ~30% gross margin at Rs 1,250/sheet on Rs 868 of material cost."
+  },
+  {
+   "name": "Bare PCB fabrication - multilayer",
+   "node": "barepcb",
+   "share": 22,
+   "leaks": false,
+   "note": "The largest domestic pool by profit, but the thinnest margin: Amber guides 16-17% long-term EBITDA against 12-13% today, with CCL and gold inflation not yet passed through."
+  },
+  {
+   "name": "HDI, flex and substrate boards",
+   "node": "hdiflex",
+   "share": 10,
+   "leaks": false,
+   "note": "The highest value-add board pool and the one that carries the 25% capital incentive and the Rs 1,000 crore threshold. Entirely pre-revenue in India."
+  },
+  {
+   "name": "Process chemicals and surface finish",
+   "node": "chem",
+   "share": 8,
+   "leaks": true,
+   "note": "Proprietary additive packages and ENIG chemistry are imported from three or four houses; the margin sits with the chemistry owner, not the fabricator."
+  },
+  {
+   "name": "Equipment and spares",
+   "node": "equip",
+   "share": 7,
+   "leaks": true,
+   "note": "Drills, LDI, plating and press lines are imported, and the spares and service contracts with them. Effectively all of this pool leaves India."
+  },
+  {
+   "name": "Design, CAM and test engineering",
+   "node": "design",
+   "share": 3,
+   "leaks": false,
+   "note": "Small in profit but high in strategic value - it decides yield, and it is the one step that is genuinely footloose and could be exported."
+  }
+ ],
+ "valueCapture": [
+  {
+   "node": "foil",
+   "params": {
+    "op_share": 5,
+    "pricing_power": 5,
+    "roic": 3,
+    "barriers": 5,
+    "bottleneck": 5,
+    "pool_growth": 5,
+    "cash_conversion": 3,
+    "switching": 4
+   },
+   "basis": "Global foil makers set price against AI-server demand; Indian buyers face 9-12 month lead times and advance-payment demands. No Indian capacity exists, so barriers are effectively total. Cash conversion scored 3 because foil plants are capital-heavy with long qualification cycles. ROIC 3 reflects the capital intensity of a drum line, not weak pricing."
+  },
+  {
+   "node": "glass",
+   "params": {
+    "op_share": 4,
+    "pricing_power": 4,
+    "roic": 3,
+    "barriers": 5,
+    "bottleneck": 5,
+    "pool_growth": 4,
+    "cash_conversion": 3,
+    "switching": 4
+   },
+   "basis": "~32% of CCL material cost with no Indian entrant and a short list of global weavers; the least substitutable input. Barriers 5 on the yarn-plus-weaving requirement. Pool growth 4 rather than 5 because a domestic entrant has not been approved, so the pool may not be addressable in India on this horizon."
+  },
+  {
+   "node": "ccl",
+   "params": {
+    "op_share": 4,
+    "pricing_power": 4,
+    "roic": 4,
+    "barriers": 3,
+    "bottleneck": 5,
+    "pool_growth": 5,
+    "cash_conversion": 3,
+    "switching": 3
+   },
+   "basis": "~30% of PCB BOM and the node the whole ECMS wave targets; management models imply ~30% gross margin at Rs 1,250/sheet. Barriers only 3 because five domestic groups are commissioning at once and grade qualification - not capital - is the real gate. Cash conversion 3 on working capital tied up in foil and glass imports."
+  },
+  {
+   "node": "barepcb",
+   "params": {
+    "op_share": 5,
+    "pricing_power": 2,
+    "roic": 3,
+    "barriers": 3,
+    "bottleneck": 2,
+    "pool_growth": 5,
+    "cash_conversion": 3,
+    "switching": 3
+   },
+   "basis": "Largest operating-profit share by value, but the weakest pricing: Amber reports PCB margins at 12-13% against a 16-17% long-term target, with CCL and gold inflation not yet passed through. ROIC 3 reflects 0.8-1.0x asset turns disclosed by Amber and Avendus' ~18% ROCE estimate for domestic bare PCB. Bottleneck 2 - boards are not scarce, laminate is."
+  },
+  {
+   "node": "hdiflex",
+   "params": {
+    "op_share": 3,
+    "pricing_power": 4,
+    "roic": 3,
+    "barriers": 5,
+    "bottleneck": 4,
+    "pool_growth": 5,
+    "cash_conversion": 3,
+    "switching": 4
+   },
+   "basis": "Highest value-add boards carry the 25% capital incentive and a Rs 1,000 crore entry threshold; technology arrives only through JVs, so barriers are 5. Pricing power 4 on a thin domestic supply of HDI. Op share only 3 because India's HDI revenue is entirely pre-revenue - Ascent-K trials are Q3 FY28."
+  },
+  {
+   "node": "chem",
+   "params": {
+    "op_share": 3,
+    "pricing_power": 4,
+    "roic": 4,
+    "barriers": 4,
+    "bottleneck": 4,
+    "pool_growth": 3,
+    "cash_conversion": 4,
+    "switching": 3
+   },
+   "basis": "Proprietary plating and ENIG packages from three or four houses; the fabricator cannot substitute without requalifying the whole process, which supports pricing. ROIC 4 on low capital intensity relative to a board plant. Pool growth 3 because chemistry volume tracks board volume, not board value."
+  },
+  {
+   "node": "equip",
+   "params": {
+    "op_share": 2,
+    "pricing_power": 4,
+    "roic": 3,
+    "barriers": 4,
+    "bottleneck": 4,
+    "pool_growth": 5,
+    "cash_conversion": 3,
+    "switching": 4
+   },
+   "basis": "No Indian supplier at line scale; 6-18 month lead times and advance payments give the equipment makers the pricing. Pool growth 5 because every ECMS-funded plant is a greenfield order. Op share 2 in India only because the pool is not located here - it leaks."
+  }
+ ],
+ "scores": {
+  "economics": 3,
+  "opportunity": 5,
+  "competitive": 3,
+  "value_chain": 2,
+  "capital": 3,
+  "technology": 2,
+  "cycle": 4,
+  "valuation": 2,
+  "risk": 2
+ },
+ "scoreBasis": {
+  "economics": "Mixed. Bare PCB is a 12-13% EBITDA business today (Amber, FY26) against a 16-17% long-term guide, on 0.8-1.0x asset turns and ~18% ROCE (Avendus); CCL models ~30% gross margin at Rs 1,250/sheet (Ratnaveer). Real but thin returns, and the input cost is imported - hence 3, not 4.",
+  "opportunity": "Exceptional by any measure: 88% of bare-board demand imported (ELCINA-Feedback, FY25), domestic output projected from USD 0.6 bn to ~USD 4 bn by FY29 (~46% CAGR), and Rs 40,000 crore of ECMS outlay with PCB, CCL and copper foil all covered.",
+  "competitive": "Domestically fragmented - roughly 200 fabricators, no listed player above ~5% share, and five groups commissioning CCL simultaneously. Globally an oligopoly in foil, glass and laminate. Entry barriers are rising through ECMS thresholds but not yet protective - 3.",
+  "value_chain": "The weakest score. India sits at the board end of the chain with all three upstream inputs - foil, glass, resin chemistry - imported, plus the machinery. MeitY puts CCL at ~30% of PCB BOM and it was 100% imported until Nov 2026. Value capture is structurally offshore.",
+  "capital": "Capex-heavy with modest turns: Amber discloses 0.8-1.0x asset turns for PCB, Kaynes has committed ~Rs 1,400 cr to PCB and ~Rs 1,700 cr to CCL, Amber ~Rs 2,500 cr over FY26-FY28 (ICRA), and Ratnaveer Rs 338 cr for line capacity that earns Rs 108 cr of revenue. ECMS offsets part of it with a 25% capital incentive for HDI and flex.",
+  "technology": "Capability is being imported, not created: 74-layer HDI claims rest on foreign process partners, and the HDI/flex/substrate JVs (Korea Circuit, Shinhyup) are technology-transfer vehicles. No domestic equipment or chemistry capability. Score 2.",
+  "cycle": "A strong up-cycle for anyone holding capacity: CCL prices up >300% in a year in India, PCB lead times of 6-8 months globally with suppliers demanding advance payment, and the anti-dumping duty lifting utilisation from 50-65% to 70-90%. Attractive now, and explicitly cyclical.",
+  "valuation": "Expensive across the listed set: BCC Fuba at ~54-66x earnings on a Rs 740 cr market cap, Kaynes at ~74x and Syrma at ~61x on FY25 numbers (MCapital, Dec 2025), with the PCB/CCL businesses still pre-revenue. Expectations already price a successful localisation. Score 2, as a data point only.",
+  "risk": "Material: single-input dependence on imported CCL and foil, a >300% input price shock already in train, five CCL plants racing to commission, a duty structure that penalises localisers, a 13 Mar 2029 expiry on the anti-dumping duty, and execution risk on greenfield plants with 6-18 month equipment lead times. Score 2."
+ },
+ "scoreAsOf": "2026-12-12",
+ "footnote": "Scope: India. Industry-level figures are taken from industry and government sources - MeitY/PIB ECMS releases, ELCINA-Feedback Advisory, Avendus Capital, ESC India trade data, IPCA, Ind-Ra, ICRA and CBIC tariff data - not from summing company revenues. Company figures are used only where they are explicitly framed as segment or plant data, and each is dated. Market-size estimates for India PCB differ widely by scope; they are shown side by side rather than reconciled. Volumes are not published at industry level, so no volume CAGR is given. The universe is NSE/BSE listed with all exposures included, so minor conglomerate segments are flagged rather than excluded. Data labels: [REPORTED-T1] regulatory and exchange filings, [REPORTED-T2] established media and research houses, [REPORTED-T3] trade commentary, [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [UNAVAILABLE], [CONFLICTING DATA].",
+ "derived_from": {
+  "slug": "semiconductor-components-india",
+  "label": "Semiconductors & Electronic Components — INDIA"
+ },
+ "drill_downs": [],
+ "related": [
+  {
+   "slug": "mobile-phones-india",
+   "label": "Mobile Phones — India (bare PCB, HDI, flex and CCL demand)"
+  },
+  {
+   "slug": "networking-connectivity-gear-india",
+   "label": "Networking & Connectivity Gear — India (PCB, CCL and PCBA demand)"
+  }
+ ]
+}

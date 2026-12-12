@@ -1,1257 +1,1261 @@
 {
-  "slug": "semiconductor-components-india",
-  "title": "Semiconductors & Electronic Components",
-  "sector": "Electronics & semiconductors",
-  "scope": "INDIA",
-  "analysis_date": "2026-11-30",
-  "universe": "INDIA — NSE / BSE listed",
-  "interest": "Investment research",
-  "depth": "Breadth-first Phase 1",
-  "summary": "India's semiconductor and electronic-components industry is a fast-built assembly and design base sitting on a fully imported core. Demand is roughly USD 45-50 bn of chips a year against a USD 30.3 bn import bill, and 54% of component imports come from China and Hong Kong. Twelve India Semiconductor Mission units with Rs 1.64 lakh crore of approved investment exist, but five are operating and all five are packaging plants; the first commercial silicon fab (Tata-PSMC, Dholera, Rs 91,526 crore, 50,000 wafer starts a month) is due in 2028. Value capture today sits in fabless design services and EMS assembly; the packaging, PCB and component layers being built under the Electronics Component Manufacturing Scheme (106 projects, Rs 69,548 crore approved) earn thin, subsidy-supported returns. Everything upstream - wafers, photoresist, CMP slurry, specialty gases, lithography and test equipment - is imported, which is where both the import bill and the strategic risk sit. Scope of this entry: full chain: design, wafer fab, OSAT/ATMP, components, PCB, materials, gases, equipment, EMS, recycling.",
-  "metrics": [
-    {
-      "val": "USD 45-50 bn",
-      "label": "INDIA CHIP MARKET · FY25",
-      "sub": "value · two independent scopes shown side by side",
-      "tone": "gold",
-      "bullets": [
-        "Deloitte's TMT Predictions 2026 puts India's semiconductor market at USD 45-50 bn in FY2024-25, rising to USD 120 bn by 2030 and USD 300 bn by 2035; the government's own PIB briefing uses the same USD 45-50 bn base and USD 100-110 bn for 2030.",
-        "EY-IESA (September 2026) sizes the 2026 market at nearly USD 64 bn and USD 200 bn by 2035; Kotak Mahindra MF uses USD 62 bn for 2026 rising to USD 155 bn by 2031. The spread is scope and base year, not error - the figures are listed, never averaged.",
-        "Label: [REPORTED-T2] Deloitte via PIB and DSCI, [REPORTED-T2] EY-IESA, [REPORTED-T3] Kotak via news. As of November 2026."
-      ]
-    },
-    {
-      "val": "USD 30.3 bn",
-      "label": "CHIP IMPORT BILL · FY25",
-      "sub": "HS 8541 + 8542 · Rs 2,87,850 crore",
-      "tone": "high",
-      "bullets": [
-        "Imports under HS headings 8541 and 8542 rose from USD 5.7 bn in FY17 to USD 30.3 bn in FY25 - Rs 2,87,850 crore - a 23.2% CAGR [CALCULATED from the NITI Aayog series].",
-        "Cumulative chip imports over FY17-FY25 were close to USD 150 bn; NITI Aayog's trend projection is USD 240 bn a year by FY35 if nothing changes.",
-        "Label: [REPORTED-T1] NITI Aayog, Future of India's Semiconductor Industry, May 2026, via DSCI, State of India's Semiconductor Industry 2026."
-      ]
-    },
-    {
-      "val": "18-20%",
-      "label": "DOMESTIC VALUE ADD · ELECTRONICS",
-      "sub": "share of electronics output made in India",
-      "tone": "high",
-      "bullets": [
-        "DSCI (2026) puts domestic value addition in Indian electronics at 18-20%; imported components were about 37% of electronics imports and 28% of domestic production in FY25 (HSIE sector thematic, April 2026).",
-        "Component imports alone were Rs 3.1 lakh crore in FY25, nine times the FY15 level at a 25% CAGR, with China including Hong Kong supplying 54% of the total.",
-        "Label: [REPORTED-T2] DSCI and HSIE Research. As of 2026."
-      ]
-    },
-    {
-      "val": "12 units · ₹1.64 lakh cr",
-      "label": "ISM APPROVED · SEP 2026",
-      "sub": "one silicon fab, one SiC fab, one GaN display fab, nine packaging",
-      "tone": "default",
-      "bullets": [
-        "Twelve manufacturing units approved with over Rs 1.64 lakh crore of committed investment; five were in commercial production by September 2026 - Micron (Sanand), Kaynes Semicon (Sanand), CG Semi (Sanand), CDIL (Mohali) and Suchi Semicon (Surat) - and all five are assembly, test and packaging plants.",
-        "The two Tata Electronics projects hold 72% of committed capital and are still under construction: the Dholera fab at Rs 91,526 crore with a first wafer expected in 2028, and the Jagiroad OSAT at Rs 27,120 crore.",
-        "Semicon 2.0, approved by Cabinet in July 2026, adds Rs 1,27,500 crore. Label: [REPORTED-T1] PIB (17 September 2026 and 15 July 2026), DSCI 2026."
-      ]
-    },
-    {
-      "val": "₹69,548 cr",
-      "label": "ECMS APPROVED · AUG 2026",
-      "sub": "106 applications · 30 products · 15 states",
-      "tone": "default",
-      "bullets": [
-        "106 applications approved under the Electronics Component Manufacturing Scheme with Rs 5,34,101 crore of projected production and 74,628 direct jobs; the scheme was notified on 8 April 2025 with a Rs 22,919 crore outlay, raised to Rs 40,000 crore in the FY27 budget.",
-        "Coverage runs from display and camera modules, multi-layer and HDI/flex PCBs, SMD and non-SMD passives, connectors and relays to supply-chain inputs (copper-clad laminate, metallised film, rare-earth magnets) and capital goods.",
-        "Label: [REPORTED-T1] MeitY/PIB approvals of 30 March, 17 August and 30 September 2026; MeitY scheme page with amendments to 13 November 2026."
-      ]
-    },
-    {
-      "val": "~17%",
-      "label": "VALUE CAGR · FY25-FY30",
-      "sub": "nominal · volume series unavailable",
-      "tone": "default",
-      "bullets": [
-        "Calculated from the midpoints of the USD 45-50 bn FY25 base and the USD 100-110 bn FY30 projection: (105 / 47.5)^(1/5) - 1 = 17.2% nominal [CALCULATED].",
-        "No published India chip unit series exists, so the volume CAGR is [UNAVAILABLE]; growth is value-led, driven by handset, automotive and industrial mix rather than unit count.",
-        "Label: [CALCULATED] from [REPORTED-T2] Deloitte and PIB figures. As of November 2026."
-      ]
-    }
-  ],
-  "digest": [
-    {
-      "h": "Snapshot",
-      "text": "A USD 45-50 bn annual chip market served almost entirely by imports (USD 30.3 bn in FY25), against a domestic manufacturing base of five operating packaging plants and no commercial silicon fab until 2028. India is building the middle of the chain - packaging, PCB, modules, components - while the ends (wafers, chemicals, tools) stay abroad. Listed exposure is therefore mostly indirect: EMS companies, one electrical major with an OSAT subsidiary, a handful of design-services and power-device firms, and chemical/gas suppliers selling into the fab build-out."
-    },
-    {
-      "h": "Bottlenecks",
-      "bullets": [
-        "Wafer fabrication: no operating commercial silicon fab; Dholera's first wafer is due 2028, so 100% of logic and memory wafers are imported - resilience YEARS.",
-        "Lithography and process tools: ASML, Applied Materials, TEL and Lam dominate; export controls decide what India can buy - STRUCTURAL.",
-        "Photoresist, CMP slurry and precursors: effectively 100% imported; the first moves are Fujifilm's Rs 800 crore Dholera plant with Tata Electronics and Acutaas' Korea-based photoresist-material JV - YEARS.",
-        "Specialty gases and wet chemicals: about 57% of 2026 demand imported by value, domestic supply concentrated in bulk gases (Linde India, INOX) and commodity acids - MONTHS to re-route, YEARS to qualify at fab grade.",
-        "Talent: no Indian team has run a volume 28nm fab; process, yield and equipment engineers are the binding constraint that money cannot buy quickly - STRUCTURAL for 3-5 years."
-      ]
-    },
-    {
-      "h": "Value pools",
-      "bullets": [
-        "EMS and system assembly is the largest revenue pool and the thinnest: Dixon earned 3.8% EBITDA on Rs 48,873 crore in FY26 - the value stays in India but the margin does not.",
-        "Electronic components and modules (passives, connectors, display and camera modules) take the biggest share of component profit but 54% of component imports still originate in China and Hong Kong, so the pool leaks until ECMS plants qualify.",
-        "Fabless design and engineering services are the highest-margin domestic pool (MosChip 16% PBT margin, 80% of revenue from silicon engineering) and are export-earning, not import-substituting.",
-        "OSAT/ATMP is the newest pool and is subsidy-financed: CG Semi lost Rs 108 crore on Rs 503 crore of semiconductor revenue in FY26, and Kaynes' OSAT is still ramping.",
-        "Materials, chemicals and gases are about 4% of profit today and 57% imported - the clearest long-term localisation prize, but photoresist and CMP slurry are too small in absolute value (under USD 20 mn by 2035 on the base case) to justify a standalone Indian plant.",
-        "Equipment and capital goods are under 2% of profit and almost entirely imported; ECMS capital-goods approvals (ASM Technologies, Jyoti CNC, Titan Engineering) are the first domestic rung."
-      ]
-    },
-    {
-      "h": "Market & growth",
-      "bullets": [
-        "5-year: about 17% nominal value CAGR from the USD 47.5 bn FY25 midpoint to the USD 105 bn FY30 midpoint [CALCULATED]; the government's own range is USD 100-110 bn by 2030.",
-        "3-year and last-year: the chip import bill grew 23.2% a year over FY17-FY25 to USD 30.3 bn [CALCULATED]; a single-year FY25-over-FY24 import figure is [UNAVAILABLE] in the sources used.",
-        "Value versus volume: every published series is a value series; there is no India chip unit series, so growth cannot be split into price/mix and physical volume - [UNAVAILABLE], and any claim that India's chip volume is growing at 17% is unsupported.",
-        "Scope warning: the USD 45-50 bn figure is total Indian semiconductor consumption including imported finished devices; domestic manufacturing output is a small fraction of it and is not comparable with it."
-      ]
-    },
-    {
-      "h": "Process & equipment",
-      "bullets": [
-        "Fab process train: wafer cleaning, oxidation, lithography, etch, deposition (CVD/PVD/ALD), implant, CMP, metrology - every tool imported; Dholera runs 28-110 nm on PSMC process technology.",
-        "OSAT process train: wafer thinning and dicing, die attach, wire bonding or flip-chip, moulding, plating, trim and form, final test - the layer India now operates at five sites.",
-        "Component processes: MLCC and passive winding/sintering, connector stamping and plating, PCB drilling and plating, CCL lamination, display and camera module bonding.",
-        "Inspection and test: ATE, X-ray and CT, AOI, SEM/TEM, electrical and reliability test - no Indian ATE manufacturer; test capacity sits inside the OSAT plants.",
-        "Utilities: ultra-pure water, cleanroom HVAC, bulk and specialty gas distribution, cryogenic supply, waste treatment - the hidden infrastructure layer that gates fab commissioning."
-      ]
-    },
-    {
-      "h": "Watch items",
-      "bullets": [
-        "Dholera fab: first wafer guided to 2028 by PIB in July 2026, after an earlier end-2026 target - the single most important execution date in the sector.",
-        "CG Semi G2: G1 is at 0.5 mn units a day; the ramp to 14.5 mn chips a day depends on G2 commissioning and customer qualification.",
-        "Kaynes Circuits PCB plant near Chennai: flagged as likely operational within a month in MeitY's 17 August 2026 approval deck.",
-        "ECMS application windows: categories A, B, C and E closed on 30 September 2025, with amendments and clarifications issued through 13 November 2026 - further tranches are the live policy variable.",
-        "Semicon 2.0 (Rs 1,27,500 crore, July 2026) now funds materials, chemicals and gases capex at 30%; scheme guidelines are still being notified.",
-        "Fujifilm-Tata Electronics Dholera materials plant (Rs 800 crore, September 2026 MoU) - the first credible photoresist and CMP slurry localisation commitment."
-      ]
-    },
-    {
-      "h": "Coverage gaps",
-      "bullets": [
-        "No NSE/BSE-listed company makes silicon wafers, polysilicon, photoresist, CMP slurry, sputtering targets, package substrates or ATE - all are coverage gaps in the Indian universe.",
-        "Wafer fabrication has no listed pure-play: Tata Electronics, Micron India, SiCSem and the HCL-Foxconn JV are unlisted or foreign parents.",
-        "Ultra-pure water, cleanroom and gas-distribution engineering has no verified listed exposure; the nearest proxies are industrial-gas and water-treatment companies with no disclosed fab contract.",
-        "Recycling and recovery of semiconductor scrap has no listed specialist; the nearest is general e-waste processing."
-      ]
-    }
-  ],
-  "diagram": "graph TD\n  A[Semiconductors & electronic components · India] --> B[IC design, EDA & engineering services]\n  A --> C[Wafer fabrication]\n  A --> D[OSAT / ATMP packaging & test]\n  A --> E[Electronic components & modules]\n  A --> F[PCB & copper-clad laminate]\n  A --> G[Materials & specialty chemicals]\n  A --> H[Industrial & specialty gases]\n  A --> I[Equipment & capital goods]\n  A --> J[EMS / system assembly]\n  A --> K[Distribution · talent · recycling]\n  C --> C1[Polished silicon wafers]\n  C --> C2[Lithography & process tools]\n  C --> C3[Photoresist · CMP slurry · wet chemicals]\n  C --> C4[Specialty process gases]\n  D --> D1[Package substrate · leadframe · moulding compound]\n  D --> D2[ATE & final test]\n  E --> E1[Passives: MLCC · resistors · inductors]\n  E --> E2[Connectors & electromechanicals]\n  E --> E3[Display & camera modules]\n  F --> F1[Copper-clad laminate]\n  F --> F2[HDI & flex PCB]\n  B --> B1[EDA tools & IP]\n  B --> B2[Fabless & turnkey ASIC]\n  C1 --> X1[(100% imported)]\n  C2 --> X2[(ASML · Applied · TEL · Lam)]\n  C3 --> X3[(Japan · US · Korea)]\n  D1 --> X4[(Japan · Taiwan · Korea)]\n  classDef bott fill:#fff4e5,stroke:#c2410c,stroke-width:2px;\n  class C1,C2,C3,D1 bott;",
-  "ladder": [
-    {
-      "tier": "Raw material",
-      "body": "**Electronic-grade polysilicon, quartz, gallium, germanium, indium, tantalum, rare earths, copper, gold, silver, aluminium, and petrochemicals for BT/epoxy resins, silane and hydrogen fluoride.** India supplies none of this at electronic grade; it has industrial-grade chemistry (Tata Chemicals soda ash, Deepak Nitrite solvents, Tanfac hydrofluoric acid) and metals, which is feedstock, not semiconductor input."
-    },
-    {
-      "tier": "Refining & specialty material",
-      "body": "**Polished wafers, photoresist, CMP slurry, wet chemicals, sputtering targets, moulding compounds, leadframes, copper-clad laminate.** About 57% of India's 2026 demand for electronic-grade chemicals is imported by value; photoresist, CMP slurry and precursors are effectively 100% imported, and the base case only takes import dependence to 45% by 2035.",
-      "suppliers": "Linde India and INOX Air Products (bulk gases), Tanfac (solar-grade DHF), Tata Chemicals and Deepak Nitrite (etch and clean chemistry), Fujifilm with Tata Electronics (Dholera materials, from 2027-28)"
-    },
-    {
-      "tier": "Component",
-      "body": "**Devices, passives, connectors, bare PCB, display and camera modules.** Component imports were Rs 3.1 lakh crore in FY25, 54% from China including Hong Kong. ECMS has approved the first domestic SMD passive plant (tantalum capacitors), first flex PCB plant and first rare-earth magnet plant."
-    },
-    {
-      "tier": "Sub-assembly",
-      "body": "**OSAT/ATMP packages, PCB assembly, module assembly.** Five OSATs are producing (Micron, Kaynes, CG Semi, CDIL, Suchi) with a combined approved capacity in the tens of millions of units a day, and three more packaging projects are under construction or approved.",
-      "suppliers": "CG Power (CG Semi), Kaynes Technology (Kaynes Semicon), SPEL Semiconductor, RIR Power Electronics"
-    },
-    {
-      "tier": "System / final product",
-      "body": "**Handsets, IT hardware, consumer electronics, automotive and industrial systems - the demand base that pulls the whole chain.** Domestic electronics production is large but value addition is 18-20%; EMS is the largest listed revenue pool (Dixon Rs 48,873 crore FY26)."
-    },
-    {
-      "tier": "Design & IP layer",
-      "body": "**EDA tools, semiconductor IP, fabless design and turnkey ASIC.** Three foreign vendors own EDA; India's strength is engineering labour, not tool ownership - MosChip (Rs 585 crore FY26) and CG Power's Axiro (about Rs 500 crore) are the listed anchors."
-    },
-    {
-      "tier": "Distribution & channel",
-      "body": "**Component distribution, franchised logistics, bonded warehousing.** A thin-margin pass-through layer dominated by global distributors and their Indian subsidiaries, with listed Indian distribution exposure only through broad-line ICT distributors."
-    },
-    {
-      "tier": "Aftermarket & end-of-life",
-      "body": "**Final test, failure analysis, reballing, refurbishment, e-waste and metal recovery.** Under-developed: no listed Indian specialist in semiconductor-grade recovery, and formal e-waste processing captures a small share of the scrap stream."
-    }
-  ],
-  "nodes": [
-    {
-      "id": "design",
-      "name": "IC design, EDA & engineering services",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Architecture, RTL, verification, physical design, turnkey ASIC and post-silicon validation for global and Indian customers; the layer where India earns foreign exchange without a fab.",
-      "importDep": "Low on delivery (export services), total on tools - EDA licences and IP are imported",
-      "concentration": "Fragmented Indian services market; global EDA is a three-vendor oligopoly",
-      "companies": [
-        {
-          "name": "MosChip Technologies Ltd",
-          "ticker": "NSE/BSE: MOSCHIP",
-          "exposure": "direct",
-          "metrics": "FY26 revenue Rs 585 cr (+25.3%), of which silicon engineering Rs 470.6 cr (80%); PBT Rs 41.6 cr; about 100 tapeouts in FY26",
-          "evidence": "MosChip Q4/FY26 results and press release, 20 May 2026; FY26 annual report; CRISIL rationale, 22 October 2026"
-        },
-        {
-          "name": "CG Power and Industrial Solutions Ltd (Axiro)",
-          "ticker": "NSE/BSE: CGPOWER",
-          "exposure": "indirect",
-          "metrics": "Axiro, the semiconductor design subsidiary, generated about Rs 500 cr in FY26, anchored by the RF business acquired from Renesas (about USD 65 mn)",
-          "evidence": "CG Power FY2025-26 annual report; Motilal Oswal results note, 7 May 2026"
-        },
-        {
-          "name": "ASM Technologies Ltd",
-          "ticker": "NSE/BSE: ASMTEC",
-          "exposure": "indirect",
-          "metrics": "Design and engineering services plus an ECMS-approved capital-goods project of Rs 565 cr; market cap Rs 9,067 cr, P/E about 104x at 19 November 2026",
-          "evidence": "PIB ECMS approvals, 30 March 2026; Univest valuation table, 19 November 2026"
-        }
-      ]
-    },
-    {
-      "id": "eda",
-      "name": "EDA tools & semiconductor IP",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Design software, standard-cell libraries, memory compilers and interface IP that every chip design requires before a wafer is ordered.",
-      "importDep": "Total - no Indian EDA vendor; licences are bought in dollars and are subject to export licensing",
-      "concentration": "Global oligopoly (Synopsys, Cadence, Siemens EDA) with foundry-tied IP ecosystems",
-      "companies": []
-    },
-    {
-      "id": "fab",
-      "name": "Wafer fabrication (silicon & compound)",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Front-end manufacturing: patterning, doping, deposition and planarisation on 200mm and 300mm wafers to produce finished die.",
-      "importDep": "Complete - no operating commercial silicon fab; all logic and memory wafers imported",
-      "concentration": "Global oligopoly (TSMC, Samsung, Intel, SMIC, UMC, PSMC); India has approved one silicon fab, one SiC fab and one GaN display fab, none yet in volume production",
-      "companies": [
-        {
-          "name": "Archean Chemical Industries Ltd (SiCSem)",
-          "ticker": "NSE/BSE: ACI",
-          "exposure": "conglomerate",
-          "metrics": "SiCSem, approved under ISM for a SiC fab at Bhubaneswar (Rs 2,066 cr, 5,000 wafers a month) with CDIL packaging; contribution to Archean's consolidated financials not disclosed [UNAVAILABLE]",
-          "evidence": "PIB ISM project list, 1 April 2026; SiCSem parentage reported in market commentary, September 2026 - to be confirmed against Archean's filings [INFERENCE]"
-        }
-      ]
-    },
-    {
-      "id": "osat",
-      "name": "OSAT / ATMP - assembly, test and packaging",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Back-end: wafer thinning and dicing, die attach, wire bond or flip chip, moulding, plating, marking and final test of packaged devices.",
-      "importDep": "High on inputs (wafers, substrates, leadframes, moulding compound, bond wire), low on process once qualified",
-      "concentration": "Five plants in commercial production; approved capacity concentrated in Micron, Tata Electronics, CG Semi and Kaynes",
-      "companies": [
-        {
-          "name": "CG Power and Industrial Solutions Ltd (CG Semi)",
-          "ticker": "NSE/BSE: CGPOWER",
-          "exposure": "direct",
-          "metrics": "Semiconductor segment revenue Rs 503 cr in FY26 (4.0% of Rs 12,418 cr consolidated) with a segment loss of about Rs 108 cr; CG Semi 92.34% held, G1 at 0.5 mn units/day scaling to 14.5 mn; commercial production from 4 July 2026",
-          "evidence": "CG Power Q4/FY26 press release, 6 May 2026; FY2025-26 annual report; PIB, 4 July 2026; segment split from NSE XBRL filings"
-        },
-        {
-          "name": "Kaynes Technology India Ltd (Kaynes Semicon)",
-          "ticker": "NSE/BSE: KAYNES",
-          "exposure": "direct",
-          "metrics": "Rs 3,307 cr OSAT at Sanand, more than 6.33 mn chips a day, commercial production from 31 March 2026; FY26 consolidated revenue Rs 3,626 cr (+33%), EBITDA margin 15.9%",
-          "evidence": "Kaynes Q4/FY26 press release, 13 May 2026; FY2025-26 annual report; PMO/PIB, 31 March 2026"
-        },
-        {
-          "name": "SPEL Semiconductor Ltd",
-          "ticker": "BSE: SPEL",
-          "exposure": "direct",
-          "metrics": "Legacy IC assembly and test operations; small-cap with limited disclosed capacity and customer base",
-          "evidence": "Company disclosures; sector coverage, February 2026 [REPORTED-T3]"
-        },
-        {
-          "name": "RIR Power Electronics Ltd",
-          "ticker": "NSE/BSE: RIR",
-          "exposure": "indirect",
-          "metrics": "Manufactures power semiconductor devices and modules with in-house packaging; market cap about Rs 1,100 cr",
-          "evidence": "Company disclosures; sector coverage, November 2026 [REPORTED-T3]"
-        }
-      ]
-    },
-    {
-      "id": "packagemats",
-      "name": "Package substrates, leadframes & moulding compounds",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The physical package: BT/ABF substrates, leadframes, gold and copper bond wire, epoxy moulding compound, solder balls and thermal interface materials.",
-      "importDep": "Near total - substrates, leadframes and moulding compounds are imported",
-      "concentration": "Japan, Taiwan and Korea dominate substrates and moulding compounds; 3D Glass Solutions (Bhubaneswar, Rs 1,943 cr) is the first Indian glass-substrate project",
-      "companies": []
-    },
-    {
-      "id": "testequip",
-      "name": "ATE & final-test equipment",
-      "level": 2,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Automated test equipment, probe stations, burn-in and reliability systems that qualify every packaged device before shipment.",
-      "importDep": "Total - no Indian ATE manufacturer",
-      "concentration": "Global oligopoly (Advantest, Teradyne, Cohu)",
-      "companies": []
-    },
-    {
-      "id": "components",
-      "name": "Electronic components & modules",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Passive components, connectors, electromechanicals, antennas, enclosures, and display and camera module sub-assemblies - the layer ECMS was created to build.",
-      "importDep": "High - Rs 3.1 lakh cr of component imports in FY25, 54% from China including Hong Kong",
-      "concentration": "Global majors (Murata, TDK, Vishay, Yageo, Amphenol) plus a new Indian ECMS-funded tier",
-      "companies": [
-        {
-          "name": "Dixon Technologies (India) Ltd",
-          "ticker": "NSE/BSE: DIXON",
-          "exposure": "direct",
-          "metrics": "Display and camera module sub-assembly through Dixon Display Technologies (ECMS approval, Rs 1,100 cr); camera module operational, display module guided within four months of August 2026",
-          "evidence": "PIB ECMS approvals, 30 March and 17 August 2026; MeitY approval deck, 17 August 2026"
-        },
-        {
-          "name": "Syrma SGS Technology Ltd",
-          "ticker": "NSE/BSE: SYRMA",
-          "exposure": "direct",
-          "metrics": "ECMS approvals for coils and for flexible PCBs; about Rs 1,600 cr committed across PCB, flex PCB and copper-clad laminate capability; FY26 revenue growth 27.3%, EBITDA 11.3%",
-          "evidence": "PIB ECMS approvals, 30 March and 17 August 2026; ICICI Direct note, 3 April 2026; FY26 comparatives, November 2026"
-        },
-        {
-          "name": "Centum Electronics Ltd",
-          "ticker": "NSE/BSE: CENTUM",
-          "exposure": "direct",
-          "metrics": "ECMS approvals for transducers and filters; high-reliability electronics and subsystems business",
-          "evidence": "PIB ECMS approvals, 17 August 2026"
-        }
-      ]
-    },
-    {
-      "id": "pcb",
-      "name": "PCB & copper-clad laminate",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Bare board manufacture - single, double, multi-layer, HDI and flex - and the laminate that is about 30% of a PCB's bill of materials.",
-      "importDep": "High - laminate is imported; PCB imports remain large despite duty protection",
-      "concentration": "Fragmented domestically; Chinese and Taiwanese board makers dominate global supply",
-      "companies": [
-        {
-          "name": "Amber Enterprises India Ltd (Ascent Circuits)",
-          "ticker": "NSE/BSE: AMBER",
-          "exposure": "direct",
-          "metrics": "Ascent Circuits makes single, double, multi-layer, RF and flex PCBs; MoU with Korea Circuit for HDI, flex and semiconductor substrates; electronics division is the group's PCB-A and bare-PCB arm",
-          "evidence": "Amber investor presentation Q3 FY26, 10 February 2026; NSE disclosure on the Korea Circuit MoU, 23 January 2024"
-        },
-        {
-          "name": "Kaynes Technology India Ltd (Kaynes Circuits)",
-          "ticker": "NSE/BSE: KAYNES",
-          "exposure": "direct",
-          "metrics": "PCB plant near Chennai, flagged as likely operational within a month in the 17 August 2026 approval deck; part of a stated silicon-to-systems strategy",
-          "evidence": "MeitY ECMS approval deck, 17 August 2026; Kaynes FY2025-26 annual report"
-        },
-        {
-          "name": "Syrma SGS Technology Ltd (Syrma Components)",
-          "ticker": "NSE/BSE: SYRMA",
-          "exposure": "direct",
-          "metrics": "Copper-clad laminate approval under ECMS alongside flex PCB; about Rs 1,600 cr committed to PCB and laminate capability",
-          "evidence": "PIB ECMS approvals, 30 March 2026; ICICI Direct note, 3 April 2026"
-        },
-        {
-          "name": "Ratnaveer Precision Engineering Ltd",
-          "ticker": "NSE/BSE: RATNAVEER",
-          "exposure": "supplier",
-          "metrics": "ECMS approval for copper-clad laminate with Rs 338 cr committed; core business remains precision stainless steel strips and sheets",
-          "evidence": "PIB ECMS approvals, 30 March 2026; ET Manufacturing, 30 March 2026"
-        },
-        {
-          "name": "Aimtron Electronics Ltd",
-          "ticker": "NSE/BSE: AIMTRON",
-          "exposure": "direct",
-          "metrics": "PCB manufacturing, PCB design and complex electronics assembly; small-cap",
-          "evidence": "Company disclosures; sector mapping, September 2026 [REPORTED-T3]"
-        }
-      ]
-    },
-    {
-      "id": "materials",
-      "name": "Materials & specialty chemicals",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Wafers, photoresist, developers, CMP slurry, high-purity acids and solvents, precursors, targets and SiC substrates - the chemistry that decides fab yield.",
-      "importDep": "About 57% of 2026 demand imported by value; photoresist and CMP slurry effectively 100%",
-      "concentration": "Japanese suppliers hold about 60.5% of global photoresist (TOK, JSR, Shin-Etsu); wet chemicals and gases are less concentrated",
-      "companies": [
-        {
-          "name": "Tanfac Industries Ltd",
-          "ticker": "NSE/BSE: TANFAC",
-          "exposure": "supplier",
-          "metrics": "Supplies solar-grade dilute hydrofluoric acid under contracts worth about Rs 1,068 cr running to FY2028-29; HF and buffered oxide etch are the realistic Indian entry point",
-          "evidence": "Techadyant Labs, India's Electronic-Grade Chemicals and Process Materials 2026-2035, research cut-off 19 October 2026"
-        },
-        {
-          "name": "Tata Chemicals Ltd",
-          "ticker": "NSE/BSE: TATACHEM",
-          "exposure": "supplier",
-          "metrics": "Scaling high-purity chemistry for semiconductor etching and cleaning; no disclosed semiconductor revenue share [UNAVAILABLE]",
-          "evidence": "The Hindu BusinessLine, 17 August 2025"
-        },
-        {
-          "name": "Deepak Nitrite Ltd",
-          "ticker": "NSE/BSE: DEEPAKNTR",
-          "exposure": "supplier",
-          "metrics": "Produces etching and cleaning chemicals relevant to wafer fabrication; semiconductor-grade qualification not disclosed [UNAVAILABLE]",
-          "evidence": "The Hindu BusinessLine, 17 August 2025"
-        },
-        {
-          "name": "Archean Chemical Industries Ltd (SiCSem)",
-          "ticker": "NSE/BSE: ACI",
-          "exposure": "conglomerate",
-          "metrics": "SiC wafer fabrication and packaging through SiCSem, approved under ISM at Rs 2,066 cr; contribution to consolidated revenue not disclosed [UNAVAILABLE]",
-          "evidence": "PIB ISM project list, 1 April 2026; market commentary, September 2026 [INFERENCE]"
-        }
-      ]
-    },
-    {
-      "id": "photoresist",
-      "name": "Photoresist & lithography materials",
-      "level": 3,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Light-sensitive resist, photoacid generators, developers and anti-reflective coatings that transfer the circuit pattern onto the wafer.",
-      "importDep": "Total - no Indian resist plant; the first moves are a Korea-based JV using Indian feedstock and Fujifilm's Dholera plan",
-      "concentration": "Tokyo Ohka, JSR and Shin-Etsu together about 60.5% of the global market, stronger still at ArF and EUV",
-      "companies": []
-    },
-    {
-      "id": "wetchem",
-      "name": "High-purity wet chemicals",
-      "level": 3,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Sulphuric, hydrofluoric, hydrochloric and phosphoric acids, hydrogen peroxide, ammonium hydroxide and IPA at parts-per-billion metal contamination levels.",
-      "importDep": "Partly domestic - solar-grade and some electronic-grade acids are made in India; fab-grade qualification remains limited",
-      "concentration": "Fragmented; qualification, not synthesis, is the barrier",
-      "companies": [
-        {
-          "name": "Tanfac Industries Ltd",
-          "ticker": "NSE/BSE: TANFAC",
-          "exposure": "direct",
-          "metrics": "Domestic hydrofluoric acid and dilute HF supplier with about Rs 1,068 cr of contracts to FY2028-29",
-          "evidence": "Techadyant Labs, October 2026"
-        },
-        {
-          "name": "Tata Chemicals Ltd",
-          "ticker": "NSE/BSE: TATACHEM",
-          "exposure": "supplier",
-          "metrics": "Developing high-purity etch and clean chemistry; no disclosed semiconductor revenue [UNAVAILABLE]",
-          "evidence": "The Hindu BusinessLine, 17 August 2025"
-        }
-      ]
-    },
-    {
-      "id": "cmp",
-      "name": "CMP slurry & deposition precursors",
-      "level": 3,
-      "priority": "med",
-      "bottleneck": true,
-      "fn": "Planarisation slurries and ALD/CVD precursors that control film thickness and defectivity at each metal and dielectric layer.",
-      "importDep": "Total - no Indian producer",
-      "concentration": "Entegris, CMC Materials, Merck KGaA and a handful of Japanese and Korean specialists",
-      "companies": []
-    },
-    {
-      "id": "sicwafer",
-      "name": "Silicon carbide & compound semiconductor substrates",
-      "level": 3,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Wide-bandgap substrates and epi for power devices and RF - the technology that displaces silicon in EV traction, chargers and grid electronics.",
-      "importDep": "Total on 150mm and 200mm SiC wafers; Indian SiC fab capacity is approved but not producing",
-      "concentration": "Wolfspeed, Coherent, SiCrystal, SK Siltron and Chinese entrants; India's SiCSem project is a first rung",
-      "companies": [
-        {
-          "name": "Archean Chemical Industries Ltd (SiCSem)",
-          "ticker": "NSE/BSE: ACI",
-          "exposure": "conglomerate",
-          "metrics": "SiC fab at Bhubaneswar, 5,000 wafers a month, technology partner Clas-SiC Wafer Fab, packaging with CDIL; approved August 2025, support agreement May 2026",
-          "evidence": "PIB ISM project list, 1 April 2026; project tracker, October 2026 [REPORTED-T3 for the parentage]"
-        }
-      ]
-    },
-    {
-      "id": "gases",
-      "name": "Industrial & specialty gases",
-      "level": 1,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Bulk nitrogen, oxygen, argon, hydrogen and helium plus specialty process gases - silane, ammonia, NF3, WF6, fluorine mixtures, dopant gases - delivered at ppb purity.",
-      "importDep": "Bulk gases largely domestic (on-site ASUs); specialty and electronic-grade gases mostly imported or blended locally",
-      "concentration": "Linde, Air Liquide and INOX Air Products dominate Indian bulk supply; specialty gases concentrated in a few global majors",
-      "companies": [
-        {
-          "name": "Linde India Ltd",
-          "ticker": "NSE/BSE: LINDEINDIA",
-          "exposure": "direct",
-          "metrics": "Runs an electronics business line in India covering ultra-high-purity bulk gases, specialty gas mixtures, on-site nitrogen and fluorine generation and gas delivery systems; fab-level contracts in India not separately disclosed [UNAVAILABLE]",
-          "evidence": "Linde India electronics and specialty-gas pages, accessed November 2026; Techadyant Labs notes Linde India and INOX as the domestic bulk-gas suppliers, October 2026"
-        }
-      ]
-    },
-    {
-      "id": "equipment",
-      "name": "Semiconductor & electronics capital goods",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "Lithography, deposition, etch, implant, CMP, metrology and packaging equipment, plus the SMT, moulding and test lines that make components and boards.",
-      "importDep": "Near total for front-end tools; ECMS capital-goods approvals are the first domestic rung",
-      "concentration": "ASML (lithography), Applied Materials, Lam and TEL dominate front-end; export controls decide availability",
-      "companies": [
-        {
-          "name": "ASM Technologies Ltd",
-          "ticker": "NSE/BSE: ASMTEC",
-          "exposure": "direct",
-          "metrics": "ECMS approval for capital goods used in electronics manufacturing with Rs 565 cr committed",
-          "evidence": "PIB ECMS approvals, 30 March 2026; ET Manufacturing, 30 March 2026"
-        },
-        {
-          "name": "Jyoti CNC Automation Ltd",
-          "ticker": "NSE/BSE: JYOTICNC",
-          "exposure": "direct",
-          "metrics": "One of five capital-goods applicants approved under ECMS in the 17 August 2026 tranche; commitment size not disclosed in the release [UNAVAILABLE]",
-          "evidence": "PIB ECMS approvals, 17 August 2026"
-        }
-      ]
-    },
-    {
-      "id": "litho",
-      "name": "Lithography & front-end process tools",
-      "level": 2,
-      "priority": "high",
-      "bottleneck": true,
-      "fn": "The patterning engine of a fab: scanners, coaters, track systems, and the deposition, etch and implant tools around them.",
-      "importDep": "Total - every Indian fab tool is imported; export-control licensing gates what can be shipped",
-      "concentration": "ASML is a single supplier for leading-edge lithography; Applied, Lam and TEL hold the process-tool oligopoly",
-      "companies": []
-    },
-    {
-      "id": "infra",
-      "name": "Fab infrastructure - cleanroom, UPW, power, HVAC",
-      "level": 1,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Cleanrooms, ultra-pure water, bulk gas distribution, cryogenic supply, waste treatment, high-reliability power and precision HVAC that let a fab run at yield.",
-      "importDep": "High on design and equipment; Indian EPC and HVAC firms participate but fab-grade references are scarce",
-      "concentration": "Global cleanroom and UPW specialists (Exyte, M+W, Kurita, Organo) with Indian EPC subcontractors",
-      "companies": []
-    },
-    {
-      "id": "ems",
-      "name": "EMS / system assembly",
-      "level": 1,
-      "priority": "high",
-      "bottleneck": false,
-      "fn": "Board assembly, box build and system integration - the demand base that consumes components and the largest listed revenue pool in Indian electronics.",
-      "importDep": "High - imported components are about 28% of domestic production",
-      "concentration": "Moderately concentrated: Dixon, Kaynes, Syrma, Amber and a long mid-tier",
-      "companies": [
-        {
-          "name": "Dixon Technologies (India) Ltd",
-          "ticker": "NSE/BSE: DIXON",
-          "exposure": "direct",
-          "metrics": "FY26 revenue Rs 48,873 cr (+25.8%), PAT Rs 1,439 cr, EBITDA margin 3.8%, ROCE 29.2%; largest Indian EMS by revenue",
-          "evidence": "FY26 comparatives from NSE filings, November 2026; stockanalysis.com ratio history, 27 November 2026"
-        },
-        {
-          "name": "Kaynes Technology India Ltd",
-          "ticker": "NSE/BSE: KAYNES",
-          "exposure": "direct",
-          "metrics": "FY26 revenue Rs 3,626 cr (+33.2%), EBITDA Rs 574 cr (15.9%), PAT Rs 364 cr; debtor days 154, cumulative CFO/PAT -0.71x",
-          "evidence": "Kaynes Q4/FY26 press release, 13 May 2026; FY26 comparatives, November 2026"
-        },
-        {
-          "name": "Syrma SGS Technology Ltd",
-          "ticker": "NSE/BSE: SYRMA",
-          "exposure": "direct",
-          "metrics": "FY26 revenue growth 27.3%, EBITDA margin 11.3%, ROCE 16.8%, debt/equity 0.3x",
-          "evidence": "FY26 comparatives from NSE filings, November 2026"
-        },
-        {
-          "name": "Amber Enterprises India Ltd",
-          "ticker": "NSE/BSE: AMBER",
-          "exposure": "direct",
-          "metrics": "Electronics division (ILJIN, Ever, Ascent Circuits) covers PCB assembly, box build and bare PCB; FY26 EBITDA margin 7.1%, ROCE 10.3%",
-          "evidence": "Amber investor presentation Q3 FY26, 10 February 2026; FY26 comparatives, November 2026"
-        },
-        {
-          "name": "Centum Electronics Ltd",
-          "ticker": "NSE/BSE: CENTUM",
-          "exposure": "direct",
-          "metrics": "High-reliability electronics, PCB assembly and subsystems for aerospace, defence, medical and industrial customers",
-          "evidence": "Company disclosures; sector mapping, November 2026 [REPORTED-T3]"
-        }
-      ]
-    },
-    {
-      "id": "distribution",
-      "name": "Component distribution & supply chain",
-      "level": 1,
-      "priority": "med",
-      "bottleneck": false,
-      "fn": "Franchised distribution, bonded inventory and last-mile supply of components to EMS lines and design houses.",
-      "importDep": "Pass-through of imported inventory",
-      "concentration": "Global distributors and their Indian arms; thin Indian listed exposure",
-      "companies": [
-        {
-          "name": "Rashi Peripherals Ltd",
-          "ticker": "NSE/BSE: RPTECH",
-          "exposure": "indirect",
-          "metrics": "Broad-line ICT distribution including components; semiconductor-specific revenue not separately disclosed [UNAVAILABLE]",
-          "evidence": "Company disclosures [INFERENCE] - distribution mix to be confirmed from the segment note"
-        }
-      ]
-    },
-    {
-      "id": "skills",
-      "name": "Talent, training & design workforce",
-      "level": 1,
-      "priority": "med",
-      "bottleneck": true,
-      "fn": "Process, yield, equipment, packaging and design engineers, plus certified cleanroom technicians - the constraint that money cannot buy quickly.",
-      "importDep": "Not a traded good, but senior fab talent is imported from Taiwan, Korea and Japan on expatriate contracts",
-      "concentration": "Concentrated in Bengaluru, Hyderabad, Noida and the new Sanand-Dholera cluster",
-      "companies": []
-    },
-    {
-      "id": "eol",
-      "name": "E-waste, recovery & circularity",
-      "level": 1,
-      "priority": "low",
-      "bottleneck": false,
-      "fn": "Recovery of gold, copper, palladium, rare earths and semiconductor scrap from end-of-life electronics; regulated under EPR.",
-      "importDep": "Not applicable",
-      "concentration": "Fragmented and largely informal; no listed semiconductor-grade recovery specialist",
-      "companies": []
-    }
-  ],
-  "matrix": {
-    "columns": [
-      {
-        "id": "design",
-        "short": "Design"
-      },
-      {
-        "id": "fab",
-        "short": "Fab"
-      },
-      {
-        "id": "osat",
-        "short": "OSAT"
-      },
-      {
-        "id": "components",
-        "short": "Components"
-      },
-      {
-        "id": "pcb",
-        "short": "PCB/CCL"
-      },
-      {
-        "id": "materials",
-        "short": "Materials"
-      },
-      {
-        "id": "gases",
-        "short": "Gases"
-      },
-      {
-        "id": "equipment",
-        "short": "Equipment"
-      },
-      {
-        "id": "ems",
-        "short": "EMS"
-      },
-      {
-        "id": "distribution",
-        "short": "Distribution"
-      }
-    ],
-    "rows": [
-      {
-        "company": "CG Power and Industrial Solutions",
-        "ticker": "CGPOWER",
-        "cells": {
-          "design": "D",
-          "fab": "-",
-          "osat": "D",
-          "components": "-",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Kaynes Technology India",
-        "ticker": "KAYNES",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "D",
-          "components": "-",
-          "pcb": "D",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "D",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Dixon Technologies (India)",
-        "ticker": "DIXON",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "D",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "D",
-          "distribution": "I"
-        }
-      },
-      {
-        "company": "Syrma SGS Technology",
-        "ticker": "SYRMA",
-        "cells": {
-          "design": "I",
-          "fab": "-",
-          "osat": "-",
-          "components": "D",
-          "pcb": "D",
-          "materials": "S",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "D",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Amber Enterprises India",
-        "ticker": "AMBER",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "I",
-          "pcb": "D",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "D",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Centum Electronics",
-        "ticker": "CENTUM",
-        "cells": {
-          "design": "I",
-          "fab": "-",
-          "osat": "-",
-          "components": "D",
-          "pcb": "I",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "D",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "MosChip Technologies",
-        "ticker": "MOSCHIP",
-        "cells": {
-          "design": "D",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "ASM Technologies",
-        "ticker": "ASMTEC",
-        "cells": {
-          "design": "D",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "D",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "SPEL Semiconductor",
-        "ticker": "SPEL",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "D",
-          "components": "-",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "RIR Power Electronics",
-        "ticker": "RIR",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "I",
-          "components": "D",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Archean Chemical Industries",
-        "ticker": "ACI",
-        "cells": {
-          "design": "-",
-          "fab": "I",
-          "osat": "I",
-          "components": "-",
-          "pcb": "-",
-          "materials": "I",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Linde India",
-        "ticker": "LINDEINDIA",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "-",
-          "materials": "S",
-          "gases": "D",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Tanfac Industries",
-        "ticker": "TANFAC",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "-",
-          "materials": "D",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Tata Chemicals",
-        "ticker": "TATACHEM",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "-",
-          "materials": "S",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Deepak Nitrite",
-        "ticker": "DEEPAKNTR",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "-",
-          "materials": "S",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Jyoti CNC Automation",
-        "ticker": "JYOTICNC",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "D",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Ratnaveer Precision Engineering",
-        "ticker": "RATNAVEER",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "S",
-          "materials": "S",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Aimtron Electronics",
-        "ticker": "AIMTRON",
-        "cells": {
-          "design": "I",
-          "fab": "-",
-          "osat": "-",
-          "components": "-",
-          "pcb": "D",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "I",
-          "distribution": "-"
-        }
-      },
-      {
-        "company": "Rashi Peripherals",
-        "ticker": "RPTECH",
-        "cells": {
-          "design": "-",
-          "fab": "-",
-          "osat": "-",
-          "components": "I",
-          "pcb": "-",
-          "materials": "-",
-          "gases": "-",
-          "equipment": "-",
-          "ems": "-",
-          "distribution": "D"
-        }
-      }
-    ]
+ "slug": "semiconductor-components-india",
+ "title": "Semiconductors & Electronic Components",
+ "sector": "Electronics & semiconductors",
+ "scope": "INDIA",
+ "analysis_date": "2026-11-30",
+ "universe": "INDIA — NSE / BSE listed",
+ "interest": "Investment research",
+ "depth": "Breadth-first Phase 1",
+ "summary": "India's semiconductor and electronic-components industry is a fast-built assembly and design base sitting on a fully imported core. Demand is roughly USD 45-50 bn of chips a year against a USD 30.3 bn import bill, and 54% of component imports come from China and Hong Kong. Twelve India Semiconductor Mission units with Rs 1.64 lakh crore of approved investment exist, but five are operating and all five are packaging plants; the first commercial silicon fab (Tata-PSMC, Dholera, Rs 91,526 crore, 50,000 wafer starts a month) is due in 2028. Value capture today sits in fabless design services and EMS assembly; the packaging, PCB and component layers being built under the Electronics Component Manufacturing Scheme (106 projects, Rs 69,548 crore approved) earn thin, subsidy-supported returns. Everything upstream - wafers, photoresist, CMP slurry, specialty gases, lithography and test equipment - is imported, which is where both the import bill and the strategic risk sit. Scope of this entry: full chain: design, wafer fab, OSAT/ATMP, components, PCB, materials, gases, equipment, EMS, recycling.",
+ "metrics": [
+  {
+   "val": "USD 45-50 bn",
+   "label": "INDIA CHIP MARKET · FY25",
+   "sub": "value · two independent scopes shown side by side",
+   "tone": "gold",
+   "bullets": [
+    "Deloitte's TMT Predictions 2026 puts India's semiconductor market at USD 45-50 bn in FY2024-25, rising to USD 120 bn by 2030 and USD 300 bn by 2035; the government's own PIB briefing uses the same USD 45-50 bn base and USD 100-110 bn for 2030.",
+    "EY-IESA (September 2026) sizes the 2026 market at nearly USD 64 bn and USD 200 bn by 2035; Kotak Mahindra MF uses USD 62 bn for 2026 rising to USD 155 bn by 2031. The spread is scope and base year, not error - the figures are listed, never averaged.",
+    "Label: [REPORTED-T2] Deloitte via PIB and DSCI, [REPORTED-T2] EY-IESA, [REPORTED-T3] Kotak via news. As of November 2026."
+   ]
   },
-  "bottlenecks": [
-    {
-      "title": "No operating commercial silicon fab - first wafer at Dholera only in 2028",
-      "risk": "Every logic and memory device India consumes is imported. The Tata-PSMC fab is Rs 91,526 crore for 50,000 wafer starts a month at 28-110 nm, and PIB moved the commissioning date from an earlier end-2026 target to 2028. A slip or a partner exit leaves the country with packaging capacity and no wafer supply. Resilience class: YEARS - a fab cannot be re-sourced or built quickly, and even the approved one is four years from volume.",
-      "oppTitle": "The mature-node and power-device niche is winnable",
-      "opp": "28-110 nm is exactly where analog, power management, MCU, display driver and automotive chips live - segments that do not need EUV and where China-plus-one demand is real. The prize for a domestic fab is qualification with Indian automotive and appliance OEMs, not leading edge. Adjacent entry points that need no fab: SiC and GaN power devices (SiCSem, CDIL), discrete and power modules (RIR Power), and turnkey ASIC design that routes wafers to foundries abroad (MosChip, Axiro)."
-    },
-    {
-      "title": "Lithography and front-end process tools - 100% imported, export-controlled",
-      "risk": "ASML is a single source for advanced lithography and Applied Materials, Lam and TEL hold the process-tool oligopoly; India's fab plan depends on licences granted abroad. This is the deepest import dependency in the chain and the one least amenable to subsidy. Resilience class: STRUCTURAL.",
-      "oppTitle": "Tool subsystems, consumables and services, not tools",
-      "opp": "Building a scanner is not a realistic Indian entry, but tool sub-assemblies, precision machining, chamber parts, gas delivery systems and fab field-service are - which is the layer ASM Technologies, Jyoti CNC and the ECMS capital-goods tranche are aimed at. The realistic value capture is spares, refurbishment and service contracts on an installed base that will grow with every new plant."
-    },
-    {
-      "title": "Photoresist, CMP slurry and precursors - effectively 100% imported",
-      "risk": "Tokyo Ohka, JSR and Shin-Etsu hold about 60.5% of global photoresist and a stronger position at ArF and EUV; a supply interruption stops patterning within weeks because there is no qualified alternate and no domestic synthesis. Resilience class: YEARS.",
-      "oppTitle": "Filling and blending now, synthesis later - and only where the value justifies it",
-      "opp": "The honest reading of the value pool is that photoresist is about USD 9 mn and CMP slurry about USD 4 mn of Indian demand by 2035 on the base case - too small for a standalone plant, which makes licensed local filling and QC the realistic route. The larger, winnable pool is wet chemicals and gases: HF and buffered oxide etch (Tanfac), high-purity sulphuric and hydrogen peroxide, and packaging-plant cleaners. Fujifilm's Rs 800 crore Dholera plant with Tata Electronics and Acutaas' photoresist-material JV in Korea are the two live attempts."
-    },
-    {
-      "title": "Specialty gases and ultra-high-purity wet chemicals - about 57% imported",
-      "risk": "Bulk nitrogen, oxygen and argon are made in India, but electronic-grade specialty gases, ppb-grade acids and the distribution hardware are imported or only blended locally. Every new fab raises the requirement, and qualification of a new supplier takes 12-24 months of split-lot trials. Resilience class: MONTHS to re-route, YEARS to qualify.",
-      "oppTitle": "The best-evidenced localisation pool in the chain",
-      "opp": "Wet chemicals and gases together are about 88% of the electronic-grade chemicals pool, and Indian producers already make the molecule - the barrier is qualification, analytics and audited chains of custody, not plant capital. Semicon 2.0 now funds materials, chemicals and gas capex at 30%, but no instrument pays for sampling, audits and split-lot trials, which is the gap a supplier with a fab anchor customer can close first."
-    },
-    {
-      "title": "Package substrates, leadframes and moulding compounds - imported behind the OSAT build-out",
-      "risk": "India is commissioning packaging plants that will import their substrates, leadframes, bond wire and moulding compound - so the OSAT layer adds assembly value but not material value. Substrate supply is concentrated in Japan, Taiwan and Korea. Resilience class: MONTHS for commodity leadframes, YEARS for ABF and BT substrates.",
-      "oppTitle": "Glass substrates and laminate are the openings",
-      "opp": "3D Glass Solutions' Bhubaneswar project (Rs 1,943 crore, FCBGA, RF SiP and glass interposers) and the ECMS laminate approvals (Syrma Components, Ratnaveer, Wipro) attack exactly this layer. A domestic substrate or laminate supplier with an anchor OSAT customer captures value that currently leaves the country with every package."
-    },
-    {
-      "title": "Component depth - Rs 3.1 lakh crore of imports, 54% from China and Hong Kong",
-      "risk": "Passives, connectors, modules and bare boards are the volume of the import bill and the most exposed to a single-origin shock. ECMS has approved 106 projects, but a plant approval is not a qualified supplier: automotive and appliance customers requalify over 12-24 months. Resilience class: MONTHS to re-route, YEARS to substitute at qualified volume.",
-      "oppTitle": "ECMS is the largest single localisation programme in Indian electronics",
-      "opp": "Rs 40,000 crore of outlay against Rs 69,548 crore of approved investment and Rs 5,34,101 crore of projected production, spread over 30 products from MLCC and tantalum capacitors to connectors, relays, antennas, enclosures, laminates and magnets. The listed beneficiaries with disclosed approvals are Dixon (display and camera modules), Syrma (coils, flex PCB, laminate), Centum (transducers, filters), Ratnaveer (laminate) and, in capital goods, ASM Technologies and Jyoti CNC."
-    },
-    {
-      "title": "Talent - no Indian team has run a volume fab",
-      "risk": "Process integration, yield and equipment engineers with 28nm-and-below experience do not exist in India at the scale a fab needs; the Dholera and Sanand clusters will run on expatriate contracts for the first years. This binds tighter than capital and cannot be bought quickly at any price. Resilience class: STRUCTURAL for three to five years.",
-      "oppTitle": "Design-services depth is the raw material for fab talent",
-      "opp": "India already employs a large pool of verification, physical-design and DFT engineers through MosChip, Axiro, ASM Technologies and the captives of global chip firms; converting that into process and yield engineering is a training and retention problem, not a supply problem. The commercial opportunity sits in specialised training, fab-operator certification and design-for-manufacturing services attached to the new plants."
-    }
-  ],
-  "valuePools": [
-    {
-      "name": "EMS & system assembly",
-      "share": 26,
-      "note": "Largest revenue pool and the thinnest margin: Dixon 3.8% EBITDA on Rs 48,873 cr FY26, Syrma 11.3%, Amber 7.1%. Stays in India; the moat is customer relationships and scale, not technology.",
-      "leaks": false,
-      "node": "ems"
-    },
-    {
-      "name": "Electronic components & modules",
-      "share": 22,
-      "note": "Passives, connectors, display and camera modules. The pool ECMS is buying into existence; today it leaks because 54% of component imports come from China and Hong Kong.",
-      "leaks": true,
-      "node": "components"
-    },
-    {
-      "name": "Fabless design & engineering services",
-      "share": 18,
-      "note": "Highest-margin domestic pool and export-earning: MosChip 16% PBT margin on Rs 585 cr, Axiro about Rs 500 cr. Does not reduce the import bill, but it is where Indian engineering captures value today.",
-      "leaks": false,
-      "node": "design"
-    },
-    {
-      "name": "OSAT / ATMP packaging & test",
-      "share": 10,
-      "note": "Newest pool and subsidy-financed: CG Semi lost Rs 108 cr on Rs 503 cr of semiconductor revenue in FY26 and Kaynes' OSAT is still ramping. Value accrues only after utilisation and yield are proven.",
-      "leaks": false,
-      "node": "osat"
-    },
-    {
-      "name": "PCB & copper-clad laminate",
-      "share": 9,
-      "note": "Capital-heavy, thin-margin, duty-protected. Laminate is about 30% of PCB bill of materials and was imported until the ECMS approvals; that is the piece of the pool worth owning.",
-      "leaks": true,
-      "node": "pcb"
-    },
-    {
-      "name": "Distribution, logistics & aftermarket",
-      "share": 6,
-      "note": "Pass-through economics on imported inventory; low capital, low margin, no strategic leverage.",
-      "leaks": true
-    },
-    {
-      "name": "Materials, chemicals & gases",
-      "share": 4,
-      "note": "Small today (about 57% imported by value) but the highest-quality localisation prize because the molecule is often already made in India and only qualification is missing.",
-      "leaks": true,
-      "node": "materials"
-    },
-    {
-      "name": "Recycling & material recovery",
-      "share": 3,
-      "note": "Fragmented and largely informal; gold, copper and palladium recovery from e-waste is real value but no listed semiconductor-grade specialist exists.",
-      "leaks": false
-    },
-    {
-      "name": "Equipment & capital goods",
-      "share": 2,
-      "note": "Under 2% of profit and almost entirely imported; the ECMS capital-goods tranche is the first domestic rung and will stay small for years.",
-      "leaks": true,
-      "node": "equipment"
-    }
-  ],
-  "valueCapture": [
-    {
-      "node": "design",
-      "params": {
-        "op_share": 4,
-        "pricing_power": 3,
-        "roic": 4,
-        "barriers": 3,
-        "bottleneck": 2,
-        "pool_growth": 4,
-        "cash_conversion": null,
-        "switching": 3
-      },
-      "basis": "The highest-margin domestic pool: MosChip earned a 16% PBT margin (Rs 41.6 cr) on Rs 585 cr of FY26 revenue, 80% of it silicon engineering, with about 100 tapeouts and 25.3% growth; Axiro added about Rs 500 cr [REPORTED]. It is export-earning services priced per engineer against global design houses, hence pricing 3; asset-light delivery supports ROIC 4 [INFERENCE], but the entry carries no cash-flow or working-capital figure, so cash conversion is null."
-    },
-    {
-      "node": "ems",
-      "params": {
-        "op_share": 5,
-        "pricing_power": 1,
-        "roic": 3,
-        "barriers": 2,
-        "bottleneck": 2,
-        "pool_growth": 5,
-        "cash_conversion": 2,
-        "switching": 3
-      },
-      "basis": "The largest pool at 26% of industry profit and the thinnest margin: Dixon earned 3.8% EBITDA on Rs 48,873 cr in FY26, Syrma 11.3% and Amber 7.1% [REPORTED]. Returns on capital are real but dispersed - Dixon ROCE 29.2%, Syrma 16.8%, Amber 10.3% - and cash conversion is weak: Kaynes carried 154 debtor days and cumulative CFO/PAT of -0.71x. Growth is the fastest in the entry (Dixon +25.8%, Kaynes +33.2%, Syrma +27.3%)."
-    },
-    {
-      "node": "components",
-      "params": {
-        "op_share": 4,
-        "pricing_power": 2,
-        "roic": null,
-        "barriers": 3,
-        "bottleneck": 3,
-        "pool_growth": 5,
-        "cash_conversion": null,
-        "switching": 2
-      },
-      "basis": "Takes the biggest share of component profit at 22% of industry profit, but 54% of component imports still originate in China and Hong Kong, which caps pricing at 2 until ECMS plants qualify [REPORTED]. Entry is subsidy-financed and capital-gated - Dixon's Rs 1,100 cr display and camera module approval, Syrma's coils and flex PCB - and passives are fungible at the customer end, so switching is 2. No margin, capital-employed or cash-flow figure is disclosed for the Indian component plants, so ROIC and cash conversion are null."
-    },
-    {
-      "node": "pcb",
-      "params": {
-        "op_share": 3,
-        "pricing_power": 2,
-        "roic": null,
-        "barriers": 3,
-        "bottleneck": 3,
-        "pool_growth": 4,
-        "cash_conversion": 2,
-        "switching": 2
-      },
-      "basis": "Capital-heavy, thin-margin and duty-protected; laminate is about 30% of a PCB bill of materials and was imported until the ECMS approvals [REPORTED]. Capability is being bought rather than earned - Syrma's about Rs 1,600 cr across PCB, flex PCB and laminate, Ratnaveer's Rs 338 cr for laminate, Amber's Ascent Circuits MoU with Korea Circuit for HDI and substrates - so pricing is 2 and cash conversion 2 on plant capital. No segment margin or capital-employed figure is disclosed, so ROIC is null."
-    },
-    {
-      "node": "osat",
-      "params": {
-        "op_share": 2,
-        "pricing_power": 2,
-        "roic": 1,
-        "barriers": 4,
-        "bottleneck": 3,
-        "pool_growth": 5,
-        "cash_conversion": 2,
-        "switching": 3
-      },
-      "basis": "The newest pool and subsidy-financed: CG Semi lost about Rs 108 cr on Rs 503 cr of semiconductor revenue in FY26, and Kaynes' OSAT was still ramping with nothing booked at Q1 FY27 [REPORTED]. Barriers are real - ISM approval, technology partners (Renesas, Stars Microelectronics) and capital - but the pool is 10% of industry profit and currently negative, so op_share is 2 and ROIC 1."
-    },
-    {
-      "node": "materials",
-      "params": {
-        "op_share": 1,
-        "pricing_power": 3,
-        "roic": null,
-        "barriers": 4,
-        "bottleneck": 5,
-        "pool_growth": 4,
-        "cash_conversion": null,
-        "switching": 4
-      },
-      "basis": "About 4% of industry profit and 57% imported by value, but the highest-quality localisation prize because qualification, not synthesis, is the missing step: Tanfac holds about Rs 1,068 cr of dilute-HF contracts to FY2028-29, and Tata Chemicals and Deepak Nitrite are scaling etch and clean chemistry without disclosed semiconductor revenue [REPORTED]. Photoresist and CMP slurry are too small in absolute value - under USD 20 mn by 2035 on the base case - to justify a standalone Indian plant, which caps op_share at 1. No segment margin, capital-employed or cash figure is disclosed, so ROIC and cash conversion are null."
-    },
-    {
-      "node": "equipment",
-      "params": {
-        "op_share": 1,
-        "pricing_power": 2,
-        "roic": null,
-        "barriers": 5,
-        "bottleneck": 5,
-        "pool_growth": 3,
-        "cash_conversion": null,
-        "switching": 4
-      },
-      "basis": "Under 2% of industry profit and almost entirely imported, with ASML, Applied Materials, Lam and TEL holding the front end [REPORTED]. The listed Indian exposure is services and machine-tool backward integration rather than fab tools - ASM Technologies' Rs 565 cr ECMS capital-goods project and Jyoti CNC's ECMS approval - so Indian pricing power is 2 even though the global sellers are price-setters. ASM's 27.0% ROCE is an engineering-services return, not a tool return, so ROIC is left null."
-    }
-  ],
-  "scores": {
-    "economics": 2,
-    "opportunity": 4,
-    "competitive": 2,
-    "value_chain": 2,
-    "capital": 2,
-    "technology": 2,
-    "cycle": 3,
-    "valuation": 2,
-    "risk": 2
+  {
+   "val": "USD 30.3 bn",
+   "label": "CHIP IMPORT BILL · FY25",
+   "sub": "HS 8541 + 8542 · Rs 2,87,850 crore",
+   "tone": "high",
+   "bullets": [
+    "Imports under HS headings 8541 and 8542 rose from USD 5.7 bn in FY17 to USD 30.3 bn in FY25 - Rs 2,87,850 crore - a 23.2% CAGR [CALCULATED from the NITI Aayog series].",
+    "Cumulative chip imports over FY17-FY25 were close to USD 150 bn; NITI Aayog's trend projection is USD 240 bn a year by FY35 if nothing changes.",
+    "Label: [REPORTED-T1] NITI Aayog, Future of India's Semiconductor Industry, May 2026, via DSCI, State of India's Semiconductor Industry 2026."
+   ]
   },
-  "scoreBasis": {
-    "economics": "Dixon earns 3.8% EBITDA on Rs 48,873 cr of FY26 revenue, Syrma 11.3% with ROCE 16.8%, Kaynes 15.9% EBITDA but ROCE 12.7% and cumulative CFO/PAT -0.71x, and CG Power's semiconductor segment lost Rs 108 cr on Rs 503 cr - so 2, because returns exist only where subsidy or design IP carries them, and domestic value addition is 18-20%.",
-    "opportunity": "About 17% nominal value CAGR from the USD 47.5 bn FY25 midpoint to USD 105 bn FY30 [CALCULATED from Deloitte/PIB], Rs 1,27,500 cr of Semicon 2.0, Rs 40,000 cr of ECMS with 106 approvals, and a USD 30.3 bn import bill as the substitution pool - 4, not 5, because domestic manufacturing output is still a small fraction of that demand.",
-    "competitive": "India's share of global chip output is effectively nil outside packaging; the nodes being entered are global oligopolies (TSMC, ASE, Tokyo Ohka, ASML) and the domestic EMS layer is fragmented with no switching costs - protection comes from tariffs and subsidies, not from a moat.",
-    "value_chain": "India sits at rungs 3-4 of an eight-rung ladder - packaging, PCB, modules, design services - while wafers, resists, slurries, gases and tools are imported; about 57% of 2026 materials demand by value is imported, falling only to 45% by 2035 in the base case (Techadyant Labs, October 2026).",
-    "capital": "Dholera is Rs 91,526 cr for 50,000 wafer starts a month with first output in 2028; CG Semi is Rs 7,584 cr for 15 mn units a day with about Rs 3,501 cr of central support; Kaynes carries 154 debtor days and negative cumulative CFO/PAT - capital intensity is extreme and returns depend on subsidy.",
-    "technology": "The first Indian fab is 28-110 nm mature node in 2028, two to three generations behind leading edge; design services reach 2nm (MosChip cites 180nm-2nm experience) but no Indian entity owns leading-edge process IP or an EDA toolchain.",
-    "cycle": "Global chip revenue is in an AI-led upcycle while Indian manufacturing revenue is still under USD 1 bn and every plant is in ramp - 3, favourable on demand, early on supply, with the caveat that equity prices already discount the ramp.",
-    "valuation": "At 27 November 2026 CG Power traded at 91-108x earnings, Kaynes 69-73x, Syrma 69-84x, Amber 134-141x, ASM Technologies 104x and Dixon 52x against industry P/Es of 42-46x - 2, because the market has pre-paid for capacity that is not yet producing.",
-    "risk": "Single-policy dependence (ISM, ECMS, tariff walls), first-of-kind execution (Dholera moved from 2026 to 2028), about 57% material import dependence, and a talent base that has never run a volume fab - improving, but 2 is the honest reading."
+  {
+   "val": "18-20%",
+   "label": "DOMESTIC VALUE ADD · ELECTRONICS",
+   "sub": "share of electronics output made in India",
+   "tone": "high",
+   "bullets": [
+    "DSCI (2026) puts domestic value addition in Indian electronics at 18-20%; imported components were about 37% of electronics imports and 28% of domestic production in FY25 (HSIE sector thematic, April 2026).",
+    "Component imports alone were Rs 3.1 lakh crore in FY25, nine times the FY15 level at a 25% CAGR, with China including Hong Kong supplying 54% of the total.",
+    "Label: [REPORTED-T2] DSCI and HSIE Research. As of 2026."
+   ]
   },
-  "scoreAsOf": "2026-11-30",
-  "footnote": "Phase 1 of a phased dissection, India scope, NSE/BSE universe, India localisation lens ON. Market size is shown as a range because published estimates differ in base year and scope (Deloitte/PIB USD 45-50 bn FY25; EY-IESA USD 64 bn for 2026; Kotak USD 62 bn for 2026) - figures are never averaged. Industry-level data is taken from industry and government sources (PIB, MeitY, NITI Aayog, DSCI, HSIE, Techadyant Labs); company figures are from FY26 filings and are labelled in the evidence lines. Data labels: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market commentary, [CALCULATED], [INFERENCE], [UNAVAILABLE], [CONFLICTING DATA]. Company-level exposure does not imply investability; materiality below 5% of revenue is treated as a conglomerate exposure.",
-  "derived_from": null,
-  "drill_downs": [
+  {
+   "val": "12 units · ₹1.64 lakh cr",
+   "label": "ISM APPROVED · SEP 2026",
+   "sub": "one silicon fab, one SiC fab, one GaN display fab, nine packaging",
+   "tone": "default",
+   "bullets": [
+    "Twelve manufacturing units approved with over Rs 1.64 lakh crore of committed investment; five were in commercial production by September 2026 - Micron (Sanand), Kaynes Semicon (Sanand), CG Semi (Sanand), CDIL (Mohali) and Suchi Semicon (Surat) - and all five are assembly, test and packaging plants.",
+    "The two Tata Electronics projects hold 72% of committed capital and are still under construction: the Dholera fab at Rs 91,526 crore with a first wafer expected in 2028, and the Jagiroad OSAT at Rs 27,120 crore.",
+    "Semicon 2.0, approved by Cabinet in July 2026, adds Rs 1,27,500 crore. Label: [REPORTED-T1] PIB (17 September 2026 and 15 July 2026), DSCI 2026."
+   ]
+  },
+  {
+   "val": "₹69,548 cr",
+   "label": "ECMS APPROVED · AUG 2026",
+   "sub": "106 applications · 30 products · 15 states",
+   "tone": "default",
+   "bullets": [
+    "106 applications approved under the Electronics Component Manufacturing Scheme with Rs 5,34,101 crore of projected production and 74,628 direct jobs; the scheme was notified on 8 April 2025 with a Rs 22,919 crore outlay, raised to Rs 40,000 crore in the FY27 budget.",
+    "Coverage runs from display and camera modules, multi-layer and HDI/flex PCBs, SMD and non-SMD passives, connectors and relays to supply-chain inputs (copper-clad laminate, metallised film, rare-earth magnets) and capital goods.",
+    "Label: [REPORTED-T1] MeitY/PIB approvals of 30 March, 17 August and 30 September 2026; MeitY scheme page with amendments to 13 November 2026."
+   ]
+  },
+  {
+   "val": "~17%",
+   "label": "VALUE CAGR · FY25-FY30",
+   "sub": "nominal · volume series unavailable",
+   "tone": "default",
+   "bullets": [
+    "Calculated from the midpoints of the USD 45-50 bn FY25 base and the USD 100-110 bn FY30 projection: (105 / 47.5)^(1/5) - 1 = 17.2% nominal [CALCULATED].",
+    "No published India chip unit series exists, so the volume CAGR is [UNAVAILABLE]; growth is value-led, driven by handset, automotive and industrial mix rather than unit count.",
+    "Label: [CALCULATED] from [REPORTED-T2] Deloitte and PIB figures. As of November 2026."
+   ]
+  }
+ ],
+ "digest": [
+  {
+   "h": "Snapshot",
+   "text": "A USD 45-50 bn annual chip market served almost entirely by imports (USD 30.3 bn in FY25), against a domestic manufacturing base of five operating packaging plants and no commercial silicon fab until 2028. India is building the middle of the chain - packaging, PCB, modules, components - while the ends (wafers, chemicals, tools) stay abroad. Listed exposure is therefore mostly indirect: EMS companies, one electrical major with an OSAT subsidiary, a handful of design-services and power-device firms, and chemical/gas suppliers selling into the fab build-out."
+  },
+  {
+   "h": "Bottlenecks",
+   "bullets": [
+    "Wafer fabrication: no operating commercial silicon fab; Dholera's first wafer is due 2028, so 100% of logic and memory wafers are imported - resilience YEARS.",
+    "Lithography and process tools: ASML, Applied Materials, TEL and Lam dominate; export controls decide what India can buy - STRUCTURAL.",
+    "Photoresist, CMP slurry and precursors: effectively 100% imported; the first moves are Fujifilm's Rs 800 crore Dholera plant with Tata Electronics and Acutaas' Korea-based photoresist-material JV - YEARS.",
+    "Specialty gases and wet chemicals: about 57% of 2026 demand imported by value, domestic supply concentrated in bulk gases (Linde India, INOX) and commodity acids - MONTHS to re-route, YEARS to qualify at fab grade.",
+    "Talent: no Indian team has run a volume 28nm fab; process, yield and equipment engineers are the binding constraint that money cannot buy quickly - STRUCTURAL for 3-5 years."
+   ]
+  },
+  {
+   "h": "Value pools",
+   "bullets": [
+    "EMS and system assembly is the largest revenue pool and the thinnest: Dixon earned 3.8% EBITDA on Rs 48,873 crore in FY26 - the value stays in India but the margin does not.",
+    "Electronic components and modules (passives, connectors, display and camera modules) take the biggest share of component profit but 54% of component imports still originate in China and Hong Kong, so the pool leaks until ECMS plants qualify.",
+    "Fabless design and engineering services are the highest-margin domestic pool (MosChip 16% PBT margin, 80% of revenue from silicon engineering) and are export-earning, not import-substituting.",
+    "OSAT/ATMP is the newest pool and is subsidy-financed: CG Semi lost Rs 108 crore on Rs 503 crore of semiconductor revenue in FY26, and Kaynes' OSAT is still ramping.",
+    "Materials, chemicals and gases are about 4% of profit today and 57% imported - the clearest long-term localisation prize, but photoresist and CMP slurry are too small in absolute value (under USD 20 mn by 2035 on the base case) to justify a standalone Indian plant.",
+    "Equipment and capital goods are under 2% of profit and almost entirely imported; ECMS capital-goods approvals (ASM Technologies, Jyoti CNC, Titan Engineering) are the first domestic rung."
+   ]
+  },
+  {
+   "h": "Market & growth",
+   "bullets": [
+    "5-year: about 17% nominal value CAGR from the USD 47.5 bn FY25 midpoint to the USD 105 bn FY30 midpoint [CALCULATED]; the government's own range is USD 100-110 bn by 2030.",
+    "3-year and last-year: the chip import bill grew 23.2% a year over FY17-FY25 to USD 30.3 bn [CALCULATED]; a single-year FY25-over-FY24 import figure is [UNAVAILABLE] in the sources used.",
+    "Value versus volume: every published series is a value series; there is no India chip unit series, so growth cannot be split into price/mix and physical volume - [UNAVAILABLE], and any claim that India's chip volume is growing at 17% is unsupported.",
+    "Scope warning: the USD 45-50 bn figure is total Indian semiconductor consumption including imported finished devices; domestic manufacturing output is a small fraction of it and is not comparable with it."
+   ]
+  },
+  {
+   "h": "Process & equipment",
+   "bullets": [
+    "Fab process train: wafer cleaning, oxidation, lithography, etch, deposition (CVD/PVD/ALD), implant, CMP, metrology - every tool imported; Dholera runs 28-110 nm on PSMC process technology.",
+    "OSAT process train: wafer thinning and dicing, die attach, wire bonding or flip-chip, moulding, plating, trim and form, final test - the layer India now operates at five sites.",
+    "Component processes: MLCC and passive winding/sintering, connector stamping and plating, PCB drilling and plating, CCL lamination, display and camera module bonding.",
+    "Inspection and test: ATE, X-ray and CT, AOI, SEM/TEM, electrical and reliability test - no Indian ATE manufacturer; test capacity sits inside the OSAT plants.",
+    "Utilities: ultra-pure water, cleanroom HVAC, bulk and specialty gas distribution, cryogenic supply, waste treatment - the hidden infrastructure layer that gates fab commissioning."
+   ]
+  },
+  {
+   "h": "Watch items",
+   "bullets": [
+    "Dholera fab: first wafer guided to 2028 by PIB in July 2026, after an earlier end-2026 target - the single most important execution date in the sector.",
+    "CG Semi G2: G1 is at 0.5 mn units a day; the ramp to 14.5 mn chips a day depends on G2 commissioning and customer qualification.",
+    "Kaynes Circuits PCB plant near Chennai: flagged as likely operational within a month in MeitY's 17 August 2026 approval deck.",
+    "ECMS application windows: categories A, B, C and E closed on 30 September 2025, with amendments and clarifications issued through 13 November 2026 - further tranches are the live policy variable.",
+    "Semicon 2.0 (Rs 1,27,500 crore, July 2026) now funds materials, chemicals and gases capex at 30%; scheme guidelines are still being notified.",
+    "Fujifilm-Tata Electronics Dholera materials plant (Rs 800 crore, September 2026 MoU) - the first credible photoresist and CMP slurry localisation commitment."
+   ]
+  },
+  {
+   "h": "Coverage gaps",
+   "bullets": [
+    "No NSE/BSE-listed company makes silicon wafers, polysilicon, photoresist, CMP slurry, sputtering targets, package substrates or ATE - all are coverage gaps in the Indian universe.",
+    "Wafer fabrication has no listed pure-play: Tata Electronics, Micron India, SiCSem and the HCL-Foxconn JV are unlisted or foreign parents.",
+    "Ultra-pure water, cleanroom and gas-distribution engineering has no verified listed exposure; the nearest proxies are industrial-gas and water-treatment companies with no disclosed fab contract.",
+    "Recycling and recovery of semiconductor scrap has no listed specialist; the nearest is general e-waste processing."
+   ]
+  }
+ ],
+ "diagram": "graph TD\n  A[Semiconductors & electronic components · India] --> B[IC design, EDA & engineering services]\n  A --> C[Wafer fabrication]\n  A --> D[OSAT / ATMP packaging & test]\n  A --> E[Electronic components & modules]\n  A --> F[PCB & copper-clad laminate]\n  A --> G[Materials & specialty chemicals]\n  A --> H[Industrial & specialty gases]\n  A --> I[Equipment & capital goods]\n  A --> J[EMS / system assembly]\n  A --> K[Distribution · talent · recycling]\n  C --> C1[Polished silicon wafers]\n  C --> C2[Lithography & process tools]\n  C --> C3[Photoresist · CMP slurry · wet chemicals]\n  C --> C4[Specialty process gases]\n  D --> D1[Package substrate · leadframe · moulding compound]\n  D --> D2[ATE & final test]\n  E --> E1[Passives: MLCC · resistors · inductors]\n  E --> E2[Connectors & electromechanicals]\n  E --> E3[Display & camera modules]\n  F --> F1[Copper-clad laminate]\n  F --> F2[HDI & flex PCB]\n  B --> B1[EDA tools & IP]\n  B --> B2[Fabless & turnkey ASIC]\n  C1 --> X1[(100% imported)]\n  C2 --> X2[(ASML · Applied · TEL · Lam)]\n  C3 --> X3[(Japan · US · Korea)]\n  D1 --> X4[(Japan · Taiwan · Korea)]\n  classDef bott fill:#fff4e5,stroke:#c2410c,stroke-width:2px;\n  class C1,C2,C3,D1 bott;",
+ "ladder": [
+  {
+   "tier": "Raw material",
+   "body": "**Electronic-grade polysilicon, quartz, gallium, germanium, indium, tantalum, rare earths, copper, gold, silver, aluminium, and petrochemicals for BT/epoxy resins, silane and hydrogen fluoride.** India supplies none of this at electronic grade; it has industrial-grade chemistry (Tata Chemicals soda ash, Deepak Nitrite solvents, Tanfac hydrofluoric acid) and metals, which is feedstock, not semiconductor input."
+  },
+  {
+   "tier": "Refining & specialty material",
+   "body": "**Polished wafers, photoresist, CMP slurry, wet chemicals, sputtering targets, moulding compounds, leadframes, copper-clad laminate.** About 57% of India's 2026 demand for electronic-grade chemicals is imported by value; photoresist, CMP slurry and precursors are effectively 100% imported, and the base case only takes import dependence to 45% by 2035.",
+   "suppliers": "Linde India and INOX Air Products (bulk gases), Tanfac (solar-grade DHF), Tata Chemicals and Deepak Nitrite (etch and clean chemistry), Fujifilm with Tata Electronics (Dholera materials, from 2027-28)"
+  },
+  {
+   "tier": "Component",
+   "body": "**Devices, passives, connectors, bare PCB, display and camera modules.** Component imports were Rs 3.1 lakh crore in FY25, 54% from China including Hong Kong. ECMS has approved the first domestic SMD passive plant (tantalum capacitors), first flex PCB plant and first rare-earth magnet plant."
+  },
+  {
+   "tier": "Sub-assembly",
+   "body": "**OSAT/ATMP packages, PCB assembly, module assembly.** Five OSATs are producing (Micron, Kaynes, CG Semi, CDIL, Suchi) with a combined approved capacity in the tens of millions of units a day, and three more packaging projects are under construction or approved.",
+   "suppliers": "CG Power (CG Semi), Kaynes Technology (Kaynes Semicon), SPEL Semiconductor, RIR Power Electronics"
+  },
+  {
+   "tier": "System / final product",
+   "body": "**Handsets, IT hardware, consumer electronics, automotive and industrial systems - the demand base that pulls the whole chain.** Domestic electronics production is large but value addition is 18-20%; EMS is the largest listed revenue pool (Dixon Rs 48,873 crore FY26)."
+  },
+  {
+   "tier": "Design & IP layer",
+   "body": "**EDA tools, semiconductor IP, fabless design and turnkey ASIC.** Three foreign vendors own EDA; India's strength is engineering labour, not tool ownership - MosChip (Rs 585 crore FY26) and CG Power's Axiro (about Rs 500 crore) are the listed anchors."
+  },
+  {
+   "tier": "Distribution & channel",
+   "body": "**Component distribution, franchised logistics, bonded warehousing.** A thin-margin pass-through layer dominated by global distributors and their Indian subsidiaries, with listed Indian distribution exposure only through broad-line ICT distributors."
+  },
+  {
+   "tier": "Aftermarket & end-of-life",
+   "body": "**Final test, failure analysis, reballing, refurbishment, e-waste and metal recovery.** Under-developed: no listed Indian specialist in semiconductor-grade recovery, and formal e-waste processing captures a small share of the scrap stream."
+  }
+ ],
+ "nodes": [
+  {
+   "id": "design",
+   "name": "IC design, EDA & engineering services",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Architecture, RTL, verification, physical design, turnkey ASIC and post-silicon validation for global and Indian customers; the layer where India earns foreign exchange without a fab.",
+   "importDep": "Low on delivery (export services), total on tools - EDA licences and IP are imported",
+   "concentration": "Fragmented Indian services market; global EDA is a three-vendor oligopoly",
+   "companies": [
     {
-      "slug": "semiconductor-manufacturing-india",
-      "label": "Semiconductor Manufacturing — fabs, OSAT & supply chain"
+     "name": "MosChip Technologies Ltd",
+     "ticker": "NSE/BSE: MOSCHIP",
+     "exposure": "direct",
+     "metrics": "FY26 revenue Rs 585 cr (+25.3%), of which silicon engineering Rs 470.6 cr (80%); PBT Rs 41.6 cr; about 100 tapeouts in FY26",
+     "evidence": "MosChip Q4/FY26 results and press release, 20 May 2026; FY26 annual report; CRISIL rationale, 22 October 2026"
     },
     {
-      "slug": "display-manufacturing-india",
-      "label": "Display Manufacturing — India (module assembly, cover glass, DDIC)"
+     "name": "CG Power and Industrial Solutions Ltd (Axiro)",
+     "ticker": "NSE/BSE: CGPOWER",
+     "exposure": "indirect",
+     "metrics": "Axiro, the semiconductor design subsidiary, generated about Rs 500 cr in FY26, anchored by the RF business acquired from Renesas (about USD 65 mn)",
+     "evidence": "CG Power FY2025-26 annual report; Motilal Oswal results note, 7 May 2026"
+    },
+    {
+     "name": "ASM Technologies Ltd",
+     "ticker": "NSE/BSE: ASMTEC",
+     "exposure": "indirect",
+     "metrics": "Design and engineering services plus an ECMS-approved capital-goods project of Rs 565 cr; market cap Rs 9,067 cr, P/E about 104x at 19 November 2026",
+     "evidence": "PIB ECMS approvals, 30 March 2026; Univest valuation table, 19 November 2026"
     }
+   ]
+  },
+  {
+   "id": "eda",
+   "name": "EDA tools & semiconductor IP",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Design software, standard-cell libraries, memory compilers and interface IP that every chip design requires before a wafer is ordered.",
+   "importDep": "Total - no Indian EDA vendor; licences are bought in dollars and are subject to export licensing",
+   "concentration": "Global oligopoly (Synopsys, Cadence, Siemens EDA) with foundry-tied IP ecosystems",
+   "companies": []
+  },
+  {
+   "id": "fab",
+   "name": "Wafer fabrication (silicon & compound)",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Front-end manufacturing: patterning, doping, deposition and planarisation on 200mm and 300mm wafers to produce finished die.",
+   "importDep": "Complete - no operating commercial silicon fab; all logic and memory wafers imported",
+   "concentration": "Global oligopoly (TSMC, Samsung, Intel, SMIC, UMC, PSMC); India has approved one silicon fab, one SiC fab and one GaN display fab, none yet in volume production",
+   "companies": [
+    {
+     "name": "Archean Chemical Industries Ltd (SiCSem)",
+     "ticker": "NSE/BSE: ACI",
+     "exposure": "conglomerate",
+     "metrics": "SiCSem, approved under ISM for a SiC fab at Bhubaneswar (Rs 2,066 cr, 5,000 wafers a month) with CDIL packaging; contribution to Archean's consolidated financials not disclosed [UNAVAILABLE]",
+     "evidence": "PIB ISM project list, 1 April 2026; SiCSem parentage reported in market commentary, September 2026 - to be confirmed against Archean's filings [INFERENCE]"
+    }
+   ]
+  },
+  {
+   "id": "osat",
+   "name": "OSAT / ATMP - assembly, test and packaging",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Back-end: wafer thinning and dicing, die attach, wire bond or flip chip, moulding, plating, marking and final test of packaged devices.",
+   "importDep": "High on inputs (wafers, substrates, leadframes, moulding compound, bond wire), low on process once qualified",
+   "concentration": "Five plants in commercial production; approved capacity concentrated in Micron, Tata Electronics, CG Semi and Kaynes",
+   "companies": [
+    {
+     "name": "CG Power and Industrial Solutions Ltd (CG Semi)",
+     "ticker": "NSE/BSE: CGPOWER",
+     "exposure": "direct",
+     "metrics": "Semiconductor segment revenue Rs 503 cr in FY26 (4.0% of Rs 12,418 cr consolidated) with a segment loss of about Rs 108 cr; CG Semi 92.34% held, G1 at 0.5 mn units/day scaling to 14.5 mn; commercial production from 4 July 2026",
+     "evidence": "CG Power Q4/FY26 press release, 6 May 2026; FY2025-26 annual report; PIB, 4 July 2026; segment split from NSE XBRL filings"
+    },
+    {
+     "name": "Kaynes Technology India Ltd (Kaynes Semicon)",
+     "ticker": "NSE/BSE: KAYNES",
+     "exposure": "direct",
+     "metrics": "Rs 3,307 cr OSAT at Sanand, more than 6.33 mn chips a day, commercial production from 31 March 2026; FY26 consolidated revenue Rs 3,626 cr (+33%), EBITDA margin 15.9%",
+     "evidence": "Kaynes Q4/FY26 press release, 13 May 2026; FY2025-26 annual report; PMO/PIB, 31 March 2026"
+    },
+    {
+     "name": "SPEL Semiconductor Ltd",
+     "ticker": "BSE: SPEL",
+     "exposure": "direct",
+     "metrics": "Legacy IC assembly and test operations; small-cap with limited disclosed capacity and customer base",
+     "evidence": "Company disclosures; sector coverage, February 2026 [REPORTED-T3]"
+    },
+    {
+     "name": "RIR Power Electronics Ltd",
+     "ticker": "NSE/BSE: RIR",
+     "exposure": "indirect",
+     "metrics": "Manufactures power semiconductor devices and modules with in-house packaging; market cap about Rs 1,100 cr",
+     "evidence": "Company disclosures; sector coverage, November 2026 [REPORTED-T3]"
+    }
+   ]
+  },
+  {
+   "id": "packagemats",
+   "name": "Package substrates, leadframes & moulding compounds",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The physical package: BT/ABF substrates, leadframes, gold and copper bond wire, epoxy moulding compound, solder balls and thermal interface materials.",
+   "importDep": "Near total - substrates, leadframes and moulding compounds are imported",
+   "concentration": "Japan, Taiwan and Korea dominate substrates and moulding compounds; 3D Glass Solutions (Bhubaneswar, Rs 1,943 cr) is the first Indian glass-substrate project",
+   "companies": []
+  },
+  {
+   "id": "testequip",
+   "name": "ATE & final-test equipment",
+   "level": 2,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Automated test equipment, probe stations, burn-in and reliability systems that qualify every packaged device before shipment.",
+   "importDep": "Total - no Indian ATE manufacturer",
+   "concentration": "Global oligopoly (Advantest, Teradyne, Cohu)",
+   "companies": []
+  },
+  {
+   "id": "components",
+   "name": "Electronic components & modules",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Passive components, connectors, electromechanicals, antennas, enclosures, and display and camera module sub-assemblies - the layer ECMS was created to build.",
+   "importDep": "High - Rs 3.1 lakh cr of component imports in FY25, 54% from China including Hong Kong",
+   "concentration": "Global majors (Murata, TDK, Vishay, Yageo, Amphenol) plus a new Indian ECMS-funded tier",
+   "companies": [
+    {
+     "name": "Dixon Technologies (India) Ltd",
+     "ticker": "NSE/BSE: DIXON",
+     "exposure": "direct",
+     "metrics": "Display and camera module sub-assembly through Dixon Display Technologies (ECMS approval, Rs 1,100 cr); camera module operational, display module guided within four months of August 2026",
+     "evidence": "PIB ECMS approvals, 30 March and 17 August 2026; MeitY approval deck, 17 August 2026"
+    },
+    {
+     "name": "Syrma SGS Technology Ltd",
+     "ticker": "NSE/BSE: SYRMA",
+     "exposure": "direct",
+     "metrics": "ECMS approvals for coils and for flexible PCBs; about Rs 1,600 cr committed across PCB, flex PCB and copper-clad laminate capability; FY26 revenue growth 27.3%, EBITDA 11.3%",
+     "evidence": "PIB ECMS approvals, 30 March and 17 August 2026; ICICI Direct note, 3 April 2026; FY26 comparatives, November 2026"
+    },
+    {
+     "name": "Centum Electronics Ltd",
+     "ticker": "NSE/BSE: CENTUM",
+     "exposure": "direct",
+     "metrics": "ECMS approvals for transducers and filters; high-reliability electronics and subsystems business",
+     "evidence": "PIB ECMS approvals, 17 August 2026"
+    }
+   ]
+  },
+  {
+   "id": "pcb",
+   "name": "PCB & copper-clad laminate",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Bare board manufacture - single, double, multi-layer, HDI and flex - and the laminate that is about 30% of a PCB's bill of materials.",
+   "importDep": "High - laminate is imported; PCB imports remain large despite duty protection",
+   "concentration": "Fragmented domestically; Chinese and Taiwanese board makers dominate global supply",
+   "companies": [
+    {
+     "name": "Amber Enterprises India Ltd (Ascent Circuits)",
+     "ticker": "NSE/BSE: AMBER",
+     "exposure": "direct",
+     "metrics": "Ascent Circuits makes single, double, multi-layer, RF and flex PCBs; MoU with Korea Circuit for HDI, flex and semiconductor substrates; electronics division is the group's PCB-A and bare-PCB arm",
+     "evidence": "Amber investor presentation Q3 FY26, 10 February 2026; NSE disclosure on the Korea Circuit MoU, 23 January 2024"
+    },
+    {
+     "name": "Kaynes Technology India Ltd (Kaynes Circuits)",
+     "ticker": "NSE/BSE: KAYNES",
+     "exposure": "direct",
+     "metrics": "PCB plant near Chennai, flagged as likely operational within a month in the 17 August 2026 approval deck; part of a stated silicon-to-systems strategy",
+     "evidence": "MeitY ECMS approval deck, 17 August 2026; Kaynes FY2025-26 annual report"
+    },
+    {
+     "name": "Syrma SGS Technology Ltd (Syrma Components)",
+     "ticker": "NSE/BSE: SYRMA",
+     "exposure": "direct",
+     "metrics": "Copper-clad laminate approval under ECMS alongside flex PCB; about Rs 1,600 cr committed to PCB and laminate capability",
+     "evidence": "PIB ECMS approvals, 30 March 2026; ICICI Direct note, 3 April 2026"
+    },
+    {
+     "name": "Ratnaveer Precision Engineering Ltd",
+     "ticker": "NSE/BSE: RATNAVEER",
+     "exposure": "supplier",
+     "metrics": "ECMS approval for copper-clad laminate with Rs 338 cr committed; core business remains precision stainless steel strips and sheets",
+     "evidence": "PIB ECMS approvals, 30 March 2026; ET Manufacturing, 30 March 2026"
+    },
+    {
+     "name": "Aimtron Electronics Ltd",
+     "ticker": "NSE/BSE: AIMTRON",
+     "exposure": "direct",
+     "metrics": "PCB manufacturing, PCB design and complex electronics assembly; small-cap",
+     "evidence": "Company disclosures; sector mapping, September 2026 [REPORTED-T3]"
+    }
+   ]
+  },
+  {
+   "id": "materials",
+   "name": "Materials & specialty chemicals",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Wafers, photoresist, developers, CMP slurry, high-purity acids and solvents, precursors, targets and SiC substrates - the chemistry that decides fab yield.",
+   "importDep": "About 57% of 2026 demand imported by value; photoresist and CMP slurry effectively 100%",
+   "concentration": "Japanese suppliers hold about 60.5% of global photoresist (TOK, JSR, Shin-Etsu); wet chemicals and gases are less concentrated",
+   "companies": [
+    {
+     "name": "Tanfac Industries Ltd",
+     "ticker": "NSE/BSE: TANFAC",
+     "exposure": "supplier",
+     "metrics": "Supplies solar-grade dilute hydrofluoric acid under contracts worth about Rs 1,068 cr running to FY2028-29; HF and buffered oxide etch are the realistic Indian entry point",
+     "evidence": "Techadyant Labs, India's Electronic-Grade Chemicals and Process Materials 2026-2035, research cut-off 19 October 2026"
+    },
+    {
+     "name": "Tata Chemicals Ltd",
+     "ticker": "NSE/BSE: TATACHEM",
+     "exposure": "supplier",
+     "metrics": "Scaling high-purity chemistry for semiconductor etching and cleaning; no disclosed semiconductor revenue share [UNAVAILABLE]",
+     "evidence": "The Hindu BusinessLine, 17 August 2025"
+    },
+    {
+     "name": "Deepak Nitrite Ltd",
+     "ticker": "NSE/BSE: DEEPAKNTR",
+     "exposure": "supplier",
+     "metrics": "Produces etching and cleaning chemicals relevant to wafer fabrication; semiconductor-grade qualification not disclosed [UNAVAILABLE]",
+     "evidence": "The Hindu BusinessLine, 17 August 2025"
+    },
+    {
+     "name": "Archean Chemical Industries Ltd (SiCSem)",
+     "ticker": "NSE/BSE: ACI",
+     "exposure": "conglomerate",
+     "metrics": "SiC wafer fabrication and packaging through SiCSem, approved under ISM at Rs 2,066 cr; contribution to consolidated revenue not disclosed [UNAVAILABLE]",
+     "evidence": "PIB ISM project list, 1 April 2026; market commentary, September 2026 [INFERENCE]"
+    }
+   ]
+  },
+  {
+   "id": "photoresist",
+   "name": "Photoresist & lithography materials",
+   "level": 3,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Light-sensitive resist, photoacid generators, developers and anti-reflective coatings that transfer the circuit pattern onto the wafer.",
+   "importDep": "Total - no Indian resist plant; the first moves are a Korea-based JV using Indian feedstock and Fujifilm's Dholera plan",
+   "concentration": "Tokyo Ohka, JSR and Shin-Etsu together about 60.5% of the global market, stronger still at ArF and EUV",
+   "companies": []
+  },
+  {
+   "id": "wetchem",
+   "name": "High-purity wet chemicals",
+   "level": 3,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Sulphuric, hydrofluoric, hydrochloric and phosphoric acids, hydrogen peroxide, ammonium hydroxide and IPA at parts-per-billion metal contamination levels.",
+   "importDep": "Partly domestic - solar-grade and some electronic-grade acids are made in India; fab-grade qualification remains limited",
+   "concentration": "Fragmented; qualification, not synthesis, is the barrier",
+   "companies": [
+    {
+     "name": "Tanfac Industries Ltd",
+     "ticker": "NSE/BSE: TANFAC",
+     "exposure": "direct",
+     "metrics": "Domestic hydrofluoric acid and dilute HF supplier with about Rs 1,068 cr of contracts to FY2028-29",
+     "evidence": "Techadyant Labs, October 2026"
+    },
+    {
+     "name": "Tata Chemicals Ltd",
+     "ticker": "NSE/BSE: TATACHEM",
+     "exposure": "supplier",
+     "metrics": "Developing high-purity etch and clean chemistry; no disclosed semiconductor revenue [UNAVAILABLE]",
+     "evidence": "The Hindu BusinessLine, 17 August 2025"
+    }
+   ]
+  },
+  {
+   "id": "cmp",
+   "name": "CMP slurry & deposition precursors",
+   "level": 3,
+   "priority": "med",
+   "bottleneck": true,
+   "fn": "Planarisation slurries and ALD/CVD precursors that control film thickness and defectivity at each metal and dielectric layer.",
+   "importDep": "Total - no Indian producer",
+   "concentration": "Entegris, CMC Materials, Merck KGaA and a handful of Japanese and Korean specialists",
+   "companies": []
+  },
+  {
+   "id": "sicwafer",
+   "name": "Silicon carbide & compound semiconductor substrates",
+   "level": 3,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Wide-bandgap substrates and epi for power devices and RF - the technology that displaces silicon in EV traction, chargers and grid electronics.",
+   "importDep": "Total on 150mm and 200mm SiC wafers; Indian SiC fab capacity is approved but not producing",
+   "concentration": "Wolfspeed, Coherent, SiCrystal, SK Siltron and Chinese entrants; India's SiCSem project is a first rung",
+   "companies": [
+    {
+     "name": "Archean Chemical Industries Ltd (SiCSem)",
+     "ticker": "NSE/BSE: ACI",
+     "exposure": "conglomerate",
+     "metrics": "SiC fab at Bhubaneswar, 5,000 wafers a month, technology partner Clas-SiC Wafer Fab, packaging with CDIL; approved August 2025, support agreement May 2026",
+     "evidence": "PIB ISM project list, 1 April 2026; project tracker, October 2026 [REPORTED-T3 for the parentage]"
+    }
+   ]
+  },
+  {
+   "id": "gases",
+   "name": "Industrial & specialty gases",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Bulk nitrogen, oxygen, argon, hydrogen and helium plus specialty process gases - silane, ammonia, NF3, WF6, fluorine mixtures, dopant gases - delivered at ppb purity.",
+   "importDep": "Bulk gases largely domestic (on-site ASUs); specialty and electronic-grade gases mostly imported or blended locally",
+   "concentration": "Linde, Air Liquide and INOX Air Products dominate Indian bulk supply; specialty gases concentrated in a few global majors",
+   "companies": [
+    {
+     "name": "Linde India Ltd",
+     "ticker": "NSE/BSE: LINDEINDIA",
+     "exposure": "direct",
+     "metrics": "Runs an electronics business line in India covering ultra-high-purity bulk gases, specialty gas mixtures, on-site nitrogen and fluorine generation and gas delivery systems; fab-level contracts in India not separately disclosed [UNAVAILABLE]",
+     "evidence": "Linde India electronics and specialty-gas pages, accessed November 2026; Techadyant Labs notes Linde India and INOX as the domestic bulk-gas suppliers, October 2026"
+    }
+   ]
+  },
+  {
+   "id": "equipment",
+   "name": "Semiconductor & electronics capital goods",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "Lithography, deposition, etch, implant, CMP, metrology and packaging equipment, plus the SMT, moulding and test lines that make components and boards.",
+   "importDep": "Near total for front-end tools; ECMS capital-goods approvals are the first domestic rung",
+   "concentration": "ASML (lithography), Applied Materials, Lam and TEL dominate front-end; export controls decide availability",
+   "companies": [
+    {
+     "name": "ASM Technologies Ltd",
+     "ticker": "NSE/BSE: ASMTEC",
+     "exposure": "direct",
+     "metrics": "ECMS approval for capital goods used in electronics manufacturing with Rs 565 cr committed",
+     "evidence": "PIB ECMS approvals, 30 March 2026; ET Manufacturing, 30 March 2026"
+    },
+    {
+     "name": "Jyoti CNC Automation Ltd",
+     "ticker": "NSE/BSE: JYOTICNC",
+     "exposure": "direct",
+     "metrics": "One of five capital-goods applicants approved under ECMS in the 17 August 2026 tranche; commitment size not disclosed in the release [UNAVAILABLE]",
+     "evidence": "PIB ECMS approvals, 17 August 2026"
+    }
+   ]
+  },
+  {
+   "id": "litho",
+   "name": "Lithography & front-end process tools",
+   "level": 2,
+   "priority": "high",
+   "bottleneck": true,
+   "fn": "The patterning engine of a fab: scanners, coaters, track systems, and the deposition, etch and implant tools around them.",
+   "importDep": "Total - every Indian fab tool is imported; export-control licensing gates what can be shipped",
+   "concentration": "ASML is a single supplier for leading-edge lithography; Applied, Lam and TEL hold the process-tool oligopoly",
+   "companies": []
+  },
+  {
+   "id": "infra",
+   "name": "Fab infrastructure - cleanroom, UPW, power, HVAC",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Cleanrooms, ultra-pure water, bulk gas distribution, cryogenic supply, waste treatment, high-reliability power and precision HVAC that let a fab run at yield.",
+   "importDep": "High on design and equipment; Indian EPC and HVAC firms participate but fab-grade references are scarce",
+   "concentration": "Global cleanroom and UPW specialists (Exyte, M+W, Kurita, Organo) with Indian EPC subcontractors",
+   "companies": []
+  },
+  {
+   "id": "ems",
+   "name": "EMS / system assembly",
+   "level": 1,
+   "priority": "high",
+   "bottleneck": false,
+   "fn": "Board assembly, box build and system integration - the demand base that consumes components and the largest listed revenue pool in Indian electronics.",
+   "importDep": "High - imported components are about 28% of domestic production",
+   "concentration": "Moderately concentrated: Dixon, Kaynes, Syrma, Amber and a long mid-tier",
+   "companies": [
+    {
+     "name": "Dixon Technologies (India) Ltd",
+     "ticker": "NSE/BSE: DIXON",
+     "exposure": "direct",
+     "metrics": "FY26 revenue Rs 48,873 cr (+25.8%), PAT Rs 1,439 cr, EBITDA margin 3.8%, ROCE 29.2%; largest Indian EMS by revenue",
+     "evidence": "FY26 comparatives from NSE filings, November 2026; stockanalysis.com ratio history, 27 November 2026"
+    },
+    {
+     "name": "Kaynes Technology India Ltd",
+     "ticker": "NSE/BSE: KAYNES",
+     "exposure": "direct",
+     "metrics": "FY26 revenue Rs 3,626 cr (+33.2%), EBITDA Rs 574 cr (15.9%), PAT Rs 364 cr; debtor days 154, cumulative CFO/PAT -0.71x",
+     "evidence": "Kaynes Q4/FY26 press release, 13 May 2026; FY26 comparatives, November 2026"
+    },
+    {
+     "name": "Syrma SGS Technology Ltd",
+     "ticker": "NSE/BSE: SYRMA",
+     "exposure": "direct",
+     "metrics": "FY26 revenue growth 27.3%, EBITDA margin 11.3%, ROCE 16.8%, debt/equity 0.3x",
+     "evidence": "FY26 comparatives from NSE filings, November 2026"
+    },
+    {
+     "name": "Amber Enterprises India Ltd",
+     "ticker": "NSE/BSE: AMBER",
+     "exposure": "direct",
+     "metrics": "Electronics division (ILJIN, Ever, Ascent Circuits) covers PCB assembly, box build and bare PCB; FY26 EBITDA margin 7.1%, ROCE 10.3%",
+     "evidence": "Amber investor presentation Q3 FY26, 10 February 2026; FY26 comparatives, November 2026"
+    },
+    {
+     "name": "Centum Electronics Ltd",
+     "ticker": "NSE/BSE: CENTUM",
+     "exposure": "direct",
+     "metrics": "High-reliability electronics, PCB assembly and subsystems for aerospace, defence, medical and industrial customers",
+     "evidence": "Company disclosures; sector mapping, November 2026 [REPORTED-T3]"
+    }
+   ]
+  },
+  {
+   "id": "distribution",
+   "name": "Component distribution & supply chain",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": false,
+   "fn": "Franchised distribution, bonded inventory and last-mile supply of components to EMS lines and design houses.",
+   "importDep": "Pass-through of imported inventory",
+   "concentration": "Global distributors and their Indian arms; thin Indian listed exposure",
+   "companies": [
+    {
+     "name": "Rashi Peripherals Ltd",
+     "ticker": "NSE/BSE: RPTECH",
+     "exposure": "indirect",
+     "metrics": "Broad-line ICT distribution including components; semiconductor-specific revenue not separately disclosed [UNAVAILABLE]",
+     "evidence": "Company disclosures [INFERENCE] - distribution mix to be confirmed from the segment note"
+    }
+   ]
+  },
+  {
+   "id": "skills",
+   "name": "Talent, training & design workforce",
+   "level": 1,
+   "priority": "med",
+   "bottleneck": true,
+   "fn": "Process, yield, equipment, packaging and design engineers, plus certified cleanroom technicians - the constraint that money cannot buy quickly.",
+   "importDep": "Not a traded good, but senior fab talent is imported from Taiwan, Korea and Japan on expatriate contracts",
+   "concentration": "Concentrated in Bengaluru, Hyderabad, Noida and the new Sanand-Dholera cluster",
+   "companies": []
+  },
+  {
+   "id": "eol",
+   "name": "E-waste, recovery & circularity",
+   "level": 1,
+   "priority": "low",
+   "bottleneck": false,
+   "fn": "Recovery of gold, copper, palladium, rare earths and semiconductor scrap from end-of-life electronics; regulated under EPR.",
+   "importDep": "Not applicable",
+   "concentration": "Fragmented and largely informal; no listed semiconductor-grade recovery specialist",
+   "companies": []
+  }
+ ],
+ "matrix": {
+  "columns": [
+   {
+    "id": "design",
+    "short": "Design"
+   },
+   {
+    "id": "fab",
+    "short": "Fab"
+   },
+   {
+    "id": "osat",
+    "short": "OSAT"
+   },
+   {
+    "id": "components",
+    "short": "Components"
+   },
+   {
+    "id": "pcb",
+    "short": "PCB/CCL"
+   },
+   {
+    "id": "materials",
+    "short": "Materials"
+   },
+   {
+    "id": "gases",
+    "short": "Gases"
+   },
+   {
+    "id": "equipment",
+    "short": "Equipment"
+   },
+   {
+    "id": "ems",
+    "short": "EMS"
+   },
+   {
+    "id": "distribution",
+    "short": "Distribution"
+   }
   ],
-  "related": [
-    {
-      "slug": "industrial-gases-india",
-      "label": "Industrial Gases — India (specialty and rare gas demand across the component chain)"
-    },
-    {
-      "slug": "advanced-materials-critical-minerals-india",
-      "label": "Advanced Materials & Critical Minerals — INDIA"
-    },
-    {
-      "slug": "semiconductor-gases-chemicals-india",
-      "label": "Semiconductor Gases & Wet Chemicals — INDIA"
+  "rows": [
+   {
+    "company": "CG Power and Industrial Solutions",
+    "ticker": "CGPOWER",
+    "cells": {
+     "design": "D",
+     "fab": "-",
+     "osat": "D",
+     "components": "-",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
     }
+   },
+   {
+    "company": "Kaynes Technology India",
+    "ticker": "KAYNES",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "D",
+     "components": "-",
+     "pcb": "D",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "D",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Dixon Technologies (India)",
+    "ticker": "DIXON",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "D",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "D",
+     "distribution": "I"
+    }
+   },
+   {
+    "company": "Syrma SGS Technology",
+    "ticker": "SYRMA",
+    "cells": {
+     "design": "I",
+     "fab": "-",
+     "osat": "-",
+     "components": "D",
+     "pcb": "D",
+     "materials": "S",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "D",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Amber Enterprises India",
+    "ticker": "AMBER",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "I",
+     "pcb": "D",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "D",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Centum Electronics",
+    "ticker": "CENTUM",
+    "cells": {
+     "design": "I",
+     "fab": "-",
+     "osat": "-",
+     "components": "D",
+     "pcb": "I",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "D",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "MosChip Technologies",
+    "ticker": "MOSCHIP",
+    "cells": {
+     "design": "D",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "ASM Technologies",
+    "ticker": "ASMTEC",
+    "cells": {
+     "design": "D",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "D",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "SPEL Semiconductor",
+    "ticker": "SPEL",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "D",
+     "components": "-",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "RIR Power Electronics",
+    "ticker": "RIR",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "I",
+     "components": "D",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Archean Chemical Industries",
+    "ticker": "ACI",
+    "cells": {
+     "design": "-",
+     "fab": "I",
+     "osat": "I",
+     "components": "-",
+     "pcb": "-",
+     "materials": "I",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Linde India",
+    "ticker": "LINDEINDIA",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "-",
+     "materials": "S",
+     "gases": "D",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Tanfac Industries",
+    "ticker": "TANFAC",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "-",
+     "materials": "D",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Tata Chemicals",
+    "ticker": "TATACHEM",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "-",
+     "materials": "S",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Deepak Nitrite",
+    "ticker": "DEEPAKNTR",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "-",
+     "materials": "S",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Jyoti CNC Automation",
+    "ticker": "JYOTICNC",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "D",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Ratnaveer Precision Engineering",
+    "ticker": "RATNAVEER",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "S",
+     "materials": "S",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Aimtron Electronics",
+    "ticker": "AIMTRON",
+    "cells": {
+     "design": "I",
+     "fab": "-",
+     "osat": "-",
+     "components": "-",
+     "pcb": "D",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "I",
+     "distribution": "-"
+    }
+   },
+   {
+    "company": "Rashi Peripherals",
+    "ticker": "RPTECH",
+    "cells": {
+     "design": "-",
+     "fab": "-",
+     "osat": "-",
+     "components": "I",
+     "pcb": "-",
+     "materials": "-",
+     "gases": "-",
+     "equipment": "-",
+     "ems": "-",
+     "distribution": "D"
+    }
+   }
   ]
+ },
+ "bottlenecks": [
+  {
+   "title": "No operating commercial silicon fab - first wafer at Dholera only in 2028",
+   "risk": "Every logic and memory device India consumes is imported. The Tata-PSMC fab is Rs 91,526 crore for 50,000 wafer starts a month at 28-110 nm, and PIB moved the commissioning date from an earlier end-2026 target to 2028. A slip or a partner exit leaves the country with packaging capacity and no wafer supply. Resilience class: YEARS - a fab cannot be re-sourced or built quickly, and even the approved one is four years from volume.",
+   "oppTitle": "The mature-node and power-device niche is winnable",
+   "opp": "28-110 nm is exactly where analog, power management, MCU, display driver and automotive chips live - segments that do not need EUV and where China-plus-one demand is real. The prize for a domestic fab is qualification with Indian automotive and appliance OEMs, not leading edge. Adjacent entry points that need no fab: SiC and GaN power devices (SiCSem, CDIL), discrete and power modules (RIR Power), and turnkey ASIC design that routes wafers to foundries abroad (MosChip, Axiro)."
+  },
+  {
+   "title": "Lithography and front-end process tools - 100% imported, export-controlled",
+   "risk": "ASML is a single source for advanced lithography and Applied Materials, Lam and TEL hold the process-tool oligopoly; India's fab plan depends on licences granted abroad. This is the deepest import dependency in the chain and the one least amenable to subsidy. Resilience class: STRUCTURAL.",
+   "oppTitle": "Tool subsystems, consumables and services, not tools",
+   "opp": "Building a scanner is not a realistic Indian entry, but tool sub-assemblies, precision machining, chamber parts, gas delivery systems and fab field-service are - which is the layer ASM Technologies, Jyoti CNC and the ECMS capital-goods tranche are aimed at. The realistic value capture is spares, refurbishment and service contracts on an installed base that will grow with every new plant."
+  },
+  {
+   "title": "Photoresist, CMP slurry and precursors - effectively 100% imported",
+   "risk": "Tokyo Ohka, JSR and Shin-Etsu hold about 60.5% of global photoresist and a stronger position at ArF and EUV; a supply interruption stops patterning within weeks because there is no qualified alternate and no domestic synthesis. Resilience class: YEARS.",
+   "oppTitle": "Filling and blending now, synthesis later - and only where the value justifies it",
+   "opp": "The honest reading of the value pool is that photoresist is about USD 9 mn and CMP slurry about USD 4 mn of Indian demand by 2035 on the base case - too small for a standalone plant, which makes licensed local filling and QC the realistic route. The larger, winnable pool is wet chemicals and gases: HF and buffered oxide etch (Tanfac), high-purity sulphuric and hydrogen peroxide, and packaging-plant cleaners. Fujifilm's Rs 800 crore Dholera plant with Tata Electronics and Acutaas' photoresist-material JV in Korea are the two live attempts."
+  },
+  {
+   "title": "Specialty gases and ultra-high-purity wet chemicals - about 57% imported",
+   "risk": "Bulk nitrogen, oxygen and argon are made in India, but electronic-grade specialty gases, ppb-grade acids and the distribution hardware are imported or only blended locally. Every new fab raises the requirement, and qualification of a new supplier takes 12-24 months of split-lot trials. Resilience class: MONTHS to re-route, YEARS to qualify.",
+   "oppTitle": "The best-evidenced localisation pool in the chain",
+   "opp": "Wet chemicals and gases together are about 88% of the electronic-grade chemicals pool, and Indian producers already make the molecule - the barrier is qualification, analytics and audited chains of custody, not plant capital. Semicon 2.0 now funds materials, chemicals and gas capex at 30%, but no instrument pays for sampling, audits and split-lot trials, which is the gap a supplier with a fab anchor customer can close first."
+  },
+  {
+   "title": "Package substrates, leadframes and moulding compounds - imported behind the OSAT build-out",
+   "risk": "India is commissioning packaging plants that will import their substrates, leadframes, bond wire and moulding compound - so the OSAT layer adds assembly value but not material value. Substrate supply is concentrated in Japan, Taiwan and Korea. Resilience class: MONTHS for commodity leadframes, YEARS for ABF and BT substrates.",
+   "oppTitle": "Glass substrates and laminate are the openings",
+   "opp": "3D Glass Solutions' Bhubaneswar project (Rs 1,943 crore, FCBGA, RF SiP and glass interposers) and the ECMS laminate approvals (Syrma Components, Ratnaveer, Wipro) attack exactly this layer. A domestic substrate or laminate supplier with an anchor OSAT customer captures value that currently leaves the country with every package."
+  },
+  {
+   "title": "Component depth - Rs 3.1 lakh crore of imports, 54% from China and Hong Kong",
+   "risk": "Passives, connectors, modules and bare boards are the volume of the import bill and the most exposed to a single-origin shock. ECMS has approved 106 projects, but a plant approval is not a qualified supplier: automotive and appliance customers requalify over 12-24 months. Resilience class: MONTHS to re-route, YEARS to substitute at qualified volume.",
+   "oppTitle": "ECMS is the largest single localisation programme in Indian electronics",
+   "opp": "Rs 40,000 crore of outlay against Rs 69,548 crore of approved investment and Rs 5,34,101 crore of projected production, spread over 30 products from MLCC and tantalum capacitors to connectors, relays, antennas, enclosures, laminates and magnets. The listed beneficiaries with disclosed approvals are Dixon (display and camera modules), Syrma (coils, flex PCB, laminate), Centum (transducers, filters), Ratnaveer (laminate) and, in capital goods, ASM Technologies and Jyoti CNC."
+  },
+  {
+   "title": "Talent - no Indian team has run a volume fab",
+   "risk": "Process integration, yield and equipment engineers with 28nm-and-below experience do not exist in India at the scale a fab needs; the Dholera and Sanand clusters will run on expatriate contracts for the first years. This binds tighter than capital and cannot be bought quickly at any price. Resilience class: STRUCTURAL for three to five years.",
+   "oppTitle": "Design-services depth is the raw material for fab talent",
+   "opp": "India already employs a large pool of verification, physical-design and DFT engineers through MosChip, Axiro, ASM Technologies and the captives of global chip firms; converting that into process and yield engineering is a training and retention problem, not a supply problem. The commercial opportunity sits in specialised training, fab-operator certification and design-for-manufacturing services attached to the new plants."
+  }
+ ],
+ "valuePools": [
+  {
+   "name": "EMS & system assembly",
+   "share": 26,
+   "note": "Largest revenue pool and the thinnest margin: Dixon 3.8% EBITDA on Rs 48,873 cr FY26, Syrma 11.3%, Amber 7.1%. Stays in India; the moat is customer relationships and scale, not technology.",
+   "leaks": false,
+   "node": "ems"
+  },
+  {
+   "name": "Electronic components & modules",
+   "share": 22,
+   "note": "Passives, connectors, display and camera modules. The pool ECMS is buying into existence; today it leaks because 54% of component imports come from China and Hong Kong.",
+   "leaks": true,
+   "node": "components"
+  },
+  {
+   "name": "Fabless design & engineering services",
+   "share": 18,
+   "note": "Highest-margin domestic pool and export-earning: MosChip 16% PBT margin on Rs 585 cr, Axiro about Rs 500 cr. Does not reduce the import bill, but it is where Indian engineering captures value today.",
+   "leaks": false,
+   "node": "design"
+  },
+  {
+   "name": "OSAT / ATMP packaging & test",
+   "share": 10,
+   "note": "Newest pool and subsidy-financed: CG Semi lost Rs 108 cr on Rs 503 cr of semiconductor revenue in FY26 and Kaynes' OSAT is still ramping. Value accrues only after utilisation and yield are proven.",
+   "leaks": false,
+   "node": "osat"
+  },
+  {
+   "name": "PCB & copper-clad laminate",
+   "share": 9,
+   "note": "Capital-heavy, thin-margin, duty-protected. Laminate is about 30% of PCB bill of materials and was imported until the ECMS approvals; that is the piece of the pool worth owning.",
+   "leaks": true,
+   "node": "pcb"
+  },
+  {
+   "name": "Distribution, logistics & aftermarket",
+   "share": 6,
+   "note": "Pass-through economics on imported inventory; low capital, low margin, no strategic leverage.",
+   "leaks": true
+  },
+  {
+   "name": "Materials, chemicals & gases",
+   "share": 4,
+   "note": "Small today (about 57% imported by value) but the highest-quality localisation prize because the molecule is often already made in India and only qualification is missing.",
+   "leaks": true,
+   "node": "materials"
+  },
+  {
+   "name": "Recycling & material recovery",
+   "share": 3,
+   "note": "Fragmented and largely informal; gold, copper and palladium recovery from e-waste is real value but no listed semiconductor-grade specialist exists.",
+   "leaks": false
+  },
+  {
+   "name": "Equipment & capital goods",
+   "share": 2,
+   "note": "Under 2% of profit and almost entirely imported; the ECMS capital-goods tranche is the first domestic rung and will stay small for years.",
+   "leaks": true,
+   "node": "equipment"
+  }
+ ],
+ "valueCapture": [
+  {
+   "node": "design",
+   "params": {
+    "op_share": 4,
+    "pricing_power": 3,
+    "roic": 4,
+    "barriers": 3,
+    "bottleneck": 2,
+    "pool_growth": 4,
+    "cash_conversion": null,
+    "switching": 3
+   },
+   "basis": "The highest-margin domestic pool: MosChip earned a 16% PBT margin (Rs 41.6 cr) on Rs 585 cr of FY26 revenue, 80% of it silicon engineering, with about 100 tapeouts and 25.3% growth; Axiro added about Rs 500 cr [REPORTED]. It is export-earning services priced per engineer against global design houses, hence pricing 3; asset-light delivery supports ROIC 4 [INFERENCE], but the entry carries no cash-flow or working-capital figure, so cash conversion is null."
+  },
+  {
+   "node": "ems",
+   "params": {
+    "op_share": 5,
+    "pricing_power": 1,
+    "roic": 3,
+    "barriers": 2,
+    "bottleneck": 2,
+    "pool_growth": 5,
+    "cash_conversion": 2,
+    "switching": 3
+   },
+   "basis": "The largest pool at 26% of industry profit and the thinnest margin: Dixon earned 3.8% EBITDA on Rs 48,873 cr in FY26, Syrma 11.3% and Amber 7.1% [REPORTED]. Returns on capital are real but dispersed - Dixon ROCE 29.2%, Syrma 16.8%, Amber 10.3% - and cash conversion is weak: Kaynes carried 154 debtor days and cumulative CFO/PAT of -0.71x. Growth is the fastest in the entry (Dixon +25.8%, Kaynes +33.2%, Syrma +27.3%)."
+  },
+  {
+   "node": "components",
+   "params": {
+    "op_share": 4,
+    "pricing_power": 2,
+    "roic": null,
+    "barriers": 3,
+    "bottleneck": 3,
+    "pool_growth": 5,
+    "cash_conversion": null,
+    "switching": 2
+   },
+   "basis": "Takes the biggest share of component profit at 22% of industry profit, but 54% of component imports still originate in China and Hong Kong, which caps pricing at 2 until ECMS plants qualify [REPORTED]. Entry is subsidy-financed and capital-gated - Dixon's Rs 1,100 cr display and camera module approval, Syrma's coils and flex PCB - and passives are fungible at the customer end, so switching is 2. No margin, capital-employed or cash-flow figure is disclosed for the Indian component plants, so ROIC and cash conversion are null."
+  },
+  {
+   "node": "pcb",
+   "params": {
+    "op_share": 3,
+    "pricing_power": 2,
+    "roic": null,
+    "barriers": 3,
+    "bottleneck": 3,
+    "pool_growth": 4,
+    "cash_conversion": 2,
+    "switching": 2
+   },
+   "basis": "Capital-heavy, thin-margin and duty-protected; laminate is about 30% of a PCB bill of materials and was imported until the ECMS approvals [REPORTED]. Capability is being bought rather than earned - Syrma's about Rs 1,600 cr across PCB, flex PCB and laminate, Ratnaveer's Rs 338 cr for laminate, Amber's Ascent Circuits MoU with Korea Circuit for HDI and substrates - so pricing is 2 and cash conversion 2 on plant capital. No segment margin or capital-employed figure is disclosed, so ROIC is null."
+  },
+  {
+   "node": "osat",
+   "params": {
+    "op_share": 2,
+    "pricing_power": 2,
+    "roic": 1,
+    "barriers": 4,
+    "bottleneck": 3,
+    "pool_growth": 5,
+    "cash_conversion": 2,
+    "switching": 3
+   },
+   "basis": "The newest pool and subsidy-financed: CG Semi lost about Rs 108 cr on Rs 503 cr of semiconductor revenue in FY26, and Kaynes' OSAT was still ramping with nothing booked at Q1 FY27 [REPORTED]. Barriers are real - ISM approval, technology partners (Renesas, Stars Microelectronics) and capital - but the pool is 10% of industry profit and currently negative, so op_share is 2 and ROIC 1."
+  },
+  {
+   "node": "materials",
+   "params": {
+    "op_share": 1,
+    "pricing_power": 3,
+    "roic": null,
+    "barriers": 4,
+    "bottleneck": 5,
+    "pool_growth": 4,
+    "cash_conversion": null,
+    "switching": 4
+   },
+   "basis": "About 4% of industry profit and 57% imported by value, but the highest-quality localisation prize because qualification, not synthesis, is the missing step: Tanfac holds about Rs 1,068 cr of dilute-HF contracts to FY2028-29, and Tata Chemicals and Deepak Nitrite are scaling etch and clean chemistry without disclosed semiconductor revenue [REPORTED]. Photoresist and CMP slurry are too small in absolute value - under USD 20 mn by 2035 on the base case - to justify a standalone Indian plant, which caps op_share at 1. No segment margin, capital-employed or cash figure is disclosed, so ROIC and cash conversion are null."
+  },
+  {
+   "node": "equipment",
+   "params": {
+    "op_share": 1,
+    "pricing_power": 2,
+    "roic": null,
+    "barriers": 5,
+    "bottleneck": 5,
+    "pool_growth": 3,
+    "cash_conversion": null,
+    "switching": 4
+   },
+   "basis": "Under 2% of industry profit and almost entirely imported, with ASML, Applied Materials, Lam and TEL holding the front end [REPORTED]. The listed Indian exposure is services and machine-tool backward integration rather than fab tools - ASM Technologies' Rs 565 cr ECMS capital-goods project and Jyoti CNC's ECMS approval - so Indian pricing power is 2 even though the global sellers are price-setters. ASM's 27.0% ROCE is an engineering-services return, not a tool return, so ROIC is left null."
+  }
+ ],
+ "scores": {
+  "economics": 2,
+  "opportunity": 4,
+  "competitive": 2,
+  "value_chain": 2,
+  "capital": 2,
+  "technology": 2,
+  "cycle": 3,
+  "valuation": 2,
+  "risk": 2
+ },
+ "scoreBasis": {
+  "economics": "Dixon earns 3.8% EBITDA on Rs 48,873 cr of FY26 revenue, Syrma 11.3% with ROCE 16.8%, Kaynes 15.9% EBITDA but ROCE 12.7% and cumulative CFO/PAT -0.71x, and CG Power's semiconductor segment lost Rs 108 cr on Rs 503 cr - so 2, because returns exist only where subsidy or design IP carries them, and domestic value addition is 18-20%.",
+  "opportunity": "About 17% nominal value CAGR from the USD 47.5 bn FY25 midpoint to USD 105 bn FY30 [CALCULATED from Deloitte/PIB], Rs 1,27,500 cr of Semicon 2.0, Rs 40,000 cr of ECMS with 106 approvals, and a USD 30.3 bn import bill as the substitution pool - 4, not 5, because domestic manufacturing output is still a small fraction of that demand.",
+  "competitive": "India's share of global chip output is effectively nil outside packaging; the nodes being entered are global oligopolies (TSMC, ASE, Tokyo Ohka, ASML) and the domestic EMS layer is fragmented with no switching costs - protection comes from tariffs and subsidies, not from a moat.",
+  "value_chain": "India sits at rungs 3-4 of an eight-rung ladder - packaging, PCB, modules, design services - while wafers, resists, slurries, gases and tools are imported; about 57% of 2026 materials demand by value is imported, falling only to 45% by 2035 in the base case (Techadyant Labs, October 2026).",
+  "capital": "Dholera is Rs 91,526 cr for 50,000 wafer starts a month with first output in 2028; CG Semi is Rs 7,584 cr for 15 mn units a day with about Rs 3,501 cr of central support; Kaynes carries 154 debtor days and negative cumulative CFO/PAT - capital intensity is extreme and returns depend on subsidy.",
+  "technology": "The first Indian fab is 28-110 nm mature node in 2028, two to three generations behind leading edge; design services reach 2nm (MosChip cites 180nm-2nm experience) but no Indian entity owns leading-edge process IP or an EDA toolchain.",
+  "cycle": "Global chip revenue is in an AI-led upcycle while Indian manufacturing revenue is still under USD 1 bn and every plant is in ramp - 3, favourable on demand, early on supply, with the caveat that equity prices already discount the ramp.",
+  "valuation": "At 27 November 2026 CG Power traded at 91-108x earnings, Kaynes 69-73x, Syrma 69-84x, Amber 134-141x, ASM Technologies 104x and Dixon 52x against industry P/Es of 42-46x - 2, because the market has pre-paid for capacity that is not yet producing.",
+  "risk": "Single-policy dependence (ISM, ECMS, tariff walls), first-of-kind execution (Dholera moved from 2026 to 2028), about 57% material import dependence, and a talent base that has never run a volume fab - improving, but 2 is the honest reading."
+ },
+ "scoreAsOf": "2026-11-30",
+ "footnote": "Phase 1 of a phased dissection, India scope, NSE/BSE universe, India localisation lens ON. Market size is shown as a range because published estimates differ in base year and scope (Deloitte/PIB USD 45-50 bn FY25; EY-IESA USD 64 bn for 2026; Kotak USD 62 bn for 2026) - figures are never averaged. Industry-level data is taken from industry and government sources (PIB, MeitY, NITI Aayog, DSCI, HSIE, Techadyant Labs); company figures are from FY26 filings and are labelled in the evidence lines. Data labels: [REPORTED-T1] official/regulatory, [REPORTED-T2] established industry and media, [REPORTED-T3] market commentary, [CALCULATED], [INFERENCE], [UNAVAILABLE], [CONFLICTING DATA]. Company-level exposure does not imply investability; materiality below 5% of revenue is treated as a conglomerate exposure.",
+ "derived_from": null,
+ "drill_downs": [
+  {
+   "slug": "semiconductor-manufacturing-india",
+   "label": "Semiconductor Manufacturing — fabs, OSAT & supply chain"
+  },
+  {
+   "slug": "display-manufacturing-india",
+   "label": "Display Manufacturing — India (module assembly, cover glass, DDIC)"
+  },
+  {
+   "slug": "pcb-ccl-india",
+   "label": "PCB & Copper-Clad Laminate — India (bare boards, laminate, copper foil)"
+  }
+ ],
+ "related": [
+  {
+   "slug": "industrial-gases-india",
+   "label": "Industrial Gases — India (specialty and rare gas demand across the component chain)"
+  },
+  {
+   "slug": "advanced-materials-critical-minerals-india",
+   "label": "Advanced Materials & Critical Minerals — INDIA"
+  },
+  {
+   "slug": "semiconductor-gases-chemicals-india",
+   "label": "Semiconductor Gases & Wet Chemicals — INDIA"
+  }
+ ]
 }
