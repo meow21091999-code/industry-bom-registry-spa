@@ -1,6 +1,6 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { BY_SLUG, CATEGORIES, RANKED, RISK, WEIGHTS, matches } from '../data'
+import { CATEGORIES, RANKED, RISK, WEIGHTS, loadIndustry, matches } from '../data'
 import { fmt, useTitle } from '../lib/text'
 import type { RankedIndustry } from '../types'
 
@@ -225,7 +225,22 @@ export default function Ranked() {
 
 /** Score notes: the evidence basis behind each category, shown on demand. */
 function ScoreNotes({ slug }: { slug: string }) {
-  const basis = BY_SLUG.get(slug)?.scoreBasis
+  const [basis, setBasis] = useState<Record<string, string> | null | undefined>(undefined)
+
+  // the notes live in the entry chunk (they were 60% of the index), so they
+  // are fetched the first time a reader opens them
+  useEffect(() => {
+    let alive = true
+    setBasis(undefined)
+    loadIndustry(slug).then((entry) => {
+      if (alive) setBasis(entry?.scoreBasis ?? null)
+    })
+    return () => {
+      alive = false
+    }
+  }, [slug])
+
+  if (basis === undefined) return <div className="pool__note" style={{ marginTop: 4 }}>Loading score notes…</div>
   if (!basis) return <div className="pool__note" style={{ marginTop: 4 }}>No score notes recorded.</div>
   return (
     <div style={{ marginTop: 6, display: 'grid', gap: 4 }}>

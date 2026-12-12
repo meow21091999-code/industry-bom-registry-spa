@@ -44,8 +44,9 @@ const industries = entries.map((i) => ({
   drill_downs: i.drill_downs ?? [],
   related: i.related ?? [],
   scores: i.scores ?? {},
-  scoreBasis: i.scoreBasis,
-  scoreAsOf: i.scoreAsOf,
+  // scoreBasis (nine evidence lines per entry) is ~60% of this index and is read
+  // only by the ranking page's notes, so it stays in the entry chunk and is
+  // fetched on demand. scoreAsOf goes with it.
   // node coverage: how much of the tree has a company mapped. `emptyNodes` is
   // capped — enough to name the gaps on the coverage view without carrying the
   // whole tree into the index.

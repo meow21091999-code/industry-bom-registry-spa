@@ -221,8 +221,7 @@ export interface IndustrySummary {
   /** Relaxed, non-hierarchical cross-links — adjacent entries, not parent/child */
   related?: DrillLink[]
   scores: Record<string, number | null>
-  scoreBasis?: Record<string, string>
-  scoreAsOf?: string
+  // scoreBasis and scoreAsOf are NOT in the index - they live in the entry chunk
   /** nodes in the tree, and how many of them carry at least one company */
   nodesTotal: number
   nodesMapped: number
