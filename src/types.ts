@@ -229,10 +229,20 @@ export interface IndustrySummary {
   emptyNodes?: string[]
 }
 
+export interface IndexNode {
+  /** owning entry */
+  s: string
+  /** node name */
+  n: string
+  /** companies mapped on it — 0 is meaningful, it is a coverage gap */
+  c: number
+}
+
 export interface RegistryIndex {
   generated: string
   industries: IndustrySummary[]
   companies: CompanyRollup[]
+  nodes: IndexNode[]
   stats: {
     industries: number
     sectors: number

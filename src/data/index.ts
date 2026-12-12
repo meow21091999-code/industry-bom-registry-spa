@@ -19,6 +19,7 @@ import type {
   CompanyRollup,
   Exposure,
   Industry,
+  IndexNode,
   IndustrySummary,
   RankedIndustry,
   RegistryIndex,
@@ -145,6 +146,9 @@ export const RANKED: RankedIndustry[] = INDUSTRIES.map(rankIndustry).sort(
 
 /** Rolled up at build time from every entry's nodes — see scripts/build-index.mjs. */
 export const COMPANIES: CompanyRollup[] = registry.companies
+
+/** Every node name in the registry, flat — what makes node-level search possible. */
+export const NODES: IndexNode[] = registry.nodes
 
 export const DATA_STATS = registry.stats
 

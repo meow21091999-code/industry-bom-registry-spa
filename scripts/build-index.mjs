@@ -176,9 +176,13 @@ const stats = {
   latest: entries[0]?.analysis_date ?? '',
 }
 
+/* Every node name, flat: search needs to see the tree, including the nodes that
+   carry no company and therefore appear nowhere in the company roll-up. */
+const nodes = entries.flatMap((i) => (i.nodes ?? []).map((n) => ({ s: i.slug, n: n.name, c: (n.companies ?? []).length })))
+
 writeFileSync(
   out,
-  JSON.stringify({ generated: new Date().toISOString(), industries, companies, stats }, null, 1) + '\n',
+  JSON.stringify({ generated: new Date().toISOString(), industries, companies, nodes, stats }, null, 1) + '\n',
   'utf8',
 )
 

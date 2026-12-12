@@ -933,3 +933,17 @@ section.block[id] { scroll-margin-top: 104px; }
   .col-sector, .col-gap { display: none; }
   .cov-gaps { display: block; }
 }
+
+/* registry search results */
+.search-list { display: grid; gap: 8px; margin-bottom: 26px; }
+.search-hit {
+  display: block; padding: 11px 13px; border: 1px solid var(--border);
+  border-radius: 9px; background: var(--surface); text-decoration: none;
+}
+.search-hit:hover { border-color: var(--blue); text-decoration: none; }
+.search-hit__title { font-size: 13.5px; font-weight: 600; color: var(--text); }
+.search-hit__scope { font-family: var(--font-mono); font-size: 10px; font-weight: 400; color: var(--blue); margin-left: 6px; }
+.search-hit__meta { font-family: var(--font-mono); font-size: 10px; color: var(--text-dim); margin-top: 3px; }
+.search-hit__body { font-size: 12.5px; line-height: 1.5; color: var(--text-dim); margin-top: 5px; }
+.search-hit--row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; }
+.search-hit--row .search-hit__meta { margin-top: 0; }
