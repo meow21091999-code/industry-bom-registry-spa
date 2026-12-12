@@ -616,49 +616,57 @@
       "name": "Cell conversion & manufacturing",
       "share": 22,
       "note": "The pool India is chasing and the thinnest in the chain: cell making earns single-digit margins at scale and earns nothing before yield is solved. Leaks entirely today because no cell is made in India.",
-      "leaks": true
+      "leaks": true,
+      "node": "cell"
     },
     {
       "name": "Cathode active material",
       "share": 18,
       "note": "Second-largest pool, entirely imported. Chinese trade quotes in May 2026: layered oxide RMB 45,877/t, Prussian white RMB 21,667/t, NFPP RMB 28,000/t. Localisable on existing LFP equipment.",
-      "leaks": true
+      "leaks": true,
+      "node": "cathode"
     },
     {
       "name": "Hard carbon anode",
       "share": 12,
       "note": "The inversion in this market: the cheapest chemistry has the most expensive anode. About 48% of active-material cost from about 32% of the tonnage. India has the feedstock and none of the plants.",
-      "leaks": true
+      "leaks": true,
+      "node": "anode"
     },
     {
       "name": "Cell-making equipment",
       "share": 12,
       "note": "Captured by Chinese and Korean OEMs, with duty exemption now steering Indian orders toward Korea. A capital-goods pool India could serve domestically at the assembly and service layer.",
-      "leaks": true
+      "leaks": true,
+      "node": "equipment"
     },
     {
       "name": "Electrolyte & NaPF6",
       "share": 10,
       "note": "Concentrated and defensible because it sits on a fluorochemicals base. GFCL EV is the one announced Indian producer, so this is a real option rather than a slogan.",
-      "leaks": true
+      "leaks": true,
+      "node": "electrolyte"
     },
     {
       "name": "Module, pack, BMS & container integration",
       "share": 8,
       "note": "Stays in India and already does — pack assembly is 92% of operational battery capacity. Fragmented, thin-margin, but the natural entry point and the place where service and warranty value accumulates.",
-      "leaks": false
+      "leaks": false,
+      "node": "pack"
     },
     {
       "name": "Aluminium foil & cell hardware",
       "share": 6,
       "note": "The structural winner in the Indian BOM: sodium-ion uses aluminium on both electrodes, so foil intensity roughly doubles and copper disappears. Hindalco's 25,000 tpa line already supports about 100 GWh.",
-      "leaks": false
+      "leaks": false,
+      "node": "foil"
     },
     {
       "name": "Chemistry IP, licensing & royalties",
       "share": 5,
       "note": "Unusually valuable in sodium-ion because the IP sits in small technology companies. Faradion's portfolio is now Indian-owned; KPIT earns royalties from Trentar over eight years.",
-      "leaks": false
+      "leaks": false,
+      "node": "ip"
     },
     {
       "name": "Soda ash and chemical precursors",
@@ -671,6 +679,120 @@
       "share": 3,
       "note": "Thinner than lithium by design: no cobalt, nickel or copper to fund recovery. Not yet a pool in India, and unlikely to become one before the first domestic fleet retires.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "cell",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "Cell conversion is 22 points of the pool and earns nothing today: no commercial sodium-ion line operates in India, cell making earns single-digit margins at scale, and cells cost $60-70/kWh against $45-50 for Chinese LFP, so the segment enters at a cost disadvantage before freight and sub-scale [REPORTED-T2]. Capital is Rs 500-700 crore per GWh before working capital and yield, not capital, is the stated gate [REPORTED-T2]. ROIC and cash conversion are null because the entry carries no cell-maker margin, receivable or working-capital figure - no Indian cell revenue exists to measure."
+    },
+    {
+      "node": "cathode",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "18 points, entirely imported, and the high-value node that is technically reachable: Chinese trade quotes in May 2026 were RMB 45,877/t for layered oxide, RMB 28,000/t for NFPP and RMB 21,667/t for Prussian white, and the entry notes NFPP can be localised on existing LFP equipment - which is why barriers are 3 rather than 5 [REPORTED-T3]. Price is set by Chinese quotes rather than by the entrant, and about 70% of tonnage sits in a chemistry with no published price series, hence pricing power 2. ROIC and cash conversion are null - no Indian cathode plant exists to report a return."
+    },
+    {
+      "node": "anode",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Hard carbon is 12 points, about 48% of active-material cost from about 32% of the tonnage, and the least mature supply chain in the chemistry: no Indian commercial supplier, pilot lines only at Indi Energy and Rechargion, and batch consistency named as the constraint - the basis for bottleneck 5 and pricing power 4 [REPORTED-T2]. Domestic biomass and coal-tar pitch feedstock and a 1,000-1,400C carbonisation route hold the barrier at 3. ROIC and cash conversion are null - there is no operating hard-carbon plant in the entry."
+    },
+    {
+      "node": "equipment",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "12 points captured by Chinese and Korean OEMs, with China's export licensing of cell-making machinery (Announcement No. 58) suspended only to 10 January 2027 - a decision-dated exposure that makes the node both bottleneck and opportunity [REPORTED-T2]. The entry describes a capital-goods pool India could serve at the assembly and service layer, and the duty exemption now steering orders toward Korea is the pricing evidence for 3. ROIC and cash conversion are null - no Indian line builder's financials appear in the entry."
+    },
+    {
+      "node": "electrolyte",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "10 points and the most defensible Indian option in the chain: GFCL EV is the only announced domestic NaPF6 producer, sitting on an existing fluorochemicals base with a 1,800 TPA LiPF6 line commissioned in January 2026 [REPORTED-T2]. Concentration plus a chemistry-specific moisture and additive burden - sodium's SEI is more soluble than lithium's - supports 4 on both pricing power and barriers. ROIC and cash conversion are null - battery materials are a small, undisclosed share of FY26 revenue in the entry."
+    },
+    {
+      "node": "pack",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 1,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "8 points, and the one manufacturing node India already runs - pack assembly is 92% of operational battery capacity - but it is fragmented, thin-margin and described as a natural entry point rather than a profit pool [REPORTED-T2]. Barriers are the lowest in the chain at 1 because the capability already exists and many small assemblers compete; Naxion's 1.5 GWh is the only sodium-specific line. ROIC and cash conversion are null - no pack-assembler margin is reported."
+    },
+    {
+      "node": "foil",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "6 points that stay in India and grow structurally: sodium-ion uses aluminium on both electrodes, so foil intensity roughly doubles and copper disappears from the bill of materials, and Hindalco's 25,000 tpa battery-grade line already supports about 100 GWh [REPORTED-T1]. The entry states domestic supply already exceeds domestic demand, which is why pricing power is 2 and switching 1 on a commodity spec. ROIC and cash conversion are null - foil is 4-5% of a cell BOM and the entry reports no segment return."
+    },
+    {
+      "node": "ip",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 4
+      },
+      "basis": "5 points held with no plant: Faradion's portfolio is Indian-owned through Reliance and KPIT earns royalties from Trentar over eight years, so the value sits in patents rather than in capacity - pricing power 5 and barriers 5 [REPORTED-T1]. ROIC 4 and cash conversion 4 are [INFERENCE] from a royalty model that carries no plant capex, inventory or receivables of scale; the entry reports no royalty margin. Pool growth is 3 because the pool is small and its scale depends on Trentar's ~3 GWh build."
     }
   ],
   "scores": {

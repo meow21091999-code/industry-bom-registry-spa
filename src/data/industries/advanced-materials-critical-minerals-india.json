@@ -1022,46 +1022,174 @@
   ],
   "valuePools": [
     {
-      "name": "Midstream conversion (oxide→metal→magnet; precursor→CAM/AAM)",
-      "share": 30,
-      "note": "The largest pool in the system by revenue and the one that leaves the country almost entirely: 100% of sintered NdFeB and roughly 90% of battery active material are imported. The REPM scheme's Rs 6,450 crore of sales-linked incentive and the proposed Rs 12,000 crore component scheme both exist to pull this pool onshore. Shares here are of the addressable pool at 2030 volumes, not of today's operating profit [DERIVED].",
-      "leaks": true
+      "name": "Rare-earth magnet conversion (alloy, jet-mill powder, sintered block, diffusion)",
+      "share": 8,
+      "note": "Split out of the 30-point midstream pool because the magnet chain is a distinct segment from battery active material. Magnet demand is 8,220 t by 2030 against 283-472 ktpa of CAM needed by 2032, but Midwest's disclosed plan of Rs 5,000 crore of revenue on 5,500 t/yr implies far higher revenue per tonne than cathode material, so magnets keep 8 of the 30 points. The split is [DERIVED] from those demand and revenue figures, not from a price build-up, which the entry does not carry.",
+      "leaks": true,
+      "node": "repm"
+    },
+    {
+      "name": "Battery active material conversion (precursor, CAM, AAM)",
+      "share": 22,
+      "note": "The battery half of the 30-point midstream pool: precursor, cathode and anode active material, where domestic capacity is 7.98 ktpa of CAM and 0.8 ktpa of anode against 283-472 ktpa and 236 ktpa needed by 2032, and more than 90% is imported. Share of 22 is [DERIVED] as the remainder of the 30 after the 8 kept by magnet conversion, on the volume and revenue evidence in the two adjacent nodes.",
+      "leaks": true,
+      "node": "batmat"
     },
     {
       "name": "Semiconductor-grade materials, gases and chemicals",
       "share": 20,
       "note": "The pool with the least domestic competition: no listed Indian producer of photoresist, sputtering targets, SiC substrates or fab-grade gases exists, so this is a greenfield invitation rather than a fight. Semicon 2.0 pays 30% of capex and a 2-10% BoM-linked PLI from FY29. The constraint is customer qualification, not capital.",
-      "leaks": true
+      "leaks": true,
+      "node": "semimat"
     },
     {
       "name": "Feedstock, separation and refining (NdPr/Dy/Tb oxide, lithium and nickel salts)",
       "share": 14,
       "note": "Partly Indian through IREL's statutory monopoly, but capped at 400-500 t/yr of NdPr oxide and with no heavy-rare-earth train. Lithium and nickel refining are zero and are the target of the Rs 2,814 crore capex scheme approved on 4 November 2026. Whoever adds separation capacity sells into a captive buyer with no alternative.",
-      "leaks": true
+      "leaks": true,
+      "node": "reemid"
     },
     {
       "name": "Equipment and turnkey lines",
       "share": 13,
       "note": "The hidden leak: even a fully Indian plant imports its strip caster, jet mill, sintering and graphitisation furnaces, gas cabinets and solvent-extraction internals. China licenses cell-making equipment, which turns a capital purchase into a policy exposure. Semicon 2.0's equipment pillar (30% capex, Rs 300 crore minimum) is the first policy aimed at this pool.",
-      "leaks": true
+      "leaks": true,
+      "node": "equip"
     },
     {
       "name": "Incentive capture (REPM sales-linked, capital subsidy, processing capex, recycling)",
       "share": 10,
       "note": "For the next five years a meaningful share of the industry's cash flow is a government transfer: Rs 6,450 crore of magnet sales incentive at Rs 243-505/kg, up to Rs 150 crore of capital subsidy per beneficiary, 30% capex on lithium and nickel plants, Rs 1,500 crore for recycling. It accrues to whoever commissions first, and it is the reason a project that is uneconomic at Chinese prices can still be funded.",
-      "leaks": false
+      "leaks": false,
+      "node": "schemes"
     },
     {
       "name": "Recovery and secondary materials (black mass, magnets, tailings)",
       "share": 8,
       "note": "The one pool that needs no mine. HZL's 10 Mtpa tailings plant targets germanium; NALCO plans Rs 1,500-2,000 crore across red mud and fly ash; battery black mass is incentivised by the Rs 1,500 crore scheme. All pre-revenue, all import-substituting, and the only route to non-mined dysprosium and terbium in India.",
-      "leaks": false
+      "leaks": false,
+      "node": "recycle"
     },
     {
       "name": "Structural advanced materials (carbon fibre, superalloys, tungsten)",
       "share": 5,
       "note": "Small today because the volumes are small, but strategically the most defensible: Reliance's Hazira line is the first Indian carbon fibre plant, MIDHANI already supplies defence-qualified superalloy, and qualification barriers protect whoever gets there first. The risk is that qualification takes longer than the capital cycle.",
-      "leaks": true
+      "leaks": true,
+      "node": "structmat"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "repm",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "100% of sintered NdFeB is imported and magnets were India's largest single critical-mineral import line at $221.66 mn in FY26, against 8,220 t of demand by 2030 and 4,800 of 6,000 MTPA now awarded - the basis for bottleneck 5 and pool growth 5 [REPORTED-T1]. Pricing power is 2 because the entry's own figure is an 18-61% cost premium over Chinese supply plus a Rs 243-505/kg sales-linked incentive, i.e. policy rather than price; the 1.5-2 year four-stage OEM qualification is the switching cost. ROIC and cash conversion are null - Midwest plans Rs 5,000 crore of revenue on 5,500 t/yr by FY30 on roughly 65% debt funding and the entry carries no margin or working-capital figure."
+    },
+    {
+      "node": "batmat",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "Domestic capacity is 7.98 ktpa of cathode active material against 283-472 ktpa needed by 2032 and 0.8 ktpa of anode against 236 ktpa, with more than 90% imported and China at 98% of LFP CAM - barriers and bottleneck both 5 on technology access and China's graphite licensing [REPORTED-T2]. Pricing power is 2: an entrant prices off imports and needs the proposed Rs 12,000 crore component scheme to be viable. ROIC and cash conversion are null - no commercial Indian plant in the entry reports a return."
+    },
+    {
+      "node": "semimat",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "No listed Indian producer of photoresist, sputtering targets, SiC substrates or fab-grade gases exists, over 90% of gases and chemicals are imported, and INOX makes about 12 of the 40-50 gases a fab needs with about 25 still import-only [REPORTED-T2]. Semicon 2.0 pays 30% of capex plus a 2-10% BoM-linked PLI from FY29, but the entry is explicit that the constraint is customer qualification rather than capital - hence barriers 5, switching 5 and pricing power 3. ROIC and cash conversion are null - nothing at scale to measure."
+    },
+    {
+      "node": "reemid",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "14 points held through IREL's statutory monopoly and capped by it: NdPr oxide output is only 400-500 t/yr, there is no commercial dysprosium or terbium train, lithium refining is effectively zero and cobalt is about 2,060 t/yr [REPORTED-T2]. A captive buyer with no alternative supports pricing power 4 and switching 5; the Atomic Energy Act and monazite's thorium content are the barrier. ROIC and cash conversion are null - IREL is unlisted and the entry carries no return or working-capital figure."
+    },
+    {
+      "node": "equip",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "Strip casting and vacuum sintering furnaces are now built in India by Lakshmi Vacuum and MAGTRANS integrates lines from Hyderabad, but jet mills, aligning presses, grain-boundary-diffusion lines and fab equipment are imported and ULVAC quotes over 24 months - the physical bottleneck in ramping any of the three chains [REPORTED-T2/T3]. Two Indian furnace builders and one integrator, none at scale, is why barriers are 4 and pricing power 3. ROIC and cash conversion are null - the vendors are unlisted and disclose no financials in the entry."
+    },
+    {
+      "node": "schemes",
+      "params": {
+        "op_share": 3,
+        "pricing_power": null,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "10 points of pure transfer for five years: Rs 6,450 crore of sales-linked magnet incentive at Rs 243-505/kg, up to Rs 150 crore of capital subsidy per beneficiary, 30% capex on lithium and nickel plants, Rs 1,500 crore for recycling and 30% capex for materials plants above Rs 50 crore [REPORTED-T1]. It accrues to whoever commissions first - 20 bids for 5 magnet slots is the evidence for barriers 2 - and the pool is capped and dated, hence pool growth 2. Pricing power, ROIC and cash conversion are null because the rate is administered by policy rather than set in a market, and the entry carries no disbursement or margin data."
+    },
+    {
+      "node": "recycle",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "8 points that need no mine: end-of-life magnets, battery black mass, e-waste, tailings and red mud, incentivised by a Rs 1,500 crore scheme notified 2 October 2025, with HZL's 10 Mtpa tailings plant targeting germanium and NALCO planning Rs 1,500-2,000 crore across red mud and fly ash [REPORTED-T2]. All pre-revenue and fragmented with almost no listed exposure, which is why barriers are 2; it is also the only route to non-mined dysprosium and terbium, hence bottleneck 3. ROIC and cash conversion are null - no operating recovery plant reports a return."
+    },
+    {
+      "node": "structmat",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "5 points, small because the volumes are small: every tonne of carbon fibre consumed in India is imported, Reliance's Hazira line is the first Indian plant, and MIDHANI already supplies defence-qualified superalloy [REPORTED-T2]. Multi-year programme qualification is both the barrier and the switching cost, and a qualified sole source is the evidence behind pricing power 4. ROIC and cash conversion are null - the entry carries no carbon-fibre or superalloy margin."
     }
   ],
   "scores": {

@@ -1059,55 +1059,177 @@
       "name": "Project ownership and capacity contracts (BOO/BOT)",
       "share": 26,
       "note": "The largest pool India actually keeps. Fifteen to twenty-five year BESPAs at Rs 2.38-4.35 lakh/MW/month, or Rs 4.94/kWh on merchant and trading routes. Adani Green alone operates 6.63 GWh and has contracted 10,258 MWh at Rs 4.94/kWh. It is a yield asset with construction and offtake risk, not a manufacturing margin.",
-      "leaks": false
+      "leaks": false,
+      "node": "dev"
     },
     {
       "name": "Cell manufacturing",
       "share": 22,
       "note": "The largest pool in the system by revenue and the one that leaves the country. Rs 41,667 crore of imports in FY26, 84% from China. India's share of this pool is a rounding error today; the DCR rule exists to change that, and Indian cells are expected to cost 25-40% more when they arrive.",
-      "leaks": true
+      "leaks": true,
+      "node": "cell"
     },
     {
       "name": "EPC and balance of plant",
       "share": 15,
       "note": "Domestic, large and competitive. Pace Digitek's Rs 2,691 crore NTPC award and the four-way split of Khavda's 3,300 MWh show the scale; MSEDCL's uniform Rs 2.38 lakh/MW/month across six winners shows how little pricing power sits here.",
-      "leaks": false
+      "leaks": false,
+      "node": "epc"
     },
     {
       "name": "Container assembly and system integration",
       "share": 12,
       "note": "Where Indian listed capacity is being built fastest — Waaree 5.15 GWh, Pace Digitek 5 GWh rising to 10 GWh, Amara Raja 10 GWh — but it earns 5-8% operating margin on a 90-100 day cash cycle and its input is an imported cell. Value added is real; the margin is not.",
-      "leaks": false
+      "leaks": false,
+      "node": "pack"
     },
     {
       "name": "Transformers, switchgear and grid connection",
       "share": 9,
       "note": "The cleanest domestic pool. Inverter-duty transformers are a genuinely new demand category with a different duty cycle from solar, and Waaree Transpower has taken a Rs 100 crore-plus NTPC order for 11-22 MVA units. CRGO steel and some bushings remain imported.",
-      "leaks": false
+      "leaks": false,
+      "node": "transformer"
     },
     {
       "name": "Power conversion (PCS)",
       "share": 7,
       "note": "Assembly, magnetics and controls are Indian; the IGBT and SiC modules inside are not, and Hitachi Energy's management has said its PCS is not localised. Half the pool stays, half leaks.",
-      "leaks": true
+      "leaks": true,
+      "node": "pcs"
     },
     {
       "name": "O&M, augmentation and service",
       "share": 5,
       "note": "Now bundled into awards — 15 years at NTPC Green, 5 years AMC plus 7 years warranty at NGSL, 12 years at Kalpa Power — against a specification of 25-year design life, 10,000 cycles, 80% round-trip efficiency and 98% availability. Spares are imported, labour is not.",
-      "leaks": false
+      "leaks": false,
+      "node": "om"
     },
     {
       "name": "Upstream materials (cathode, anode, separator, electrolyte)",
       "share": 4,
       "note": "China holds 98% of LFP cathode active material and 85-98% of global capacity across the four. India has essentially no commercial capacity, which is why the 60% domestic value addition condition under PLI-ACC has not been met.",
-      "leaks": true
+      "leaks": true,
+      "node": "materials"
     },
     {
       "name": "Recycling and second life",
       "share": 1,
       "note": "Small today and unlisted, but the Battery Waste Management Rules create an obligation at the point of sale while the feedstock arrives in the 2040s. A structural option rather than a current pool.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "cell",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "22 points, the largest system pool by revenue and the one that leaves the country: Rs 41,667 crore of lithium-ion imports in FY26 with about 84% from China, against 1-1.4 GWh commissioned under PLI-ACC and no incentive paid as at March 2026 [REPORTED-T2]. The 40% domestic content requirement on VGF projects and an expected 25-40% cost premium for Indian cells are the evidence for pricing power 4. ROIC and cash conversion are null - no Indian cell line is at scale in the entry to report a margin or a working-capital cycle."
+    },
+    {
+      "node": "dev",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "26 points, the largest pool India keeps: 15-25 year BESPAs at Rs 2.38-4.35 lakh/MW/month or Rs 4.94/kWh on merchant routes, with Adani Green operating 6.63 GWh and 10,258 MWh contracted [REPORTED-T2]. Tariffs clear competitively - MSEDCL's 1,500 MW went at one price across six winners - hence pricing power 3, but a 15-25 year capacity contract is the strongest switching cost in the chain. ROIC and cash conversion are null: the entry calls it a yield asset with construction and offtake risk but carries no IRR, receivable or discom-payment figure."
+    },
+    {
+      "node": "epc",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 1,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "15 points, domestic and large - Pace Digitek's Rs 2,691 crore NTPC award and the four-way split of Khavda's 3,300 MWh - but MSEDCL's uniform Rs 2.38 lakh/MW/month across six winners is the evidence that no pricing power sits here [REPORTED-T2]. Barriers are 1 because the capability is widely held and the award is competitive to the point of uniform tariffs. ROIC and cash conversion are null - the entry carries no EPC margin or working-capital figure."
+    },
+    {
+      "node": "pack",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "12 points where Indian listed capacity is being built fastest - Waaree 5.15 GWh, Pace Digitek 5 GWh rising to 10 GWh, Amara Raja 10 GWh - but it earns 5-8% operating margin on a 90-100 day cash cycle and its input is an imported cell: real value added, thin margin, which is the 3 on cash conversion [REPORTED-T2]. Barriers are 2 because about 86 GWh of pack and container capacity is identified against roughly 21.6% of all identified battery capacity actually running. ROIC is null - no pack-assembler return is carried."
+    },
+    {
+      "node": "transformer",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "9 points and the entry's cleanest domestic pool: inverter-duty transformers are a new demand category with a different duty cycle from solar, Waaree Transpower has taken a Rs 100 crore-plus NTPC order for 11-22 MVA units, and Indian manufacturers are all running high utilisation - the basis for pricing power 4 and barriers 4 [REPORTED-T2]. CRGO electrical steel and some bushings still leak. ROIC and cash conversion are null - the entry carries no transformer-maker margin or cycle figure."
+    },
+    {
+      "node": "pcs",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "7 points, split: assembly, magnetics and controls are Indian, the IGBT and SiC modules and controllers are not, and Hitachi Energy's management has said its PCS is 'not localised yet' [REPORTED-T2]. Half the pool leaks, which is why pricing power is 2 against barriers of 4 for the semiconductor content, in an oligopoly of Hitachi, ABB, Siemens Energy, Sungrow, Sineng and Ingeteam. ROIC and cash conversion are null - no PCS margin is reported."
+    },
+    {
+      "node": "materials",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "4 points today but the deepest chokepoint: China holds 98% of LFP cathode active material and 85-98% of global capacity across cathode, anode, separator and electrolyte, and India's lithium refining capacity is effectively zero, which is why the PLI-ACC 60% domestic value addition condition has not been met [REPORTED-T2]. Barriers and bottleneck are both 5 on that near-monopoly; pricing power 3 because an Indian entrant prices off imports and can lean on the DCR rule. ROIC and cash conversion are null - no Indian commercial capacity exists to report a return."
+    },
+    {
+      "node": "om",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "5 points, now bundled into awards - 15 years at NTPC Green, 5 years AMC plus 7 years warranty at NGSL, 12 years at Kalpa Power - against a 25-year design life, 10,000-cycle and 98%-availability specification [REPORTED-T2]. Bundling into EPC and few independent providers are why pricing power is 2 and barriers 2; the pool grows with the installed base from 14.5 GWh operational toward 79 GWh under construction. ROIC and cash conversion are null - no service-provider margin appears in the entry."
     }
   ],
   "scores": {
