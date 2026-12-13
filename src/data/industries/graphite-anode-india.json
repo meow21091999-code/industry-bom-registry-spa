@@ -343,19 +343,22 @@
       "name": "Graphitisation (energy and furnace capacity)",
       "share": 32,
       "note": "35-50% of processing cost and the plant's capital core; Chinese tolling at $1,144-1,364/t is the price benchmark. The one pool a merchant plant can enter without a customer qualification.",
-      "leaks": true
+      "leaks": true,
+      "node": "graphitise"
     },
     {
       "name": "Anode conversion and coating",
       "share": 26,
       "note": "The product margin, thin in a market oversupplied by ~250 ktpa where price is set in China at $2,548-4,576/t by grade.",
-      "leaks": false
+      "leaks": false,
+      "node": "coat"
     },
     {
       "name": "Precursor (coal tar pitch, pet coke, needle coke)",
       "share": 20,
       "note": "India's one structural advantage - domestic pitch and pet coke - offset by imported needle coke whose price rose 3.5% in 2026.",
-      "leaks": true
+      "leaks": true,
+      "node": "precursor"
     },
     {
       "name": "Incentive capture (proposed Rs 12,000 cr component scheme)",
@@ -367,7 +370,66 @@
       "name": "Power and renewable supply",
       "share": 8,
       "note": "12-18 kWh/kg makes electricity the dominant variable cost after feedstock; at Indian tariffs it is roughly at parity with China, so only a renewable PPA moves it.",
-      "leaks": false
+      "leaks": false,
+      "node": "energy"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "graphitise",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "The largest pool at 32% of industry operating profit [INFERENCE] and the plant's capital core: 2,800-3,000 degrees C for 48-72 hours, 5-7 kWh/kg, 35-50% of processing cost [REPORTED-T2]. pricing_power 2 because Chinese tolling at $1,144-1,364/t is the price benchmark and Indian production is 51-61% more expensive than landed Chinese [REPORTED-T2, NETRA with IIT Madras]. barriers 4 on the furnace itself — India has no OEM at battery specification and the equipment is imported — and bottleneck 5, the entry's highest-risk node at YEARS resilience. switching 2: the entry notes this is the one pool a merchant plant can enter without a customer qualification. roic left null: capex is Rs 60 lakh per tonne, the highest of any node, but no Indian plant reports a return; cash_conversion null for the same reason."
+    },
+    {
+      "node": "coat",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "26% of operating profit [INFERENCE] and the product margin, which the entry describes as thin: the market is oversupplied by ~250 ktpa and price is set in China at $2,548-4,576/t by grade [REPORTED-T2], hence pricing_power 1. barriers 3 — coating formulation is proprietary per producer but shaping, baking and classification are fragmented and partially domestic. switching 5 on the 1.5-2 year four-stage cell qualification the entry reports; a plant can run and sell nothing in the meantime. pool_growth 4 on the 0.8 ktpa against 236 ktpa requirement in 2032, contingent on cells commissioning (1.4 GWh of 50 GWh awarded). The pool covers shaping, baking and coating (nodes shape and coat) and is kept whole — the entry gives no basis for dividing 26%. roic and cash_conversion null: Himadri's anode is 200 t/yr and immaterial to its earnings."
+    },
+    {
+      "node": "precursor",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "20% of operating profit [INFERENCE] and India's one structural advantage — coal tar pitch from domestic steel and pet coke from domestic refineries, already produced at scale by Himadri [REPORTED-T2]. barriers 2 precisely because that capacity exists: entry is not technology-gated at the pitch end. pricing_power 2 — pitch and pet coke pass through at commodity spreads, and imported needle coke rose 3.5% in 2026 on crude and sulphur disruption, a cost the producer absorbs [REPORTED-T2]. bottleneck 3 on that needle-coke import. pool_growth 3, tied to anode capacity being built. roic and cash_conversion null — the entry carries no pitch or needle-coke margin."
+    },
+    {
+      "node": "energy",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 1,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "The smallest pool at 8% of operating profit [INFERENCE], but a real cost line: 12-18 kWh/kg makes electricity the dominant variable cost after feedstock, about $1.10/kg at Rs 7-8/kWh, roughly at parity with China [REPORTED-T2]. pricing_power 1 and barriers 1 — state tariffs and open access, anyone can buy the same electron, and the entry is explicit that only a renewable PPA moves this line. bottleneck 4 because of the energy intensity, not the price. switching 1: grid power carries no lock-in. roic and cash_conversion null — this is a purchased input, not a business with a return of its own."
     }
   ],
   "scores": {

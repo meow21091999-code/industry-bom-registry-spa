@@ -1207,25 +1207,29 @@
       "name": "Machine building and integration",
       "share": 22,
       "note": "Domestic and competitive; Jyoti earns 27–28% EBITDA, LMW's machine tool division 22% revenue growth, while Batliboi and Windsor run 5–6% EBITDA — the spread is capability, not market structure.",
-      "leaks": false
+      "leaks": false,
+      "node": "assembly"
     },
     {
       "name": "CNC controllers, drives and feedback",
       "share": 20,
       "note": "Fanuc and Siemens take this pool out of India on every machine; a controller is 20–25% of an entry machine's cost and no Indian volume manufacturer exists.",
-      "leaks": true
+      "leaks": true,
+      "node": "controller"
     },
     {
       "name": "Cutting tools and consumables",
       "share": 15,
       "note": "Recurring spend that grows with the installed base, not with orders; the most investable pool because Kennametal India, Grindwell Norton, Carborundum Universal and Wendt already make in India.",
-      "leaks": false
+      "leaks": false,
+      "node": "consumables"
     },
     {
       "name": "Precision aggregates — ball screws, guides, spindles, bearings",
       "share": 14,
       "note": "Imported from THK, NSK, Hiwin, PMI and the bearing majors; MTAR is the only listed Indian ball-screw name and it is small relative to its nuclear and space business.",
-      "leaks": true
+      "leaks": true,
+      "node": "feeddrive"
     },
     {
       "name": "Imported high-end machines",
@@ -1237,19 +1241,122 @@
       "name": "Aftermarket, retrofit and reconditioning",
       "share": 7,
       "note": "Recurring and under-built; grows with the installed base, is largely informal, and is the most accessible entry point for a small domestic player.",
-      "leaks": false
+      "leaks": false,
+      "node": "aftermarket"
     },
     {
       "name": "Metrology, software and application services",
       "share": 5,
       "note": "Instruments and CAM licences are imported; application engineering and calibration services stay domestic and are bundled into the machine price.",
-      "leaks": true
+      "leaks": true,
+      "node": "metrology"
     },
     {
       "name": "Automation and machine tending",
       "share": 5,
       "note": "Fastest-growing attach on a machine order in auto and EMS; robots imported, integration domestic, margins in the integration.",
-      "leaks": false
+      "leaks": false,
+      "node": "automation"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "assembly",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 1,
+        "switching": 3
+      },
+      "basis": "The largest domestic pool at 22% of industry operating profit [INFERENCE] and where the listed exposure sits: Jyoti earns 27-28% EBITDA and 16% PAT margin on Rs 2,093 cr FY26 revenue while Batliboi runs Rs 28 cr EBITDA on Rs 440 cr and Windsor 5.5% [REPORTED-T1/T2] — hence pricing_power 3, capability-driven rather than structural, with imported brands setting the ceiling above a standard VMC. roic 2 and cash_conversion 1 on the same filings: Rs 3,615 cr of assets on Rs 2,093 cr of revenue, and FY26 operating cash flow of Rs 54 cr against Rs 336 cr of PAT (0.16x) [CALCULATED] — working capital eats the return. bottleneck 4 on the entry's own constraint (delivery capacity and precision assembly skills, 18-24 month order books); pool_growth 4 on FY26 consumption +15% and IMTMA's 11% CAGR to above Rs 62,000 cr by FY31 [REPORTED-T2]."
+    },
+    {
+      "node": "controller",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "20% of operating profit [INFERENCE] and the clearest pricing power in the industry: Fanuc (~50%) and Siemens (~25%) hold about 75% of the Indian market, a controller is 20-25% of an entry machine's cost, and no Indian volume manufacturer exists [REPORTED-T2]. barriers 5 on real-time motion control, servo and encoder know-how and the application software stack; bottleneck 5 — the entry classes it at YEARS resilience, the tightest in the map. switching 5 because a machine builder designs its kinematics and post-processors around a control and its operators are trained on it. pool_growth 3: the pool grows with machine volumes (~11% CAGR) and its share of machine cost is stable. roic and cash_conversion left null — the pool is captured abroad, and Siemens India does not disclose a machine-tool CNC segment."
+    },
+    {
+      "node": "consumables",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "15% of operating profit [INFERENCE] and the entry's most investable pool because it is already domestic: Kennametal India, Grindwell Norton, Carborundum Universal and Wendt make here [REPORTED-T1]. pricing_power 4 on an oligopoly at the top with proprietary carbide grades, against a fragmented tail; barriers 4 on grade metallurgy and on tungsten carbide, diamond and CBN, which are imported. pool_growth 4 because this is recurring spend that grows with the installed base rather than with orders. switching 3: a tool grade is specified into a customer's process and re-qualifying it costs trials, but it is a consumable and is switched more readily than a machine. bottleneck 2 — high-end grades are imported but the node is not the industry constraint. roic and cash_conversion null: the entry carries no segment margin or cash-cycle figure for the tool makers."
+    },
+    {
+      "node": "feeddrive",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "14% of operating profit [INFERENCE] and a global oligopoly in every element — THK, Hiwin, PMI and NSK in screws and guides, the bearing majors in P4/P2 grades, imported encoders closing the loop — with MTAR the only listed Indian ball-screw name and small against its nuclear and space business [REPORTED-T2]. That concentration supports pricing_power 5 and barriers 5: precision grinding of screws and guideways is capability, not capacity. bottleneck 5 — the entry calls the feed drive train the most concentrated import dependency inside the machine, at MONTHS to YEARS resilience. switching 4: accuracy and repeatability are locked into the machine's design specification. The pool also covers the spindle and bearing nodes (spindles, bearings) and is kept whole — the entry gives no basis for splitting 14%. roic and cash_conversion null — no Indian producer at scale."
+    },
+    {
+      "node": "aftermarket",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 1,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "7% of operating profit [INFERENCE], recurring and under-built: it grows with the installed base rather than with new orders, and the entry calls it the most accessible entry point for a small domestic player — hence barriers 1 and bottleneck 1. pricing_power 2 because the pool is largely informal and price-sensitive, with OEM service coverage (Jyoti, LMW, Ace's 55+ offices) competing against local rebuilders [REPORTED-T2]. switching 3: spares and rebuilds are tied to the builder's drawings and service network, but a reconditioning job is tendered. pool_growth 4 on the installed base, roughly 40,000 machines a year by the entry's own estimate. roic and cash_conversion null — Batliboi reports group figures, not an aftermarket segment."
+    },
+    {
+      "node": "metrology",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "5% of operating profit [INFERENCE], and split against India: the instruments are an imported oligopoly — Hexagon, Renishaw, Zeiss and Mitutoyo — with no listed Indian equivalent, while the calibration and application work that stays domestic is bundled into the machine price rather than priced separately [REPORTED-T2]. That bundling is why pricing_power is 2 despite barriers 4 on instrument capability and accreditation. bottleneck 2: a builder cannot claim a specification without the acceptance test, but the pool is not the industry constraint. pool_growth 3, tracking machine volumes plus recurring calibration. roic and cash_conversion null — no Indian metrology business is disclosed with financials."
+    },
+    {
+      "node": "automation",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "5% of operating profit [INFERENCE] but the fastest-growing attach on a machine order in auto and EMS — the basis for pool_growth 5. The economics are split: robots are imported from concentrated OEMs (ABB India is the listed presence) while integration is domestic and fragmented, and the entry places the margin in the integration, hence pricing_power 3 and barriers 2. switching 2: a robot cell is engineered per line and re-tendered with the next line. bottleneck 2 — an attach, not a constraint. roic and cash_conversion null — ABB India does not disclose a machine-tending integration segment."
     }
   ],
   "scores": {

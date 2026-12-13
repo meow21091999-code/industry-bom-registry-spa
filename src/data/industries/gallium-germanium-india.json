@@ -368,31 +368,108 @@
       "name": "Offshore price premium on gallium and germanium",
       "share": 38,
       "note": "Gallium at 10x and germanium at 2-4x the Chinese domestic price, created by export licensing rather than by scarcity. The pool exists only while the licence regime holds.",
-      "leaks": true
+      "leaks": true,
+      "node": "gaga"
     },
     {
       "name": "High-purity refining (4N-6N)",
       "share": 24,
       "note": "Less concentrated than the metal itself - China holds about 60% of high-purity gallium refining against ~99% of primary output - which makes refining the most contestable stage for a new entrant.",
-      "leaks": true
+      "leaks": true,
+      "node": "refine_ga"
     },
     {
       "name": "Feedstock recovery from waste streams",
       "share": 16,
       "note": "Bayer liquor, zinc residue and fly ash are free or near-free inputs because the host plant has already paid to concentrate them. The refinery captures a stream it currently discards.",
-      "leaks": false
+      "leaks": false,
+      "node": "liquor"
     },
     {
       "name": "Analytical and qualification services",
       "share": 12,
       "note": "ppb-level ICP-MS, GDMS and APIMS work plus audit readiness - a small pool that every Indian critical-minerals producer must pay for, and entirely imported capability today.",
-      "leaks": true
+      "leaks": true,
+      "node": "lab"
     },
     {
       "name": "Downstream devices (GaN, GaAs, IR optics)",
       "share": 10,
       "note": "The value multiplies downstream, and India's device demand is met by imports; Semicon 2.0's compound-semiconductor pillar is the route in, not the recovery plant.",
-      "leaks": true
+      "leaks": true,
+      "node": "gan"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "gaga",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "The largest pool at 38% of industry operating profit [INFERENCE, from the entry's own pool split]: metal sold outside China at $3,150/kg gallium against $228-261/kg inside, and $15,500/kg germanium against $3,840-4,320/kg, a 3-10x gap created by China's export licensing rather than by scarcity [REPORTED-T2, Benchmark 26 Nov 2026]. pricing_power 4, not 5, because the premium is policy-made and it moved 9% in two weeks (gallium $3,450 to $3,150/kg) and unwinds entirely if licensing relaxes; bottleneck 5 as the entry's own binding node. roic and cash_conversion left null: no Indian plant sells metal at commercial scale yet, so no margin or cash-cycle figure exists to score."
+    },
+    {
+      "node": "refine_ga",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "24% of operating profit [INFERENCE]. The most contestable stage in the chain, and the entry says so: China holds only about 60% of high-purity gallium refining against ~99% of primary output [REPORTED-T2], so a non-Chinese refiner faces a less concentrated field than at the metal. pricing_power 3 — 4N-6N purity is a specification business priced off the metal, not off a brand; bottleneck 3 because refining is the least concentrated step here. barriers 4 on zone-refining and electrolysis equipment, which is imported. roic and cash_conversion null — no Indian refiner at scale."
+    },
+    {
+      "node": "liquor",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "16% of operating profit [INFERENCE], and the pool's advantage is cost rather than price: Bayer liquor is a waste stream the refinery has already paid to concentrate, so the input is free or near-free [REPORTED-T2]. pricing_power 3 for that reason — the gain shows up as margin, not as a price the seller sets. barriers 4: 30-80 ppm in most circuits, economic only above roughly 80-100 ppm, which restricts entry to long-running alumina circuits and India has four [REPORTED-T2]. switching 4 — the host refinery has no alternative buyer for its liquor. The pool also covers the germanium route through zinc residue and fly ash (node znres); it is kept whole rather than split because the entry carries no basis for dividing 16% between the two streams. roic and cash_conversion null — NALCO's pilot is pre-revenue."
+    },
+    {
+      "node": "lab",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "12% of operating profit [INFERENCE] — small, but the gate every Indian producer must pass: a 4N gallium or 5N germanium sale needs ppb-level ICP-MS, GDMS and APIMS work plus audit readiness, and the entry records the capability as entirely imported today [REPORTED-T2]. pricing_power 4 because captive demand with no domestic alternative supports fee pricing; bottleneck 4 on the entry's own listing of purity and analysis as a binding constraint (resilience MONTHS). barriers 4 on imported instruments and accreditation. roic and cash_conversion null — no Indian lab is named with financials."
+    },
+    {
+      "node": "gan",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "10% of operating profit [INFERENCE] today, and the pool where value multiplies downstream — GaN for RF and power, GaAs for RF and LEDs, germanium for IR optics and satellite cells — but India's device demand is met entirely by imported parts from global IDMs [REPORTED-T2]. pricing_power 1 for that reason: no Indian supplier sets a price in this pool. barriers 5 on compound-semiconductor fab capability, which Semicon 2.0 is only now attempting. pool_growth 4 [INFERENCE] on the value-multiplication and the Semicon 2.0 compound-semiconductor pillar, not on a growth figure the entry reports. bottleneck 2 — this is the downstream market, not the constraint. roic and cash_conversion null."
     }
   ],
   "scores": {
