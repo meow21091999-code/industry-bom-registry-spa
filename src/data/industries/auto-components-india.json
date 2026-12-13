@@ -1921,6 +1921,10 @@
     {
       "slug": "automotive-ev-powertrain-india",
       "label": "Automotive & EV Powertrain — INDIA"
+    },
+    {
+      "slug": "ice-powertrain-india",
+      "label": "ICE Powertrain — INDIA"
     }
   ],
   "drill_downs": []

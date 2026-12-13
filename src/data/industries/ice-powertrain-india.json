@@ -1,0 +1,3035 @@
+{
+  "slug": "ice-powertrain-india",
+  "title": "ICE Powertrain",
+  "sector": "Automotive & mobility",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-13",
+  "universe": "NSE / BSE",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India builds roughly 35 million ICE engines a year, and the mechanical half of that powertrain is genuinely Indian: pistons, rings, camshafts, crankshafts, blocks, heads and manual gearboxes are made here at world scale and exported. Engine components are 24% and drive transmission 17% of a ₹7.59 lakh crore component industry, and the two together account for 56% of all auto-component imports — the same categories that India exports hardest are the ones it buys hardest. The import load is not in the metal; it is in the fuel-injection hardware, the engine-control electronics, the platinum-group-metal catalysts and the automatic transmissions, where four global suppliers set the terms. With BS-VII drafted for April 2029, CAFE III running from April 2027, E20 fuel nationwide and flex-fuel rules now open to E100, the regulatory clock is adding content to a technology the market assumes is being displaced. That gap — content rising while volume mix slowly shifts away — is the whole investment question in this industry.",
+  "metrics": [
+    {
+      "val": "₹3.1 lakh cr",
+      "label": "FY26 ICE powertrain component pool",
+      "sub": "Engine 24% + drive transmission 17% of ₹7.59 lakh cr",
+      "tone": "gold",
+      "bullets": [
+        "Derived from ACMA's FY26 category shares of ₹7,59,234 crore total component sales: engine components 24%, drive transmission & steering 17%.",
+        "Scope: component sales only — excludes captive in-house OEM machining value, tyres, batteries and consumables, and excludes EV powertrain.",
+        "The same two categories are 56% of India's USD 25.4 bn component import bill, so this pool is simultaneously the export strength and the import liability.",
+        "ACMA Industry Performance Review FY2025-26, 7 July 2026; the percentage split is arithmetic on reported shares, not a separately reported figure."
+      ]
+    },
+    {
+      "val": "USD 56.6 bn",
+      "label": "India automotive powertrain market, FY25",
+      "sub": "→ USD 98 bn by FY33 · 7.1% nominal CAGR",
+      "tone": "default",
+      "bullets": [
+        "MarkNtel Advisors estimate covering engine, transmission and drive, ICE and electric together, published May 2025.",
+        "Growth is nominal value: about 7% a year against vehicle volume growth of 3–5%, so roughly half the growth is mix and price rather than units.",
+        "Conflicting, narrower estimate: IndexBox puts India's powertrain components at USD 18–22 bn for 2026 — a components-only scope, not comparable with the 56.6 bn figure. Shown side by side, never averaged.",
+        "Transmission alone: USD 11.3 bn in 2025 to USD 23.2 bn by 2033 at 9.6% CAGR (Grand View Research, May 2026)."
+      ]
+    },
+    {
+      "val": "56%",
+      "label": "Share of component imports that is powertrain",
+      "sub": "Engine + drive transmission · USD 14.2 bn of USD 25.4 bn",
+      "tone": "high",
+      "bullets": [
+        "ACMA FY26: engine components and drive transmission & steering together account for 56% of imports and more than half of exports.",
+        "China supplied 36% of all component imports in FY26 (USD ~9 bn), up from 32% in FY25; Japan 11%, Germany 10%.",
+        "The mechanical import bill is falling — engine imports were USD 416 mn in FY26, down 39% from USD 683 mn in FY19 (BCG-ACMA via The Hindu BusinessLine, 2 September 2026).",
+        "What is not falling is the electronic and high-pressure content inside those same categories."
+      ]
+    },
+    {
+      "val": "20%",
+      "label": "Ethanol blending, achieved nationwide",
+      "sub": "E85/E100 flex-fuel rules notified Oct 2026",
+      "tone": "default",
+      "bullets": [
+        "Average blending reached ~19.2% in ethanol supply year 2024-25 and 20% in 2025-26 (November–June) — five years ahead of the original target (PIB, 23 July 2026).",
+        "MoRTH notified flex-fuel vehicle rules in October 2026 allowing vehicles certified as FFVs to run on up to E100; E85 is now a retail fuel for those vehicles only.",
+        "Material consequence: ARAI durability work found E20 may deteriorate rubber hoses, gaskets, seals and O-rings in E10-era vehicles, and one BS-VI turbocharged engine developed issues after 265 hours (Economic Times, 7 July 2026).",
+        "This is a component-replacement and elastomer-specification market, not only a fuel-policy story."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "bullets": [
+        "The mechanical ICE powertrain is one of India's strongest manufacturing stories: ~70%+ localised, export-competitive, and the reason engine-component imports fell 39% between FY19 and FY26.",
+        "The value has migrated out of the metal and into the electronics: fuel injection, engine control units, sensors and coated catalysts, where four global suppliers set price and timing.",
+        "Scope: India, all on-road ICE segments (2W, 3W, PV, CV), NSE/BSE universe, Phase 1 breadth-first. Off-highway, gensets and marine engines are adjacent and excluded."
+      ]
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Engine control units and automotive semiconductors — MCUs, MEMS sensors and injector driver ICs are 80–90% imported with 12–24 month requalification cycles. Years to close.",
+        "Platinum-group metals — 100% imported, palladium 40–55% of three-way-converter raw-material cost, and no domestic refining at scale. Structural.",
+        "High-pressure fuel injection — Bosch-anchored, with injector nozzles and common-rail pumps concentrated offshore. Months to years.",
+        "Automatic transmissions — AT, DCT and CVT are imported or licence-assembled; ACMA names automatic drivetrains as the precision gap. Years.",
+        "Test and certification capacity — BS-VII's PN10, on-board monitoring and conformity factor of 1.0 from 2030 will be validated on imported dynos and instrumentation. Regulatory bottleneck.",
+        "Skills — calibration engineers, metallurgists and die designers bind tighter than capital and cannot be bought quickly."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Fuel injection and engine management keeps the most profit per engine (19% of pool): Bosch ran a 15.2% PBT margin in Q2 FY26 on a business where the electronic content keeps rising.",
+        "Captive engine integration at OEMs is the largest single block (22%) but is buried inside vehicle P&L — not separately investable.",
+        "Castings, forgings and machined parts (14%) is the most localised pool and the one that actually earns export margin: SPR holds ~50% of a ₹6,364 cr piston and ring peer set, Craftsman earns 19% EBIT on powertrain machining.",
+        "Exhaust and after-treatment (11%) is half-Indian: assembly is domestic, coated substrates and all PGMs leak offshore — roughly half the pool leaves the country.",
+        "Sensors and electronics (8%) is the fastest-growing leak: OBD-II for two-wheelers from April 2025 lifted Bosch's 2W business 82% in one quarter, almost all of it imported silicon.",
+        "Aftermarket and PGM recovery (6%) is the one pool that grows even if new ICE sales stall — the installed fleet is over 250 million vehicles."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Value: USD 56.6 bn in FY25 to USD 98 bn by FY33, a 7.1% nominal CAGR (MarkNtel via Global Information, May 2025) [REPORTED-T3].",
+        "Volume: 34.9 million vehicles built in FY26, up 12.7% — 2W 26.89 mn, 4W 6.72 mn, 3W 1.30 mn (SIAM via Endurance Technologies, 14 May 2026) [REPORTED-T1].",
+        "Last year: component turnover ₹7.59 lakh cr, +12.7% in INR nominal; supply to OEMs +16.3% against ~12% vehicle production growth, so roughly 4 percentage points were mix and price, not units [CALCULATED from ACMA FY26].",
+        "Three-year: component industry grew 14% CAGR from FY20 to FY25, nearly doubling in five years (ACMA, 8 July 2025) [REPORTED-T1].",
+        "Conflict: components-only scope puts India at USD 18–22 bn for 2026 (IndexBox, May 2026) — a different boundary, not a contradiction; never averaged with the 56.6 bn figure.",
+        "Price versus physical: fuel injection is growing at 6.2% a year in value on flat-to-rising engine volumes, i.e. content growth per engine, not unit growth."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "BS-VII draft notifications of 13 October 2026: M1 from 1 April 2029, N1 from 1 April 2030, M2/M3/N2/N3 from 1 April 2031, Phase III uniformly by 1 April 2035. Industry has asked for 2032.",
+        "CAFE III, notified 29 September 2026, applies 1 April 2027 to 31 March 2032 — fleet average tightening from 3.996 to 3.3273 litres/100 km, with 3x super-credits for EVs and only 1.1x for flex-fuel.",
+        "PV diesel share fell to 16.73% in November 2026 from 18.34% a year earlier, while PV EV rose to 7.34% — the displacement is real and is running through the diesel-heavy nodes first.",
+        "PLI-Auto: ₹25,938 cr outlay, ₹6,771.64 cr disbursed to 25 November 2026 against ₹52,806 cr of reported investment; 9 Champion OEMs and 10 Component Champions hold DVA certificates.",
+        "E20 litigation and consumer confidence, plus the E85/E100 flex-fuel opening, will decide how fast fuel-system elastomers and injectors are re-specified."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Engine bearings — no listed Indian maker of main and big-end bearings at scale; Daido, Mahle and Federal-Mogul supply from offshore plants.",
+        "Turbochargers — the 67%-share leader, Turbo Energy, is unlisted; the only listed route is Sundaram Finance Holdings' 32% stake.",
+        "Catalyst chemistry — BASF Catalysts India, Johnson Matthey India and Umicore India are all unlisted; Sharda Motor is the listed integrator proxy.",
+        "Automatic transmissions — ZF, Aisin, Eaton and Allison supply India from offshore; no listed domestic AT/DCT maker.",
+        "Emission test instrumentation and dynos — AVL, Horiba and Meidensha are foreign and unlisted; ARAI and ICAT are government agencies."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[\"ICE powertrain — India<br/>₹3.1 lakh cr component pool · 34.9 mn vehicles FY26\"]:::root\n  A --> B[\"Captive engine plants at OEMs\"]\n  A --> C[\"Engine structure<br/>block, head, crankcase\"]\n  A --> D[\"Rotating assembly<br/>crank, rod, piston, ring\"]\n  A --> E[\"Valvetrain & timing\"]\n  A --> F[\"Fuel, air & induction\"]:::bn\n  A --> G[\"Engine management<br/>ECU, sensors, calibration\"]:::bn\n  A --> H[\"Lubrication & cooling\"]\n  A --> I[\"Exhaust & after-treatment\"]:::bn\n  A --> J[\"Transmission & driveline\"]:::bn\n  A --> K[\"Starting, ignition, electrical\"]\n  A --> L[\"Materials & specialty inputs\"]:::bn\n  A --> M[\"Machine tools & lines\"]:::bn\n  A --> N[\"Testing & homologation\"]:::bn\n  A --> O[\"Aftermarket & circularity\"]\n  C --> C1[\"Cylinder block & head\"]\n  C --> C2[\"Gaskets & seals\"]\n  D --> D1[\"Pistons, rings, pins\"]\n  D --> D2[\"Crankshaft & conrod\"]\n  D --> D3[\"Engine bearings\"]:::gap\n  E --> E1[\"Valves, seats, guides\"]\n  E --> E2[\"Camshafts\"]\n  E --> E3[\"Timing chain & VVT\"]:::gap\n  F --> F1[\"Fuel injection CRDi/GDI\"]:::bn\n  F --> F2[\"Turbocharger\"]\n  G --> G1[\"ECU hardware\"]:::bn\n  G --> G2[\"Sensors & actuators\"]:::bn\n  G --> G3[\"Calibration software\"]\n  I --> I1[\"Catalytic converter\"]:::bn\n  I --> I2[\"DPF & SCR\"]\n  I --> I3[\"Substrates\"]:::gap\n  I --> I4[\"PGM metals Pt/Pd/Rh\"]:::bn\n  J --> J1[\"Manual gearbox\"]\n  J --> J2[\"Automatic AT/DCT/CVT\"]:::bn\n  J --> J3[\"Clutch & friction\"]\n  J --> J4[\"Driveline & axle\"]\n  L --> L1[\"Alloy & special steels\"]\n  L --> L2[\"Aluminium alloys\"]\n  L --> L3[\"Elastomers & seals\"]:::bn\n  M --> M1[\"CNC machining & lines\"]:::bn\n  M --> M2[\"Assembly & hot-test\"]\n  M --> M3[\"Cutting tools & abrasives\"]\n  N --> N1[\"Emission labs ARAI/ICAT\"]\n  O --> O1[\"Spares & reman\"]\n  O --> O2[\"PGM recovery\"]:::bn\n  classDef root fill:#111827,stroke:#111827,color:#fff\n  classDef bn fill:#fee2e2,stroke:#b91c1c,color:#111\n  classDef gap fill:#f3f4f6,stroke:#9ca3af,color:#111,stroke-dasharray: 4 3",
+  "ladder": [
+    {
+      "tier": "Tier 4 — Raw material & mining",
+      "body": "Iron ore, coking coal, bauxite, copper concentrate and the alloying metals — plus the two inputs India does not mine or refine at all: **platinum-group metals and the specialty polymers inside sensors and seals.**",
+      "suppliers": "NMDC, Vedanta, Hindalco (bauxite), imported PGM from South Africa and Russia, imported fluoroelastomers"
+    },
+    {
+      "tier": "Tier 3 — Refining & specialty material",
+      "body": "Special and micro-alloyed steel, aluminium alloy ingot, grey and ductile iron, sintered powders, carbide, catalyst washcoat chemistry, coated ceramic substrates. **This is the layer where value leaks: catalyst coating and substrates are imported even when the converter is canned in India.**",
+      "suppliers": "JSW Steel, Kirloskar Ferrous, Hindalco, BASF Catalysts India, Johnson Matthey India, Umicore; substrates from Corning and NGK"
+    },
+    {
+      "tier": "Tier 2 — Component manufacture",
+      "body": "Pistons, rings, valves, camshafts, cranks, rods, gaskets, pumps, clutches, gears, sensors and ECUs. **The strongest Indian tier — concentrated, export-competitive and PLI-supported, but pricing to OEMs is annual and brutal.**",
+      "suppliers": "SPR Auto Technologies, Federal-Mogul Goetze, Sansera, Bharat Forge, Craftsman, Precision Camshafts, Rane (Madras), Endurance, Sharda Motor, Bosch, UCAL"
+    },
+    {
+      "tier": "Tier 1 — System integration",
+      "body": "Complete fuel and air systems, engine management, after-treatment systems, transmissions. **Where the technology moat and the pricing power actually sit — and where the Indian content is thinnest per rupee of value.**",
+      "suppliers": "Bosch, Denso, Continental-Vitesco, Astemo, Delphi-TVS, Turbo Energy (BorgWarner JV), Sharda Motor, Tata AutoComp-Katcon, Schaeffler"
+    },
+    {
+      "tier": "OEM — Engine and vehicle integration",
+      "body": "In-house engine machining and assembly, calibration ownership, and the homologation obligation that makes the OEM the party legally responsible for every component underneath.",
+      "suppliers": "Maruti Suzuki, Hyundai, Tata Motors, M&M, Ashok Leyland, Bajaj Auto, TVS Motor, Hero MotoCorp, Eicher-VECV"
+    },
+    {
+      "tier": "Distribution & aftermarket",
+      "body": "₹1.08 lakh cr aftermarket growing 9% on an installed fleet above 250 million vehicles; spares, rebuilds, remanufactured engines and turbos, and the spent-catalyst stream that currently leaves India for PGM recovery.",
+      "suppliers": "Bosch Mobility Aftermarket, Endurance aftermarket, OEM dealer networks, unorganised independents"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ice-powertrain",
+      "name": "ICE powertrain — India",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The complete spark-ignition and compression-ignition powertrain chain for on-road vehicles: engine structure, rotating assembly, valvetrain, fuel and air system, engine management, cooling and lubrication, exhaust after-treatment, transmission and driveline — plus the machine tools, materials, testing and aftermarket that support it.",
+      "importDep": "Mechanically ~70%+ localised; electronics, PGM catalysts and automatic transmissions carry the import load",
+      "concentration": "Fragmented at the base, oligopolistic at every system tier — 1,100+ ACMA members, but 2–4 players per critical component",
+      "companies": []
+    },
+    {
+      "id": "oem-captive",
+      "name": "Captive engine and transmission plants at OEMs",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "In-house engine machining, assembly and hot-test at the vehicle OEM — the largest single block of powertrain value, but buried inside the vehicle P&L and rarely separable.",
+      "importDep": "High domestic content in the casting and machining, imported content in the ECU and fuel system",
+      "concentration": "Oligopoly per segment: 2–5 OEMs hold most of each vehicle category",
+      "companies": [
+        {
+          "name": "Maruti Suzuki India",
+          "ticker": "NSE/BSE: MARUTI",
+          "exposure": "direct",
+          "metrics": "Largest PV engine maker by volume; ~2.35 mn units of vehicle capacity and in-house K-series and Z-series engine plants at Gurugram, Manesar and Hansalpur",
+          "evidence": "Maruti Suzuki Annual Integrated Report 2023-24; company engine-plant disclosures"
+        },
+        {
+          "name": "Hyundai Motor India",
+          "ticker": "NSE/BSE: HYUNDAI",
+          "exposure": "direct",
+          "metrics": "Talegaon engine plant commissioned 16 June 2025 with 150,000 engines/yr installed capacity alongside 824,000 units of Chennai vehicle capacity",
+          "evidence": "HMIL exchange filing, 16 June 2025; HMIL Annual Report 2024-25"
+        },
+        {
+          "name": "Mahindra & Mahindra",
+          "ticker": "NSE/BSE: M&M",
+          "exposure": "direct",
+          "metrics": "In-house mStallion/mHawk engine families across PV, SUV and tractor; engine plants at Chakan, Igatpuri and Haridwar",
+          "evidence": "M&M annual report disclosures; SIAM FY26 volume data"
+        },
+        {
+          "name": "Tata Motors (commercial vehicles)",
+          "ticker": "NSE/BSE: TATAMOTORS",
+          "exposure": "direct",
+          "metrics": "In-house Cummins-partnered and Tata-designed engine families for CV and PV; post-demerger entity carries the CV powertrain",
+          "evidence": "Tata Motors FY26 results coverage; company demerger disclosures"
+        },
+        {
+          "name": "Ashok Leyland",
+          "ticker": "NSE/BSE: ASHOKLEY",
+          "exposure": "direct",
+          "metrics": "In-house H-series and Neptune engine platform, including the first India-made hydrogen ICE pilot vehicles",
+          "evidence": "Ashok Leyland FY26 results coverage; Bosch Q2 FY26 call on hydrogen ICE pilots"
+        },
+        {
+          "name": "Bajaj Auto",
+          "ticker": "NSE/BSE: BAJAJ-AUTO",
+          "exposure": "direct",
+          "metrics": "Largest 2W engine producer by unit volume after Hero; in-house engine and gearbox plants at Chakan, Waluj, Pantnagar",
+          "evidence": "Bajaj Auto Annual Report 2025-26"
+        },
+        {
+          "name": "TVS Motor Company",
+          "ticker": "NSE/BSE: TVSMOTOR",
+          "exposure": "direct",
+          "metrics": "In-house engine, crankcase and cylinder-head machining; Bosch supplies the lambda sensor realised at Bosch's Bidadi plant for the Ntorq 150",
+          "evidence": "Bosch Ltd Q2 FY26 earnings call, 11 November 2025"
+        },
+        {
+          "name": "Hero MotoCorp",
+          "ticker": "NSE/BSE: HEROMOTOCO",
+          "exposure": "direct",
+          "metrics": "Largest 2W maker by volume; in-house engine plants, and flex-fuel Splendor+ and HF Deluxe variants launched June 2026 for E20–E85",
+          "evidence": "ORF E20 transition paper, 7 December 2026; Hero MotoCorp disclosures"
+        },
+        {
+          "name": "Eicher Motors (VE Commercial Vehicles)",
+          "ticker": "NSE/BSE: EICHERMOT",
+          "exposure": "direct",
+          "metrics": "CV powertrain through the VECV JV with Volvo — engines, gearboxes and rear axles assembled in Pithampur",
+          "evidence": "Eicher Motors annual report disclosures"
+        }
+      ]
+    },
+    {
+      "id": "engine-core",
+      "name": "Engine structure — block, head, crankcase, liners",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The cast and machined skeleton of the engine: cylinder block, cylinder head, crankcase, liners, bearing caps and the gaskets that seal them. Sets the machining content and the metallurgy of the whole powertrain.",
+      "importDep": "Low — grey and ductile iron castings and aluminium die castings are made in India at scale",
+      "concentration": "Fragmented foundry base with a concentrated machining tier on top",
+      "companies": [
+        {
+          "name": "Craftsman Automation",
+          "ticker": "NSE/BSE: CRAFTSMAN",
+          "exposure": "direct",
+          "metrics": "Powertrain segment ₹2,179 cr consolidated in FY26 (27% of ₹8,069 cr), EBIT ₹361 cr; cylinder blocks and heads for M&HCV, tractor and off-highway; 35+ years of block and head machining; conventional powertrain utilisation 65–70%",
+          "evidence": "Craftsman Automation FY26 annual report and Q4 FY26 presentation, May 2026"
+        },
+        {
+          "name": "Kirloskar Ferrous Industries",
+          "ticker": "NSE/BSE: KIRLFER",
+          "exposure": "direct",
+          "metrics": "Largest independent grey-iron foundry base in India; pig iron and machined castings for engine and auto applications",
+          "evidence": "Kirloskar Ferrous FY26 results disclosures"
+        },
+        {
+          "name": "Rico Auto Industries",
+          "ticker": "NSE/BSE: RICOAUTO",
+          "exposure": "indirect",
+          "metrics": "Aluminium and ferrous die castings plus machining for engine and transmission housings; also supplies Maruti and Hero ecosystems",
+          "evidence": "Rico Auto FY26 results disclosures"
+        },
+        {
+          "name": "Nelcast",
+          "ticker": "NSE/BSE: NELCAST",
+          "exposure": "indirect",
+          "metrics": "Ductile and grey iron castings for CV and tractor applications, including hub and housing families",
+          "evidence": "Nelcast FY26 results disclosures"
+        },
+        {
+          "name": "Alicon Castalloy",
+          "ticker": "NSE/BSE: ALICON",
+          "exposure": "indirect",
+          "metrics": "Aluminium die casting with machining; engine and driveline housings among its auto portfolio",
+          "evidence": "Alicon Castalloy FY26 disclosures"
+        },
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "conglomerate",
+          "metrics": "Aluminium die casting is 46.6% of consolidated FY26 income (₹14,720 cr); the largest 2W aluminium die caster in India, including crankcases",
+          "evidence": "Endurance Technologies Q4 FY26 presentation, 14 May 2026"
+        }
+      ]
+    },
+    {
+      "id": "rotating-assembly",
+      "name": "Rotating and reciprocating assembly",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Crankshaft, connecting rods, pistons, rings, pins, flywheel and main/big-end bearings — the parts that convert combustion pressure into torque and the most precisely toleranced hardware in the engine.",
+      "importDep": "Low to moderate — pistons, rings, cranks and rods are domestic and exported; engine bearings are largely imported",
+      "concentration": "Oligopoly — the top two hold roughly three-quarters of the organised piston and ring market",
+      "companies": [
+        {
+          "name": "SPR Auto Technologies (formerly Shriram Pistons & Rings)",
+          "ticker": "NSE/BSE: SHRIPISTON",
+          "exposure": "direct",
+          "metrics": "~50% revenue market share of the ₹6,364 cr piston and ring peer set in FY25; ~40–45% of the organised piston market and over 90% of CNG pistons; FY25 revenue ₹3,180 cr; market cap ₹19,914 cr on 11 December 2026",
+          "evidence": "Emkay research note, 1 March 2026; NSE circular on the name change, 24 June 2026; moneycontrol market-cap table, 11 December 2026"
+        },
+        {
+          "name": "Federal-Mogul Goetze (India)",
+          "ticker": "NSE/BSE: FMGOETZE",
+          "exposure": "direct",
+          "metrics": "Second-largest piston and ring maker with ~28% revenue share in FY25; FY25 revenue ₹1,800 cr; 74.98% held by the Federal-Mogul/Tenneco group (Apollo-managed); market cap ₹2,664 cr",
+          "evidence": "CARE Ratings rationale, March 2024; Emkay peer table, March 2026"
+        },
+        {
+          "name": "Menon Pistons",
+          "ticker": "NSE/BSE: MENNPIS",
+          "exposure": "direct",
+          "metrics": "Small-cap piston specialist; FY25 revenue ₹212 cr, ~3% of the organised peer set",
+          "evidence": "Emkay peer table, March 2026; moneycontrol listing details"
+        }
+      ]
+    },
+    {
+      "id": "valvetrain",
+      "name": "Valvetrain and timing drive",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Camshafts, valves, springs, tappets, rockers, timing chain or belt and variable valve timing hardware — the subsystem that decides breathing, emissions and fuel economy, and the one BS-VII and CAFE III push hardest.",
+      "importDep": "Moderate — valves and camshafts are domestic; VVT phasers and timing chains are largely imported or licensed",
+      "concentration": "Oligopoly in valves and camshafts; single-source in VVT phasers",
+      "companies": [
+        {
+          "name": "Rane (Madras)",
+          "ticker": "NSE/BSE: RML",
+          "exposure": "direct",
+          "metrics": "Carries the engine-valve business after Rane Engine Valve merged into it with effect from 7 April 2025; FY26 standalone revenue ₹3,817 cr, up 13.45%, PAT ₹111 cr",
+          "evidence": "Rane (Madras) Annual Report 2025-26"
+        },
+        {
+          "name": "SPR Auto Technologies",
+          "ticker": "NSE/BSE: SHRIPISTON",
+          "exposure": "direct",
+          "metrics": "Engine valves are part of a portfolio spanning pistons, rings, pins and valves across all vehicle classes",
+          "evidence": "Emkay research note, 1 March 2026"
+        },
+        {
+          "name": "Shivam Autotech",
+          "ticker": "NSE/BSE: SHIVAMAUTO",
+          "exposure": "indirect",
+          "metrics": "Transmission and engine-train parts including valve-train and gear families",
+          "evidence": "Shivam Autotech FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "fuel-air",
+      "name": "Fuel, air and induction system",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Fuel tank and lines, low- and high-pressure pumps, injectors, rail, throttle body, air filter and turbocharger — where the powertrain's highest value per kilogram sits and where Indian localisation is thinnest relative to value.",
+      "importDep": "High in the high-pressure and electronic parts; low in tanks, lines and filters",
+      "concentration": "Global oligopoly — Bosch, Denso, Continental-Vitesco and BorgWarner-derived players dominate the system level",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "The anchor of Indian engine management: Q2 FY26 revenue ₹4,795 cr (+9.1%), PBT ₹730 cr at 15.2% of revenue, Power Solutions up 9.5% on diesel components for PV and off-highway; historically ~80% share of the engine-management system market",
+          "evidence": "Bosch Ltd Q2 FY26 results and investor presentation, 11 November 2025; ET Auto on EMS share, 2016"
+        },
+        {
+          "name": "UCAL",
+          "ticker": "NSE/BSE: UCAL",
+          "exposure": "direct",
+          "metrics": "Two-wheeler and small-engine fuel-injection systems, throttle bodies and ECUs for BS-VI; FY26 standalone revenue ₹616.6 cr (+5.8%) but a consolidated loss of ₹33.3 cr after a ₹15.2 cr dilution loss",
+          "evidence": "UCAL audited FY26 results, 27 May 2026"
+        },
+        {
+          "name": "Pricol",
+          "ticker": "NSE/BSE: PRICOLLTD",
+          "exposure": "indirect",
+          "metrics": "Driver information, sensors and precision engineered parts with a growing powertrain-adjacent electronics portfolio",
+          "evidence": "Pricol FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "engine-ems",
+      "name": "Engine management — ECU, sensors, software",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The engine control unit and its calibration: reads lambda, MAP, knock and crank position, drives injection and ignition timing, runs OBD-II diagnostics. The node that turns a mechanical engine into a compliant one.",
+      "importDep": "High — ECU assembly is partly localised, but the MCUs, MEMS sensors and injector driver chips inside are imported",
+      "concentration": "Near-monopoly at system level in India; fragmented at the sensor and actuator part level",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Engine management systems and ECUs; the 2W business grew 81.8% in Q2 FY26 on exhaust-gas-sensor ramp for OBD-II",
+          "evidence": "Bosch Ltd Q2 FY26 results, 11 November 2025"
+        },
+        {
+          "name": "Minda Corporation",
+          "ticker": "NSE/BSE: MINDACORP",
+          "exposure": "indirect",
+          "metrics": "Electronics and mechatronics portfolio spanning sensors, actuators and vehicle control hardware; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        },
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "indirect",
+          "metrics": "Sensors and actuators through technology JVs with global partners; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        }
+      ]
+    },
+    {
+      "id": "lube-cooling",
+      "name": "Lubrication and engine cooling",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Oil pump, filter, cooler, water pump, radiator, thermostat and hoses — the thermal envelope that decides whether the engine survives Indian ambient and duty cycles, and the node where E20 and higher thermal loads bite.",
+      "importDep": "Low — radiators, pumps and filters are made in India, including for export",
+      "concentration": "Fragmented to oligopoly depending on part",
+      "companies": [
+        {
+          "name": "Banco Products (India)",
+          "ticker": "NSE/BSE: BANCOINDIA",
+          "exposure": "direct",
+          "metrics": "Radiators, oil coolers, and engine cooling and sealing systems for CV, PV, tractor and industrial engines, with a substantial export business",
+          "evidence": "Banco Products FY26 disclosures"
+        },
+        {
+          "name": "Castrol India",
+          "ticker": "NSE/BSE: CASTROLIND",
+          "exposure": "direct",
+          "metrics": "Largest branded finished-lubricant marketer in India with a deep ICE and aftermarket franchise",
+          "evidence": "Castrol India FY26 disclosures"
+        },
+        {
+          "name": "Gulf Oil Lubricants India",
+          "ticker": "NSE/BSE: GULFOILLUB",
+          "exposure": "direct",
+          "metrics": "Finished lubricants across automotive and industrial segments with a growing EV-fluid portfolio",
+          "evidence": "Gulf Oil Lubricants FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "aftertreatment",
+      "name": "Exhaust and emission after-treatment",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Exhaust manifold, catalytic converter, diesel particulate filter, selective catalytic reduction with urea dosing, and the muffler — the system that carries BS-VI compliance today and BS-VII's on-board monitoring from 2029.",
+      "importDep": "High in value — converter assembly is Indian, but coated substrates and 100% of the platinum-group metals are imported",
+      "concentration": "Oligopoly in catalyst chemistry globally; concentrated in India at the integrator tier",
+      "companies": [
+        {
+          "name": "Sharda Motor Industries",
+          "ticker": "NSE/BSE: SHARDAMOTR",
+          "exposure": "direct",
+          "metrics": "Emission business was 88% of FY26 revenue of ₹3,397 cr (+20%); CV emissions 44% and PV emissions 43% of revenue; EBITDA ₹419 cr at 12.3%; BS-VII readiness work already begun",
+          "evidence": "Sharda Motor FY26 results and earnings call, 22 May 2026; Annual Report 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "transmission",
+      "name": "Transmission and driveline",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Clutch, gearbox, driveshaft, differential and axle — the second-largest block of powertrain value after the engine, and the node where India's gap is widest: manuals are domestic, automatics are not.",
+      "importDep": "Manual gearboxes and 2W clutches are largely domestic; AT, DCT and CVT units are imported or licence-assembled",
+      "concentration": "Fragmented in gears and shafts, oligopoly in clutches and driveline",
+      "companies": [
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Transmission was 4.6% of consolidated FY26 income; assist-and-slip clutch technology from Italian subsidiary Adler is now supplied to Royal Enfield and Kawasaki, with Bajaj SOP expected in FY27",
+          "evidence": "Endurance Technologies Q4 FY26 results and Q1 FY27 call, May–August 2026"
+        },
+        {
+          "name": "Hi-Tech Gears",
+          "ticker": "NSE/BSE: HITECHGEAR",
+          "exposure": "direct",
+          "metrics": "Gears, shafts and assemblies for transmissions and engines; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        },
+        {
+          "name": "Bharat Gears",
+          "ticker": "NSE/BSE: BHARATGEAR",
+          "exposure": "direct",
+          "metrics": "Automotive gears and gearboxes for CV and tractor applications",
+          "evidence": "Bharat Gears FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "starting-electrical",
+      "name": "Starting, ignition and electrical",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Starter motor, alternator, battery, spark plugs, glow plugs and ignition coils — low value per unit but a hard failure point, and the node that quietly grows with every additional emission sensor.",
+      "importDep": "Low to moderate — starters and alternators are domestic; spark plugs are dominated by imported technology",
+      "concentration": "Oligopoly in spark plugs and starters",
+      "companies": [
+        {
+          "name": "Lucas-TVS",
+          "ticker": "NSE/BSE: LUCAS-TVS",
+          "exposure": "direct",
+          "metrics": "Starters, alternators and electric motors for 2W, PV and CV; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        },
+        {
+          "name": "Exide Industries",
+          "ticker": "NSE/BSE: EXIDEIND",
+          "exposure": "direct",
+          "metrics": "Largest lead-acid battery maker in India across automotive and industrial segments",
+          "evidence": "Exide Industries FY26 disclosures"
+        },
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "ticker": "NSE/BSE: ARE&M",
+          "exposure": "direct",
+          "metrics": "Second-largest lead-acid franchise, with automotive OEM and aftermarket exposure",
+          "evidence": "Amara Raja FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "materials",
+      "name": "Materials and specialty inputs",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Alloy and special steels, aluminium alloys, copper and enamelled wire, platinum-group metals, rare earths in sensors, elastomers, engine oil, coolants, machining fluids and industrial gases — the input layer where a single offshore material can gate the whole chain.",
+      "importDep": "Very high in PGM and specialty electronics materials; low in steel, aluminium and castings",
+      "concentration": "Global oligopoly in PGM refining and specialty alloys",
+      "companies": [
+        {
+          "name": "JSW Steel",
+          "ticker": "NSE/BSE: JSWSTEEL",
+          "exposure": "supplier",
+          "metrics": "Supplies automotive-grade flat and long products into the forging and component chain",
+          "evidence": "JSW Steel FY26 disclosures"
+        },
+        {
+          "name": "Hindalco Industries",
+          "ticker": "NSE/BSE: HINDALCO",
+          "exposure": "supplier",
+          "metrics": "Primary aluminium and downstream auto-grade products into the casting chain",
+          "evidence": "Hindalco FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "mfg-equipment",
+      "name": "Manufacturing process and machine tools",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Foundry and forging lines, CNC machining centres and transfer lines for blocks and heads, grinding, honing, assembly and hot-test lines, and the cutting tools and fixtures that run them — the node that actually gates capacity additions.",
+      "importDep": "High — turnkey engine machining and assembly lines come from Grob, Heller, Makino and DMG Mori; Indian builders supply SPMs, conveyors, leak testers and fixtures",
+      "concentration": "Global oligopoly in turnkey engine lines; fragmented in Indian SPM and automation",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "direct",
+          "metrics": "India's largest listed CNC machine-tool builder; machining centres for automotive and aerospace applications",
+          "evidence": "Jyoti CNC FY26 disclosures"
+        },
+        {
+          "name": "Kennametal India",
+          "ticker": "NSE/BSE: KENNAMET",
+          "exposure": "supplier",
+          "metrics": "Cutting tools and wear parts consumed by engine machining lines",
+          "evidence": "Kennametal India FY26 disclosures"
+        },
+        {
+          "name": "Grindwell Norton",
+          "ticker": "NSE/BSE: GRINDWELL",
+          "exposure": "direct",
+          "metrics": "Abrasives, ceramics and plastics for automotive machining and finishing",
+          "evidence": "Grindwell Norton FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Testing, homologation and certification",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Emission and OBD certification at ARAI and ICAT, durability and hot-test benches, RDE and PN measurement, and the CAFE fleet accounting that decides what an OEM may sell.",
+      "importDep": "Moderate — test agencies are Indian and sovereign; much of the instrumentation is imported",
+      "concentration": "Regulated gatekeeping rather than a competitive market",
+      "companies": []
+    },
+    {
+      "id": "software",
+      "name": "Engineering software, calibration and diagnostics",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Calibration and engine simulation, CAD/CAE, MES and plant digitalisation, diagnostics and OTA update infrastructure — where an increasing share of engineering hours sits, and where India exports capability rather than parts.",
+      "importDep": "Low in delivered engineering service; high in the underlying tool licences",
+      "concentration": "Fragmented services market with global tool monopolies underneath",
+      "companies": [
+        {
+          "name": "KPIT Technologies",
+          "ticker": "NSE/BSE: KPITTECH",
+          "exposure": "direct",
+          "metrics": "Powertrain electrification and conventional powertrain software engineering for global OEMs, delivered largely from India",
+          "evidence": "KPIT Technologies FY26 disclosures"
+        },
+        {
+          "name": "Tata Elxsi",
+          "ticker": "NSE/BSE: TATAELXSI",
+          "exposure": "indirect",
+          "metrics": "Automotive embedded and powertrain engineering services",
+          "evidence": "Tata Elxsi FY26 disclosures"
+        },
+        {
+          "name": "L&T Technology Services",
+          "ticker": "NSE/BSE: LTTS",
+          "exposure": "indirect",
+          "metrics": "Powertrain and emission-compliance engineering for global and Indian OEMs",
+          "evidence": "LTTS FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "aftermarket",
+      "name": "Aftermarket, remanufacturing and circularity",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Spares, rebuilds, remanufactured engines and turbos, spent-catalyst collection and platinum-group-metal recovery, aluminium and ferrous scrap — the ₹1.08 lakh crore pool that grows with the installed fleet rather than with new sales.",
+      "importDep": "Moderate — parts are domestic, but PGM recovery happens offshore",
+      "concentration": "Fragmented and largely informal in service; concentrated in organised aftermarket brands",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Mobility Aftermarket is a disclosed reporting line; diesel and filter systems led its FY26 growth",
+          "evidence": "Bosch Ltd Q2 FY26 results, 11 November 2025"
+        },
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Aftermarket is 5.4% of standalone FY26 income, concentrated in transmission and braking parts",
+          "evidence": "Endurance Technologies Q4 FY26 presentation, 14 May 2026"
+        }
+      ]
+    },
+    {
+      "id": "cylinder-block-head",
+      "name": "Cylinder block and cylinder head",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The two largest machined castings in the engine; the block carries the crank bore and liners, the head carries the valves, ports and cam bearings.",
+      "importDep": "Low — cast and machined in India for domestic and export programmes",
+      "concentration": "Oligopoly in machining, fragmented in casting",
+      "companies": [
+        {
+          "name": "Craftsman Automation",
+          "ticker": "NSE/BSE: CRAFTSMAN",
+          "exposure": "direct",
+          "metrics": "Cylinder block and head machining is the core of its ₹2,179 cr powertrain segment; import-substitution supplier to CV, tractor and off-highway OEMs",
+          "evidence": "Craftsman Automation FY26 annual report, May 2026"
+        }
+      ]
+    },
+    {
+      "id": "gaskets-seals",
+      "name": "Gaskets, seals and O-rings",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Head gaskets, cover gaskets and the elastomer seals that keep oil, coolant and now ethanol-blend fuel where they belong.",
+      "importDep": "Low to moderate — Indian gasket makers are established; high-performance elastomer compounds are imported",
+      "concentration": "Fragmented to oligopoly",
+      "companies": [
+        {
+          "name": "Talbros Automotive Components",
+          "ticker": "NSE/BSE: TALBROAUTO",
+          "exposure": "direct",
+          "metrics": "Gaskets and sealing systems for engine and driveline applications across PV, CV and 2W",
+          "evidence": "Talbros Automotive FY26 disclosures"
+        },
+        {
+          "name": "Federal-Mogul Goetze (India)",
+          "ticker": "NSE/BSE: FMGOETZE",
+          "exposure": "indirect",
+          "metrics": "Sealing and engine-hardware portfolio alongside pistons and rings",
+          "evidence": "CARE Ratings rationale, March 2024"
+        }
+      ]
+    },
+    {
+      "id": "pistons-rings",
+      "name": "Pistons, piston rings and pins",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The highest-volume precision parts in the engine and the node where Indian manufacturing is most globally competitive. CNG and ethanol duty cycles raise the metallurgical bar.",
+      "importDep": "Low — domestic, and a net export category",
+      "concentration": "Oligopoly — SPR ~50% revenue share, Federal-Mogul Goetze ~28% of the ₹6,364 cr organised peer set in FY25",
+      "companies": [
+        {
+          "name": "SPR Auto Technologies (formerly Shriram Pistons & Rings)",
+          "ticker": "NSE/BSE: SHRIPISTON",
+          "exposure": "direct",
+          "metrics": "~50% revenue market share of the ₹6,364 cr piston and ring peer set in FY25; ~40–45% of the organised piston market and over 90% of CNG pistons; FY25 revenue ₹3,180 cr; market cap ₹19,914 cr on 11 December 2026",
+          "evidence": "Emkay research note, 1 March 2026; NSE circular on the name change, 24 June 2026; moneycontrol market-cap table, 11 December 2026"
+        },
+        {
+          "name": "Federal-Mogul Goetze (India)",
+          "ticker": "NSE/BSE: FMGOETZE",
+          "exposure": "direct",
+          "metrics": "Second-largest piston and ring maker with ~28% revenue share in FY25; FY25 revenue ₹1,800 cr; 74.98% held by the Federal-Mogul/Tenneco group (Apollo-managed); market cap ₹2,664 cr",
+          "evidence": "CARE Ratings rationale, March 2024; Emkay peer table, March 2026"
+        },
+        {
+          "name": "Menon Pistons",
+          "ticker": "NSE/BSE: MENNPIS",
+          "exposure": "direct",
+          "metrics": "Small-cap piston specialist; FY25 revenue ₹212 cr, ~3% of the organised peer set",
+          "evidence": "Emkay peer table, March 2026; moneycontrol listing details"
+        },
+        {
+          "name": "Samkrg Pistons & Rings",
+          "ticker": "BSE: 520075",
+          "exposure": "direct",
+          "metrics": "BSE-only piston and ring maker; FY25 revenue ₹244 cr, ~4% of the peer set",
+          "evidence": "Emkay peer table, March 2026; BSE scrip listing"
+        },
+        {
+          "name": "IP Rings",
+          "ticker": "NSE/BSE: IPRINGS",
+          "exposure": "direct",
+          "metrics": "Ring specialist with ~5% revenue share; FY25 revenue ₹303 cr, EBIT share under 1%",
+          "evidence": "Emkay peer table, March 2026"
+        }
+      ]
+    },
+    {
+      "id": "crankshaft-conrod",
+      "name": "Crankshaft, connecting rod and flywheel",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The forged and machined load path of the engine; tolerance and metallurgy here decide noise, durability and the engine's rev limit.",
+      "importDep": "Low — Indian forgers are globally competitive and export to global OEMs",
+      "concentration": "Oligopoly — a handful of forgers hold the domestic programmes",
+      "companies": [
+        {
+          "name": "Bharat Forge",
+          "ticker": "NSE/BSE: BHARATFORG",
+          "exposure": "direct",
+          "metrics": "Crankshafts and connecting rods for PV, CV and industrial engines; among the largest forging capacities in the world and a PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026; Bharat Forge FY26 disclosures"
+        },
+        {
+          "name": "Sansera Engineering",
+          "ticker": "NSE/BSE: SANSERA",
+          "exposure": "direct",
+          "metrics": "Connecting rods, rocker arms, crankshafts and gear-shifter forks; Auto-ICE was 70.1% of FY26 revenue of ₹3,498 cr, EBITDA margin 18.1%",
+          "evidence": "Sansera Engineering Q4/FY26 results, 21 May 2026"
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "ticker": "NSE/BSE: RKFORGE",
+          "exposure": "indirect",
+          "metrics": "Forged and machined components including crankshaft and driveline families",
+          "evidence": "Ramkrishna Forgings FY26 disclosures"
+        },
+        {
+          "name": "Happy Forgings",
+          "ticker": "NSE/BSE: HAPPYFORGE",
+          "exposure": "indirect",
+          "metrics": "Forged and machined crankshafts and driveline parts for CV, tractor and industrial applications",
+          "evidence": "Happy Forgings FY26 disclosures"
+        },
+        {
+          "name": "MM Forgings",
+          "ticker": "NSE/BSE: MMFL",
+          "exposure": "indirect",
+          "metrics": "Forged crankshafts, connecting rods and driveline parts with a substantial export book",
+          "evidence": "MM Forgings FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "engine-bearings",
+      "name": "Engine bearings (main, big-end, bushings)",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Trimetal and bimetal bearings that carry the crank and rod loads; a small-value part with a high failure consequence.",
+      "importDep": "High — domestic bearing manufacture for engines is thin; Daido, Mahle and Federal-Mogul supply from offshore plants",
+      "concentration": "Global oligopoly",
+      "companies": []
+    },
+    {
+      "id": "engine-valves",
+      "name": "Engine valves, seats and guides",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Intake and exhaust valves, seat inserts and guides — the parts that failed a thermomechanical test on E20 in ARAI's durability programme, and the ones BS-VII thermal loads stress hardest.",
+      "importDep": "Low to moderate — Indian valve makers supply domestic and export programmes",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Rane (Madras)",
+          "ticker": "NSE/BSE: RML",
+          "exposure": "direct",
+          "metrics": "Carries the engine-valve business after Rane Engine Valve merged into it with effect from 7 April 2025; FY26 standalone revenue ₹3,817 cr, up 13.45%, PAT ₹111 cr",
+          "evidence": "Rane (Madras) Annual Report 2025-26"
+        },
+        {
+          "name": "SPR Auto Technologies",
+          "ticker": "NSE/BSE: SHRIPISTON",
+          "exposure": "direct",
+          "metrics": "Engine valves are part of a portfolio spanning pistons, rings, pins and valves across all vehicle classes",
+          "evidence": "Emkay research note, 1 March 2026"
+        },
+        {
+          "name": "Shivam Autotech",
+          "ticker": "NSE/BSE: SHIVAMAUTO",
+          "exposure": "indirect",
+          "metrics": "Transmission and engine-train parts including valve-train and gear families",
+          "evidence": "Shivam Autotech FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "camshafts",
+      "name": "Camshafts",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Chilled-cast-iron or assembled camshafts that time valve events; a precision grinding-intensive part and a quiet Indian export success.",
+      "importDep": "Low — India is a net exporter of camshafts",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Precision Camshafts",
+          "ticker": "NSE/BSE: PRECAM",
+          "exposure": "direct",
+          "metrics": "Dedicated camshaft maker; FY26 standalone revenue ₹577.5 cr, down 5.6%, with a ₹49 cr impairment on the liquidated German subsidiary MFT; consolidated revenue ₹822 cr",
+          "evidence": "Precision Camshafts FY26 directors' report, July 2026"
+        },
+        {
+          "name": "Craftsman Automation",
+          "ticker": "NSE/BSE: CRAFTSMAN",
+          "exposure": "direct",
+          "metrics": "Camshafts are listed in its powertrain product portfolio alongside blocks, heads and bearing caps",
+          "evidence": "Craftsman Automation Q4 FY26 presentation, May 2026"
+        }
+      ]
+    },
+    {
+      "id": "timing-drive",
+      "name": "Timing chain, belt and tensioners",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Chain or belt drives with tensioners and guides that keep valve timing true for the engine's life.",
+      "importDep": "High — largely supplied by global specialists from offshore plants",
+      "concentration": "Global oligopoly (Tsubaki, Gates, Continental, BorgWarner)",
+      "companies": []
+    },
+    {
+      "id": "fuel-injection",
+      "name": "Fuel injection — CRDi, GDI, PFI and 2W FI",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Pumps, rails, injectors and the electronic control of injection pressure and timing. The single highest-value-per-kilogram node in the powertrain and the one with the deepest technology moat.",
+      "importDep": "High in the high-pressure hardware and electronics — the India fuel-injection market is USD 2.48 bn in 2025 and 88% of it is high-pressure or electronic",
+      "concentration": "Near-monopoly at system level; Bosch is the anchor, with Denso, Astemo, Delphi-TVS and Continental-Vitesco behind it",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "The anchor of Indian engine management: Q2 FY26 revenue ₹4,795 cr (+9.1%), PBT ₹730 cr at 15.2% of revenue, Power Solutions up 9.5% on diesel components for PV and off-highway; historically ~80% share of the engine-management system market",
+          "evidence": "Bosch Ltd Q2 FY26 results and investor presentation, 11 November 2025; ET Auto on EMS share, 2016"
+        },
+        {
+          "name": "UCAL",
+          "ticker": "NSE/BSE: UCAL",
+          "exposure": "direct",
+          "metrics": "Two-wheeler and small-engine fuel-injection systems, throttle bodies and ECUs for BS-VI; FY26 standalone revenue ₹616.6 cr (+5.8%) but a consolidated loss of ₹33.3 cr after a ₹15.2 cr dilution loss",
+          "evidence": "UCAL audited FY26 results, 27 May 2026"
+        },
+        {
+          "name": "Pricol",
+          "ticker": "NSE/BSE: PRICOLLTD",
+          "exposure": "indirect",
+          "metrics": "Driver information, sensors and precision engineered parts with a growing powertrain-adjacent electronics portfolio",
+          "evidence": "Pricol FY26 disclosures"
+        },
+        {
+          "name": "Bosch (Mobility Aftermarket)",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Diesel and filter systems drive the aftermarket line — FY26 Q2 Mobility Aftermarket grew 3.7%",
+          "evidence": "Bosch Ltd Q2 FY26 results, 11 November 2025"
+        }
+      ]
+    },
+    {
+      "id": "turbocharger",
+      "name": "Turbochargers",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Exhaust-driven forced induction that lets a smaller engine meet both fuel-economy and emission targets — and the single most concentrated node in the Indian powertrain.",
+      "importDep": "Moderate — assembled in India with substantial localisation, but the core rotating group and the technology licence sit with the foreign partner",
+      "concentration": "Near-monopoly — one JV holds ~67% of the Indian market",
+      "companies": [
+        {
+          "name": "Sundaram Finance Holdings",
+          "ticker": "NSE/BSE: SUNDARMHLD",
+          "exposure": "conglomerate",
+          "metrics": "Holds 32% of Turbo Energy Pvt Ltd, the ~67%-share Indian turbocharger leader with ₹2,956 cr FY25 revenue, ₹273 cr PAT, 19% ROCE and 1.8 mn units/yr capacity — the only listed route to the node",
+          "evidence": "Turbo Energy FY25 financials in TSF Investments/Sundaram Finance Holdings FY25 performance highlights, July 2025; Motorindia interview, 1 September 2025"
+        }
+      ]
+    },
+    {
+      "id": "air-intake-filtration",
+      "name": "Air intake and filtration",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Air boxes, filter elements and intake ducts; consumable-like replacement demand with the aftermarket.",
+      "importDep": "Low — domestic filter manufacture is well established",
+      "concentration": "Fragmented",
+      "companies": []
+    },
+    {
+      "id": "ecu-hardware",
+      "name": "Engine control unit hardware",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The ECU board, housing and connectors; assembly and SMT are increasingly Indian, while the MCUs, driver ICs and MEMS devices inside are imported.",
+      "importDep": "High in content — ACMA-Grant Thornton puts the thin-wall ECU casing alone at 20–25% of engine-control-unit value, and most casings are imported",
+      "concentration": "Oligopoly at system level, fragmented at board-assembly level",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Engine management systems and ECUs; the 2W business grew 81.8% in Q2 FY26 on exhaust-gas-sensor ramp for OBD-II",
+          "evidence": "Bosch Ltd Q2 FY26 results, 11 November 2025"
+        },
+        {
+          "name": "Minda Corporation",
+          "ticker": "NSE/BSE: MINDACORP",
+          "exposure": "indirect",
+          "metrics": "Electronics and mechatronics portfolio spanning sensors, actuators and vehicle control hardware; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        },
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "indirect",
+          "metrics": "Sensors and actuators through technology JVs with global partners; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        }
+      ]
+    },
+    {
+      "id": "sensors-actuators",
+      "name": "Engine sensors and actuators",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Lambda (O2), MAP, knock, crank and cam position sensors, EGR and throttle actuators — the parts that made OBD-II for two-wheelers a revenue event rather than a cost.",
+      "importDep": "High — emission-control sensors and specialised ECUs are named by SIAM/ACMA as leading import items even where ECU assembly is localised",
+      "concentration": "Oligopoly — Bosch, Denso/NTK, Continental and Sensata dominate; Indian players are in assembly and non-critical sensors",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Exhaust-gas sensors drove an 81.8% jump in the two-wheeler business in Q2 FY26 after OBD-II became mandatory for 2W from 1 April 2025; the TVS Ntorq 150 lambda sensor is realised at Bosch's Bidadi plant",
+          "evidence": "Bosch Ltd Q2 FY26 results and earnings call, 11 November 2025"
+        },
+        {
+          "name": "Pricol",
+          "ticker": "NSE/BSE: PRICOLLTD",
+          "exposure": "direct",
+          "metrics": "Sensors and driver-information systems; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        },
+        {
+          "name": "Varroc Engineering",
+          "ticker": "NSE/BSE: VARROC",
+          "exposure": "indirect",
+          "metrics": "Electronics and lighting with a powertrain-adjacent sensor portfolio; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        }
+      ]
+    },
+    {
+      "id": "calibration-software",
+      "name": "Calibration, embedded software and diagnostics",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Engine calibration for Indian fuels and duty cycles, embedded control software, OBD-II diagnostics and now on-board monitoring for BS-VII — the layer where regulatory change becomes engineering revenue.",
+      "importDep": "Low in delivered engineering, high in tools",
+      "concentration": "Fragmented services; concentrated tooling",
+      "companies": [
+        {
+          "name": "KPIT Technologies",
+          "ticker": "NSE/BSE: KPITTECH",
+          "exposure": "direct",
+          "metrics": "Powertrain electrification and conventional powertrain software engineering for global OEMs, delivered largely from India",
+          "evidence": "KPIT Technologies FY26 disclosures"
+        },
+        {
+          "name": "Tata Elxsi",
+          "ticker": "NSE/BSE: TATAELXSI",
+          "exposure": "indirect",
+          "metrics": "Automotive embedded and powertrain engineering services",
+          "evidence": "Tata Elxsi FY26 disclosures"
+        },
+        {
+          "name": "L&T Technology Services",
+          "ticker": "NSE/BSE: LTTS",
+          "exposure": "indirect",
+          "metrics": "Powertrain and emission-compliance engineering for global and Indian OEMs",
+          "evidence": "LTTS FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "oil-pump-filter",
+      "name": "Oil pump, filter and cooler",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Variable-displacement oil pumps, filter elements and oil coolers; a durability-critical, moderately valued node.",
+      "importDep": "Low — domestic manufacture including for export",
+      "concentration": "Fragmented to oligopoly",
+      "companies": []
+    },
+    {
+      "id": "water-pump-radiator",
+      "name": "Water pump, radiator and thermostat",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The engine's heat-rejection circuit; higher ambient temperatures and tighter packaging raise the duty, and aluminium radiators are an Indian export strength.",
+      "importDep": "Low — India is a radiator export base",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Banco Products (India)",
+          "ticker": "NSE/BSE: BANCOINDIA",
+          "exposure": "direct",
+          "metrics": "Radiators, oil coolers, and engine cooling and sealing systems for CV, PV, tractor and industrial engines, with a substantial export business",
+          "evidence": "Banco Products FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "engine-oil",
+      "name": "Engine oil and lubricant additives",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Finished lubricants and the additive packages inside them; the consumable that every ICE in the installed base buys several times a year, and one that E20 and BS-VII reformulate.",
+      "importDep": "Moderate — blending is domestic; additive chemistry is imported",
+      "concentration": "Oligopoly in additives globally, fragmented in blending",
+      "companies": [
+        {
+          "name": "Castrol India",
+          "ticker": "NSE/BSE: CASTROLIND",
+          "exposure": "direct",
+          "metrics": "Largest branded finished-lubricant marketer in India with a deep ICE and aftermarket franchise",
+          "evidence": "Castrol India FY26 disclosures"
+        },
+        {
+          "name": "Gulf Oil Lubricants India",
+          "ticker": "NSE/BSE: GULFOILLUB",
+          "exposure": "direct",
+          "metrics": "Finished lubricants across automotive and industrial segments with a growing EV-fluid portfolio",
+          "evidence": "Gulf Oil Lubricants FY26 disclosures"
+        }
+      ],
+      "drill": {
+        "slug": "lubricants-india",
+        "label": "Lubricants & lubricant base oils"
+      }
+    },
+    {
+      "id": "catalytic-converter",
+      "name": "Catalytic converter",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The coated substrate that converts CO, HC and NOx; the most precious-metal-intensive component in a vehicle and the one where India's value capture is thinnest.",
+      "importDep": "Very high in value — converter canning and washcoating are Indian, but all platinum-group metals and most coated substrates are imported; the domestic base covers an estimated 35–45% of TWC demand by unit",
+      "concentration": "Global oligopoly in catalyst chemistry (BASF, Johnson Matthey, Umicore, Cataler); concentrated integrators in India",
+      "companies": [
+        {
+          "name": "Sharda Motor Industries",
+          "ticker": "NSE/BSE: SHARDAMOTR",
+          "exposure": "direct",
+          "metrics": "Emission business was 88% of FY26 revenue of ₹3,397 cr (+20%); CV emissions 44% and PV emissions 43% of revenue; EBITDA ₹419 cr at 12.3%; BS-VII readiness work already begun",
+          "evidence": "Sharda Motor FY26 results and earnings call, 22 May 2026; Annual Report 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "dpf-scr",
+      "name": "DPF and SCR with urea dosing",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Diesel particulate filters and selective catalytic reduction systems with DEF dosing — the hardware that took BS-VI diesel from impossible to compliant, and the subsystem BS-VII extends with on-board monitoring.",
+      "importDep": "Moderate — canning and dosing hardware are Indian; coated filters and dosing valves are imported",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Sharda Motor Industries",
+          "ticker": "NSE/BSE: SHARDAMOTR",
+          "exposure": "direct",
+          "metrics": "Supplies complete DOC+DPF+SCR hot-end systems for PV diesel, MHCV, tractor Stage-V and construction equipment",
+          "evidence": "Sharda Motor Annual Report 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "substrates",
+      "name": "Ceramic and metallic substrates",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Cordierite or silicon-carbide honeycomb monoliths and metallic substrates that carry the washcoat; a materials-science node India does not make at scale.",
+      "importDep": "Very high — imported, with China, Germany, Japan and Korea as the main sources",
+      "concentration": "Global oligopoly (Corning, NGK, IBIDEN)",
+      "companies": []
+    },
+    {
+      "id": "pgm-metals",
+      "name": "Platinum-group metals (Pt, Pd, Rh)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The active catalytic metals; palladium alone is estimated at 40–55% of three-way-converter raw-material cost, and India refines essentially none of it.",
+      "importDep": "Effectively 100% imported",
+      "concentration": "Global oligopoly in refining and recycling; supply concentrated in South Africa and Russia",
+      "companies": []
+    },
+    {
+      "id": "gearbox",
+      "name": "Gearbox — manual and automatic",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Manual gearboxes are an Indian strength; automatics are the gap. The node that carries the largest import bill after fuel injection.",
+      "importDep": "Manual: low. Automatic (AT/DCT/CVT): high — ACMA's Director General names automatic drivetrains as a high-precision part India does not make",
+      "concentration": "Fragmented in gears and shafts; oligopoly in complete transmissions",
+      "companies": [
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Transmission was 4.6% of consolidated FY26 income; assist-and-slip clutch technology from Italian subsidiary Adler is now supplied to Royal Enfield and Kawasaki, with Bajaj SOP expected in FY27",
+          "evidence": "Endurance Technologies Q4 FY26 results and Q1 FY27 call, May–August 2026"
+        },
+        {
+          "name": "Hi-Tech Gears",
+          "ticker": "NSE/BSE: HITECHGEAR",
+          "exposure": "direct",
+          "metrics": "Gears, shafts and assemblies for transmissions and engines; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        },
+        {
+          "name": "Bharat Gears",
+          "ticker": "NSE/BSE: BHARATGEAR",
+          "exposure": "direct",
+          "metrics": "Automotive gears and gearboxes for CV and tractor applications",
+          "evidence": "Bharat Gears FY26 disclosures"
+        }
+      ],
+      "drill": {
+        "slug": "gear-train-india",
+        "label": "Gear train — India"
+      }
+    },
+    {
+      "id": "clutch",
+      "name": "Clutch and friction material",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Clutches, friction plates and the assist-and-slip architectures that premiumise the 2W segment; the ICE part with the clearest obsolescence date, since EVs need none.",
+      "importDep": "Low — domestic manufacture, with technology licensed from European partners in the premium segment",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Clutch assembly is 3.5% of India sales and growing through Adler technology; management states clutches are not required on EV motorcycles or e-3Ws, with bulk of sales on motorcycles where electrification is slowest",
+          "evidence": "Endurance Technologies Q1 FY27 earnings call, 14 August 2026; Corporate presentation, August 2026"
+        },
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "LuK clutch systems and transmission components, plus engine and transmission bearings; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026; Schaeffler India FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "driveline-axle",
+      "name": "Driveshaft, differential and axle",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Prop shafts, CV joints, differentials and axles that carry torque to the wheel.",
+      "importDep": "Low to moderate — domestic, with imported CV joints at the high end",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Sona Comstar",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "Driveline and differential assemblies, plus gears and motors; a PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026; Sona Comstar FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "starter-alternator",
+      "name": "Starter motor and alternator",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Starting and charging hardware; a mature, low-growth node whose content rises with start-stop and 48V mild-hybrid architectures.",
+      "importDep": "Low — domestic manufacture",
+      "concentration": "Oligopoly",
+      "companies": [
+        {
+          "name": "Lucas-TVS",
+          "ticker": "NSE/BSE: LUCAS-TVS",
+          "exposure": "direct",
+          "metrics": "Starters, alternators and electric motors for 2W, PV and CV; PLI-Auto Component Champion",
+          "evidence": "PLI-Auto approved applicant list, January 2026"
+        }
+      ]
+    },
+    {
+      "id": "batteries",
+      "name": "Lead-acid starting batteries",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "SLI batteries that crank the engine and buffer the electrical load; the only battery an ICE vehicle needs, and a mature duopoly.",
+      "importDep": "Low — domestic manufacture at scale",
+      "concentration": "Duopoly",
+      "companies": [
+        {
+          "name": "Exide Industries",
+          "ticker": "NSE/BSE: EXIDEIND",
+          "exposure": "direct",
+          "metrics": "Largest lead-acid battery maker in India across automotive and industrial segments",
+          "evidence": "Exide Industries FY26 disclosures"
+        },
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "ticker": "NSE/BSE: ARE&M",
+          "exposure": "direct",
+          "metrics": "Second-largest lead-acid franchise, with automotive OEM and aftermarket exposure",
+          "evidence": "Amara Raja FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "ignition-components",
+      "name": "Spark plugs, glow plugs and ignition coils",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Ignition hardware whose specification tightens with every emission step; small value, high reliability requirement.",
+      "importDep": "Moderate — manufactured in India largely under foreign technology licences",
+      "concentration": "Oligopoly (Bosch, NGK, Denso)",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Spark plugs and ignition components sit inside the Power Solutions and aftermarket portfolios",
+          "evidence": "Bosch Ltd Q2 FY26 investor presentation, 11 November 2025"
+        }
+      ]
+    },
+    {
+      "id": "alloy-steel",
+      "name": "Alloy and special steels",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Micro-alloyed and case-hardening steels for cranks, rods, gears and shafts; the input that decides whether a forging can meet its fatigue spec.",
+      "importDep": "Low for standard grades, high for bearing and valve steels",
+      "concentration": "Oligopoly in special steel",
+      "companies": [
+        {
+          "name": "JSW Steel",
+          "ticker": "NSE/BSE: JSWSTEEL",
+          "exposure": "supplier",
+          "metrics": "Supplies automotive-grade flat and long products into the forging and component chain",
+          "evidence": "JSW Steel FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "al-alloys",
+      "name": "Aluminium alloys and die-casting metal",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Primary and secondary aluminium alloys for blocks, heads, housings and pistons — the lightest large mass in the powertrain.",
+      "importDep": "Low in metal, moderate in alloying and melt quality",
+      "concentration": "Oligopoly in primary aluminium",
+      "companies": [
+        {
+          "name": "Hindalco Industries",
+          "ticker": "NSE/BSE: HINDALCO",
+          "exposure": "supplier",
+          "metrics": "Primary aluminium and downstream auto-grade products into the casting chain",
+          "evidence": "Hindalco FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "elastomers-seals",
+      "name": "Elastomers, hoses and fuel-system seals",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "FKM, HNBR and other elastomer compounds in hoses, gaskets, seals and O-rings — the exact parts ARAI's durability work flagged as vulnerable on E20 in older E10-era vehicles.",
+      "importDep": "Moderate — compounding capability is limited; premium fluoroelastomers are imported",
+      "concentration": "Oligopoly in fluoroelastomer supply (Chemours, Solvay, 3M/Dyneon)",
+      "companies": []
+    },
+    {
+      "id": "machining-fluids",
+      "name": "Metalworking fluids and coolants",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Cutting fluids, neat and water-miscible coolants, and engine coolants; consumables that decide tool life and surface finish.",
+      "importDep": "Moderate — blending is domestic, additive chemistry imported",
+      "concentration": "Fragmented",
+      "companies": []
+    },
+    {
+      "id": "industrial-gases",
+      "name": "Industrial and process gases",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Nitrogen, argon, oxygen, hydrogen and specialty gases for heat treatment, welding, brazing and leak testing in engine plants.",
+      "importDep": "Low — bulk gases are produced in India; some specialty gases are imported",
+      "concentration": "Oligopoly (Linde, Air Products, INOX Air Products)",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Industrial and specialty gases, including the nitrogen, argon and hydrogen supply that engine heat-treatment, brazing and leak-test lines run on",
+          "evidence": "Linde India FY26 disclosures"
+        }
+      ],
+      "drill": {
+        "slug": "industrial-gases-india",
+        "label": "Industrial gases"
+      }
+    },
+    {
+      "id": "cnc-machining",
+      "name": "CNC machining centres and transfer lines",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Five-axis horizontal machining centres, transfer lines and special-purpose machines that cut blocks, heads, cases and housings — the single largest line item in a new engine plant.",
+      "importDep": "Very high — turnkey engine machining lines come from Grob, Heller, Makino, DMG Mori and MAG; Indian builders supply SPMs, fixtures and automation",
+      "concentration": "Global oligopoly in turnkey lines; fragmented in Indian SPM",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "direct",
+          "metrics": "India's largest listed CNC machine-tool builder; machining centres for automotive and aerospace applications",
+          "evidence": "Jyoti CNC FY26 disclosures"
+        },
+        {
+          "name": "Kennametal India",
+          "ticker": "NSE/BSE: KENNAMET",
+          "exposure": "supplier",
+          "metrics": "Cutting tools and wear parts consumed by engine machining lines",
+          "evidence": "Kennametal India FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "engine-assembly-lines",
+      "name": "Engine assembly and hot-test lines",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Conveyors, pallets, intelligent presses, leak testers and hot-test cells — the equipment that turns machined parts into a tested engine, and where Indian automation builders have real capability.",
+      "importDep": "Moderate — Grob supplies turnkey lines; Indian firms such as SUA Automation and SPM India build conveyors, sub-assembly and leak-test systems for Maruti, Suzuki Motor Gujarat, TVS and Ashok Leyland",
+      "concentration": "Mixed — global turnkey integrators plus capable Indian SPM builders",
+      "companies": []
+    },
+    {
+      "id": "test-benches",
+      "name": "Engine dynamometers and emission benches",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "AC and eddy-current dynamometers, transient test cells, PEMS and PN counting equipment — the capital that decides how fast a BS-VII programme can be validated.",
+      "importDep": "High — dyno and emission instrumentation is imported (AVL, Horiba, Meidensha); ARAI and ICAT hold the sovereign test capacity",
+      "concentration": "Global oligopoly in test instrumentation",
+      "companies": []
+    },
+    {
+      "id": "cutting-tools",
+      "name": "Cutting tools and abrasives",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Carbide inserts, hones, grinding wheels and super-abrasives; a consumable that tracks machining hours and quietly sets the cost per part.",
+      "importDep": "Moderate — Indian abrasive and tool makers are strong, carbide substrates are imported",
+      "concentration": "Oligopoly in carbide, fragmented in bonded abrasives",
+      "companies": [
+        {
+          "name": "Grindwell Norton",
+          "ticker": "NSE/BSE: GRINDWELL",
+          "exposure": "direct",
+          "metrics": "Abrasives, ceramics and plastics for automotive machining and finishing",
+          "evidence": "Grindwell Norton FY26 disclosures"
+        },
+        {
+          "name": "Carborundum Universal",
+          "ticker": "NSE/BSE: CUMI",
+          "exposure": "direct",
+          "metrics": "Abrasives and super-abrasives across automotive and industrial applications",
+          "evidence": "Carborundum Universal FY26 disclosures"
+        },
+        {
+          "name": "Wendt (India)",
+          "ticker": "NSE/BSE: WENDT",
+          "exposure": "direct",
+          "metrics": "Super-abrasive grinding and honing solutions for precision engine and transmission parts",
+          "evidence": "Wendt India FY26 disclosures"
+        }
+      ]
+    },
+    {
+      "id": "emission-labs",
+      "name": "Emission and homologation testing",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Type-approval and conformity-of-production testing under BS-VI, RDE, OBD-II and, from 2029, BS-VII with PN10 and on-board monitoring — a regulatory gate, not a market.",
+      "importDep": "Moderate — the agencies are Indian, the instrumentation imported",
+      "concentration": "Regulated gatekeeping: ARAI and ICAT (International Centre for Automotive Technology) are the primary agencies",
+      "companies": []
+    },
+    {
+      "id": "spares-reman",
+      "name": "Spare parts, rebuild and remanufacture",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The replacement market for pistons, liners, injectors, turbos, pumps and complete remanufactured engines — demand driven by the installed fleet, not by new-vehicle sales.",
+      "importDep": "Moderate — parts are domestic, but counterfeit and grey supply is a persistent share",
+      "concentration": "Fragmented and partly informal",
+      "companies": [
+        {
+          "name": "Bosch",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Mobility Aftermarket is a disclosed reporting line; diesel and filter systems led its FY26 growth",
+          "evidence": "Bosch Ltd Q2 FY26 results, 11 November 2025"
+        },
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Aftermarket is 5.4% of standalone FY26 income, concentrated in transmission and braking parts",
+          "evidence": "Endurance Technologies Q4 FY26 presentation, 14 May 2026"
+        }
+      ]
+    },
+    {
+      "id": "pgm-recovery",
+      "name": "Spent-catalyst collection and PGM recovery",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Recovering platinum, palladium and rhodium from end-of-life catalytic converters — an urban-mining pool India generates but does not refine.",
+      "importDep": "Recovery happens offshore: in May 2024 an expert committee recommended export of exactly 150 tonnes of spent converters containing Pt, Pd and Rh",
+      "concentration": "Global oligopoly in PGM refining (Umicore, Johnson Matthey, BASF, Heraeus)",
+      "companies": []
+    },
+    {
+      "id": "scrap-recycling",
+      "name": "Aluminium and ferrous scrap recycling",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Engine and transmission scrap, machining swarf and end-of-life castings feeding secondary aluminium and steel — the circular input that keeps casting costs down.",
+      "importDep": "Low to moderate — a large informal recycling base with rising formal capacity",
+      "concentration": "Fragmented",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "oem-captive",
+        "short": "OEM captive"
+      },
+      {
+        "id": "engine-core",
+        "short": "Block/Head"
+      },
+      {
+        "id": "rotating-assembly",
+        "short": "Crank/Piston"
+      },
+      {
+        "id": "valvetrain",
+        "short": "Valvetrain"
+      },
+      {
+        "id": "fuel-injection",
+        "short": "Fuel inj."
+      },
+      {
+        "id": "engine-ems",
+        "short": "ECU/EMS"
+      },
+      {
+        "id": "sensors-actuators",
+        "short": "Sensors"
+      },
+      {
+        "id": "turbocharger",
+        "short": "Turbo"
+      },
+      {
+        "id": "aftertreatment",
+        "short": "After-treat"
+      },
+      {
+        "id": "transmission",
+        "short": "Trans/DL"
+      },
+      {
+        "id": "lube-cooling",
+        "short": "Cool/Lube"
+      },
+      {
+        "id": "starting-electrical",
+        "short": "Start/Elec"
+      },
+      {
+        "id": "mfg-equipment",
+        "short": "Machinery"
+      },
+      {
+        "id": "software",
+        "short": "Software"
+      },
+      {
+        "id": "aftermarket",
+        "short": "Aftmkt"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Bosch",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "D",
+          "engine-ems": "D",
+          "sensors-actuators": "D",
+          "turbocharger": "-",
+          "aftertreatment": "I",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "D",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "D"
+        }
+      },
+      {
+        "name": "Maruti Suzuki India",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Hyundai Motor India",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Mahindra & Mahindra",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Tata Motors (CV)",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Ashok Leyland",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Bajaj Auto",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "TVS Motor Company",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Hero MotoCorp",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Eicher Motors",
+        "cells": {
+          "oem-captive": "D",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Craftsman Automation",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "D",
+          "rotating-assembly": "D",
+          "valvetrain": "I",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "I",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Sansera Engineering",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "D",
+          "valvetrain": "I",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "I",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "SPR Auto Technologies",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "D",
+          "valvetrain": "D",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Federal-Mogul Goetze",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "D",
+          "valvetrain": "I",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Menon Pistons",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "D",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Samkrg Pistons & Rings",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "D",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "IP Rings",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "D",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Rane (Madras)",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "D",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "I",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Shivam Autotech",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "I",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "I",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Precision Camshafts",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "D",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Bharat Forge",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "I",
+          "rotating-assembly": "D",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Ramkrishna Forgings",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "I",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Happy Forgings",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "I",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "MM Forgings",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "I",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Kirloskar Ferrous",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "D",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Nelcast",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "I",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Alicon Castalloy",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "I",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Rico Auto Industries",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "I",
+          "rotating-assembly": "I",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Talbros Automotive",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "S",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Sundram Fasteners",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "S",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "S",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Banco Products",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "D",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Lucas-TVS",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "D",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Exide Industries",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "D",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Amara Raja Energy & Mobility",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "D",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "UCAL",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "D",
+          "engine-ems": "I",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Pricol",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "I",
+          "sensors-actuators": "D",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Minda Corporation",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "I",
+          "sensors-actuators": "I",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Uno Minda",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "I",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Varroc Engineering",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "I",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Endurance Technologies",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "I",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "D",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "D"
+        }
+      },
+      {
+        "name": "Schaeffler India",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "I",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "D",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Sona Comstar",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "D",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Hi-Tech Gears",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "D",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Bharat Gears",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "D",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Sharda Motor Industries",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "D",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Sundaram Finance Holdings",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "C",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "KPIT Technologies",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "D",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Tata Elxsi",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "I",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "L&T Technology Services",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "I",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Jyoti CNC Automation",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "D",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Kennametal India",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "S",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Grindwell Norton",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "S",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Carborundum Universal",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "S",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Wendt (India)",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "S",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Cummins India",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "C",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "C"
+        }
+      },
+      {
+        "name": "Kirloskar Oil Engines",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "C",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Greaves Cotton",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "C",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "-"
+        }
+      },
+      {
+        "name": "Castrol India",
+        "cells": {
+          "oem-captive": "-",
+          "engine-core": "-",
+          "rotating-assembly": "-",
+          "valvetrain": "-",
+          "fuel-injection": "-",
+          "engine-ems": "-",
+          "sensors-actuators": "-",
+          "turbocharger": "-",
+          "aftertreatment": "-",
+          "transmission": "-",
+          "lube-cooling": "-",
+          "starting-electrical": "-",
+          "mfg-equipment": "-",
+          "software": "-",
+          "aftermarket": "I"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Engine control units and automotive semiconductors",
+      "risk": "MONTHS TO YEARS. ECU boards and housings are increasingly assembled in India, but the MCUs, injector driver ICs and MEMS sensors inside are 80–90% imported, and an automotive-grade part change needs 12–24 months of requalification. ACMA-Grant Thornton puts the thin-wall ECU casing alone at 20–25% of engine-control-unit value — and most casings are imported even when the board is made here.",
+      "oppTitle": "ECU assembly, thin-wall casings and board-level localisation",
+      "opp": "Localising just the ECU casing and the heat exchanger would cut the auto-electronics import bill by an estimated USD 275 mn by 2032 (ACMA-Grant Thornton, 2023). PLI-Auto already counts Bosch, Minda, Uno Minda, Pricol and Varroc as Component Champions, so the incentive exists; what is missing is automotive-qualified PCB, connector and MEMS capability at volume."
+    },
+    {
+      "title": "Platinum-group metals in the catalyst",
+      "risk": "STRUCTURAL. Palladium is estimated at 40–55% of three-way-converter raw-material cost, rhodium contributes heavily on tiny volumes, and India refines essentially none of either. Supply is concentrated in South Africa and Russia, prices are set on global exchanges, and the converter maker carries the working-capital burden of holding the metal.",
+      "oppTitle": "Spent-catalyst collection and domestic PGM refining",
+      "opp": "India already generates commercially significant PGM-bearing waste — in May 2024 an expert committee recommended exporting exactly 150 tonnes of spent converters containing Pt, Pd and Rh. Every tonne exported is refining margin earned abroad. A domestic collection, sampling and refining chain is a genuine business, and it scales with the fleet rather than with new sales."
+    },
+    {
+      "title": "High-pressure fuel-injection hardware",
+      "risk": "MONTHS TO YEARS. Bosch anchors the Indian fuel-injection market, with Denso, Astemo, Delphi-TVS and Continental-Vitesco behind it. Nozzle grinding, common-rail pump machining and injector calibration are the precision steps India has not built, and the Chinese entrants (Weifu, Longcheng) that are growing 10–12% a year in tractors and gensets are a price threat rather than a localisation answer.",
+      "oppTitle": "Injector and pump machining for two-wheelers and off-highway",
+      "opp": "Two-wheeler port fuel injection is already substantially Indian — UCAL, Mikuni India and HMC MM Auto supply it — which proves the calibration and electronics capability exists. The missing step is the nozzle and high-pressure pump at automotive tolerance, a natural extension for the same precision-machining base that already makes camshafts and cranks."
+    },
+    {
+      "title": "Automatic transmissions",
+      "risk": "YEARS. Manual gearboxes and two-wheeler clutches are domestic; AT, DCT and CVT units are imported or licence-assembled, and ACMA's Director General names automatic drivetrains directly as a high-precision part India does not make. As buyers shift to automatics, the import intensity of the average powertrain rises even where the engine is Indian.",
+      "oppTitle": "AMT for CVs and 2W, and DCT/CVT assembly",
+      "opp": "Automated manual transmissions are the pragmatic bridge — they reuse domestic manual gearbox content and add actuators, sensors and software, all of which India makes. Endurance's Adler-derived assist-and-slip clutch programme shows the pattern: licence the architecture, localise the hardware, own the application engineering."
+    },
+    {
+      "title": "Test, certification and validation capacity",
+      "risk": "REGULATORY. BS-VII's draft notifications (13 October 2026) add PN10 particle counting, on-board monitoring alongside OBD, a real-driving conformity factor of 1.0 for NOx and PN from April 2030, brake and tyre particle limits, and an Environmental Vehicle Passport. ARAI and ICAT are the gatekeepers and the instrumentation is imported from AVL, Horiba and Meidensha. Every additional test requirement lengthens every programme.",
+      "oppTitle": "Test benches, instrumentation and compliance engineering",
+      "opp": "BS-VII creates a decade of calibration and validation demand: OBM telematics, PEMS campaigns, particle counting and durability cycles. Engineering services (KPIT, Tata Elxsi, LTTS) already sell this capability to global OEMs; the domestic market for benches and instrumentation is the part still imported."
+    },
+    {
+      "title": "Skills — calibration, metallurgy and tool-making",
+      "risk": "STRUCTURAL. A calibration engineer who can certify an engine to BS-VII takes years to train, and the supply is concentrated in a handful of OEM and Tier-1 teams. Die designers, foundry metallurgists and NDT-certified inspectors are similarly short, and no amount of capital compresses the timeline.",
+      "oppTitle": "Engineering-services export and in-house training pipelines",
+      "opp": "India already exports powertrain engineering hours at scale through KPIT, Tata Elxsi and LTTS. The same bench, pointed at Indian programmes, is the cheapest route to BS-VII readiness — and it converts a skills constraint into a services export."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Captive engine integration at OEMs",
+      "node": "oem-captive",
+      "share": 22,
+      "leaks": false,
+      "note": "The largest single block of powertrain value, but it sits inside vehicle P&L and is not separately investable. OEM EBITDA ran 11.7–24.7% in FY26."
+    },
+    {
+      "name": "Fuel injection and engine management",
+      "node": "fuel-injection",
+      "share": 19,
+      "leaks": true,
+      "note": "Highest value per engine and the deepest moat. Bosch anchors it with a 15.2% PBT margin in Q2 FY26; the electronics and nozzles inside are imported."
+    },
+    {
+      "name": "Transmission and driveline",
+      "node": "transmission",
+      "share": 15,
+      "leaks": false,
+      "note": "Manual gearboxes, 2W clutches and driveline are domestic and export-competitive; automatics are the leak inside this pool."
+    },
+    {
+      "name": "Castings, forgings and machined engine parts",
+      "node": "rotating-assembly",
+      "share": 14,
+      "leaks": false,
+      "note": "The most localised pool and the one earning genuine export margin — engine-component imports fell 39% between FY19 and FY26."
+    },
+    {
+      "name": "Exhaust and after-treatment",
+      "node": "aftertreatment",
+      "share": 11,
+      "leaks": true,
+      "note": "Canning and integration are Indian (Sharda Motor, Tata AutoComp-Katcon); coated substrates and 100% of the PGMs are imported, so roughly half the pool leaves."
+    },
+    {
+      "name": "Sensors, actuators and electronics",
+      "node": "sensors-actuators",
+      "share": 8,
+      "leaks": true,
+      "note": "Fastest-growing pool per engine: OBD-II for two-wheelers from April 2025 lifted Bosch's 2W business 82% in a quarter, on imported silicon."
+    },
+    {
+      "name": "Aftermarket, remanufacturing and PGM recovery",
+      "node": "aftermarket",
+      "share": 6,
+      "leaks": true,
+      "note": "₹1.08 lakh cr aftermarket growing 9% on a fleet above 250 mn vehicles; spent catalysts are exported rather than refined."
+    },
+    {
+      "name": "Turbochargers and air handling",
+      "node": "turbocharger",
+      "share": 5,
+      "leaks": false,
+      "note": "One Indian JV holds ~67% of the market at 19% ROCE; the rotating group and the licence sit with the foreign partner."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "oem-captive",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 2,
+        "cash_conversion": 4,
+        "switching": 4
+      },
+      "basis": "OEM EBITDA 11.7–24.7% in FY26 across Maruti, M&M, Tata Motors, Bajaj, TVS and Hero, but the powertrain share is not disclosed and the ICE mix is falling — PV diesel 18.08% in FY26 to 16.73% in November 2026. Scores high on scale and cash, low on growth."
+    },
+    {
+      "node": "fuel-injection",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 2,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "Bosch Q2 FY26: revenue ₹4,795 cr, PBT 15.2% of revenue, Power Solutions +9.5%. India fuel-injection market USD 2.48 bn in 2025 growing 6.2% to 2032 (Ken Research, September 2026); 88% of it is high-pressure or electronic. OEM requalification runs 24–36 months, which is the moat."
+    },
+    {
+      "node": "transmission",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 4,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "India transmission market USD 11.3 bn in 2025 growing 9.6% to 2033 (Grand View, May 2026), with manual the largest segment and automatic the fastest-growing — so growth accrues to the imported part. Endurance's transmission is only 4.6% of consolidated income; Schaeffler and Sona Comstar carry the higher-value driveline."
+    },
+    {
+      "node": "rotating-assembly",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "SPR holds ~50% of a ₹6,364 cr piston and ring peer set with 67.7% of the peer group's EBIT in FY25; Federal-Mogul Goetze holds ~28% revenue share at ₹1,800 cr. Craftsman's powertrain segment earned 19% EBIT on ₹2,179 cr in FY26 but ran 65–70% utilisation. Concentrated, profitable, low-growth."
+    },
+    {
+      "node": "aftertreatment",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "Sharda Motor FY26: revenue ₹3,397 cr (+20%), EBITDA 12.3%, emission 88% of revenue. PGM pass-through caps the margin and inflates the top line — the company itself notes the value share looks flattered when catalyst prices rise. BS-VII adds OBM and PN content from 2029, which is real pool growth."
+    },
+    {
+      "node": "sensors-actuators",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Bosch's 2W business grew 81.8% in Q2 FY26 on exhaust-gas-sensor content after OBD-II became mandatory for two-wheelers on 1 April 2025 — a regulation-driven revenue step, captured by the incumbent. Pricol, Minda and Uno Minda hold assembly and non-critical sensor positions with thinner margins."
+    },
+    {
+      "node": "turbocharger",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": 5,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 2,
+        "cash_conversion": 4,
+        "switching": 4
+      },
+      "basis": "Turbo Energy FY25: revenue ₹2,956 cr, EBITDA ₹434 cr at 14.7%, PAT ₹273 cr, ROCE 19%, debt/equity 0.02 — the best return profile in the Indian powertrain chain, on ~67% market share and 1.8 mn units of capacity. Not listed; reachable only through Sundaram Finance Holdings' 32%."
+    },
+    {
+      "node": "aftermarket",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 4,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "Aftermarket ₹1,08,453 cr in FY26, +9%, on an installed fleet above 250 million vehicles (ACMA, 7 July 2026). Bosch's Mobility Aftermarket grew 3.7% in Q2 FY26 despite GST-driven destocking; Endurance's aftermarket is 5.4% of standalone income. Lower barriers, better cash, demand that does not depend on new-vehicle sales."
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 2,
+    "competitive": 4,
+    "value_chain": 3,
+    "capital": 3,
+    "technology": 2,
+    "cycle": 3,
+    "valuation": 3,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Leaders earn well — Craftsman powertrain 19% EBIT, Sansera 18.1% EBITDA, Turbo Energy 19% ROCE, SPR 67.7% of peer-group EBIT — but the weighted chain runs 10–14% EBITDA on heavy working capital, and the pool is growing at ~7% nominal. 3, not 4, because the profit is concentrated in a few nodes while the rest of the chain is a commodity pass-through.",
+    "opportunity": "Volume growth is real (34.9 mn vehicles, +12.7% in FY26) but this is the technology being displaced: PV diesel fell from 18.08% to 16.73% between FY26 and November 2026, PV EV rose to 7.34%, and 3W is already 61% electric. BS-VII adds content from 2029 and CNG/hybrid/flex-fuel extend the runway, so it is not a cliff — but structural growth is below GDP. 2.",
+    "competitive": "Genuine concentration at the part level: SPR ~50% of pistons and rings, Federal-Mogul Goetze ~28%, Turbo Energy ~67% of turbochargers, Bosch historically ~80% of engine management. OEM qualification takes 24–36 months, which is a durable barrier. Not a 5 because OEMs hold annual price-down power over all of them.",
+    "value_chain": "More than 70% of component requirements are localised and engine imports fell 39% between FY19 and FY26 — a real achievement. But 56% of the import bill still sits in engine and drive-transmission categories, and the value inside them has moved to electronics, PGMs and automatics. 3: strong position, worsening mix.",
+    "capital": "Capex-intensive and cyclical: a new engine machining line is a multi-hundred-crore commitment on a 5–7 year payback, and Craftsman ran conventional powertrain at 65–70% utilisation in FY26. Asset turns are decent and leverage is low at the leaders (Turbo Energy debt/equity 0.02), so 3 rather than 2.",
+    "technology": "The core technology is mature and Indian firms are fast followers, not leaders — CRDi and GDI architecture, catalyst chemistry and automatic transmission hardware are all licensed or imported. Innovation in India is regulatory compliance (BS-VI, OBD-II, E20, BS-VII), which is defensible but not differentiated. 2.",
+    "cycle": "FY26 was a strong upcycle — retail volumes at a record 2.97 crore units, +13.3%, and OEM supply up 16.3% — which means the industry enters FY27 near a cyclical high with CV demand the most extended. Mid-cycle-to-late: 3.",
+    "valuation": "Wide dispersion rather than a single call: SPR trades at a market cap of ₹19,914 cr against FY25 revenue of ₹3,180 cr, while Federal-Mogul Goetze sits at ₹2,664 cr on ₹1,800 cr of revenue — a large premium for the leader, and small caps like Menon (₹354 cr), IP Rings (₹172 cr) and Samkrg (₹102 cr) trade on thin liquidity. 3, with the caveat that the leaders are not cheap.",
+    "risk": "High on three counts: technology displacement (EV share doubling year on year in PV), regulatory step-change (BS-VII from 2029 with unquantified cost), and import dependence in exactly the nodes that carry the profit. Partly offset by a long installed-base tail and a government that keeps delaying the ICE exit. 2, not 1."
+  },
+  "scoreAsOf": "2026-12-13",
+  "footnote": "Phase 1 breadth-first dissection. Scope: India, all on-road ICE segments (2W, 3W, PV, CV), NSE/BSE universe, localisation lens on, investment-research interest. Industry-level figures come from industry sources before company disclosures: ACMA Industry Performance Review FY2025-26 (7 July 2026) and FY2024-25 (8 July 2025), BCG-ACMA via The Hindu BusinessLine (2 September 2026), SIAM FY26 volumes as reported by Endurance Technologies (14 May 2026), FADA FY26 and November 2026 retail data, MoRTH BS-VII draft notifications (13 October 2026), CAFE III notification (29 September 2026), PIB ethanol-blending releases (23 July 2026), Ministry of Heavy Industries PLI-Auto review (25 November 2026), PLI-Auto approved applicant list (January 2026), Ken Research India fuel-injection systems (September 2026), Grand View Research India automotive transmission (May 2026), MarkNtel via Global Information India automotive powertrain (May 2025), and IndexBox Asia vehicle powertrain (May 2026). Company figures are FY26 reported results and disclosures. Market sizes are nominal INR or USD as stated; value and volume are never conflated. Shares of industry operating profit in valuePools are analyst estimates derived from the component cost structure and category shares, not reported statistics. Company-level impacts are inference unless a filing is cited. Where two credible sources measure different scopes — the USD 56.6 bn powertrain market against the USD 18–22 bn components-only estimate — they are shown side by side and never averaged.",
+  "derived_from": {
+    "slug": "automotive-ev-powertrain-india",
+    "label": "Automotive & EV Powertrain — INDIA (Level-1 node: ICE powertrain — engine, transmission, exhaust)"
+  },
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "auto-components-india",
+      "label": "Auto components — India"
+    },
+    {
+      "slug": "gear-train-india",
+      "label": "Gear train — INDIA"
+    },
+    {
+      "slug": "lubricants-india",
+      "label": "Lubricants & lubricant base oils — INDIA"
+    }
+  ]
+}
