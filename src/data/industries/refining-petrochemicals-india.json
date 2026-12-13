@@ -1,0 +1,1812 @@
+{
+  "slug": "refining-petrochemicals-india",
+  "title": "Refining & Petrochemicals — India",
+  "sector": "Chemicals & process industries",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-13",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India runs the world's fourth-largest refining system — 267.1 MMTPA across 23 refineries as on 1 April 2026, up from 258.1 MMTPA, with a stated path to 309.5–310 MMTPA by 2030 and 400–450 MMTPA long term — while importing 88.7% of the crude it processes. The industry is mid-way through its second structural shift: from a fuel-exporting refiner to an integrated refinery-plus-petrochemicals complex, measured by the petrochemical intensity index of public-sector refineries rising from 4.1 towards 9.3. That shift is where the money and the risk both sit. Fuel cracks were exceptional in FY26 (BPCL GRM $11.7/bbl against $6.8; RIL gasoil crack $23.6/bbl, +63%) while polymer deltas were at cyclical lows (RIL PP $293/t, −5%) and India remained short of roughly 3.4 MMT of petrochemicals against a gap projected to reach 7.8 MMT by FY31. The listed universe is dense at the refinery gate and thin everywhere that gates it: catalysts, process licences, cracked-gas compressors and special-alloy valves are imported, and there is no listed Indian catalyst pure-play at all.",
+  "metrics": [
+    {
+      "val": "267.1 MMTPA",
+      "label": "Installed refining capacity, 1 April 2026",
+      "sub": "23 refineries · 4th largest globally · target 309.5–310 MMTPA by 2030",
+      "tone": "gold",
+      "bullets": [
+        "Sum of company-reported installed capacity in PPAC's installed-refinery-capacity table as on 1 April 2026: 267,116 thousand tonnes per annum, including HPCL Rajasthan Refinery's 9 MMTPA.",
+        "Up from 258.1 MMTPA in FY25 — the first greenfield addition since Paradip (2016), and India's first by-design integrated refinery-cum-petrochemical complex (Nelson Complexity Index 17.0).",
+        "Government target: 309.5 MMTPA by 2030 (PIB, December 2025) with a long-term vision of 400–450 MMTPA; roughly 32 MMTPA of additions are in execution now.",
+        "India is about 6.2% of global refining capacity (4,170 MMTPA) and the second-largest refiner in Asia after China."
+      ]
+    },
+    {
+      "val": "88.7%",
+      "label": "Crude import dependence, FY26",
+      "sub": "245.8 MMT imported · $123.4 bn · domestic output 28.0 MMT",
+      "tone": "high",
+      "bullets": [
+        "Import dependence measured on consumption, PPAC Ready Reckoner FY2025-26 (final, July 2026); up from 88.3% in FY25 and 87.8% in FY24 — the trend is worsening, not improving.",
+        "Refineries processed 272.1 MMT in FY26 against 267.1 MMTPA installed, i.e. above 100% nameplate utilisation; product consumption 241.6 MMT, production 284.9 MMT.",
+        "India exported 61.4 MMT of products worth $41.1 bn in FY26 — 8.8% of gross exports, the lowest share in over a decade — and imported 46.2 MMT of products.",
+        "The crude slate is a political variable, not an engineering one: Russian barrels swung from a 44-month import low in January 2026 to a record 1.98 mn b/d in March 2026 under a US waiver, then fell 21% in April."
+      ]
+    },
+    {
+      "val": "6.9%",
+      "label": "Polymer demand CAGR, FY25–FY31",
+      "sub": "28.2 MMT → 42 MMT · volume, real · value growth lower on weak spreads",
+      "tone": "default",
+      "bullets": [
+        "5-year forward CAGR, calculated from 28.2 MMT polymer demand in FY25 (Ministry of Petroleum and Natural Gas, November 2026) to the Plastindia Foundation projection of above 42 MMT by FY31.",
+        "3-year and last-year: petrochemical consumption of the tracked basket reached about 29 mn tonnes in FY26, up roughly 5% on FY25 (CareEdge Ratings) — so the last year ran below the forward rate, and the 3-year series is not cleanly available.",
+        "Value versus volume: volume grew ~5% while polymer deltas fell (RIL PP delta $293/t, −5% YoY; PE $306/t, +2%) because Chinese capacity additions were 66% of global ethylene additions 2019–24. Value growth is therefore below volume growth — the market is growing in tonnes faster than in rupees.",
+        "Scope: polymers only (PP, PE, PVC), excluding aromatics, elastomers and synthetic fibre intermediates. The wider petrochemical basket is projected at 55 MMT by 2030 and 120 MMT by 2047."
+      ]
+    },
+    {
+      "val": "3.4 → 7.8 MMT",
+      "label": "Petrochemical deficit, FY25 → FY31",
+      "sub": "demand 16.8 MMT vs production 13.4 MMT · PVC covered only 33%",
+      "tone": "high",
+      "bullets": [
+        "Department of Chemicals and Petrochemicals tracked basket: demand 16.8 MMT against domestic production 13.4 MMT in FY25; trend projection takes the gap to 7.8 MMT by FY31.",
+        "Capacity covered 84% of polyethylene demand, 94% of polypropylene and only 33% of PVC in FY25 — PVC is the structural hole, not PP.",
+        "The deficit across building blocks, polymers, aromatics, elastomers and synthetic fibre intermediates widened from about 1.1 MMT in 2010 to 6.2 MMT in 2025, and could approach 40 MMT by 2040 even after committed additions.",
+        "Import dependency is falling unevenly: about 20.2 MMT of polymer capacity is planned for 2026–30 (PP 1.7x, PVC 2.5x current), but most new PE and PP lands from FY28."
+      ]
+    },
+    {
+      "val": "₹3.28 lakh cr",
+      "label": "Petrochemical capex planned to 2030",
+      "sub": "$37 bn · plus ₹5–6 lakh cr of refinery investment over 5–6 years",
+      "tone": "default",
+      "bullets": [
+        "Government-stated petrochemical investment pipeline of ₹3,28,227 crore ($37 bn) to 2030 (IBEF, August 2026), aimed at supplying as much as a third of global capacity additions.",
+        "Refining investment is a separate ₹5–6 lakh crore over five to six years, and Engineers India expects most of it in brownfield upgrades rather than greenfield sites — cheaper and faster to execute.",
+        "Named anchors: BPCL Bina ethylene cracker and 2.2 MMTPA petchem (~₹50,000 crore, 2028); BPCL Ramayapatnam 1.27 trillion rupees ($14 bn, 2032); RIL ₹75,000 crore of O2C projects (1.2 MMTPA PVC, 3 MMTPA PTA); IOCL Panipat P-25 (₹38,231 crore, already over its ₹32,946 crore budget).",
+        "Cost overruns are the norm: HRRL's final investment rose 84% to ₹79,459 crore from ₹43,129 crore, and Panipat P-25 is 16% over budget with a two-year slip."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "bullets": [
+        "A two-headed industry: a 267 MMTPA fuel-refining system running above nameplate utilisation on 88.7% imported crude, and a 36.4 MMT petrochemical system that is short of domestic demand in PVC, polyester intermediates and specialty grades.",
+        "The strategic direction of travel is refinery-to-chemicals integration — public-sector petrochemical intensity index moving from 4.1 towards 9.3 — because fuel demand growth is decelerating (EV penetration 8.3% of vehicle sales) while polymer demand compounds at ~7%.",
+        "Architecture note: this is a process industry, so the BOM is a recipe and an energy balance, not an assembly tree. Bottlenecks sit in feedstock, licences, catalysts, long-lead equipment and permits — not in parts count."
+      ]
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Crude slate — 88.7% import dependence and a sanctioned, single-origin refinery (Nayara, 20 MMTPA, 100% Russian crude) inside the system. Resilience: WEEKS for a fungible barrel at a compliant refinery; STRUCTURAL at Nayara while Rosneft holds 49.13%.",
+        "Catalysts — no large FCC catalyst plant in India; refiners buy from Grace, BASF, Ketjen, Topsoe and Axens, and premium niches are more than half imported by value. Resilience: YEARS (qualification rides on the process licence).",
+        "Process licences and basic engineering — UOP, Axens, Shell, Topsoe, Chevron Lummus, Technip Energies, KBR hold the unit designs. Resilience: STRUCTURAL; no domestic licensor of scale.",
+        "Polymer capacity — a 3.4 MMT deficit concentrated in PVC (33% coverage); imports are available and QCOs were rescinded in late 2025, so the constraint is commercial, not physical. Resilience: WEEKS to MONTHS.",
+        "Long-lead equipment — heavy reactors are now built in India at Hazira, but cracked-gas compressors, large air coolers and special-alloy valves remain imported. Resilience: MONTHS to YEARS.",
+        "Certified trades and turnaround crews — welding, NDT and refractory skills gate every expansion; a turnaround takes a plant off-line for 30–45 days and the crews are a national bottleneck. Resilience: YEARS."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Transportation-fuel refining and exports is the largest pool (~42% of industry operating profit) but the most cyclical — FY26 GRMs of $8.8–11.7/bbl against $5.7–6.8 in FY25 — and it is price-controlled at the pump, so the upside is capped and the downside is absorbed.",
+        "Polymers (~19%) carry the growth but not the pricing power: domestic producers competed against Chinese imports for three years to FY25, and PP/PE deltas sat at $293–306/t in FY26. The pool grows in tonnes faster than in rupees.",
+        "Catalysts and process chemicals (~7%) is the pool that leaks most cleanly to imports — high margin, licence-locked, no listed Indian pure-play. The same is true of process licences and analysers.",
+        "Process equipment and EPC (~9%) is the one import-substitution story already won at the top end: L&T Heavy Engineering fabricated the three 2,313-tonne LC-Max reactors for HPCL Visakh, the heaviest of their kind, and supplies FCC reactors and regenerators up to 1,320 tonnes.",
+        "Biofuels and SAF (~4%) is the newest pool with a decision date attached — 1% SAF blending from 2027, 2% from 2028, 5% by 2030 — and only four ISCC-CORSIA certified co-processing sites (106,500 tpa combined) exist to serve it."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Headline: 6.9% polymer demand CAGR FY25–FY31 (28.2 → 42 MMT), volume, real. Calculated from Ministry of Petroleum and Natural Gas demand data (November 2026) and the Plastindia Foundation projection.",
+        "Last year: petrochemical basket consumption ~29 mn tonnes in FY26, up ~5% (CareEdge Ratings). Refining capacity grew 3.5% in the year to 1 April 2026 (258.1 → 267.1 MMTPA).",
+        "3-year: not cleanly available across a consistent basket — [UNAVAILABLE]; the FY23–FY25 series is distorted by the QCO regime (imposed January 2024, rescinded November–December 2025) and by a −6.6% ethylene demand year in FY24.",
+        "Value versus volume: value is nominal and volume real. Volume is growing 5–7%; rupee value is growing more slowly because polymer deltas are at cyclical lows and product prices track crude down (Brent $70.3/bbl FY26, −6.5%)."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Process train: desalting → CDU/VDU → conversion (FCC, hydrocracker, delayed coker, CCR reformer, residue upgradation) → hydrotreating → sulphur recovery → olefins/aromatics → polymerisation.",
+        "Equipment tier: heavy reactors and FCC regenerators (L&T Hazira), heat exchangers (Anup Engineering, Patels Airtemp, Loyal Equipments), compressors (Kirloskar Pneumatic, Elgi, Ingersoll-Rand India for smaller frames; imported for cracked-gas duty), fired heaters (Thermax, ISGEC), refractories (Vesuvius, IFGL, RHI Magnesita).",
+        "Execution tier: L&T Energy Hydrocarbon, Engineers India as PMC and licensor of record, Technip Energies India (unlisted) as EPCC contractor — the HPCL Mumbai lube modernisation package went to it at ₹5,619.57 crore on a 30-month LSTK basis."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "Nayara ownership: Rosneft's 49.13% exit has been stalled since EU sanctions of July 2025; any sale to an Indian buyer would re-rate 8% of national capacity and the retail network.",
+        "Export tax regime: 27 March 2026 excise cut of ₹10/litre on MS/HSD plus ₹21.5/₹29.5 per litre on HSD/ATF exports — roughly $2/bbl off RIL's GRM; decision-dated and reversible.",
+        "SAF: 1% blending for international flights from 2027 (ATF Control Order amended 17 April 2026). Compliance is already covered by co-processing capacity; the 5%-by-2030 step needs greenfield HEFA and AtJ plants.",
+        "Capacity wave: IOCL Panipat (+10 MMTPA, December 2026), Koyali (+4.3 MMTPA, November 2026) and BPCL Bina petchem (2028) will reset domestic polymer balances and could turn India structurally long in PP before 2030.",
+        "QCO whiplash: PVC, p-xylene, toluene, VCM, EDC, acrylonitrile, styrene and maleic anhydride QCOs were rescinded between October and December 2025 — import competition returned with them."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Catalysts: NO COVERAGE IN SELECTED UNIVERSE — no listed Indian refinery or petrochemical catalyst maker. Nearest proxies are foreign-listed (Albemarle, W.R. Grace, Clariant, Topsoe private) or unlisted (Sud-Chemie India, PDIL).",
+        "Process licences: NO COVERAGE — licensors are all foreign and mostly unlisted in India; Technip Energies India is an unlisted MCA-registered company whose parent trades on Euronext Paris.",
+        "Special-alloy valves and large compressors: NO LISTED PURE-PLAY — L&T Valves and Hawa Valves are unlisted; imported frames dominate cracked-gas and hydrogen service.",
+        "Crude production (the upstream half of the molecule): listed but small — ONGC and Oil India together produce 28 MMT against 245.8 MMT imported."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  RP[\"Refining & petrochemicals complex — India<br/>267.1 MMTPA · 23 refineries · 88.7% crude imported\"]\n  RP --> CR[\"Crude receipt, storage & desalting\"]\n  RP --> CDU[\"CDU / VDU separation\"]\n  RP --> CONV[\"Conversion: FCC · hydrocracker · coker · CCR\"]\n  RP --> HYD[\"Hydroprocessing & sulphur recovery\"]\n  RP --> ARO[\"Aromatics & polyester: CCR-PX-PTA-MEG-PET\"]\n  RP --> OLE[\"Olefins: steam cracker · PDH · C3/C4\"]\n  RP --> POL[\"Polymers: PE · PP · PVC\"]\n  RP --> LUB[\"Lube base oils, wax, specialties\"]\n  RP --> UTL[\"Hydrogen · steam · power · water · effluent\"]\n  RP --> DIS[\"Blending, tankage, pipelines, retail\"]\n  RP --> CAT[\"Catalysts & process chemicals\"]\n  RP --> EQP[\"Process equipment, EPC & construction\"]\n  RP --> AUT[\"Automation, APC & digital\"]\n  RP --> BIO[\"Biofuels, SAF & green hydrogen\"]\n  RP --> MNT[\"Turnaround, inspection & regeneration\"]\n  CR --> CRS[\"Crude slate & sourcing\"]\n  CONV --> FCC[\"FCC catalyst (zeolite)\"]\n  HYD --> HDC[\"Hydrotreating catalysts\"]\n  ARO --> CCR[\"Reforming catalyst (Pt-Re)\"]\n  OLE --> PLC[\"Polyolefin catalysts\"]\n  FCC --> MTM[\"Catalyst metals: Pt · Co · Mo · Ni · W\"]\n  HDC --> MTM\n  CCR --> MTM\n  POL --> PE[\"Polyethylene\"]\n  POL --> PP[\"Polypropylene\"]\n  POL --> PVC[\"PVC — EDC/VCM\"]\n  ARO --> PX[\"Paraxylene & PTA\"]\n  ARO --> MEG[\"MEG & polyester\"]\n  EQP --> RCT[\"Heavy reactors & vessels\"]\n  EQP --> HEX[\"Heat exchangers\"]\n  EQP --> CMP[\"Compressors & turbines\"]\n  EQP --> FRN[\"Fired heaters\"]\n  EQP --> VLV[\"Alloy valves & piping\"]\n  EQP --> LIC[\"Process licences & basic engineering\"]\n  UTL --> H2[\"Hydrogen: SMR + green\"]\n  UTL --> GAS[\"Industrial gases\"]\n  classDef hot fill:#3a1f1f,stroke:#e06666,color:#fff\n  class CAT,FCC,HDC,CCR,PLC,MTM,LIC,CMP,CRS,PVC hot\n",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Crude oil** — 245.8 MMT imported in FY26 ($123.4 bn) against 28.0 MMT domestic; the slate is heavy/sour Gulf plus discounted Russian, and the discount has inverted from $13–30/bbl under sanctions to a $5–15/bbl premium. **Natural gas and propane** for hydrogen, methanol and PDH; **naphtha** as the cracker feedstock; **coal and petcoke** for gasification.",
+      "suppliers": "ONGC, Oil India, Vedanta (domestic); Saudi Aramco, ADNOC, Iraq SOMO, Rosneft (imported)"
+    },
+    {
+      "tier": "Refining",
+      "body": "**Separation and conversion** into LPG, naphtha, MS, HSD, ATF, fuel oil, bitumen, petcoke and sulphur. India runs 267.1 MMTPA at above nameplate utilisation; the constraint is complexity, not tonnes — Nelson Complexity ranges from 11.76 at Bina to 17.0 at the new Rajasthan complex.",
+      "suppliers": "RIL (68.2 MMTPA Jamnagar), IOCL (80.8 MMTPA), BPCL, HPCL, MRPL, CPCL, Nayara (20), HMEL (11.3), HRRL (9), NRL, ONGC"
+    },
+    {
+      "tier": "Specialty material",
+      "body": "**Catalysts** (FCC, hydrotreating, reforming, polyolefin), **process chemicals** (amines, caustic, corrosion inhibitors, antifoulants), **special alloys** (Cr-Mo-V plate, Inconel, duplex), **refractories** and **molecular sieves** — the layer India buys rather than makes.",
+      "suppliers": "Grace, BASF, Ketjen, Topsoe, Axens, UOP, Clariant, Albemarle (imported); Sud-Chemie India, PDIL (domestic, limited)"
+    },
+    {
+      "tier": "Petrochemical building blocks",
+      "body": "**Ethylene** (8,677 ktpa capacity, 7,579 kt production FY25), **propylene** (7,962 ktpa), **butadiene**, **benzene-toluene-xylene**, **methanol**, **MEG**, **phenol-acetone**. This is where the petrochemical intensity index is measured and where India's deficit originates.",
+      "suppliers": "RIL, IOCL, GAIL, HMEL, HPL, OPaL, BCPL, MRPL, Nayara, Deepak Phenolics"
+    },
+    {
+      "tier": "Polymers & intermediates",
+      "body": "**PE, PP, PVC, PET, PS, ABS, LAB, PTA, polyester fibre and filament.** Domestic coverage is 84% of PE, 94% of PP and 33% of PVC — the polymer gap is the industry's most investable deficit.",
+      "suppliers": "RIL, IOCL, GAIL, HMEL, HPL, OPaL, BCPL, MRPL, Supreme Petrochem, Bhansali, Chemplast Sanmar, DCW, India Glycols"
+    },
+    {
+      "tier": "Distribution & marketing",
+      "body": "**Retail fuel networks** (about 90,000 outlets), **pipelines** (Bina-Kota, Paradip-Haldia, product pipelines), **jetties and ports**, **LPG bottling** and **bulk polymer channels**. Marketing margin is a policy variable, not a market one.",
+      "suppliers": "IOCL, BPCL, HPCL, RIL (Jio-bp), Nayara, Shell (unlisted)"
+    },
+    {
+      "tier": "Aftermarket & circularity",
+      "body": "**Turnarounds**, **catalyst regeneration and metals recovery**, **refractory relining**, **used-oil re-refining** (EPR-mandated), **plastic waste** and **petcoke-to-chemicals**. Spent catalyst is the highest-value waste stream in the chain — it carries platinum, cobalt and molybdenum.",
+      "suppliers": "Refiners' in-house; unlisted regenerators; re-refiners (see related entry)"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "rp",
+      "name": "Refining & petrochemicals complex",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Converts crude oil into transportation fuels and into petrochemical building blocks, polymers and intermediates; the integration between the two halves is the strategic variable.",
+      "importDep": "Very high — 88.7% of crude is imported; catalysts, licences and long-lead equipment largely imported",
+      "concentration": "Refining: 4 state OMCs plus two private groups hold nearly all capacity",
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "O2C segment revenue ₹6,62,401 crore FY26, EBITDA ₹60,546 crore (9.1% margin); 68.2 MMTPA at Jamnagar",
+          "evidence": "RIL Q4 FY26 results and investor presentation, 24 April 2026"
+        },
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "80.8 MMTPA across nine refineries — the largest single refiner in India",
+          "evidence": "PPAC installed capacity table, 1 April 2026"
+        },
+        {
+          "name": "Bharat Petroleum",
+          "ticker": "NSE: BPCL",
+          "exposure": "direct",
+          "metrics": "FY26 GRM $11.7/bbl; 35.3 MMTPA across Mumbai, Kochi, Bina",
+          "evidence": "PL Capital Q4 FY26 result update, 20 May 2026; PPAC capacity table"
+        },
+        {
+          "name": "Hindustan Petroleum",
+          "ticker": "NSE: HINDPETRO",
+          "exposure": "direct",
+          "metrics": "FY26 GRM $8.8/bbl, throughput 26 MMT; 24.5 MMTPA plus 74% of HRRL",
+          "evidence": "PL Capital Q4 FY26 result update, 14 May 2026"
+        }
+      ]
+    },
+    {
+      "id": "crude",
+      "name": "Crude receipt, storage & desalting",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Receives, stores and desalts crude; the entry point where the slate decision (sour/heavy vs sweet, Gulf vs Russian) is made and where freight and payment risk land.",
+      "importDep": "88.7% imported; single-point jetties at Vadinar and Jamnagar carry national risk",
+      "concentration": "Suppliers fragmented by country; chokepoint risk at Hormuz and the Red Sea",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "Largest Russian crude buyer — 6.77 lakh b/d in April 2026",
+          "evidence": "Kpler data reported by 5paisa, 30 April 2026"
+        },
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "2.35 lakh b/d Russian crude in April 2026; crude-slate flexibility is the core of its GRM advantage",
+          "evidence": "Kpler data reported by 5paisa, 30 April 2026"
+        }
+      ]
+    },
+    {
+      "id": "crude-slate",
+      "name": "Crude slate & sourcing strategy",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Choosing and financing the barrel: discount capture, sanctions exposure, freight, insurance and payment routing. Determines 70–80% of the refining margin before any operating decision.",
+      "importDep": "Imported entirely — no lever over the price, only over the differential",
+      "concentration": "Nayara is the extreme case: 100% Russian crude, EU-sanctioned entity, single-origin",
+      "companies": [
+        {
+          "name": "Nayara Energy",
+          "ticker": "unlisted",
+          "exposure": "direct",
+          "metrics": "20 MMTPA Vadinar; Rosneft 49.13%, EU-sanctioned July 2025, UK-designated; shipping gasoline back to Russia at ~7,000 b/d in Jan–Oct 2026",
+          "evidence": "Reuters 2 July 2026; Kpler estimates via DNYUZ 9 December 2026; IMPRI June 2026"
+        },
+        {
+          "name": "Bharat Petroleum",
+          "ticker": "NSE: BPCL",
+          "exposure": "direct",
+          "metrics": "Russian mix raised to above 40% of crude by May 2026 from 25% in Q3 FY26",
+          "evidence": "PL Capital Q4 FY26 result update, 20 May 2026"
+        }
+      ]
+    },
+    {
+      "id": "cdu",
+      "name": "Atmospheric / vacuum distillation (CDU-VDU)",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Splits crude into LPG, naphtha, kerosene, diesel, gasoil and vacuum residue by boiling range; every refinery's capacity is quoted at this unit.",
+      "importDep": "Domestic fabrication available (columns, internals); trays and packings partly imported",
+      "concentration": "Fragmented equipment base",
+      "companies": []
+    },
+    {
+      "id": "conv",
+      "name": "Conversion: FCC, hydrocracker, coker, reformer, residue upgradation",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converts low-value residue and heavy gasoil into gasoline, diesel and petrochemical feedstock; this is where Nelson Complexity, and therefore margin, is bought.",
+      "importDep": "Licences and catalysts imported; reactors and regenerators now fabricated in India",
+      "concentration": "Six licensors hold the process designs globally",
+      "companies": [
+        {
+          "name": "Hindustan Petroleum",
+          "ticker": "NSE: HINDPETRO",
+          "exposure": "direct",
+          "metrics": "World's first LC-Max residue upgradation facility, 3.55 MMTPA at Visakh, feed-in January 2026",
+          "evidence": "L&T press release, 5 January 2026"
+        }
+      ]
+    },
+    {
+      "id": "hydro",
+      "name": "Hydroprocessing, treating & sulphur recovery",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Removes sulphur, nitrogen and metals to BS-VI specification and recovers elemental sulphur; hydrogen consumption here is the largest single utility load in a modern refinery.",
+      "importDep": "Catalysts imported; reactors domestic; hydrogen from imported gas or captive naphtha",
+      "concentration": "Catalyst supply is a four-firm oligopoly",
+      "companies": []
+    },
+    {
+      "id": "arom",
+      "name": "Aromatics & polyester chain (CCR-PX-PTA-MEG-PET)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Reforms naphtha to aromatics, extracts paraxylene, oxidises it to PTA and polymerises with MEG into polyester — the fibre and packaging chain.",
+      "importDep": "PX increasingly domestic; PTA and MEG historically imported; polyester fibre capacity large but fragmented",
+      "concentration": "PX global surplus after Chinese additions; PTA a handful of licensors",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "Paradip PX-PTA complex: 800 ktpa PX feeding 1.2 MMTPA PTA, ₹13,805 crore, commissioning August 2026",
+          "evidence": "IOCL NSE/BSE filing for Q1 FY27, reported by Oil & Gas Journal, 3 August 2026"
+        },
+        {
+          "name": "GAIL (India)",
+          "ticker": "NSE: GAIL",
+          "exposure": "direct",
+          "metrics": "1.25 MMTPA PTA at GAIL Mangalore Petrochemicals, commissioning FY26/1HFY27",
+          "evidence": "GAIL analyst meet, May 2025; MOFSL note, March 2025"
+        },
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "3 MMTPA PTA and 1 MMTPA specialty polyester among ₹75,000 crore of O2C projects, commissioning end-FY27/FY28",
+          "evidence": "Motilal Oswal company update, 23 July 2026"
+        }
+      ]
+    },
+    {
+      "id": "olefins",
+      "name": "Olefins complex (steam cracker, PDH, C3-C4)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Cracks naphtha, ethane or propane into ethylene and propylene; the single largest capital block in any petrochemical complex and the gate to every polymer.",
+      "importDep": "Ethylene capacity 8,677 ktpa with imports of only 55 kt — effectively self-sufficient; propylene deficit closes by FY27",
+      "concentration": "Ten domestic producers; technology from Technip Energies, Lummus, KBR, Linde",
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "Largest cracker complex in India, with ethane import capability that gives it a feedstock-cost advantage",
+          "evidence": "RIL FY26 investor presentation"
+        },
+        {
+          "name": "ONGC (OPaL)",
+          "ticker": "NSE: ONGC",
+          "exposure": "direct",
+          "metrics": "Dahej cracker through 95%-owned OPaL — the exposure sits inside an unlisted subsidiary of a listed parent",
+          "evidence": "OPaL corporate disclosures; ONGC annual report FY25 [INFERENCE on consolidation]"
+        },
+        {
+          "name": "GAIL (India)",
+          "ticker": "NSE: GAIL",
+          "exposure": "direct",
+          "metrics": "500 ktpa PDH-PP at Usar on a 15-year propane contract; petrochemical capacity rising 810 ktpa to ~2.7 MMTPA",
+          "evidence": "GAIL analyst meet, May 2025; MOFSL, March 2025"
+        }
+      ]
+    },
+    {
+      "id": "poly",
+      "name": "Polymer plants (PE, PP, PVC)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Polymerises olefins into PE, PP and PVC resin — the bulk of the petrochemical revenue pool and the segment where India's import deficit is concentrated.",
+      "importDep": "PE 84% covered, PP 94%, PVC 33% — PVC is the structural import",
+      "concentration": "RIL dominant in PE/PP; PVC fragmented with RIL's 1.2 MMTPA Dahej plant arriving 2027",
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "PE delta $306/t and PP $293/t in FY26; 1.2 MMTPA PVC at Dahej plus CPVC expansion due end-FY27",
+          "evidence": "RIL Q4 FY26 presentation, 24 April 2026; Motilal Oswal, 23 July 2026"
+        },
+        {
+          "name": "Haldia Petrochemicals",
+          "ticker": "unlisted",
+          "exposure": "direct",
+          "metrics": "720 ktpa PE and 341 ktpa PP; TCG-controlled; phenol-acetone 345 ktpa inaugurated 14 October 2026",
+          "evidence": "India Ratings rationale, 1 October 2026; Mint, 4 October 2026"
+        },
+        {
+          "name": "GAIL (India)",
+          "ticker": "NSE: GAIL",
+          "exposure": "direct",
+          "metrics": "Pata 810 ktpa plus 60 ktpa PP and 500 ktpa PDH-PP at Usar",
+          "evidence": "GAIL analyst meet, May 2025"
+        }
+      ]
+    },
+    {
+      "id": "pe",
+      "name": "Polyethylene (HDPE / LLDPE / LDPE)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Film, pipe, blow-moulding and cable grades; the largest single polymer by volume in India.",
+      "importDep": "38% import dependent on HDPE — 1.13 MMT imported against 1.86 MMT produced in FY25",
+      "concentration": "RIL, OPaL, GAIL, HMEL, BCPL, HPL",
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "Largest PE producer; PE delta $306/t FY26 (+2%)",
+          "evidence": "RIL Q4 FY26 presentation"
+        },
+        {
+          "name": "Bharat Petroleum",
+          "ticker": "NSE: BPCL",
+          "exposure": "indirect",
+          "metrics": "Bina ethylene cracker with HDPE/LLDPE/PP, 2.2 MMTPA petchem, ~₹50,000 crore, by 2028",
+          "evidence": "BPCL investor presentation, January 2026"
+        }
+      ]
+    },
+    {
+      "id": "pp",
+      "name": "Polypropylene",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Packaging, automotive, textiles and consumer goods; India's largest polymer by consumption and the closest to balance.",
+      "importDep": "17% import dependent — 1.18 MMT imported against 5.87 MMT produced FY25",
+      "concentration": "RIL, HMEL, IOCL, HPL, MRPL, OPaL, BCPL, Nayara, GAIL",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "500 ktpa PP at Koyali (November 2026) and a PP unit inside Panipat P-25",
+          "evidence": "IOCL filing reported by Oil & Gas Journal, 3 August 2026"
+        },
+        {
+          "name": "Bharat Petroleum",
+          "ticker": "NSE: BPCL",
+          "exposure": "direct",
+          "metrics": "400 ktpa PP at Kochi, ~₹5,000 crore, commissioning 2027",
+          "evidence": "BPCL investor presentation, January 2026"
+        },
+        {
+          "name": "Mangalore Refinery",
+          "ticker": "NSE: MRPL",
+          "exposure": "direct",
+          "metrics": "PP producer at the Mangalore refinery-petrochemical complex",
+          "evidence": "Company disclosures [INFERENCE on capacity share]"
+        }
+      ]
+    },
+    {
+      "id": "pvc",
+      "name": "PVC (EDC / VCM / resin)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Pipes, profiles, wires and films; the most import-dependent major polymer and the most policy-sensitive (QCO imposed February 2024, rescinded November 2025).",
+      "importDep": "Coverage of only 33% of demand in FY25; PVC imports were three-quarters of consumption on CareEdge's FY25 basis and 31% on a narrower FY26 production-import basis — scope differs, so both are shown",
+      "concentration": "RIL, Chemplast Sanmar, DCW, Finolex (captive); 2.49 MMTPA of additions planned to 2028",
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "1.2 MMTPA Dahej PVC (2027) plus Hazira and Vadodara units — the single largest addition in the country",
+          "evidence": "GlobalData capacity outlook, October 2024; Motilal Oswal, 23 July 2026"
+        },
+        {
+          "name": "Chemplast Sanmar",
+          "ticker": "NSE: CHEMPLASTS",
+          "exposure": "direct",
+          "metrics": "Specialty paste PVC producer; small tonnage relative to the import gap",
+          "evidence": "Company disclosures [INFERENCE on share]"
+        },
+        {
+          "name": "DCW",
+          "ticker": "NSE: DCW",
+          "exposure": "direct",
+          "metrics": "PVC resin and chlor-alkali integration at Sahupuram",
+          "evidence": "Company disclosures [INFERENCE on share]"
+        }
+      ]
+    },
+    {
+      "id": "px",
+      "name": "Paraxylene & PTA",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "PX is the aromatic backbone of polyester; PTA is its purified acid, the single largest input to PET and polyester fibre.",
+      "importDep": "PX moving to surplus with Paradip; PTA still short and imported",
+      "concentration": "IOCL, RIL, GAIL (PTA); PX from CCR complexes",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "800 ktpa PX plus 1.2 MMTPA PTA at Paradip, ₹13,805 crore, on budget, commissioning August 2026",
+          "evidence": "IOCL filing, 31 July 2026, via Oil & Gas Journal"
+        }
+      ]
+    },
+    {
+      "id": "meg",
+      "name": "MEG & polyester (PET / PFY / PSF)",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Monoethylene glycol is the co-monomer with PTA; polyester fibre and filament feed textiles, PET feeds packaging.",
+      "importDep": "MEG largely imported; polyester conversion capacity large and export-competitive",
+      "concentration": "Fragmented downstream; MEG concentrated in RIL and India Glycols domestically",
+      "companies": [
+        {
+          "name": "India Glycols",
+          "ticker": "NSE: INDIAGLYCO",
+          "exposure": "direct",
+          "metrics": "Bio-based MEG and glycols — the only listed Indian MEG producer of note",
+          "evidence": "Company disclosures [INFERENCE on share]"
+        },
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "Polyester chain delta $446/t FY26 (−1%) — the strongest petrochemical delta in the portfolio",
+          "evidence": "RIL Q4 FY26 presentation"
+        }
+      ]
+    },
+    {
+      "id": "bd",
+      "name": "Butadiene & C4 derivatives",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "C4 raffinate to butadiene, then to SBR, PBR and ABS; the tyre and automotive rubber input.",
+      "importDep": "Structurally short — butadiene and PBR imported",
+      "concentration": "RIL, IOCL, HPL, OPaL",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "60 ktpa polybutadiene rubber inside Panipat P-25, 88.7% complete at 30 June 2026",
+          "evidence": "IOCL filing via Oil & Gas Journal, 3 August 2026"
+        },
+        {
+          "name": "Bhansali Engineering Polymers",
+          "ticker": "NSE: BEPL",
+          "exposure": "indirect",
+          "metrics": "ABS compounding — a butadiene derivative downstream, not a producer",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "phenol",
+      "name": "Phenol & acetone",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Phenol to polycarbonate, epoxy and phenolic resins; acetone to solvents and MMA. India imported about half its requirement until 2026.",
+      "importDep": "Import dependence roughly halved by the new Haldia and Dahej capacity",
+      "concentration": "Two producers after 2026 — HPL (Adplus) and Deepak Phenolics",
+      "companies": [
+        {
+          "name": "Deepak Fertilisers & Petrochemicals",
+          "ticker": "NSE: DEEPAKFERT",
+          "exposure": "direct",
+          "metrics": "Phenol and acetone through Deepak Phenolics — the incumbent domestic producer",
+          "evidence": "Company disclosures [INFERENCE on share]"
+        },
+        {
+          "name": "Haldia Petrochemicals (Adplus)",
+          "ticker": "unlisted",
+          "exposure": "direct",
+          "metrics": "345 ktpa phenol and 215 ktpa acetone, India's first on-purpose propylene plant (OCT), ₹6,000 crore, inaugurated 14 October 2026",
+          "evidence": "Mint, 4 October 2026; Times of India, 28 February 2026"
+        }
+      ]
+    },
+    {
+      "id": "lab",
+      "name": "LAB & detergent intermediates",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Linear alkyl benzene for synthetic detergents; a small but high-value naphtha/kero derivative.",
+      "importDep": "Largely domestic",
+      "concentration": "Two to three producers",
+      "companies": [
+        {
+          "name": "Tamilnadu Petroproducts",
+          "ticker": "NSE: TNPETRO",
+          "exposure": "direct",
+          "metrics": "LAB and allied petrochemicals at Manali",
+          "evidence": "Company disclosures [INFERENCE on share]"
+        }
+      ]
+    },
+    {
+      "id": "sulphur",
+      "name": "Recovered sulphur & sulphuric acid",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "By-product of hydrodesulphurisation; a compliance output that is also a fertiliser and chemical input.",
+      "importDep": "Domestic recovery rising with BS-VI sulphur specs",
+      "concentration": "Every refiner produces it; offtake to fertiliser makers",
+      "companies": []
+    },
+    {
+      "id": "petcoke",
+      "name": "Petcoke, gasification & coke handling",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Delayed coking converts residue to coke; gasification turns coke into syngas for hydrogen, power and chemicals — the route to zero-fuel refineries.",
+      "importDep": "Petcoke imports fell in FY26 with domestic coking capacity up",
+      "concentration": "Refiners; gasification technology imported (Shell, GE, CB&I)",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "Petcoke from Paradip and Panipat cokers; gasification at Talcher is a fertiliser JV, unlisted",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "lube",
+      "name": "Lube base oils, wax & specialties",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Solvent dewaxing and hydro-finishing of vacuum gasoil into Group I/II/III base stocks and wax; feeds the lubricants industry.",
+      "importDep": "Group II/III still imported in volume — see the related lubricants entry",
+      "concentration": "IOCL, HPCL, CPCL, MRPL domestic; imports from South Korea and the Gulf",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "235 ktpa lube oil base stock added at Koyali with the 4.3 MMTPA expansion, November 2026",
+          "evidence": "IOCL filing via Oil & Gas Journal, 3 August 2026"
+        },
+        {
+          "name": "Hindustan Petroleum",
+          "ticker": "NSE: HINDPETRO",
+          "exposure": "direct",
+          "metrics": "Mumbai lube modernisation and bottom upgradation (IHCD plus SDA), EPCC ₹5,619.57 crore, 30 months",
+          "evidence": "Projects Today, 23 January 2026"
+        }
+      ]
+    },
+    {
+      "id": "util",
+      "name": "Hydrogen, steam, power, water & effluent utilities",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Every unit in a refinery is a heat and hydrogen balance; utilities are 15–25% of cash operating cost and the first constraint on expansion.",
+      "importDep": "Hydrogen from imported gas or captive naphtha; green hydrogen being tendered by PSU refineries",
+      "concentration": "Captive; technology from Linde, Air Liquide, Technip, Topsoe",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "On-site hydrogen and industrial gas supply to refineries and petrochemical plants",
+          "evidence": "Company disclosures [INFERENCE on contract share]"
+        }
+      ]
+    },
+    {
+      "id": "h2",
+      "name": "Hydrogen (SMR plus green)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Hydrotreating and hydrocracking consume hydrogen at 1–3% by weight of feed; green hydrogen is the decarbonisation route the PSUs are tendering.",
+      "importDep": "Grey hydrogen from imported LNG/naphtha; electrolysers imported",
+      "concentration": "Electrolyser supply is a global oligopoly; Indian capacity emerging",
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "Green hydrogen tenders at refineries; PSU refineries plan 900 KTPA by 2030",
+          "evidence": "PIB, 7 January 2025"
+        },
+        {
+          "name": "NTPC",
+          "ticker": "NSE: NTPC",
+          "exposure": "indirect",
+          "metrics": "Green hydrogen and electrolyser capacity build-out serving refinery offtake",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "gases",
+      "name": "Industrial gases (O2, N2, argon, cryogenic)",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Nitrogen for blanketing and purging, oxygen for gasification and sulphur units, argon for welding; supplied on-site or by pipeline.",
+      "importDep": "Domestic air separation adequate; specialty gases imported",
+      "concentration": "Linde, INOX Air Products, Air Liquide — three-player oligopoly",
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Listed air-separation and on-site gas supplier to refining and petrochemical clusters",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "INOX India",
+          "ticker": "NSE: INOXINDIA",
+          "exposure": "supplier",
+          "metrics": "Cryogenic tanks and vaporisers for gas storage and transport",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "water",
+      "name": "Water, cooling & effluent treatment",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Cooling towers, circulating water, demineralisation and effluent treatment; a refinery consumes 3–5 m3 of water per tonne of crude, and zero-liquid-discharge norms gate expansion.",
+      "importDep": "Domestic capability adequate",
+      "concentration": "Fragmented engineering base",
+      "companies": [
+        {
+          "name": "VA Tech Wabag",
+          "ticker": "NSE: WABAG",
+          "exposure": "supplier",
+          "metrics": "Effluent and water treatment EPC for process plants",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Ion Exchange (India)",
+          "ticker": "NSE: IONEXCHANGE",
+          "exposure": "supplier",
+          "metrics": "Demineralisation, condensate polishing and water chemistry",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "dispatch",
+      "name": "Blending, tankage, pipelines & retail",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Product blending to BS-VI, tank farms, product pipelines, jetties and the retail network — the layer that converts a refinery margin into a marketing margin.",
+      "importDep": "Not applicable; export capability is the strategic asset",
+      "concentration": "PSU OMCs hold the retail network; RIL (Jio-bp) and Nayara are the private challengers",
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "Jio-bp operates 2,199 fuel retail outlets; RIL exported ₹2,78,570 crore in FY26",
+          "evidence": "RIL Q4 FY26 results, 24 April 2026"
+        },
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE: IOC",
+          "exposure": "direct",
+          "metrics": "Largest retail network and product pipeline system in India",
+          "evidence": "IOCL annual report FY26 [INFERENCE on outlet count]"
+        }
+      ]
+    },
+    {
+      "id": "tankage",
+      "name": "Tankage, jetties & pipeline evacuation",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Crude and product storage, single-point moorings and cross-country pipelines; the physical buffer that absorbs a crude-slate shock.",
+      "importDep": "Domestic EPC; line pipe partly imported",
+      "concentration": "Refiner-owned; pipeline access is regulated",
+      "companies": [
+        {
+          "name": "Ratnamani Metals & Tubes",
+          "ticker": "NSE: RATNAMANI",
+          "exposure": "supplier",
+          "metrics": "Stainless and alloy steel line pipe for refinery and pipeline projects",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Welspun Corp",
+          "ticker": "NSE: WELCORP",
+          "exposure": "supplier",
+          "metrics": "Large-diameter line pipe for crude and product pipelines",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Great Eastern Shipping",
+          "ticker": "NSE: GESHIP",
+          "exposure": "indirect",
+          "metrics": "Crude and product tanker tonnage serving India's import trade",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "cat",
+      "name": "Catalysts & process chemicals",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The chemistry that makes every conversion unit work: FCC zeolites, hydrotreating Co-Mo/Ni-Mo, reforming Pt-Re, polyolefin Ziegler-Natta and metallocene, plus amines, caustic and corrosion control.",
+      "importDep": "Very high — no large FCC catalyst plant in India; premium niches more than half imported by value",
+      "concentration": "Global oligopoly: Grace, BASF, Ketjen, Topsoe, Axens, UOP, Clariant, Albemarle",
+      "companies": []
+    },
+    {
+      "id": "fcc-cat",
+      "name": "FCC catalyst (zeolite)",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Zeolite-based powder that cracks heavy gasoil into gasoline and propylene; consumed continuously at 0.5–1.5 kg per tonne of feed.",
+      "importDep": "Imported — no large FCC catalyst plant identified in India",
+      "concentration": "Grace, BASF, Ketjen, Topsoe, Axens",
+      "companies": []
+    },
+    {
+      "id": "hydro-cat",
+      "name": "Hydrotreating & hydrocracking catalysts",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Cobalt-molybdenum and nickel-molybdenum on alumina for sulphur removal; nickel-tungsten and zeolite for hydrocracking. Performance is guaranteed against the process licence.",
+      "importDep": "Imported; heavier Russian slate raised demand for metals-tolerant grades",
+      "concentration": "Topsoe, UOP, Axens, Albemarle, Shell, Chevron",
+      "companies": []
+    },
+    {
+      "id": "ccr-cat",
+      "name": "Catalytic reforming catalyst (Pt-Re / Pt-Sn)",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Platinum on alumina, promoted with rhenium or tin, to raise octane and produce aromatics; the platinum is recoverable, which makes spent catalyst a metal asset.",
+      "importDep": "Imported; platinum-group metal content imported",
+      "concentration": "UOP, Axens, Chevron",
+      "companies": []
+    },
+    {
+      "id": "poly-cat",
+      "name": "Polyolefin catalysts (Ziegler-Natta, metallocene, chrome)",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Determines polymer grade slate, molecular weight distribution and therefore which products a plant can make; changing catalyst is a product requalification, not a purchase.",
+      "importDep": "Imported almost entirely",
+      "concentration": "Grace, Univation, LyondellBasell, Borealis, W.R. Grace-licensed systems",
+      "companies": []
+    },
+    {
+      "id": "cat-metals",
+      "name": "Catalyst metals (Pt, Pd, Co, Mo, Ni, W, rare earths)",
+      "level": 4,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The active metals that give a catalyst its function; priced off global metal markets and the largest single driver of catalyst cost volatility.",
+      "importDep": "Entirely imported — India has no primary PGM or cobalt production",
+      "concentration": "South Africa and Russia for PGMs; China for tungsten and rare earths",
+      "companies": []
+    },
+    {
+      "id": "equip",
+      "name": "Process equipment, EPC & construction",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Heavy reactors, columns, exchangers, furnaces, compressors and the EPC contracting that assembles them; lead times here gate every capacity addition.",
+      "importDep": "Reactors and exchangers now largely domestic; compressors, licensed internals and special alloys imported",
+      "concentration": "EPC: L&T, EIL, Technip Energies India, Toyo, Samsung E&A, Daelim",
+      "companies": [
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE: LT",
+          "exposure": "direct",
+          "metrics": "Hazira Heavy Engineering: over 150 reactors, 25+ FCC reactor-regenerator packages, 3 x 2,313-tonne LC-Max reactors for HPCL Visakh; EPC for the 3.55 MMTPA RUF",
+          "evidence": "L&T Heavy Engineering disclosures; L&T press release 5 January 2026"
+        },
+        {
+          "name": "Engineers India",
+          "ticker": "NSE: ENGINERSIN",
+          "exposure": "direct",
+          "metrics": "PMC and licensor of record on refinery and petrochemical projects including HPCL Visakh and Mumbai LMBU",
+          "evidence": "L&T press release January 2026; Projects Today 23 January 2026"
+        },
+        {
+          "name": "ISGEC Heavy Engineering",
+          "ticker": "NSE: ISGEC",
+          "exposure": "direct",
+          "metrics": "Pressure vessels, boilers and process equipment for hydrocarbon plants",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "reactors",
+      "name": "Heavy reactors & pressure vessels",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Cr-Mo-V plate reactors with stainless overlay for hydrocrackers and hydrotreaters; the single longest-lead item in a refinery project.",
+      "importDep": "Domestic at the top end — L&T Hazira supplies up to 186 mm wall thickness and 2,313 tonnes",
+      "concentration": "Two or three qualified fabricators globally; L&T and Godrej (unlisted) in India",
+      "companies": [
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE: LT",
+          "exposure": "direct",
+          "metrics": "Reactors up to 2,313 MT (world's heaviest) and FCC regenerators up to 16.5 m diameter / 1,320 MT",
+          "evidence": "L&T Heavy Engineering product disclosures, 2026"
+        },
+        {
+          "name": "Anup Engineering",
+          "ticker": "NSE: ANUP",
+          "exposure": "direct",
+          "metrics": "Process equipment — heat exchangers, reactors and vessels for oil and gas",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "exchangers",
+      "name": "Heat exchangers & air coolers",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Heat recovery is the difference between a 60% and an 85% efficient refinery; screw-plug and high-pressure exchangers are the critical grades.",
+      "importDep": "Largely domestic; very large or exotic-metallurgy units imported",
+      "concentration": "Fragmented domestic base",
+      "companies": [
+        {
+          "name": "Loyal Equipments",
+          "ticker": "NSE: LOYALEQUIP",
+          "exposure": "direct",
+          "metrics": "₹39.45 crore BPCL order for Bina heat exchangers, awarded 2 December 2026 through GeM",
+          "evidence": "BSE filing reported 8 December 2026"
+        },
+        {
+          "name": "Patels Airtemp (India)",
+          "ticker": "NSE: PATELSAI",
+          "exposure": "direct",
+          "metrics": "Shell-and-tube exchangers and pressure vessels for process plants",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "compressors",
+      "name": "Compressors, blowers & turbines",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Wet-gas compressors on FCC, recycle compressors on hydrocrackers, make-up hydrogen compressors and refrigeration; a single frame can gate a whole unit.",
+      "importDep": "Imported for large and high-pressure duty — Elliott, Siemens Energy, MAN, Dresser, Mitsubishi",
+      "concentration": "Global oligopoly; Indian makers serve small and medium frames",
+      "companies": [
+        {
+          "name": "Kirloskar Pneumatic",
+          "ticker": "NSE: KIRLPNU",
+          "exposure": "direct",
+          "metrics": "Process gas and air compressors for hydrocarbon service",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Elgi Equipments",
+          "ticker": "NSE: ELGIEQUIP",
+          "exposure": "indirect",
+          "metrics": "Air compressors — adjacent to process-gas duty rather than core to it",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "furnaces",
+      "name": "Fired heaters & cracking furnaces",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The heat source for every distillation and reaction unit; cracking furnaces are the heart of an ethylene plant and set its run length.",
+      "importDep": "Domestic fabrication available; burner management and licensed coil design imported",
+      "concentration": "Thermax, ISGEC, BHEL domestically; Technip, Lummus, Linde licence the designs",
+      "companies": [
+        {
+          "name": "Thermax",
+          "ticker": "NSE: THERMAX",
+          "exposure": "direct",
+          "metrics": "Fired heaters, heat recovery and utility packages for process plants",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Bharat Heavy Electricals",
+          "ticker": "NSE: BHEL",
+          "exposure": "indirect",
+          "metrics": "Boilers and power equipment for captive utilities",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "valves",
+      "name": "Special-alloy valves, flanges & piping",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "High-pressure hydrogen service, sour service and large-bore isolation valves; a metallurgy problem as much as a mechanical one.",
+      "importDep": "Imported for severe service; commodity valves domestic",
+      "concentration": "Fragmented globally; no listed Indian severe-service pure-play",
+      "companies": [
+        {
+          "name": "Larsen & Toubro (L&T Valves)",
+          "ticker": "unlisted",
+          "exposure": "supplier",
+          "metrics": "Severe-service valves through an unlisted L&T subsidiary — not directly investable via the parent's segment reporting",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "instruments",
+      "name": "Analysers, control valves & DCS",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Online analysers, safety instrumented systems and distributed control; product quality and process safety both depend on them.",
+      "importDep": "Largely imported or foreign-owned manufacture in India",
+      "concentration": "Honeywell, Emerson, Yokogawa, ABB, Siemens",
+      "companies": [
+        {
+          "name": "Honeywell Automation India",
+          "ticker": "NSE: HONAUT",
+          "exposure": "direct",
+          "metrics": "DCS, safety systems and refinery automation; the licensed-process and automation relationship reinforces switching costs",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "ABB India",
+          "ticker": "NSE: ABB",
+          "exposure": "direct",
+          "metrics": "Automation, electrification and drives for process plants",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "auto",
+      "name": "Automation, APC & digital",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Advanced process control, real-time optimisation, crude-assay modelling and digital twins; typically worth 1–3% of margin and the fastest-returning investment in a refinery.",
+      "importDep": "Software imported; services delivered locally",
+      "concentration": "Honeywell, AspenTech, AVEVA, Yokogawa, Schneider",
+      "companies": [
+        {
+          "name": "Honeywell Automation India",
+          "ticker": "NSE: HONAUT",
+          "exposure": "direct",
+          "metrics": "APC, simulation and refinery-wide optimisation",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Schneider Electric Infrastructure",
+          "ticker": "NSE: SCHNEIDER",
+          "exposure": "indirect",
+          "metrics": "Electrical distribution and energy management for process plants",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "bio",
+      "name": "Biofuels, SAF & green hydrogen co-processing",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Ethanol blending, SAF co-processing in existing hydrotreaters and green hydrogen substitution — the transition layer that keeps existing assets valuable.",
+      "importDep": "Feedstock domestic (molasses, grain, used cooking oil partly imported)",
+      "concentration": "OMCs own the co-processing assets; ethanol from a fragmented distillery base",
+      "companies": [
+        {
+          "name": "Praj Industries",
+          "ticker": "NSE: PRAJIND",
+          "exposure": "supplier",
+          "metrics": "Ethanol plant technology and SAF/AtJ process packages",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Triveni Engineering & Industries",
+          "ticker": "NSE: TRIVENI",
+          "exposure": "supplier",
+          "metrics": "Grain and molasses ethanol capacity supplying OMC blending programmes",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "Bharat Petroleum",
+          "ticker": "NSE: BPCL",
+          "exposure": "direct",
+          "metrics": "Mumbai refinery holds ISCC-CORSIA certification with 61,000 tpa co-processing capacity — the largest in India",
+          "evidence": "S&P Global and SAF Association report, 28 September 2026"
+        }
+      ]
+    },
+    {
+      "id": "maint",
+      "name": "Turnaround, inspection & catalyst regeneration",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Planned shutdowns every 3–5 years, NDT inspection, refractory relining and catalyst regeneration; a turnaround takes 30–45 days and consumes a national pool of certified crews.",
+      "importDep": "Services domestic; inspection technology partly imported",
+      "concentration": "A handful of EPC and specialist contractors; skills are the binding constraint",
+      "companies": [
+        {
+          "name": "Larsen & Toubro",
+          "ticker": "NSE: LT",
+          "exposure": "direct",
+          "metrics": "Modification, revamp and upgrade unit — FCC revamps, reactor life extension and emergency repairs",
+          "evidence": "L&T Integrated Annual Report 2025-26"
+        }
+      ]
+    },
+    {
+      "id": "skills",
+      "name": "Certified trades, turnaround crews & process engineers",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Welders qualified to Cr-Mo and Inconel procedures, NDT inspectors, refractory crews and process engineers who can run a complex unit; cannot be bought quickly at any price.",
+      "importDep": "Domestic but thin — the constraint is qualification, not headcount",
+      "concentration": "Concentrated in the Hazira-Vadodara, Jamnagar, Paradip and Chennai clusters",
+      "companies": []
+    },
+    {
+      "id": "refractories",
+      "name": "Refractories & insulation",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Lining for FCC regenerators, furnaces and coke drums; a consumable that sets turnaround intervals.",
+      "importDep": "Domestic capability strong; specialty grades imported",
+      "concentration": "Vesuvius, IFGL, RHI Magnesita — three listed players",
+      "companies": [
+        {
+          "name": "Vesuvius India",
+          "ticker": "NSE: VESUVIUS",
+          "exposure": "direct",
+          "metrics": "Refractory solutions for steel and process industries",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "IFGL Refractories",
+          "ticker": "NSE: IFGLEXPOR",
+          "exposure": "direct",
+          "metrics": "Specialty refractories and flow control",
+          "evidence": "Company disclosures [INFERENCE]"
+        },
+        {
+          "name": "RHI Magnesita India",
+          "ticker": "NSE: RHIM",
+          "exposure": "direct",
+          "metrics": "Basic and high-alumina refractories",
+          "evidence": "Company disclosures [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "licences",
+      "name": "Process licences & basic engineering",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The right to use a unit design — UOP for CCR and hydrocracking, Axens for hydrotreating, Shell for residue, Chevron Lummus for LC-Max, Technip for ethylene. A licence bundles the catalyst, the guarantees and the engineer.",
+      "importDep": "Entirely imported; India has no licensor of scale, only EIL as an engineering contractor",
+      "concentration": "Six to eight firms hold essentially all refinery and petrochemical process IP",
+      "companies": []
+    },
+    {
+      "id": "spent",
+      "name": "Spent catalyst regeneration & metal recovery",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Regenerating spent catalyst and recovering platinum, cobalt, molybdenum and nickel; the highest-value waste stream in the industry and a circularity pool in its own right.",
+      "importDep": "Largely sent abroad for recovery — a value leak",
+      "concentration": "Few global specialists; Indian capability limited",
+      "companies": []
+    },
+    {
+      "id": "env",
+      "name": "Environment, safety & compliance",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Stack emissions, zero-liquid-discharge, hazardous-chemical storage rules, process-safety management and, for exporters, the carbon border regime in destination markets.",
+      "importDep": "Not applicable",
+      "concentration": "Regulator-driven: CPCB, MoEFCC, PESO, state pollution boards",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "crude",
+        "short": "Crude"
+      },
+      {
+        "id": "conv",
+        "short": "Conversion"
+      },
+      {
+        "id": "arom",
+        "short": "Aromatics"
+      },
+      {
+        "id": "olefins",
+        "short": "Olefins"
+      },
+      {
+        "id": "poly",
+        "short": "Polymers"
+      },
+      {
+        "id": "cat",
+        "short": "Catalysts"
+      },
+      {
+        "id": "equip",
+        "short": "Equipment"
+      },
+      {
+        "id": "auto",
+        "short": "Automation"
+      },
+      {
+        "id": "bio",
+        "short": "Bio/SAF"
+      },
+      {
+        "id": "dispatch",
+        "short": "Marketing"
+      },
+      {
+        "id": "lube",
+        "short": "Lube"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Reliance Industries",
+        "ticker": "NSE: RELIANCE",
+        "cells": {
+          "crude": "D",
+          "conv": "D",
+          "arom": "D",
+          "olefins": "D",
+          "poly": "D",
+          "cat": "S",
+          "equip": "-",
+          "auto": "-",
+          "bio": "I",
+          "dispatch": "D",
+          "lube": "I"
+        }
+      },
+      {
+        "name": "Indian Oil Corporation",
+        "ticker": "NSE: IOC",
+        "cells": {
+          "crude": "D",
+          "conv": "D",
+          "arom": "D",
+          "olefins": "D",
+          "poly": "D",
+          "cat": "S",
+          "equip": "-",
+          "auto": "-",
+          "bio": "D",
+          "dispatch": "D",
+          "lube": "D"
+        }
+      },
+      {
+        "name": "Bharat Petroleum",
+        "ticker": "NSE: BPCL",
+        "cells": {
+          "crude": "D",
+          "conv": "D",
+          "arom": "I",
+          "olefins": "I",
+          "poly": "I",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "D",
+          "dispatch": "D",
+          "lube": "I"
+        }
+      },
+      {
+        "name": "Hindustan Petroleum",
+        "ticker": "NSE: HINDPETRO",
+        "cells": {
+          "crude": "D",
+          "conv": "D",
+          "arom": "I",
+          "olefins": "I",
+          "poly": "I",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "D",
+          "dispatch": "D",
+          "lube": "D"
+        }
+      },
+      {
+        "name": "Mangalore Refinery",
+        "ticker": "NSE: MRPL",
+        "cells": {
+          "crude": "D",
+          "conv": "D",
+          "arom": "D",
+          "olefins": "I",
+          "poly": "I",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "D",
+          "dispatch": "I",
+          "lube": "I"
+        }
+      },
+      {
+        "name": "Chennai Petroleum",
+        "ticker": "NSE: CHENNPETRO",
+        "cells": {
+          "crude": "D",
+          "conv": "D",
+          "arom": "I",
+          "olefins": "-",
+          "poly": "-",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "I",
+          "lube": "D"
+        }
+      },
+      {
+        "name": "ONGC",
+        "ticker": "NSE: ONGC",
+        "cells": {
+          "crude": "D",
+          "conv": "C",
+          "arom": "-",
+          "olefins": "C",
+          "poly": "C",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "-",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "Oil India",
+        "ticker": "NSE: OIL",
+        "cells": {
+          "crude": "D",
+          "conv": "C",
+          "arom": "-",
+          "olefins": "-",
+          "poly": "-",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "-",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "GAIL (India)",
+        "ticker": "NSE: GAIL",
+        "cells": {
+          "crude": "S",
+          "conv": "-",
+          "arom": "D",
+          "olefins": "D",
+          "poly": "D",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "I",
+          "dispatch": "I",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "Larsen & Toubro",
+        "ticker": "NSE: LT",
+        "cells": {
+          "crude": "-",
+          "conv": "S",
+          "arom": "S",
+          "olefins": "S",
+          "poly": "S",
+          "cat": "-",
+          "equip": "D",
+          "auto": "I",
+          "bio": "S",
+          "dispatch": "S",
+          "lube": "S"
+        }
+      },
+      {
+        "name": "Engineers India",
+        "ticker": "NSE: ENGINERSIN",
+        "cells": {
+          "crude": "S",
+          "conv": "S",
+          "arom": "S",
+          "olefins": "S",
+          "poly": "S",
+          "cat": "-",
+          "equip": "D",
+          "auto": "I",
+          "bio": "S",
+          "dispatch": "S",
+          "lube": "S"
+        }
+      },
+      {
+        "name": "Thermax",
+        "ticker": "NSE: THERMAX",
+        "cells": {
+          "crude": "-",
+          "conv": "S",
+          "arom": "-",
+          "olefins": "-",
+          "poly": "-",
+          "cat": "-",
+          "equip": "D",
+          "auto": "-",
+          "bio": "S",
+          "dispatch": "-",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "Anup Engineering",
+        "ticker": "NSE: ANUP",
+        "cells": {
+          "crude": "-",
+          "conv": "S",
+          "arom": "S",
+          "olefins": "S",
+          "poly": "S",
+          "cat": "-",
+          "equip": "D",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "-",
+          "lube": "S"
+        }
+      },
+      {
+        "name": "Kirloskar Pneumatic",
+        "ticker": "NSE: KIRLPNU",
+        "cells": {
+          "crude": "-",
+          "conv": "S",
+          "arom": "-",
+          "olefins": "S",
+          "poly": "-",
+          "cat": "-",
+          "equip": "D",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "-",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "Linde India",
+        "ticker": "NSE: LINDEINDIA",
+        "cells": {
+          "crude": "-",
+          "conv": "S",
+          "arom": "S",
+          "olefins": "S",
+          "poly": "-",
+          "cat": "-",
+          "equip": "S",
+          "auto": "-",
+          "bio": "S",
+          "dispatch": "-",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "Deepak Fertilisers",
+        "ticker": "NSE: DEEPAKFERT",
+        "cells": {
+          "crude": "-",
+          "conv": "-",
+          "arom": "-",
+          "olefins": "-",
+          "poly": "I",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "-",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "Chemplast Sanmar",
+        "ticker": "NSE: CHEMPLASTS",
+        "cells": {
+          "crude": "-",
+          "conv": "-",
+          "arom": "-",
+          "olefins": "-",
+          "poly": "D",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "-",
+          "lube": "-"
+        }
+      },
+      {
+        "name": "Castrol India",
+        "ticker": "NSE: CASTROLIND",
+        "cells": {
+          "crude": "-",
+          "conv": "-",
+          "arom": "-",
+          "olefins": "-",
+          "poly": "-",
+          "cat": "-",
+          "equip": "-",
+          "auto": "-",
+          "bio": "-",
+          "dispatch": "I",
+          "lube": "I"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Crude slate and 88.7% import dependence",
+      "risk": "Every barrel is bought at a price India cannot influence. The Russian discount inverted from $13–30/bbl under sanctions to a $5–15/bbl premium by March 2026, and a US waiver regime turned imports into a month-to-month policy variable — 1.98 mn b/d in March 2026, a 44-month low in January. Nayara's 20 MMTPA is single-origin, EU-sanctioned and structurally exposed. Resilience: WEEKS at a compliant refinery; STRUCTURAL at Nayara.",
+      "oppTitle": "Slate flexibility and domestic crude",
+      "opp": "Complexity is the hedge: a refinery that can run heavy, sour and discounted barrels earns the differential whatever the geopolitics. That is the whole of RIL's advantage and the reason HRRL was built at NCI 17.0. The investable opportunity is in crude-assay optimisation, blending, and India's small but listed upstream (ONGC, Oil India) — plus refinery-grade storage and trading capability, which no listed Indian company currently sells as a service."
+    },
+    {
+      "title": "Catalysts — the deepest imported layer",
+      "risk": "No large FCC catalyst plant is identified in India. Refiners buy from Grace, BASF, Ketjen, Topsoe and Axens, and premium niches are more than half imported by value; the metals that make them (Pt, Co, Mo, Ni, W) are imported outright. Changing a catalyst means requalifying a product against the process licence, so substitution is slow even when a supplier exists. Resilience: YEARS.",
+      "oppTitle": "Catalyst manufacture and metals recovery",
+      "opp": "The refinery catalyst market in India is roughly $237 mn (2025) growing at 5.5–9.9% a year — small in absolute terms but high-margin and licence-locked. The real prize is spent-catalyst metal recovery, where India currently ships value abroad: platinum, cobalt and molybdenum in spent reforming and hydrotreating catalyst is a recycling business with a refinery customer base that already exists. A domestic FCC catalyst plant or a PGM recovery facility would be a first-of-its-kind, and there is no listed vehicle for either today."
+    },
+    {
+      "title": "Process licences and proprietary technology",
+      "risk": "Unit designs sit with UOP, Axens, Shell, Chevron Lummus, Topsoe, Technip Energies and KBR. A licence bundles the design, the catalyst, the performance guarantee and often the engineer — so the licence is the entry ticket to the whole equipment and catalyst chain. India has engineering contractors (EIL, L&T) but no licensor of scale. Resilience: STRUCTURAL.",
+      "oppTitle": "Indigenous process development",
+      "opp": "The first cracks exist: HPL's on-purpose propylene plant uses Olefin Conversion Technology, IOCL's Faridabad R&D develops FCC additives and hydroprocessing catalysts, and EIL has acted as licensor of record on lube modernisation. The path to value is not a full refinery licence but niche process packages — bio-based routes, plastic-waste pyrolysis, small-scale methanol and green hydrogen integration — where Indian engineering can own the design."
+    },
+    {
+      "title": "Polymer capacity gap — 3.4 MMT, concentrated in PVC",
+      "risk": "Domestic capacity covered 84% of PE, 94% of PP and only 33% of PVC in FY25. The gap is commercial, not physical: imports are available, and the QCOs that had restricted them (PVC, p-xylene, toluene, VCM, EDC, styrene, acrylonitrile) were rescinded between October and December 2025 — so import competition returned at the same moment domestic capacity was being built. Resilience: WEEKS to MONTHS.",
+      "oppTitle": "Import substitution in PVC and specialty grades",
+      "opp": "About 20.2 MMT of polymer capacity is planned for 2026–30, with PP at 1.7x and PVC at 2.5x current capacity. RIL's 1.2 MMTPA Dahej PVC plant alone would close a third of the PVC gap. The value capture depends on whether the new capacity arrives into a protected or a liberalised market — which makes trade policy, not engineering, the swing factor. Downstream converters (pipes, films, mouldings) are the listed way to play the same deficit without the capex."
+    },
+    {
+      "title": "Long-lead equipment and the compressor gap",
+      "risk": "Heavy reactors are now built in India — L&T Hazira fabricated the three 2,313-tonne LC-Max reactors for HPCL Visakh, the heaviest of their kind — but wet-gas compressors, large air coolers, licensed reactor internals and severe-service valves remain imported. A single compressor frame can slip an entire unit's commissioning. Resilience: MONTHS to YEARS.",
+      "oppTitle": "The equipment import-substitution story already won at the top end",
+      "opp": "India's fabrication capability at Hazira, Vadodara and Kattupalli is world-scale and export-competitive; L&T has shipped 2,000-tonne equipment to the Middle East. The remaining import gap is rotating equipment and licensed internals — a smaller, higher-technology market where the domestic base (Kirloskar Pneumatic, Elgi, WPIL, KSB) serves only small and medium frames. ₹5–6 lakh crore of refinery investment over five to six years, mostly brownfield, is the addressable demand."
+    },
+    {
+      "title": "Certified trades and turnaround capacity",
+      "risk": "Cr-Mo and Inconel welders, NDT inspectors, refractory crews and process engineers cannot be bought quickly at any price, and a turnaround takes a plant off-line for 30–45 days. Every expansion competes for the same crews concentrated in four industrial clusters. Resilience: YEARS.",
+      "oppTitle": "Turnaround services and skills as a business",
+      "opp": "The skills constraint is a services market: specialist turnaround contractors, NDT and inspection providers, refractory installation and catalyst loading. It is currently served by a handful of unlisted firms and by refiners' in-house teams. With 32 MMTPA of additions in execution and a national turnaround calendar, this is one of the few refinery pools where a new entrant does not need a licence or a catalyst."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Transportation-fuel refining and exports (incl. lube base oils)",
+      "node": "rp",
+      "share": 42,
+      "note": "FY26 GRMs of $8.8–11.7/bbl at the PSU OMCs and a 9.1% O2C EBITDA margin at RIL. The largest pool and the most cyclical; retail prices are administered, so the pool is capped at the pump and exposed on exports.",
+      "leaks": false
+    },
+    {
+      "name": "Polymers — PE, PP, PVC",
+      "node": "poly",
+      "share": 19,
+      "note": "Grows in tonnes at ~7% but not in rupees: PP delta $293/t (−5%) and PE $306/t (+2%) in FY26 against Chinese oversupply. PVC is the scarcest grade and the best-priced.",
+      "leaks": false
+    },
+    {
+      "name": "Aromatics and polyester chain (PX-PTA-MEG-PET)",
+      "node": "arom",
+      "share": 10,
+      "note": "The strongest petrochemical delta in RIL's portfolio at $446/t for the polyester chain; Paradip's 800 ktpa PX and 1.2 MMTPA PTA shift India from importer to balance.",
+      "leaks": false
+    },
+    {
+      "name": "Process equipment and EPC",
+      "node": "equip",
+      "share": 9,
+      "note": "₹5–6 lakh crore of refinery investment over five to six years, mostly brownfield. Reactors and exchangers are domestic; compressors, internals and licences are imported, which is where the pool leaks.",
+      "leaks": true
+    },
+    {
+      "name": "Fuel retail and marketing margin",
+      "node": "dispatch",
+      "share": 9,
+      "note": "About 90,000 outlets and a marketing margin that moves with policy rather than cost — implied gross marketing margin was ₹5.2–6.2/litre at the OMCs in FY26. Volume is the asset; price is not.",
+      "leaks": false
+    },
+    {
+      "name": "Catalysts and process chemicals",
+      "node": "cat",
+      "share": 7,
+      "note": "Roughly $237 mn of refinery catalyst consumed in India in 2025, growing 5.5–9.9% a year, plus process chemicals. Almost entirely imported and licence-locked — the cleanest value leak in the industry.",
+      "leaks": true
+    },
+    {
+      "name": "Biofuels, SAF and green hydrogen",
+      "node": "bio",
+      "share": 4,
+      "note": "E20 reached five years early and SAF blending starts at 1% in 2027; only 106,500 tpa of ISCC-CORSIA co-processing capacity exists. Small today, decision-dated, and the only pool where Indian engineering can own the process.",
+      "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "rp",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 2
+      },
+      "basis": "Largest pool at 42% of operating profit and cash-generative (RIL O2C EBITDA ₹60,546 crore on ₹6.62 lakh crore revenue), but pricing power is absent — retail prices are administered, and FY26's $11.7/bbl BPCL GRM against $6.8 in FY25 shows the swing. Barriers are real (₹79,459 crore for 9 MMTPA) yet cannot protect the margin from crude differentials."
+    },
+    {
+      "node": "poly",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "Fastest-growing pool (~7% volume CAGR) and structurally short in PVC, but PP and PE deltas of $293–306/t in FY26 are at cyclical lows after three years of Chinese import competition, and 20.2 MMT of announced domestic capacity risks turning the deficit into a surplus by FY30."
+    },
+    {
+      "node": "arom",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "Polyester chain delta of $446/t is the best petrochemical delta RIL reports, but PX is in global surplus after Chinese additions and PTA is a licence-and-scale business. Paradip's on-budget PX-PTA complex improves India's position without changing the global price it sells into."
+    },
+    {
+      "node": "equip",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "L&T Heavy Engineering's order book rests on capability only two or three fabricators worldwide can match — 2,313-tonne reactors, 16.5 m FCC regenerators — and ₹5–6 lakh crore of refinery capex is queued. Cash conversion is the weakness: EPC working capital and milestone billing tie up cash through a multi-year build."
+    },
+    {
+      "node": "dispatch",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": 5,
+        "switching": 2
+      },
+      "basis": "About 90,000 outlets and the best cash conversion in the chain — retail sells for cash and pays in 30–45 days — but the margin is set by policy: implied gross marketing margin moved from ₹4.4/litre in FY25 to ₹6.1 in FY26 without any change in competitive position."
+    },
+    {
+      "node": "cat",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": 5,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "Small in absolute profit (2% share) but the highest-quality pool in the industry: a five-firm global oligopoly, formulation IP, and requalification costs that lock a refiner to its licensor's catalyst for the life of the unit. No Indian listed vehicle exists to capture it — which is exactly why the score is high and the investability is zero."
+    },
+    {
+      "node": "bio",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "4% of operating profit today and subsidy-supported rather than margin-supported — E20 was met through administered ethanol pricing, and SAF compliance is being met by co-processing in existing units rather than new capital. Growth is policy-dated (1% SAF 2027, 5% by 2030) and therefore high but not yet earned."
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 3,
+    "capital": 2,
+    "technology": 2,
+    "cycle": 2,
+    "valuation": null,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "Refining returns are real but volatile: BPCL's GRM went from $6.8/bbl in FY25 to $11.7 in FY26, HPCL's from $5.7 to $8.8, and RIL's O2C EBITDA margin is 9.1%. Petrochemical returns are negative in the public sector — IOCL booked a petrochemical EBIT loss in Q3 FY26. 3, not 4: a good year is a crack-spread accident, not a franchise.",
+    "opportunity": "Demand is compounding (polymer demand 28.2 to 42 MMT by FY31, ~6.9% CAGR) against a 3.4 MMT deficit that doubles to 7.8 MMT by FY31, and petrochemical intensity is officially targeted to rise from 4.1 to 9.3. ₹3.28 lakh crore of petrochemical capex plus ₹5–6 lakh crore of refinery capex is committed. 4, not 5: the opportunity is policy-made and capacity-heavy, and import competition can capture it.",
+    "competitive": "Refining is a licence-gated oligopoly — four state OMCs and two private groups hold nearly all 267 MMTPA, and a greenfield costs ₹79,459 crore — which is a genuine moat. But the product is a commodity priced off Brent: PP and PE deltas of $293–306/t in FY26 show that Chinese capacity, not Indian rivalry, sets the price. 3: concentrated, but without pricing power.",
+    "value_chain": "India owns the middle of the chain and neither end. It imports 88.7% of crude, imports its catalysts and licences, and exports 61.4 MMT of products into a market where its export share has fallen to 8.8% of gross exports. It has, however, world-scale complexity (NCI 17.0 at HRRL) and now domestic heavy fabrication. 3: strong position in conversion, weak in the layers that set cost and technology.",
+    "capital": "Extremely capital-intensive with poor incremental returns: HRRL's cost rose 84% to ₹79,459 crore for 9 MMTPA, Panipat P-25 is 16% over budget and two years late, and BPCL's Ramayapatnam is a $14 bn commitment to 2032. Working capital is heavy on crude (45–60 days of inventory value). 2.",
+    "technology": "India is a technology taker: every unit design, most catalysts and all large compressors are licensed or imported, and R&D is incremental (IOCL's FCC additives, EIL's engineering). There are firsts — HPL's on-purpose propylene via Olefin Conversion Technology, the world's first LC-Max residue unit at Visakh — but they are projects executed on other people's IP. 2.",
+    "cycle": "FY26 was a peak-crack year (gasoil +63%, ATF +68%, gasoline +34%) while petrochemical deltas sat at trough, and consensus has GRMs normalising to $6.8–7.1/bbl for BPCL in FY27–28. Capacity additions land in FY27–28 exactly as spreads soften. 2: strong trailing earnings, weak forward setup.",
+    "valuation": null,
+    "risk": "Two structural exposures India cannot diversify away from: 88.7% crude import dependence with a sanctioned single-origin refinery inside the system, and administered retail pricing that converts a crude spike into an under-recovery (₹20–30/litre on MS/HSD before the March 2026 excise cut). Add an export tax imposed in March 2026, QCO whiplash, and long-run EV substitution in the fuel pool. 2: low resilience, high policy dependence."
+  },
+  "scoreAsOf": "2026-12-13",
+  "footnote": "Scope: India, physical refining and petrochemical assets plus the equipment, catalyst and licensing chain that serves them. Architecture: process industry (feedstock → process train → utilities → output grades), not a discrete assembly BOM. Company map: NSE/BSE listed only, materiality floor as disclosed — a node contributing under 5% of a listed company's revenue is marked as a conglomerate or context exposure. Valuation is left unscored: no current price or multiple series was gathered in this run, and FY26's crack-led earnings spike makes trailing multiples misleading — it would need live NSE/BSE closing multiples and forward GRM assumptions. Market & growth figures are volume (real) unless stated; value growth is nominal and has been running below volume because polymer deltas are at cyclical lows. Conflicting scopes are shown side by side rather than reconciled: PVC import dependence is about three-quarters of consumption on CareEdge's FY25 consumption basis and 31% on BigMint's narrower production-versus-import basis for FY25–26. Industry-level figures come from PPAC, PIB, the Department of Chemicals and Petrochemicals and rating-agency sector work; company figures are used only where the company is itself the subject. All company-level margin and capacity attributions are [INFERENCE] unless a filing is cited.",
+  "derived_from": null,
+  "related": [
+    {
+      "slug": "lubricants-india",
+      "label": "Lubricants & lubricant base oils — INDIA"
+    }
+  ],
+  "drill_downs": []
+}
