@@ -1,0 +1,1927 @@
+{
+  "slug": "auto-components-india",
+  "title": "Auto Components — India",
+  "sector": "Automotive & mobility",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-13",
+  "universe": "INDIA — NSE / BSE listed",
+  "interest": "Investment research",
+  "depth": "Breadth-first Phase 1",
+  "summary": "India's auto component industry closed FY26 at ₹7.59 lakh crore (US$85.9 bn) of turnover, up 12.7% in INR, with sales to OEMs up 16.3% to ₹6.63 lakh crore, exports up 5% to US$24.0 bn and imports up 13% to US$25.4 bn — the first trade deficit in two years, US$1.37 bn, as China's share of component imports rose from 29% to 36%. The mechanical car is now localised above 70%: wheel and rim imports fell 74% and engine imports 39% between FY19 and FY26. What is not localised is the new car — rare-earth magnets (about 85% of 2025 supply from China, under an export-licensing regime since April 2025), automotive semiconductors, power electronics, Li-ion cells and precision sensors. That split defines the industry: a globally competitive metal-bending base of roughly 700 organised firms and 10,000-plus MSMEs earning 10.5-11% operating margins on 75%-of-cost raw material, growing content per vehicle through CAFE III and BS-VII, while the highest-value new pools leak abroad. Listed universe is NSE/BSE; foreign and unlisted players appear only in a context tier.",
+  "metrics": [
+    {
+      "val": "₹7.59 lakh crore",
+      "label": "INDUSTRY TURNOVER · FY26",
+      "sub": "US$85.9 bn · +12.7% in INR · +7.1% in USD",
+      "tone": "gold",
+      "bullets": [
+        "ACMA Industry Performance Review, 7 July 2026: turnover ₹7,59,234 crore (US$85.9 bn) against ₹6,73,557 crore in FY25. Turnover is defined as sales to OEMs plus exports plus aftermarket, less imports — so it nets off the import leak rather than grossing it up.",
+        "Sales to OEMs ₹6,62,893 crore (US$75.0 bn), +16.3%; aftermarket ₹1,08,453 crore (US$12.3 bn), +9.0%; exports ₹2,12,176 crore (US$24.0 bn), +5.0%; imports ₹2,24,287 crore (US$25.4 bn), +13.0%.",
+        "Scope boundary: excludes tyres, paints and powder coatings, batteries and consumables, and excludes tractors and construction equipment only in some segment splits. Li-ion battery cost is excluded from component consumption in the EV share calculation. Five-year CAGR to FY26 is 17% (ACMA/BCG, September 2026)."
+      ]
+    },
+    {
+      "val": "US$25.4 bn",
+      "label": "IMPORTS · FY26",
+      "sub": "vs US$24.0 bn exports · deficit US$1.37 bn",
+      "tone": "high",
+      "bullets": [
+        "Imports +13% to US$25.4 bn against exports +5% to US$24.0 bn, turning a US$453 mn surplus in FY25 into a US$1.37 bn deficit in FY26 — a US$1.82 bn swing (ACMA/BCG, September 2026, from Ministry of Commerce data).",
+        "Drive transmission and steering plus engine components are 56% of imports; engine components plus drive transmission and steering are more than half of exports. India is importing and exporting the same categories, which is a quality-and-technology split, not a category gap.",
+        "Asia supplied US$17.75 bn of the US$25.4 bn (ACMA FY26 region split); Europe US$5.77 bn, up 19%; North America US$1.68 bn."
+      ]
+    },
+    {
+      "val": "36%",
+      "label": "CHINA SHARE OF IMPORTS · FY26",
+      "sub": "up from 29% in FY25 · Japan 11%, Germany 10%, Korea 7%",
+      "tone": "high",
+      "bullets": [
+        "China's share of India's auto component imports rose from 29% to 36% in FY26 (ACMA, reported by The Hindu BusinessLine, 7 July 2026), driven by EV drivetrain content and the general rise of electronics content per vehicle.",
+        "The dependence is deeper at raw-material level: India sourced about 85% of its rare-earth magnets from Chinese suppliers in 2025, and China controls around 90% of global rare-earth processing (ACMA/BCG, September 2026).",
+        "Import licences for heavy rare-earth magnets were still not being issued to Indian buyers through 2026; ACMA's Director General said no Indian company had received a Chinese import licence at the time of the September 2026 report."
+      ]
+    },
+    {
+      "val": "10.5–11%",
+      "label": "OPERATING MARGIN · FY27 ESTIMATE",
+      "sub": "down 100–150 bps · revenue growth 9–11% · CRISIL, June 2026",
+      "tone": "default",
+      "bullets": [
+        "CRISIL Ratings (3 June 2026) expects operating margin to fall 100-150 bps to 10.5-11% in FY27 from about 12% in FY26, on steel and aluminium price rises (50-60% of input cost) plus higher freight from the West Asia conflict; raw materials are almost three-fourths of total cost.",
+        "Revenue growth 9-11% in FY27, with OEM demand steady post-GST rationalisation, aftermarket stable, and exports +8-9% on US tariff corrections. Inventory is expected to rise 15-20 days above the current 80-85 days as buffer stocking returns.",
+        "Agency disagreement is real and is shown, not averaged: ICRA projects FY27 operating margin at 10.5-11.5% (a 50-100 bps fall), while Brickwork expects EBITDA margin to improve to about 14% from 13%. Different samples, different definitions — not interchangeable."
+      ]
+    },
+    {
+      "val": "4.6%",
+      "label": "EV SHARE OF OEM SUPPLY · FY26",
+      "sub": "of ₹6.63 lakh crore · Li-ion battery cost excluded",
+      "tone": "default",
+      "bullets": [
+        "Supply to the electric-vehicle segment was 4.6% of sales to OEMs in FY26 (ACMA), with EVs defined as Li-ion battery vehicles and the battery cost excluded from component consumption.",
+        "That 4.6% already drives a large share of the import growth: EV drivetrain, power electronics and electronics content is where localisation is thinnest. IEEFA/JMK (June 2026) finds EV-specific systems other than batteries could reach 90-100% domestic production by 2030 if announced capacity is commissioned as planned — a conditional, not a forecast."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "A ₹7.59 lakh crore (US$85.9 bn) industry supplying 70%-plus-localised mechanical content to Indian vehicle makers, exporting US$24 bn of engine and transmission parts to the US and Europe, and importing US$25.4 bn of the electronics, magnets, sensors and drivetrain it cannot yet make. About 700 organised firms and 10,000-plus MSMEs (roughly 70% of the industry, about 40% of revenue) sit in a tiered chain under a dozen OEMs. Growth now comes from content per vehicle rather than volume: CAFE III from April 2027 and the draft BS-VII from April 2029 add electronics and after-treatment to every vehicle."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Rare-earth magnets — about 85% of 2025 supply from China, export-licensed since April 2025; resilience STRUCTURAL for heavy rare earths, YEARS for the domestic alternative (REPM scheme plants target 2029).",
+        "Automotive semiconductors and power electronics — globally concentrated in Taiwan, China, Japan, Europe; no Indian automotive-grade fab or MCU source; resilience YEARS.",
+        "Clean auto-grade steel and aluminium — roughly three-fourths of cost, price-set by mills and imported for the highest grades; resilience MONTHS, but the margin damage is immediate because pass-through lags one to two quarters.",
+        "Tooling and process equipment — dies, moulds, high-pressure die-casting machines, forging presses, gear-cutting and grinding machines largely imported; resilience MONTHS to YEARS depending on the asset.",
+        "Certification and requalification time — a new supplier of a safety-critical part needs PPAP, IATF 16949 process approval and OEM validation, which is why capacity cannot be switched inside a quarter."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Engine and powertrain components keep the largest pool (about 22% of industry operating profit) but are the most exposed to electrification — a battery-electric vehicle removes most of it.",
+        "Electricals and electronics (about 16%) is the fastest-growing pool and the one that leaks hardest: the box is assembled in India, the semiconductors and sensors inside it are imported.",
+        "Forgings and castings (about 12%) is India's genuinely global franchise — Bharat Forge, Ramkrishna, Happy Forgings and Sona export to Western OEMs at world cost and quality.",
+        "The aftermarket (about 15%) is the highest-margin, most defensive pool, and GST 2.0's uniform 18% on all parts from 22 September 2025 narrowed the price gap with the unorganised trade.",
+        "Rare-earth magnets and traction motors (about 6%) is small today and strategic tomorrow: whoever makes the magnet makes the motor, and the ₹7,280 crore REPM scheme has awarded 6,000 tpa of capacity to be commissioned from 2029.",
+        "Dies, moulds, tooling and process equipment (about 11% combined) leave the country with every new platform — the deepest hidden import dependency in an otherwise localised industry."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "FY26 turnover +12.7% in INR (US$85.9 bn, +7.1% in USD at an average ₹88.46/US$); five-year CAGR to FY26 of 17% in INR (ACMA/BCG, September 2026). [REPORTED-T1]",
+        "FY27 consensus: revenue +9-11% (CRISIL, June 2026) and +7-9% for OEM-linked revenue (ICRA); exports +8-9% on US tariff correction. [REPORTED-T2]",
+        "Volume versus value: the FY26 growth is roughly half volume (PV production +10%, CV +13%, two-wheelers +12%) and half price/mix and content; no clean physical-volume series is published, so no volume CAGR is quoted here. [DERIVED]",
+        "Content is the structural growth engine: CAFE III (notified 26 September 2026, effective 1 April 2027 to 31 March 2032) is estimated to require ₹61,500 crore to ₹1.48 lakh crore of supply-side investment and to lift compliance cost per vehicle from ₹18,000-26,000 to ₹75,000-1.1 lakh by FY32. [REPORTED-T2, brokerage estimate]"
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "The base process set is forging, casting and die-casting, stamping, machining, heat treatment, injection moulding, surface treatment and assembly — mature, widely available, and the reason India wins export business.",
+        "The equipment set is not: high-pressure die-casting machines above 2,500 t, large transfer and tandem presses, closed-die forging presses, gear cutting and grinding, precision grinders and superfinishers, CMM and X-ray/CT inspection are imported from Japan, Germany, Italy and China.",
+        "Testing and validation is the gating step for exports: NVH, durability, corrosion, EMC and crash-related validation, with IATF 16949 process certification and OEM PPAP as the entry ticket."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "CAFE III effective 1 April 2027 — start-stop, TPMS and LED content additions worth ₹13,000-22,000 per vehicle in phase 1.",
+        "BS-VII draft notified 13 October 2026: M1 from 1 April 2029, N1 from 2030, M2/M3/N2/N3 from 2031, with brake-particle and tyre-abrasion limits phased to 2035.",
+        "PLI-Auto: ₹4,385 crore disbursed in FY27 to 25 November 2026 against ₹1,999.94 crore in all of FY26; cumulative ₹6,771.64 crore of a ₹25,938 crore outlay; FY27 is the final performance year.",
+        "US Section 232 duties on auto parts: 25% applied, then a tariff correction and a preferential-quota framework in the February 2026 trade understanding; a Section 301 probe opened in 2026 is unresolved.",
+        "China's rare-earth export-licensing regime — any relaxation or tightening re-prices the entire EV drivetrain chain within weeks."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Rubber and elastomer components: no NSE/BSE pure-play (the listed rubber names are tyre makers, outside this scope) — nearest proxies are unlisted Tata AutoComp and the MNC JV plants.",
+        "Rare-earth magnet production: no listed Indian producer yet; Coal India holds a REPM LoI for 1,200 tpa, which is a conglomerate exposure, not a pure-play.",
+        "Automotive semiconductors and power electronics: no Indian automotive-grade fab, MCU or IGBT source; nearest listed exposures are design services and OSAT/EMS, both indirect.",
+        "Dies, moulds and tooling: largely unlisted job-shop capacity; JBM Auto's tooling division is the main listed proxy."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  AC[Auto components - India<br/>Rs 7.59 lakh crore FY26] --> ENG[Engine & powertrain<br/>24% of sales]\n  AC --> DTS[Drive transmission & steering<br/>17%]\n  AC --> SUS[Suspension & braking<br/>14%]\n  AC --> ELE[Electricals & electronics<br/>13%]\n  AC --> BODY[Body, chassis & BIW<br/>12%]\n  AC --> RUB[Rubber & elastomer<br/>10%]\n  AC --> CON[Consumables & misc<br/>7%]\n  AC --> INT[Interiors & cooling<br/>~1% each]\n  ENG --> FORG[Forgings & castings]\n  ENG --> EMIT[Emission after-treatment]\n  DTS --> GEAR[Gears, axles & gearboxes]\n  DTS --> BRG[Bearings]\n  DTS --> MAG[Rare-earth magnets & traction motors]\n  ELE --> PWR[Power electronics, ECUs & semiconductors]\n  ELE --> HAR[Wiring harness]\n  ELE --> LGT[Lighting & signalling]\n  SUS --> BRK[Braking systems]\n  BODY --> TOOL[Dies, moulds & tooling]\n  TOOL --> MACH[Machine tools & process equipment]\n  FORG --> STL[Auto-grade steel & aluminium]\n  AC --> AFT[Aftermarket & distribution]\n  AC --> CELL[Li-ion cells & packs]\n  classDef gap fill:#fff3f3,stroke:#c0392b,stroke-width:2px;\n  class MAG,PWR,CELL gap;",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "Iron ore and scrap, coking coal, alloying elements (chromium, manganese, nickel, molybdenum, vanadium), aluminium ingot and scrap, copper, zinc, magnesium, natural and synthetic rubber, polypropylene, polyamide, polycarbonate, ABS, glass fibre, neodymium-praseodymium and dysprosium oxides for magnets, and semiconductor-grade silicon and silicon carbide.",
+      "suppliers": "Tata Steel, JSW Steel, SAIL, AM/NS India for flat and long steel; Hindalco, Vedanta and NALCO for aluminium; imported alloying elements and all rare-earth oxides (China-dominated); petrochemical polymers from Reliance, IOCL and imports."
+    },
+    {
+      "tier": "Refining and special material",
+      "body": "Clean auto-grade steels (interstitial-free, bake-hardening, dual-phase, micro-alloyed forging grades), aluminium extrusion and casting alloys, sintered NdFeB magnet alloy and its coating, technical textiles, engineering compounds, and electronic-grade chemicals.",
+      "suppliers": "JSW, Tata Steel and Kalyani Steels for speciality long products; Hindalco and Jindal Aluminium for extrusion and sheet; magnet alloy still imported — the ₹7,280 crore REPM scheme is the first domestic integrated attempt, with Letters of Intent issued to Coal India, BaRupOn-IRP, Prozeal, ReNew and Midwest Energy in November-December 2026."
+    },
+    {
+      "tier": "Component manufacture (Tier 2-3)",
+      "body": "Forgings, castings, die-castings, stampings, sintered parts, gears, springs, fasteners, bearings, seals, plastic mouldings, magnets, PCB assemblies and sensors — the layer where about 10,000 MSMEs sit and where cost, not technology, decides most awards.",
+      "suppliers": "Bharat Forge, Ramkrishna Forgings, Happy Forgings, Sansera, Craftsman Automation, Alicon Castalloy, Sundram Fasteners, Sterling Tools, Rolex Rings, Endurance, Jay Bharat Maruti, Sandhar, JBM Auto tooling, and a long MSME tail across Pune, Chennai, Manesar, Sanand and Bengaluru clusters."
+    },
+    {
+      "tier": "System assembly (Tier 1)",
+      "body": "Modules and systems delivered line-side: instrument panels, bumpers and front-end modules, wiring harnesses, lighting, braking and ABS/ESC, HVAC, seating, exhaust and after-treatment, and increasingly e-axles, motor controllers and battery packs.",
+      "suppliers": "Samvardhana Motherson, Motherson Sumi Wiring, Bosch, Uno Minda, Endurance, Sona BLW, Lumax, Varroc, Suprajit, Pricol, Minda Corporation, Sharda Motor, Subros, Gabriel, Jamna Auto, ZF Commercial Vehicle Control Systems, plus the unlisted giants Tata AutoComp and the Indian arms of global Tier 1s."
+    },
+    {
+      "tier": "Vehicle OEM",
+      "body": "Maruti Suzuki, Hyundai, Tata Motors, Mahindra, Toyota Kirloskar, Honda, Kia, MG and the CV, two-wheeler and tractor makers — a dozen buyers who set cost-down targets, own the design authority and dictate payment terms.",
+      "suppliers": "Concentrated demand side: the top five OEM groups account for the large majority of domestic component offtake, which is the structural reason component makers have limited pricing power despite real engineering capability."
+    },
+    {
+      "tier": "Distribution and aftermarket",
+      "body": "OEM-authorised service channels, organised retail chains and the unorganised trade; roughly 11% of industry revenue and a materially higher share of profit.",
+      "suppliers": "Bosch, Schaeffler, SKF, Gabriel, Subros, Uno Minda and the OEM parts divisions; the unorganised segment still holds over half of aftermarket sales by value in many categories, though GST 2.0's uniform 18% on parts is narrowing the gap."
+    },
+    {
+      "tier": "Export market",
+      "body": "US$24.0 bn in FY26, 17% of industry revenue, led by engine components and drive transmission and steering; Europe is the fastest-growing destination as OEMs expand procurement offices in India.",
+      "suppliers": "Bharat Forge, Sona BLW, Sundram Fasteners, Samvardhana Motherson, Ramkrishna Forgings, Endurance and the MNC subsidiaries exporting from Indian plants; the US is 26% of exports and the market most exposed to tariff policy."
+    },
+    {
+      "tier": "End of life and recycling",
+      "body": "Vehicle scrappage under the Registered Vehicle Scrapping Facility rules, ferrous and aluminium scrap recovery, used-oil and catalyst recycling, and informal part-out that feeds the unorganised aftermarket.",
+      "suppliers": "Scrap processors and secondary steelmakers; organised scrapping capacity is still thin relative to the parc, and there is no component-level EPR regime as there is for batteries and e-waste."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ac",
+      "name": "Auto components — India (Level 0)",
+      "level": 0,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The whole component supply base to Indian vehicle makers and export customers: systems, sub-assemblies, components, materials and services, across ICE, hybrid and electric architectures.",
+      "importDep": "About 30% of component demand met by imports (US$25.4 bn in FY26) against US$24.0 bn of exports; localisation above 70% overall but far lower in electronics, magnets and cells.",
+      "concentration": "Fragmented at the base (700 organised firms, 10,000-plus MSMEs) and concentrated at the top (a dozen OEM buyers); sub-segment oligopolies exist in lighting, wiring harness, braking and bearings.",
+      "companies": [
+        {
+          "name": "Samvardhana Motherson International",
+          "ticker": "NSE/BSE: MOTHERSON",
+          "exposure": "direct",
+          "metrics": "Largest listed Indian auto component group: FY26 revenue ₹1,26,414 crore, net profit ₹4,086 crore; modules, mirrors, bumpers, wiring harness and polymer parts",
+          "evidence": "FY26 consolidated results (May 2026) as compiled December 2026; Q4 FY26 revenue ₹34,309 crore, +17.0% YoY (Joindre Capital result update, 21 May 2026). About 20% of revenue from the US, partly mitigated by Alabama manufacturing."
+        },
+        {
+          "name": "Bosch Ltd",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹25,273 crore TTM, net profit ₹2,752 crore; powertrain systems, ECUs, braking, aftermarket",
+          "evidence": "TTM figures as at 11 December 2026 (StockFin, CMOTS data); ROCE 25.1%, debt/equity 0.03. Management said on the Q2 FY27 call (6 November 2026) that the technology is ready for CAFE III from April 2027 but did not quantify content-per-vehicle uplift."
+        },
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹19,657 crore, net profit ₹1,284 crore; lighting, switches, sensors, alloy wheels, EV chargers and motor controllers",
+          "evidence": "FY26 results (April 2026); ICICI Direct Q4 FY26 note puts FY26 EBITDA margin at 11.5% and RoNW 17.5%. Market capitalisation ₹83,054 crore, trailing P/E 63.0 at 11 December 2026."
+        },
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹14,596 crore (+26.3%), net profit ₹951 crore; aluminium die-castings, suspension, braking and transmission for two-wheelers and three-wheelers",
+          "evidence": "FY26 results; TTM revenue ₹16,795 crore, P/E 38.2, ROCE 17.5% at 11 December 2026 (StockFin). Promoter holding 75%."
+        },
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "FY26 revenue ₹4,572 crore, net profit ₹629 crore; differential gears, driveline, starter motors and EV traction motors",
+          "evidence": "FY26 results; market capitalisation ₹61,477 crore and trailing P/E 82.1 at 11 December 2026 — the highest multiple in the listed complex. Added a railway equipment business bought from Escorts Kubota."
+        }
+      ]
+    },
+    {
+      "id": "eng",
+      "name": "Engine and powertrain components",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Cylinder blocks and heads, crankshafts, connecting rods, camshafts, pistons and rings, fuel injection and common-rail systems, turbochargers, valves and valvetrain, timing systems, gaskets and seals — the largest single category at about 24% of component sales.",
+      "importDep": "Largely domestic for castings, forgings and machined parts; high-pressure common-rail systems, turbochargers, precision injectors and some electronics imported from Germany, Japan and China.",
+      "concentration": "Fragmented machining base with several large forgers; the technology-sensitive sub-systems (injection, turbocharging, controls) sit with MNCs such as Bosch, Continental and BorgWarner.",
+      "companies": [
+        {
+          "name": "Bharat Forge",
+          "ticker": "NSE/BSE: BHARATFORG",
+          "exposure": "direct",
+          "metrics": "Forgings segment revenue ₹13,929 crore of FY26 consolidated revenue ₹16,812 crore; crankshafts, connecting rods, front axle beams, emission and chassis components",
+          "evidence": "FY26 audited results: consolidated revenue ₹16,812 crore (+11.2%), EBITDA ₹2,921 crore (+5.9%); standalone revenue ₹8,396 crore, down 5.1%, with exports ₹4,011 crore. Defence segment ₹1,757 crore is a material non-auto exposure."
+        },
+        {
+          "name": "Sundram Fasteners",
+          "ticker": "NSE/BSE: SUNDRMFAST",
+          "exposure": "direct",
+          "metrics": "FY26 consolidated revenue ₹6,368 crore, net profit ₹593 crore; fasteners, engine and powertrain components, sintered parts; domestic sales ₹3,911 crore (+13.1%), exports ₹1,458 crore (-8.0%)",
+          "evidence": "FY26 results (30 April 2026); standalone EBITDA margin 17.2%, up from 16.5% — among the best margins in the listed complex because of the export mix and fastener niches."
+        },
+        {
+          "name": "Craftsman Automation",
+          "ticker": "NSE/BSE: CRAFTSMAN",
+          "exposure": "direct",
+          "metrics": "Precision machining of engine and powertrain parts, aluminium die-castings and industrial engineering; three-business structure with a large non-auto industrial segment",
+          "evidence": "Company disclosures; segment revenue split not verified for FY26 in this pass — treat the auto share as [INFERENCE] rather than a reported percentage."
+        },
+        {
+          "name": "Sansera Engineering",
+          "ticker": "NSE/BSE: SANSERA",
+          "exposure": "direct",
+          "metrics": "Forged and machined precision components — rocker arms, connecting-rod assemblies, transmission parts — plus aerospace and off-road",
+          "evidence": "Company disclosures; FY24 net sales ₹2,811 crore (Brickwork compilation, December 2024). FY26 figures not verified in this pass."
+        },
+        {
+          "name": "Happy Forgings",
+          "ticker": "NSE/BSE: HAPPYFORGE",
+          "exposure": "direct",
+          "metrics": "Crankshafts and heavy forged machined parts for CV, tractor and industrial customers",
+          "evidence": "Company disclosures and DRHP; listed December 2023, so under 18 months of listed history at the time of the FY26 cycle — a disclosure-depth flag rather than a business flag."
+        }
+      ]
+    },
+    {
+      "id": "dts",
+      "name": "Drive transmission and steering",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Clutches, gearboxes and gear sets, propeller shafts, differentials, axles, constant-velocity joints, steering columns, racks and electric power steering — about 17% of sales and the largest single export category alongside engines.",
+      "importDep": "Gears, shafts and axles largely domestic; automatic transmissions, CVTs, DCTs, high-end EPS and their electronics imported. Drive transmission and steering is 56% of imports together with engine components.",
+      "concentration": "Domestic oligopolies in gears and axles (Sona, Bharat Forge, Automotive Axles, Rane) with MNC control of automatic transmission and advanced steering technology.",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "Differential gears and driveline are the core business; about 43% of revenue from the US, the highest US dependence among large listed component makers",
+          "evidence": "FY26 revenue ₹4,572 crore; US revenue exposure cited at about 43% (Moneycontrol, February 2026) — the single most tariff-sensitive large listed name."
+        },
+        {
+          "name": "Rane (Madras)",
+          "ticker": "NSE/BSE: RML",
+          "exposure": "direct",
+          "metrics": "Steering gears, steering linkage, suspension and light-metal castings",
+          "evidence": "Company disclosures; part of the Rane group alongside Rane Holdings, Rane Brake Lining and Rane Engine Valve."
+        },
+        {
+          "name": "JTEKT India",
+          "ticker": "NSE/BSE: JTEKTINDIA",
+          "exposure": "direct",
+          "metrics": "Steering systems and driveline components; Indian arm of JTEKT Corporation",
+          "evidence": "Company disclosures; technology and product approvals flow from the Japanese parent."
+        },
+        {
+          "name": "Bharat Gears",
+          "ticker": "NSE/BSE: BHARATGEAR",
+          "exposure": "direct",
+          "metrics": "Gear sets and shafts for CV, tractor and off-highway applications",
+          "evidence": "Company disclosures; small-cap with thin liquidity — treat position size as a constraint."
+        },
+        {
+          "name": "Automotive Axles",
+          "ticker": "NSE/BSE: AUTOAXLES",
+          "exposure": "direct",
+          "metrics": "Rear drive axles and braking components for commercial vehicles; technology partner Meritor",
+          "evidence": "Company disclosures; revenue concentrated in the CV cycle, which is the most cyclical demand pool in the industry."
+        }
+      ]
+    },
+    {
+      "id": "susb",
+      "name": "Suspension and braking",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Shock absorbers and struts, leaf and coil springs, control arms, bushes, brakes — discs, drums, pads, linings, calipers, master cylinders and boosters — plus ABS/ESC and, increasingly, electronic parking brakes and regenerative blending.",
+      "importDep": "Mostly domestic for friction and structural parts; ABS/ESC electronic control units and sensors imported or made by MNC subsidiaries.",
+      "concentration": "Domestic leaders in springs, shock absorbers and friction material; the electronic braking control layer is an MNC oligopoly (Bosch, Continental, ZF).",
+      "companies": [
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Suspension and braking are two of the four reporting segments, with aluminium die-casting the largest; two-wheeler-weighted",
+          "evidence": "FY26 revenue ₹14,596 crore, +26.3%; the FY26 growth is partly inorganic — segment-level organic growth is not verified in this pass."
+        },
+        {
+          "name": "Gabriel India",
+          "ticker": "NSE/BSE: GABRIEL",
+          "exposure": "direct",
+          "metrics": "Shock absorbers and struts across two-wheeler, PV and CV; part of the Anand group",
+          "evidence": "Company disclosures; aftermarket presence gives it a second, higher-margin channel."
+        },
+        {
+          "name": "Jamna Auto Industries",
+          "ticker": "NSE/BSE: JAMNAAUTO",
+          "exposure": "direct",
+          "metrics": "Parabolic and conventional leaf springs for CV and tractors; the largest domestic leaf-spring maker",
+          "evidence": "Company disclosures; demand tracks CV production, which grew about 13% in FY26."
+        },
+        {
+          "name": "ZF Commercial Vehicle Control Systems India",
+          "ticker": "NSE/BSE: ZFCVINDIA",
+          "exposure": "direct",
+          "metrics": "ABS/EBS, air braking and advanced driver assistance for commercial vehicles; formerly Wabco India",
+          "evidence": "Company disclosures; the CV electronic braking franchise in India, with technology from the German parent."
+        },
+        {
+          "name": "Rane Brake Lining",
+          "ticker": "NSE/BSE: RBL",
+          "exposure": "direct",
+          "metrics": "Brake linings, disc pads and clutch facings for OE and aftermarket",
+          "evidence": "Company disclosures; friction material is one of the few sub-systems where Indian suppliers have genuine formulation capability."
+        }
+      ]
+    },
+    {
+      "id": "elec",
+      "name": "Electricals and electronics",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Lighting, switches, sensors, actuators, instrument clusters, infotainment, body control modules, ADAS, wiring harness, batteries, motors and motor controllers — about 13% of sales and the fastest-growing share as content per vehicle shifts from metal to electronics.",
+      "importDep": "High and rising: the assembly is Indian, the semiconductors, PCBs at the high end, sensors, displays and magnets inside it are imported. China's import share rise to 36% is largely this node.",
+      "concentration": "Domestic leaders in lighting, switches and clusters; the semiconductor and sensor layer is a global oligopoly with no Indian automotive-grade source.",
+      "companies": [
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "direct",
+          "metrics": "Lighting, switches, sensors, acoustics, alloy wheels, EV chargers and motor controllers; FY26 revenue ₹19,657 crore",
+          "evidence": "FY26 results; the widest electronics-adjacent product portfolio among Indian component makers, built largely through JVs with technology partners."
+        },
+        {
+          "name": "Bosch Ltd",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "ECUs, powertrain electronics, braking electronics, sensors and aftermarket; FY26 revenue ₹25,273 crore TTM",
+          "evidence": "TTM figures at 11 December 2026; ROCE 25.1% is the highest in the listed complex and reflects the software and systems content, not the hardware."
+        },
+        {
+          "name": "Minda Corporation",
+          "ticker": "NSE/BSE: MINDACORP",
+          "exposure": "direct",
+          "metrics": "Mechatronics, security and access systems, wiring harness and EV components",
+          "evidence": "Company disclosures; overlaps Uno Minda in some product lines through separate promoter-group entities."
+        },
+        {
+          "name": "Pricol",
+          "ticker": "NSE/BSE: PRICOLLTD",
+          "exposure": "direct",
+          "metrics": "Driver information systems, telematics, pumps and sensors for two-wheelers and CV",
+          "evidence": "Company disclosures; the closest listed proxy to the connected-vehicle content story in two-wheelers."
+        },
+        {
+          "name": "Lumax Industries",
+          "ticker": "NSE/BSE: LUMAXIND",
+          "exposure": "direct",
+          "metrics": "Lighting and signalling, with Stanley as technology partner",
+          "evidence": "Company disclosures; LED lighting content rises under CAFE III, which is a direct volume tailwind for this node."
+        }
+      ]
+    },
+    {
+      "id": "body",
+      "name": "Body, chassis and BIW pressings",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Stampings, welded assemblies, body-in-white sub-assemblies, chassis frames, cross-members, brackets, closures, bumpers and front-end modules — about 12% of sales.",
+      "importDep": "Almost entirely domestic; this is the most localised node in the industry and the one where India's cost position is strongest. High-strength-steel grades and some aluminium sheet are imported.",
+      "concentration": "Fragmented job-shop base tied to specific OEM plants; module suppliers (Motherson, Sandhar, Jay Bharat Maruti) have multi-year contracts but low pricing power.",
+      "companies": [
+        {
+          "name": "Samvardhana Motherson International",
+          "ticker": "NSE/BSE: MOTHERSON",
+          "exposure": "direct",
+          "metrics": "Bumpers, front-end modules, exterior and interior polymer modules, mirrors",
+          "evidence": "FY26 revenue ₹1,26,414 crore; the module business is the closest Indian equivalent to a global Tier 1 systems supplier."
+        },
+        {
+          "name": "Jay Bharat Maruti",
+          "ticker": "NSE/BSE: JAYBARMARU",
+          "exposure": "direct",
+          "metrics": "Sheet-metal pressings and welded assemblies, overwhelmingly for Maruti Suzuki",
+          "evidence": "Company disclosures; single-customer concentration above 75% of revenue is the defining quality flag for this name."
+        },
+        {
+          "name": "Sandhar Technologies",
+          "ticker": "NSE/BSE: SANDHAR",
+          "exposure": "direct",
+          "metrics": "Sheet-metal components, locks, mirrors, wheel rims, cab frames and polymer parts",
+          "evidence": "Company disclosures; diversified across two-wheeler, PV and CV, which smooths the cycle relative to single-OEM pressings shops."
+        },
+        {
+          "name": "Omax Autos",
+          "ticker": "NSE/BSE: OMAXAUTO",
+          "exposure": "direct",
+          "metrics": "Sheet-metal pressings, chassis parts and welded assemblies",
+          "evidence": "Company disclosures; small-cap with a history of volatile margins — an example of the sub-scale tier of this node."
+        }
+      ]
+    },
+    {
+      "id": "rubber",
+      "name": "Rubber and elastomer components",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Hoses, seals, gaskets, O-rings, bushes, mounts, anti-vibration parts, belts and mats — about 10% of sales by ACMA classification.",
+      "importDep": "Largely domestic; specialty fluoroelastomer and silicone compounds, and some high-performance seals, are imported.",
+      "concentration": "Fragmented, with MNC seal makers (Freudenberg, NOK, Trelleborg) holding the technically demanding end.",
+      "companies": []
+    },
+    {
+      "id": "cool",
+      "name": "Cooling and thermal systems",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Radiators, condensers, HVAC modules, compressors, coolant pumps, battery thermal management and, in EVs, heat pumps and chiller loops.",
+      "importDep": "Domestic for conventional HVAC and radiators; electric compressors and battery thermal-management components largely imported or assembled from imported kits.",
+      "concentration": "A handful of domestic specialists plus MNC JVs; battery thermal management is the emerging contested space.",
+      "companies": [
+        {
+          "name": "Subros",
+          "ticker": "NSE/BSE: SUBROS",
+          "exposure": "direct",
+          "metrics": "AC compressors, condensers, HVAC and thermal systems; the largest domestic thermal-systems specialist, with Suzuki and Denso as partners",
+          "evidence": "Company disclosures; FY24 revenue ₹3,071 crore (Brickwork compilation, December 2024). FY26 figures not verified in this pass."
+        },
+        {
+          "name": "Samvardhana Motherson International",
+          "ticker": "NSE/BSE: MOTHERSON",
+          "exposure": "indirect",
+          "metrics": "HVAC and thermal modules inside the modules business",
+          "evidence": "FY26 revenue ₹1,26,414 crore; thermal is a module line, not a separately disclosed segment."
+        }
+      ]
+    },
+    {
+      "id": "intr",
+      "name": "Interiors and NVH",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Instrument panels, door trims, headliners, seats and seat frames, carpets, acoustic insulation and soft-touch mouldings.",
+      "importDep": "Domestic assembly with imported fabrics, foams and some mechanism hardware.",
+      "concentration": "Fragmented, with unlisted Tata AutoComp and several MNC JVs holding the OEM programmes.",
+      "companies": []
+    },
+    {
+      "id": "cons",
+      "name": "Consumables, fasteners and misc",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Fasteners, springs, clamps, bearings and seals at the small end, adhesives, sealants, coatings, cutting tools, coolant, lubricant top-up and packaging — about 7% of sales.",
+      "importDep": "Fasteners largely domestic and export-competitive; high-tensile and specialty fasteners, adhesives, sealants and cutting tools imported.",
+      "concentration": "Very fragmented; fastener making is an MSME industry with a few scaled listed names.",
+      "companies": [
+        {
+          "name": "Sundram Fasteners",
+          "ticker": "NSE/BSE: SUNDRMFAST",
+          "exposure": "direct",
+          "metrics": "Fasteners are the founding business; FY26 consolidated revenue ₹6,368 crore",
+          "evidence": "FY26 results; the export-led fastener franchise is the closest Indian analogue to a global fastener specialist."
+        },
+        {
+          "name": "Sterling Tools",
+          "ticker": "NSE/BSE: STERTOOLS",
+          "exposure": "direct",
+          "metrics": "High-tensile fasteners for automotive and industrial use",
+          "evidence": "Company disclosures; small-cap, with revenue concentrated in the domestic PV and two-wheeler base."
+        }
+      ]
+    },
+    {
+      "id": "forge",
+      "name": "Forgings and castings (Tier 2)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Closed-die and open-die forgings, iron and aluminium castings, gravity and high-pressure die-castings, and sintered powder-metal parts — the shape-making layer under every system.",
+      "importDep": "Domestic and export-competitive; the equipment (large presses, die-casting machines above 2,500 t, vacuum heat treatment) is imported.",
+      "concentration": "Global-scale Indian forgers at the top (Bharat Forge, Ramkrishna, Happy) with a long sub-scale tail; casting is more fragmented and more power-intensive.",
+      "companies": [
+        {
+          "name": "Bharat Forge",
+          "ticker": "NSE/BSE: BHARATFORG",
+          "exposure": "direct",
+          "metrics": "Forgings revenue ₹13,929 crore of FY26 consolidated revenue; the largest forging capacity in India and among the largest globally",
+          "evidence": "FY26 audited segment results; exports ₹11,642 crore consolidated, so this is a genuinely export-facing franchise rather than a domestic-captive one."
+        },
+        {
+          "name": "Ramkrishna Forgings",
+          "ticker": "NSE/BSE: RKFORGE",
+          "exposure": "direct",
+          "metrics": "Forged and machined components for CV, rail, oil and gas, and off-highway",
+          "evidence": "Company disclosures; the most diversified end-market mix among the mid-cap forgers, which reduces auto-cycle dependence."
+        },
+        {
+          "name": "Happy Forgings",
+          "ticker": "NSE/BSE: HAPPYFORGE",
+          "exposure": "direct",
+          "metrics": "Crankshafts and heavy forged machined parts",
+          "evidence": "Company disclosures; a recent listing, so the disclosure history is short."
+        },
+        {
+          "name": "Alicon Castalloy",
+          "ticker": "NSE/BSE: ALICON",
+          "exposure": "direct",
+          "metrics": "Aluminium die-castings and machined assemblies for PV, two-wheeler and e-mobility",
+          "evidence": "Company disclosures; aluminium casting is the node most exposed to power tariffs and scrap price swings."
+        },
+        {
+          "name": "Rolex Rings",
+          "ticker": "NSE/BSE: ROLEXRINGS",
+          "exposure": "direct",
+          "metrics": "Flanges, rings and forged machined components; about 50%-plus of revenue now from machined auto components",
+          "evidence": "Q4 FY26 earnings call (18 May 2026): FY26 revenue ₹1,144 crore, gross margin 51.5%, EBITDA above 20%; US exports about 30% lower than FY25 at the tariff peak, no customer lost."
+        }
+      ]
+    },
+    {
+      "id": "gear",
+      "name": "Gears, axles and gearboxes",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Gear sets, shafts, differentials, axles, synchroniser rings, transmission assemblies and, increasingly, reduction gears for e-axles.",
+      "importDep": "Domestic for manual transmissions and gears; automatic transmissions, DCTs and CVTs imported, as are high-precision e-axle reduction gears at the premium end.",
+      "concentration": "Domestic oligopoly in gears and axles; automatic transmission technology sits with global OEMs and MNC Tier 1s.",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "direct",
+          "metrics": "Differential gears and driveline are the core; EV traction motors and controllers are the growth line",
+          "evidence": "FY26 revenue ₹4,572 crore; the EV share of revenue is the highest among large listed component makers, which is why the market pays 82× earnings."
+        },
+        {
+          "name": "Automotive Axles",
+          "ticker": "NSE/BSE: AUTOAXLES",
+          "exposure": "direct",
+          "metrics": "Rear drive axles and braking for CV",
+          "evidence": "Company disclosures; Meritor technology, CV-cycle dependent."
+        },
+        {
+          "name": "Bharat Gears",
+          "ticker": "NSE/BSE: BHARATGEAR",
+          "exposure": "direct",
+          "metrics": "Gear sets and shafts",
+          "evidence": "Company disclosures."
+        }
+      ]
+    },
+    {
+      "id": "brg",
+      "name": "Bearings",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Ball, roller, needle, tapered and plain bearings, mounted units and accessories for engine, transmission, wheel-end and electric-motor applications.",
+      "importDep": "About 29% of the market imported by value; US$1.57 bn of imports in FY26 against US$813 mn of exports, with China at 49% of imports.",
+      "concentration": "Three MNC subsidiaries (Schaeffler, SKF, Timken) plus two Indian houses (NRB, NBC) in the organised segment.",
+      "drill": {
+        "slug": "bearings-india",
+        "label": "Bearings — India"
+      },
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "Automotive and industrial bearings; localisation about 80%",
+          "evidence": "Q2 CY26 results, July 2026; localisation up from 60-65% three years ago, with about ₹1,700 crore invested over three years."
+        },
+        {
+          "name": "Timken India",
+          "ticker": "NSE/BSE: TIMKEN",
+          "exposure": "direct",
+          "metrics": "Tapered roller and engineered bearings; Q2 FY27 revenue ₹995 crore, +24.8%",
+          "evidence": "Q2 FY27 results as compiled November 2026."
+        },
+        {
+          "name": "SKF India",
+          "ticker": "NSE/BSE: SKFINDIA",
+          "exposure": "direct",
+          "metrics": "Automotive bearings post-demerger, rebranded SKF Vertevo; Q2 FY27 revenue ₹596 crore, +20.1%",
+          "evidence": "Demerger effective 1 October 2025; industrial arm separately listed as SKF India (Industrial)."
+        },
+        {
+          "name": "NRB Bearings",
+          "ticker": "NSE/BSE: NRBBEARING",
+          "exposure": "direct",
+          "metrics": "Needle roller bushes and cages about 66% of revenue; Q2 FY27 revenue ₹386 crore, +18.8%",
+          "evidence": "Q2 FY27 earnings call, 12 November 2026."
+        }
+      ]
+    },
+    {
+      "id": "magnet",
+      "name": "Rare-earth magnets and traction motors",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Sintered NdFeB magnets, their alloy and coating, and the permanent-magnet synchronous motors that use them — the single component that decides whether an EV drivetrain can be made in India.",
+      "importDep": "Very high: about 85% of India's 2025 magnet supply came from China, which controls roughly 90% of global rare-earth processing; China's April 2025 export-licensing regime cut shipments 74% year-on-year by May 2025 and left manufacturers with weeks of stock.",
+      "concentration": "Effectively a Chinese monopoly on processing; India has zero integrated commercial magnet capacity today and five REPM scheme beneficiaries targeting 6,000 tpa with commissioning from 2029.",
+      "companies": [
+        {
+          "name": "Coal India",
+          "ticker": "NSE/BSE: COALINDIA",
+          "exposure": "conglomerate",
+          "metrics": "Letter of Intent for 1,200 tpa sintered rare-earth magnet capacity under the ₹7,280 crore REPM scheme, with NFTDC as consortium partner; L2 bidder after a draw of lots, receiving 167 tonnes a year of IREL oxide",
+          "evidence": "Exchange disclosure, 19 November 2026; LoI is not a final contract — SPV, location, cost and technology are still to be disclosed. Coal mining remains the overwhelming majority of the listed entity's revenue."
+        },
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "indirect",
+          "metrics": "Makes traction motors and controllers; the magnets inside them are imported",
+          "evidence": "FY26 revenue ₹4,572 crore; ACMA's Director General noted in September 2026 that magnet curbs pushed Indian firms from importing magnets and making motors to importing finished motors, losing the domestic value-add."
+        }
+      ]
+    },
+    {
+      "id": "pwr",
+      "name": "Power electronics, ECUs and automotive semiconductors",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Microcontrollers, power semiconductors (IGBT, SiC MOSFET), gate drivers, motor controllers and inverters, DC-DC converters, body and powertrain ECUs, sensors and PCBs — the intelligence layer of a modern vehicle.",
+      "importDep": "Very high. Global production of automotive chips is concentrated in Taiwan, Korea, Japan, Europe and the US; India has no automotive-grade fab, and the PCB substrate chain is thin.",
+      "concentration": "Global oligopoly in MCUs (Infineon, NXP, Renesas, ST, TI) and power modules; Indian presence is limited to design services, OSAT and EMS.",
+      "companies": [
+        {
+          "name": "Bosch Ltd",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "ECUs, sensors and powertrain electronics made and assembled in India from imported semiconductors",
+          "evidence": "FY26 TTM revenue ₹25,273 crore; the local value-add is software, systems and assembly, not the silicon."
+        },
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "direct",
+          "metrics": "Motor controllers, chargers and body electronics for two-wheelers and small EVs",
+          "evidence": "FY26 revenue ₹19,657 crore; the EV electronics line is the fastest-growing part of the portfolio."
+        },
+        {
+          "name": "Kaynes Technology India",
+          "ticker": "NSE/BSE: KAYNES",
+          "exposure": "indirect",
+          "metrics": "Electronics manufacturing services and OSAT; supplies assembled electronics into automotive and industrial customers",
+          "evidence": "Company disclosures; an EMS/OSAT exposure, not an automotive semiconductor product company — exposure type is indirect by definition."
+        },
+        {
+          "name": "Tata Elxsi",
+          "ticker": "NSE/BSE: TATAELXSI",
+          "exposure": "indirect",
+          "metrics": "Engineering and design services for automotive electronics, ADAS and connected-vehicle software",
+          "evidence": "Company disclosures; captures design value rather than manufacturing value, and is not a component supplier."
+        }
+      ]
+    },
+    {
+      "id": "harness",
+      "name": "Wiring harness",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Wire, cable, connectors, terminals, relays, fuse boxes and the assembled harness that carries power and signal through the vehicle; content rises steeply with electrification and ADAS.",
+      "importDep": "Assembly is domestic and labour-intensive; connectors, high-voltage cable and some terminals are imported, with China and Japan the main sources.",
+      "concentration": "A few large players — Motherson Sumi Wiring, Samvardhana Motherson, and MNC JVs — hold most OEM programmes.",
+      "companies": [
+        {
+          "name": "Motherson Sumi Wiring India",
+          "ticker": "NSE/BSE: MSUMI",
+          "exposure": "direct",
+          "metrics": "Pure-play wiring harness for Indian PV and two-wheeler OEMs; FY24 revenue ₹8,328 crore, FY26 not verified in this pass",
+          "evidence": "Brickwork compilation of BSE and annual report data (December 2024) gives FY24 net sales ₹8,328 crore and net profit ₹638 crore; RoA 20.3% reflects the asset-light, high-turn nature of harness assembly. Elara (October 2026) models FY26 P/E at 35.3× and FY26 RoE at 32.4%."
+        },
+        {
+          "name": "Samvardhana Motherson International",
+          "ticker": "NSE/BSE: MOTHERSON",
+          "exposure": "direct",
+          "metrics": "Harness and cable assemblies inside the global modules business",
+          "evidence": "FY26 revenue ₹1,26,414 crore."
+        },
+        {
+          "name": "Suprajit Engineering",
+          "ticker": "NSE/BSE: SUPRAJIT",
+          "exposure": "direct",
+          "metrics": "Cables, halogen lamps and motion-control products; the largest domestic control-cable maker",
+          "evidence": "Company disclosures; a genuinely global niche position in cables, with overseas plants supplying Western OEMs."
+        }
+      ]
+    },
+    {
+      "id": "light",
+      "name": "Lighting and signalling",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Headlamps, tail lamps, LED modules, drivers, signalling and interior lighting; LED content per vehicle rises under CAFE III because lighting is an efficiency lever.",
+      "importDep": "Housings and assembly domestic; LED chips, drivers and some electronics imported from Taiwan, China, Japan and Germany.",
+      "concentration": "An oligopoly of Lumax-Stanley, Uno Minda, Varroc and Fiem in India, with global lighting majors holding the premium LED and matrix-beam technology.",
+      "companies": [
+        {
+          "name": "Lumax Industries",
+          "ticker": "NSE/BSE: LUMAXIND",
+          "exposure": "direct",
+          "metrics": "Lighting and signalling with Stanley technology",
+          "evidence": "Company disclosures; LED lighting additions under CAFE III are estimated at ₹2,000-4,000 per vehicle (Hindu BusinessLine, April 2026)."
+        },
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "direct",
+          "metrics": "Lighting is one of the largest product lines within FY26 revenue of ₹19,657 crore",
+          "evidence": "FY26 results."
+        },
+        {
+          "name": "Varroc Engineering",
+          "ticker": "NSE/BSE: VARROC",
+          "exposure": "direct",
+          "metrics": "Lighting and polymer components for two-wheeler and PV, with a large overseas lighting business",
+          "evidence": "Company disclosures; the post-restructuring business is smaller and more India-weighted than the pre-2022 group."
+        },
+        {
+          "name": "Fiem Industries",
+          "ticker": "NSE/BSE: FIEMIND",
+          "exposure": "direct",
+          "metrics": "Two-wheeler lighting and LED systems",
+          "evidence": "Company disclosures; concentrated in the two-wheeler lighting pool."
+        }
+      ]
+    },
+    {
+      "id": "brake",
+      "name": "Braking systems and friction",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Disc and drum brakes, pads and linings, calipers, master cylinders, boosters, ABS/ESC hydraulics and electronics, and the regenerative-blending software in EVs.",
+      "importDep": "Friction and structural parts domestic; ABS/ESC control units and sensors imported or made by MNC subsidiaries.",
+      "concentration": "Domestic leaders in friction (Rane Brake Lining, Sundaram Brake Linings) and MNC control of electronic braking.",
+      "companies": [
+        {
+          "name": "Endurance Technologies",
+          "ticker": "NSE/BSE: ENDURANCE",
+          "exposure": "direct",
+          "metrics": "Braking systems are a core segment for two-wheelers and three-wheelers",
+          "evidence": "FY26 revenue ₹14,596 crore."
+        },
+        {
+          "name": "Rane Brake Lining",
+          "ticker": "NSE/BSE: RBL",
+          "exposure": "direct",
+          "metrics": "Brake linings, disc pads and clutch facings",
+          "evidence": "Company disclosures."
+        },
+        {
+          "name": "ZF Commercial Vehicle Control Systems India",
+          "ticker": "NSE/BSE: ZFCVINDIA",
+          "exposure": "direct",
+          "metrics": "ABS/EBS and air-brake systems for CV",
+          "evidence": "Company disclosures."
+        }
+      ]
+    },
+    {
+      "id": "emit",
+      "name": "Emission after-treatment and exhaust",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Catalytic converters, diesel particulate filters, selective catalytic reduction systems, exhaust manifolds and complete exhaust systems; content per vehicle rises with every emission step and with BS-VII.",
+      "importDep": "Systems assembled domestically; the precious-metal catalysts (platinum, palladium, rhodium) and some substrates and sensors are imported.",
+      "concentration": "A few system integrators plus MNC technology partners; substrate and washcoat technology is imported.",
+      "companies": [
+        {
+          "name": "Sharda Motor Industries",
+          "ticker": "NSE/BSE: SHARDAMOTR",
+          "exposure": "direct",
+          "metrics": "Exhaust and after-treatment systems, plus seating frames and suspension; BS-VII is a direct content tailwind",
+          "evidence": "Q2 FY27 earnings call (13 November 2026): management framed CAFE III and the BS-VII draft as the regulatory drivers and declined to quantify incremental content until the norms are final."
+        },
+        {
+          "name": "Bosch Ltd",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "After-treatment dosing and control systems, sensors",
+          "evidence": "FY26 TTM revenue ₹25,273 crore."
+        }
+      ]
+    },
+    {
+      "id": "tool",
+      "name": "Dies, moulds and tooling",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Press tools, dies, moulds, jigs, fixtures, gauges and patterns — the non-recurring engineering asset behind every platform, and the step that decides launch timing.",
+      "importDep": "High for complex and large tooling: progressive dies for high-strength steel, large injection moulds and hot-stamping tools are imported, mainly from Japan, Korea, China and Europe.",
+      "concentration": "Fragmented job-shop base with a few large in-house tool rooms at OEMs and Tier 1s; deep capability is thin.",
+      "companies": [
+        {
+          "name": "JBM Auto",
+          "ticker": "NSE/BSE: JBMA",
+          "exposure": "direct",
+          "metrics": "Tooling division supplies dies and fixtures alongside the bus and EV business",
+          "evidence": "Company disclosures; tooling is a minority of a group whose revenue is dominated by buses and sheet-metal assemblies, so the exposure is real but not pure."
+        }
+      ]
+    },
+    {
+      "id": "mach",
+      "name": "Machine tools and process equipment",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "CNC machining centres, transfer lines, gear-cutting and grinding machines, forging presses, high-pressure die-casting machines, heat-treatment furnaces, injection-moulding machines and metrology.",
+      "importDep": "High for the productive core: large presses, die-casting machines, gear grinders and precision grinders are imported from Japan, Germany, Italy, China and Korea. India's machine-tool import dependence is a standing gap, not a component-level one.",
+      "concentration": "Global machine-tool oligopolies (DMG Mori, Mazak, Trumpf, Schuler, Idra, Liebherr) with a small Indian industry at the standard end.",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "supplier",
+          "metrics": "CNC machining centres and turning centres sold into auto component plants",
+          "evidence": "Company disclosures; a supplier to the industry rather than a participant in it — the exposure is to component-makers' capex, not their volumes."
+        },
+        {
+          "name": "Macpower CNC Machines",
+          "ticker": "NSE/BSE: MACPOWER",
+          "exposure": "supplier",
+          "metrics": "CNC vertical machining centres and lathes for auto and general engineering",
+          "evidence": "Company disclosures; small-cap supplier at the standard end of the market."
+        }
+      ]
+    },
+    {
+      "id": "steel",
+      "name": "Auto-grade steel, aluminium and alloys",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Flat and long steel (interstitial-free, bake-hardening, dual-phase, micro-alloyed forging grades), aluminium sheet, extrusion and casting alloy, copper, zinc and magnesium — roughly three-fourths of component cost.",
+      "importDep": "Volume steel is domestic; the highest grades — high-strength automotive sheet, clean forging steel and specialty aluminium — are partly imported. Steel and aluminium together are 50-60% of input cost.",
+      "concentration": "Domestic steel is a three-player oligopoly (Tata, JSW, SAIL plus AM/NS); aluminium is Hindalco and Vedanta. Price is set by the mills, not by component makers.",
+      "companies": [
+        {
+          "name": "JSW Steel",
+          "ticker": "NSE/BSE: JSWSTEEL",
+          "exposure": "supplier",
+          "metrics": "Auto-grade flat and long steel, including bearing and speciality grades from Salem",
+          "evidence": "Company disclosures; a supplier to the industry — auto is a high-margin but cyclical slice of a much larger steel business."
+        },
+        {
+          "name": "Tata Steel",
+          "ticker": "NSE/BSE: TATASTEEL",
+          "exposure": "supplier",
+          "metrics": "Auto-grade flat products and the high-strength steel grades used in BIW",
+          "evidence": "Company disclosures."
+        },
+        {
+          "name": "Kalyani Steels",
+          "ticker": "NSE/BSE: KSL",
+          "exposure": "supplier",
+          "metrics": "Speciality long products — forging quality and bearing steels",
+          "evidence": "Company disclosures; one of the few Indian sources of clean forging-quality steel."
+        },
+        {
+          "name": "Hindalco Industries",
+          "ticker": "NSE/BSE: HINDALCO",
+          "exposure": "supplier",
+          "metrics": "Aluminium sheet, extrusion billet and casting alloy",
+          "evidence": "Company disclosures; aluminium intensity rises with lightweighting and with EV battery housings."
+        }
+      ]
+    },
+    {
+      "id": "aft",
+      "name": "Aftermarket and distribution",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Replacement parts, consumables, diagnostics, service and distribution — ₹1.08 lakh crore (US$12.3 bn) in FY26, 11% of industry revenue and a materially higher share of profit.",
+      "importDep": "Imported parts dominate some categories — electronics, fuel injection, transmission hard parts, specialty filters — while friction, suspension and body parts are largely domestic.",
+      "concentration": "Organised players hold roughly 48% and the unorganised trade about 52% of aftermarket sales by value; brand and specification control sit with the OEM and the Tier 1.",
+      "companies": [
+        {
+          "name": "Bosch Ltd",
+          "ticker": "NSE/BSE: BOSCHLTD",
+          "exposure": "direct",
+          "metrics": "Aftermarket is a disclosed business line with its own distribution network across passenger and commercial vehicles",
+          "evidence": "FY26 TTM revenue ₹25,273 crore; the aftermarket line carries structurally higher margin than OE supply."
+        },
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "direct",
+          "metrics": "Vehicle Lifetime Solutions was 12% of H1 CY26 revenue at above-group margin",
+          "evidence": "Q2 CY26 results and call, July 2026."
+        },
+        {
+          "name": "Gabriel India",
+          "ticker": "NSE/BSE: GABRIEL",
+          "exposure": "direct",
+          "metrics": "Aftermarket shock absorbers under its own brand",
+          "evidence": "Company disclosures."
+        },
+        {
+          "name": "Uno Minda",
+          "ticker": "NSE/BSE: UNOMINDA",
+          "exposure": "direct",
+          "metrics": "Aftermarket sales of lighting, switches and accessories through its own channel",
+          "evidence": "FY26 revenue ₹19,657 crore; aftermarket is a minority but higher-margin channel."
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "name": "Li-ion cells and battery packs",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Cells, modules, packs, BMS and thermal integration for electric two-, three- and four-wheelers and buses; excluded from ACMA turnover by definition, which is exactly why the component industry's EV exposure looks smaller than it is.",
+      "importDep": "Near-total for cells: India imports almost all Li-ion cells, with China dominant in cell, cathode, anode and graphite processing.",
+      "concentration": "Chinese and Korean cell makers; Indian pack assembly is competitive and growing, cell manufacturing is at the pilot stage under the ₹18,100 crore ACC PLI, which had disbursed no incentive as of 31 May 2026.",
+      "companies": [
+        {
+          "name": "Exide Industries",
+          "ticker": "NSE/BSE: EXIDEIND",
+          "exposure": "indirect",
+          "metrics": "Li-ion cell manufacturing through Exide Energy Solutions, alongside the lead-acid business",
+          "evidence": "Company disclosures; the listed entity's revenue remains overwhelmingly lead-acid, so the lithium exposure is a conglomerate-weighted option rather than a current earnings driver."
+        },
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "ticker": "NSE/BSE: ARE&M",
+          "exposure": "indirect",
+          "metrics": "Li-ion gigafactory programme alongside lead-acid",
+          "evidence": "Company disclosures; same conglomerate-weighting caveat as Exide."
+        }
+      ]
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "eng",
+        "short": "Engine"
+      },
+      {
+        "id": "dts",
+        "short": "Trans."
+      },
+      {
+        "id": "susb",
+        "short": "Susp."
+      },
+      {
+        "id": "elec",
+        "short": "Elec."
+      },
+      {
+        "id": "body",
+        "short": "Body"
+      },
+      {
+        "id": "forge",
+        "short": "Forge"
+      },
+      {
+        "id": "magnet",
+        "short": "Magnet"
+      },
+      {
+        "id": "pwr",
+        "short": "Power"
+      },
+      {
+        "id": "harness",
+        "short": "Harn."
+      },
+      {
+        "id": "tool",
+        "short": "Tool"
+      },
+      {
+        "id": "aft",
+        "short": "Aftmkt"
+      }
+    ],
+    "rows": [
+      {
+        "company": "Samvardhana Motherson",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "I",
+          "body": "D",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "D",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Bosch Ltd",
+        "cells": {
+          "eng": "D",
+          "dts": "I",
+          "susb": "I",
+          "elec": "D",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "D",
+          "harness": "-",
+          "tool": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "company": "Uno Minda",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "D",
+          "body": "I",
+          "forge": "-",
+          "magnet": "I",
+          "pwr": "D",
+          "harness": "I",
+          "tool": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "company": "Endurance Tech",
+        "cells": {
+          "eng": "I",
+          "dts": "D",
+          "susb": "D",
+          "elec": "I",
+          "body": "-",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Sona BLW",
+        "cells": {
+          "eng": "I",
+          "dts": "D",
+          "susb": "-",
+          "elec": "I",
+          "body": "-",
+          "forge": "D",
+          "magnet": "I",
+          "pwr": "I",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Bharat Forge",
+        "cells": {
+          "eng": "D",
+          "dts": "D",
+          "susb": "I",
+          "elec": "-",
+          "body": "I",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Sundram Fasteners",
+        "cells": {
+          "eng": "D",
+          "dts": "I",
+          "susb": "I",
+          "elec": "-",
+          "body": "I",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Ramkrishna Forgings",
+        "cells": {
+          "eng": "D",
+          "dts": "D",
+          "susb": "I",
+          "elec": "-",
+          "body": "-",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Happy Forgings",
+        "cells": {
+          "eng": "D",
+          "dts": "I",
+          "susb": "-",
+          "elec": "-",
+          "body": "-",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Sansera Engineering",
+        "cells": {
+          "eng": "D",
+          "dts": "D",
+          "susb": "-",
+          "elec": "-",
+          "body": "-",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Craftsman Automation",
+        "cells": {
+          "eng": "D",
+          "dts": "I",
+          "susb": "-",
+          "elec": "-",
+          "body": "-",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "I",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Alicon Castalloy",
+        "cells": {
+          "eng": "I",
+          "dts": "I",
+          "susb": "I",
+          "elec": "I",
+          "body": "-",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Rolex Rings",
+        "cells": {
+          "eng": "I",
+          "dts": "D",
+          "susb": "-",
+          "elec": "-",
+          "body": "-",
+          "forge": "D",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Motherson Sumi Wiring",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "D",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "D",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Suprajit Engineering",
+        "cells": {
+          "eng": "I",
+          "dts": "I",
+          "susb": "-",
+          "elec": "D",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "D",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Lumax Industries",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "D",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Varroc Engineering",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "D",
+          "body": "I",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Fiem Industries",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "D",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Pricol",
+        "cells": {
+          "eng": "I",
+          "dts": "-",
+          "susb": "-",
+          "elec": "D",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "I",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Minda Corporation",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "D",
+          "body": "I",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "I",
+          "harness": "D",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Gabriel India",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "D",
+          "elec": "-",
+          "body": "-",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "company": "Jamna Auto",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "D",
+          "elec": "-",
+          "body": "I",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "ZF CV Control Systems",
+        "cells": {
+          "eng": "-",
+          "dts": "D",
+          "susb": "D",
+          "elec": "I",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "I",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Rane Brake Lining",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "D",
+          "elec": "-",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "company": "Rane (Madras)",
+        "cells": {
+          "eng": "I",
+          "dts": "D",
+          "susb": "D",
+          "elec": "-",
+          "body": "-",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "JTEKT India",
+        "cells": {
+          "eng": "-",
+          "dts": "D",
+          "susb": "-",
+          "elec": "-",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Bharat Gears",
+        "cells": {
+          "eng": "-",
+          "dts": "D",
+          "susb": "-",
+          "elec": "-",
+          "body": "-",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Automotive Axles",
+        "cells": {
+          "eng": "-",
+          "dts": "D",
+          "susb": "D",
+          "elec": "-",
+          "body": "-",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Jay Bharat Maruti",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "-",
+          "body": "D",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "I",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Sandhar Technologies",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "I",
+          "body": "D",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "I",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Omax Autos",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "-",
+          "body": "D",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Sharda Motor",
+        "cells": {
+          "eng": "D",
+          "dts": "-",
+          "susb": "I",
+          "elec": "-",
+          "body": "I",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "Subros",
+        "cells": {
+          "eng": "I",
+          "dts": "-",
+          "susb": "-",
+          "elec": "I",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "D"
+        }
+      },
+      {
+        "company": "Sterling Tools",
+        "cells": {
+          "eng": "I",
+          "dts": "I",
+          "susb": "I",
+          "elec": "-",
+          "body": "I",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      },
+      {
+        "company": "JBM Auto",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "-",
+          "body": "D",
+          "forge": "I",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "D",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Jyoti CNC",
+        "cells": {
+          "eng": "S",
+          "dts": "S",
+          "susb": "S",
+          "elec": "S",
+          "body": "S",
+          "forge": "S",
+          "magnet": "S",
+          "pwr": "S",
+          "harness": "S",
+          "tool": "S",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Coal India",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "-",
+          "body": "-",
+          "forge": "-",
+          "magnet": "C",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "-"
+        }
+      },
+      {
+        "company": "Exide Industries",
+        "cells": {
+          "eng": "-",
+          "dts": "-",
+          "susb": "-",
+          "elec": "C",
+          "body": "-",
+          "forge": "-",
+          "magnet": "-",
+          "pwr": "-",
+          "harness": "-",
+          "tool": "-",
+          "aft": "I"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Rare-earth magnets — 85% of supply from a single licensing regime",
+      "risk": "China's April 2025 export-licensing controls cut magnet shipments 74% year-on-year by May 2025 and left Indian manufacturers with weeks of stock; one leading carmaker cut planned new EV model output by about two-thirds. Import licences for heavy rare-earth magnets were still not being issued to Indian buyers through September 2026. Resilience: STRUCTURAL for heavy rare earths, YEARS for the domestic substitute.",
+      "oppTitle": "Magnet and motor localisation",
+      "opp": "The ₹7,280 crore REPM scheme has awarded Letters of Intent for 6,000 tpa of integrated sintered magnet capacity — Coal India and BaRupOn-IRP at 1,200 tpa each, Prozeal (with Hindustan Mag) at 600 tpa in Gujarat with production targeted for 2029, plus ReNew and Midwest. Whoever commissions first captures the motor value-add that India is currently losing: ACMA notes the country has moved from importing magnets and making motors to importing finished motors."
+    },
+    {
+      "title": "Automotive semiconductors and power electronics",
+      "risk": "No Indian automotive-grade fab, MCU or IGBT/SiC source. The electronics box is assembled in India and the silicon inside it is imported, which is why the electricals and electronics category keeps losing import share even as its domestic assembly grows. Resilience: YEARS, and not addressable by any single component maker.",
+      "oppTitle": "Power electronics assembly and OSAT",
+      "opp": "The addressable step is not the fab but the module: inverter and motor-controller assembly, PCB assembly at automotive grade, and OSAT. IEEFA/JMK (June 2026) puts EV systems other than batteries at 90-100% localisation by 2030 if announced capacity is commissioned — the constraint is qualification, not announcements."
+    },
+    {
+      "title": "Steel and aluminium price and grade",
+      "risk": "Raw materials are about three-fourths of cost and steel plus aluminium are 50-60% of input cost. Pass-through to OEMs lags one to two quarters and is rarely complete, which is why a 100-150 bps margin compression is forecast for FY27 even on 9-11% revenue growth. The cleanest forging and high-strength sheet grades are still partly imported. Resilience: MONTHS for commodity grades, YEARS for the cleanest.",
+      "oppTitle": "Speciality steel and closed-loop scrap",
+      "opp": "Domestic mills already supply most volume; the gap is clean forging steel and high-strength automotive sheet. Kalyani Steels, JSW Salem and the speciality long-product mills are the direct beneficiaries, and closed-loop scrap agreements with OEM stamping plants are an under-exploited margin lever."
+    },
+    {
+      "title": "Tooling, dies and process equipment",
+      "risk": "Large progressive dies for high-strength steel, hot-stamping tools, big injection moulds, die-casting machines above 2,500 t, forging presses, gear grinders and precision grinders are imported from Japan, Germany, Italy and China. A delayed tool or press gates an entire platform launch, and the capex leaves the country. Resilience: MONTHS to YEARS by asset class.",
+      "oppTitle": "Tool rooms and standard machine tools",
+      "opp": "The realistic domestic play is complex tooling and standard CNC rather than the largest presses. Jyoti CNC and Macpower at the standard end, plus in-house tool rooms at Bharat Forge, Motherson and JBM, are the current entrants; tooling is also where a component maker can earn non-recurring engineering margin instead of piece-price margin."
+    },
+    {
+      "title": "Certification and requalification time",
+      "risk": "A new supplier of a safety-critical part needs IATF 16949 process approval, PPAP, and OEM validation and road trials. That is why capacity cannot be switched in a quarter and why import substitution in braking, steering and electronics runs on a two-to-three-year clock even when a domestic supplier exists.",
+      "oppTitle": "Qualification as the moat",
+      "opp": "The same barrier protects incumbents: once qualified, a supplier holds the programme for the model life, which is the reason listed component makers sustain mid-teens ROE on 11% operating margins. For a new entrant the fastest route in is a JV or technology licence with an already-qualified global player — the route Uno Minda, Endurance and Sona have all used."
+    },
+    {
+      "title": "Skills and the MSME capital gap",
+      "risk": "About 70% of the industry by number and 40% of revenue sits with MSMEs producing at roughly one-tenth the volume of large players, with less pricing power, thinner access to capital and weak R&D — national R&D spend is under 1% of GDP and the component industry spends about the same. Resilience: STRUCTURAL, and it binds tighter than any material.",
+      "oppTitle": "Tier-2 consolidation and formalisation",
+      "opp": "GST 2.0's uniform 18% on parts and the shift to organised aftermarket channels favour scaled Tier 1 and Tier 2 suppliers buying out or out-competing sub-scale job shops. The listed consolidators — Motherson, Uno Minda, Endurance, Sandhar — are the natural acquirers."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Engine and powertrain components",
+      "node": "eng",
+      "share": 22,
+      "note": "The largest pool, at about 24% of component sales, and the one electrification erodes: a battery-electric vehicle removes most of the engine, exhaust and fuel-system value. Domestic and export-competitive today. [INFERENCE] on the profit share; sales share is reported.",
+      "leaks": false
+    },
+    {
+      "name": "Electricals and electronics",
+      "node": "elec",
+      "share": 16,
+      "note": "About 13% of sales and rising with every content addition — CAFE III alone is estimated at ₹13,000-22,000 per vehicle in phase 1. The pool grows but leaks: the assembly is Indian, the semiconductors, sensors and displays are imported. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Aftermarket and distribution",
+      "node": "aft",
+      "share": 15,
+      "note": "₹1.08 lakh crore of revenue at above-OE margin; organised players hold about 48% and the unorganised trade 52% by value. GST 2.0's uniform 18% narrowed the price gap in favour of the organised channel. [INFERENCE]",
+      "leaks": false
+    },
+    {
+      "name": "Forgings and castings",
+      "node": "forge",
+      "share": 12,
+      "note": "India's global franchise: Bharat Forge alone exported ₹11,642 crore consolidated in FY26, and Sona, Ramkrishna, Happy and Rolex all sell to Western OEMs. Low margin per kilogram, high asset intensity, real barriers. [INFERENCE]",
+      "leaks": false
+    },
+    {
+      "name": "Wiring harness",
+      "node": "harness",
+      "share": 8,
+      "note": "Asset-light and cash-generative — Motherson Sumi Wiring's RoE is modelled at about 32% — but a labour-cost business with limited pricing power and rising connector import content. [INFERENCE]",
+      "leaks": false
+    },
+    {
+      "name": "Rare-earth magnets and traction motors",
+      "node": "magnet",
+      "share": 6,
+      "note": "Small today because India imports the magnet, and in some cases the finished motor. The highest-value pool per kilogram in the whole chain and the one with the clearest policy support. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Dies, moulds and tooling",
+      "node": "tool",
+      "share": 6,
+      "note": "Non-recurring engineering revenue with real margin and a captive customer for the platform life; mostly imported at the complex end. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Machine tools and process equipment",
+      "node": "mach",
+      "share": 5,
+      "note": "The capex of every capacity expansion — CRISIL puts rated-player capex at about ₹27,000 crore in FY27 — largely leaves the country. The deepest hidden import dependency in an otherwise localised industry. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Auto-grade steel and aluminium",
+      "node": "steel",
+      "share": 6,
+      "note": "Roughly three-fourths of component cost sits here, so the pool is large but captured upstream by the mills, not by component makers. Speciality grades still partly imported. [INFERENCE]",
+      "leaks": true
+    },
+    {
+      "name": "Consumables, fasteners and misc",
+      "node": "cons",
+      "share": 4,
+      "note": "About 7% of sales spread across a long MSME tail; fasteners are export-competitive, adhesives and cutting tools are imported. [INFERENCE]",
+      "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "elec",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "The fastest-growing pool and the best-defended Indian one: Bosch earns a 25.1% ROCE and Uno Minda 20.6%, against 14-18% for the metal-bending names, because software and systems content resists price comparison. Not a 5 on op_share because the profit still accrues disproportionately to imported silicon, and not a 5 on cash because working capital in electronics is heavier."
+    },
+    {
+      "node": "eng",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "The largest pool today — about 24% of sales — carried by genuinely capable forgers and machinists, but pool_growth of 2 because electrification is a direct subtraction and bottleneck of 2 because no OEM is short of an engine-component supplier. Pricing power is limited by annual cost-down targets from a dozen concentrated buyers."
+    },
+    {
+      "node": "aft",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "The most cash-generative pool in the chain: Schaeffler's Vehicle Lifetime Solutions is 12% of revenue at above-group margin, and Bosch's aftermarket line is structurally more profitable than OE supply. Barriers of 2 because the unorganised trade still holds over half of the market and counterfeiting is persistent."
+    },
+    {
+      "node": "forge",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "India's export franchise — Bharat Forge's consolidated exports were ₹11,642 crore in FY26 and Rolex Rings held a 51.5% gross margin through a tariff shock. But it is capital-hungry and commodity-linked: steel is the input, so margin moves with the mill's price, and asset turns are modest."
+    },
+    {
+      "node": "harness",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 4,
+        "barriers": 2,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "High returns on low capital — Motherson Sumi Wiring's FY26 RoE is modelled at 32.4% (Elara, October 2026) on a low asset base — but pricing power of 2 because it is a labour-cost pass-through business, and cash of 2 because OEM payment terms and inventory are punishing."
+    },
+    {
+      "node": "magnet",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 5,
+        "roic": 3,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 5
+      },
+      "basis": "Zero Indian capacity today, so op_share is 2 and cash is 2 — this is a pool to be built, not one being earned. Barriers and bottleneck are both 5 because the input is licensed by a single government and the qualification cycle for a motor magnet is long. REPM beneficiaries are the only route in."
+    },
+    {
+      "node": "tool",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "Non-recurring engineering revenue with switching costs of 5 — a die is designed for one panel and one press — but small in absolute profit and dominated by imported capability at the complex end, which caps op_share and pricing."
+    },
+    {
+      "node": "steel",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 2,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 2,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "Captures a large share of industry profit because it prices the input to everyone else — but it is a supplier pool, not a component pool: ROIC of 2 reflects the capital intensity of steelmaking, and pool_growth of 2 because auto steel demand tracks vehicle volumes, not content."
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 3,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Operating margin 10.5-11% forecast for FY27 (CRISIL, June 2026) on raw materials at about three-fourths of cost, with steel and aluminium at 50-60% of input cost. Returns are respectable but not exceptional: Sundram Fasteners 17.2% standalone EBITDA margin, Uno Minda 11.5% and 17.5% RoNW, Endurance 17.5% ROCE. 3, not 4, because pass-through lags one to two quarters and the spread is structurally thin.",
+    "opportunity": "A ₹7.59 lakh crore industry growing 9-11% in FY27 with US$25.4 bn of imports to substitute and content per vehicle rising under CAFE III (₹61,500 crore to ₹1.48 lakh crore of supply-side investment estimated) and BS-VII from 2029. 4, not 5, because the addressable substitution is concentrated in exactly the nodes where Indian capability is weakest — magnets, silicon, precision sensors.",
+    "competitive": "Fragmented at the base — 700 organised firms and 10,000-plus MSMEs, with MSMEs at about 70% of the industry by number and 40% of revenue — against a dozen concentrated OEM buyers who set annual cost-down targets. Sub-segment oligopolies exist in lighting, harness, braking and bearings, but pricing power overall is weak. 3.",
+    "value_chain": "Genuine strength through the middle: forgings, castings, pressings, machining, gears, harness assembly, with localisation above 70% and wheel imports down 74% since FY19. Genuine weakness at both ends: materials (speciality steel, magnet alloy) and electronics (silicon, sensors, power modules). 3, and the score is falling, not rising, as content shifts toward the weak end.",
+    "capital": "Capex of about ₹27,000 crore for CRISIL-rated players in FY27, up 10%, with interest coverage about 7× and debt/EBITDA 1.5-1.7×; most balance sheets are moderate rather than stretched. 3, because the capex is committed ahead of the EV volume it is meant to serve and asset turns are unexciting.",
+    "technology": "Process capability is world-class — Indian forgers and machinists win Western OEM programmes on cost and quality — but product technology is largely licensed or JV-derived: Uno Minda, Endurance and Sona all built portfolios through technology partners. Industry R&D is about 0.75% of GDP-equivalent, the same as the national spend. 3.",
+    "cycle": "Clearly in an upcycle: FY26 turnover +12.7%, OEM supply +16.3%, PV production +10%, CV +13%, two-wheelers +12%, plus the GST 2.0 demand impulse from 22 September 2025. 4, not 5, because FY27 growth guidance has already stepped down to 9-11% and margins are compressing.",
+    "valuation": "At 11 December 2026 the auto-parts industry P/E is about 38×: Sona BLW 82×, Uno Minda 63×, Bosch 61×, Endurance 38×, Samvardhana Motherson 36×, against 9-11% revenue growth and 10.5-11% margins. Paying 38-82× for low-double-digit growth and thin margins is a full price. 2.",
+    "risk": "Three live exposures: China at 36% of component imports and about 90% of global rare-earth processing; US Section 232 duties at 25% on parts with a Section 301 probe unresolved and 25-30% of export revenue exposed; and the EV transition removing engine value faster than electronics value is added domestically. Offsets: moderate leverage, a large domestic demand base and 70%-plus localisation. 3."
+  },
+  "scoreAsOf": "2026-12-11",
+  "footnote": "Method: breadth-first Phase 1 for INDIA scope, NSE/BSE listed universe, all exposures including minor conglomerate segments, foreign and unlisted players in a context tier only. Industry-level figures are taken from industry sources in this order — ACMA Industry Performance Review FY26 (7 July 2026) and the ACMA/BCG Beyond Resilience report (September 2026) first, rating-agency sector research (CRISIL June 2026, ICRA FY26-FY27) second, and company filings only for company-level facts. Industry turnover, import, export, aftermarket and segment shares are ACMA figures and are not sums of listed-company revenues. The ACMA FY26 segment-share chart places engine components at 24%, drive transmission and steering at 17%, suspension and braking at 14%, electricals and electronics at 13%, body/chassis/BIW at 12%, rubber at 10%, consumables and misc at 7%, with cooling and interiors at about 1% each; the two anchors used in the value-pool weights are engine components and drive transmission and steering. Value-pool shares are shares of industry operating profit and are labelled [INFERENCE] because ACMA publishes sales shares, not profit shares. Company revenue and margin figures are FY26 reported results where stated and are otherwise marked as not verified in this pass. No figure in this entry is a sum of listed companies presented as an industry number. Analysis date 2026-12-13; market data as at 11 December 2026.",
+  "derived_from": null,
+  "related": [
+    {
+      "slug": "bearings-india",
+      "label": "Bearings — India"
+    },
+    {
+      "slug": "gear-train-india",
+      "label": "Gear Train — INDIA"
+    },
+    {
+      "slug": "forgings-castings-india",
+      "label": "Forgings & castings — INDIA"
+    },
+    {
+      "slug": "lubricants-india",
+      "label": "Lubricants & Lubricant Base Oils — India"
+    },
+    {
+      "slug": "automotive-ev-powertrain-india",
+      "label": "Automotive & EV Powertrain — INDIA"
+    }
+  ],
+  "drill_downs": []
+}

@@ -1560,6 +1560,10 @@
     {
       "slug": "automotive-ev-powertrain-india",
       "label": "Automotive & EV Powertrain — INDIA (9 companies mapped in both)"
+    },
+    {
+      "slug": "auto-components-india",
+      "label": "Auto Components — India"
     }
   ]
 }
