@@ -1191,43 +1191,150 @@
       "name": "On-site bulk supply under long-term contracts",
       "share": 32,
       "note": "The largest pool by operating profit and the most defensible: 15-20-year take-or-pay terms convert a Rs 750 crore plant into an annuity with 35-40% EBITDA margins. It is also the most capital-hungry and the least contestable — the contract is awarded once and the customer cannot switch.",
-      "leaks": false
+      "leaks": false,
+      "node": "onsite"
     },
     {
       "name": "Merchant liquid and bulk distribution",
       "share": 17,
       "note": "Volume grew 12% at Linde India in FY26 and pricing follows regional tightness. Each plant is a local monopoly inside roughly 300 km, but the pool is cyclical because captive steel capacity spills into it when steel slows.",
-      "leaks": false
+      "leaks": false,
+      "node": "merchant"
     },
     {
       "name": "Electronic specialty and rare gases",
       "share": 14,
       "note": "The highest value per kilogram in the industry and the pool that leaks hardest: 65-70% of electronic specialty gas value and essentially all helium and rare gas value is imported. Domestic capture today is one 6N nitrous oxide line and a hub under construction.",
-      "leaks": true
+      "leaks": true,
+      "node": "specgas"
     },
     {
       "name": "Packaged cylinder gas and dealer network",
       "share": 13,
       "note": "Fragmented, working-capital heavy and the easiest layer to enter — which is why it earns the least. A dealer network is an asset; a filling plant is not a moat.",
-      "leaks": false
+      "leaks": false,
+      "node": "packaged"
     },
     {
       "name": "Cryogenic equipment and plant engineering",
       "share": 10,
       "note": "The one layer where India exports rather than imports: INOX India books 63% of a Rs 1,514 crore backlog abroad, and Linde India's project division carries a Rs 2,465 crore backlog. Equipment margins (23.8% EBITDA) are lower than gas annuities but the capital turns faster.",
-      "leaks": false
+      "leaks": false,
+      "node": "cryoeq"
     },
     {
       "name": "Carbon dioxide recovery and food-grade supply",
       "share": 8,
       "note": "A by-product pool with structural shortage: 7-9 mn tonnes a year available against demand that spikes seasonally, priced Rs 3-12 a kg by source. The constraint is capture and logistics, not the molecule.",
-      "leaks": false
+      "leaks": false,
+      "node": "co2"
     },
     {
       "name": "Hydrogen and syngas",
       "share": 6,
       "note": "Mostly captive and therefore not a merchant pool at all: refineries and fertiliser plants make about 10 mn tonnes a year for themselves. The merchant pool that exists is small, and the green hydrogen pool is pre-commercial pending the electrolyser build-out.",
-      "leaks": false
+      "leaks": false,
+      "node": "h2"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "onsite",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "The largest pool at 32% of industry operating profit [INFERENCE, from the entry's own pool table] and the most defensible: a 15-20-year take-or-pay contract turns a Rs 750 crore ASU into an annuity, and Linde India earned 38.6% EBITDA with about 18.7% pre-tax ROCE (EBIT Rs 7,925 mn on Rs 42,275 mn of equity) [CALCULATED from audited FY26 results]. pricing_power 4 not 5 because the same three or four bidders contest every tender, so the annuity is won competitively. barriers 5 on Rs 750 crore per train, PESO licensing and cluster allocation; switching 5 because a 20-year contract cannot be exited. bottleneck 4: an allocation moat, not an import constraint. roic 4 rather than 5 because the 18.7% ROCE is company-wide (on-site plus merchant) and no on-site-only return is disclosed."
+    },
+    {
+      "node": "merchant",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "Second pool at 17% of operating profit [INFERENCE] and the price-setting part of the market: deliveries reached 2,360 TPD in FY26, up 12%, and EBITDA rose 17% [REPORTED-T2, Linde India FY26]. pricing_power 3 - each plant is a local monopoly inside roughly 300 km, but captive steel capacity spills into the merchant pool when steel slows. roic 3 is the nearest available proxy: no merchant-only return is disclosed, so the company-wide 18.7% pre-tax ROCE [CALCULATED] is used, discounted for cycle exposure. barriers 3: entry needs a plant, not a contract. switching 3 - the customer can change supplier, but not beyond the economic radius."
+    },
+    {
+      "node": "specgas",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "14% of operating profit [INFERENCE] and the highest value per kilogram in the industry, but the pool leaks hardest: 65-70% of electronic specialty gas value and essentially all helium value is imported, and only 6 of the 46 fab gases are made in India [REPORTED-T2]. pricing_power 3 for the domestic node specifically, because an Indian supplier is a packager and distributor of imported molecules rather than the price-maker. barriers 5 on 6N-9N purity, specialised packaging and fab qualification lists; switching 5 because a qualified gas cannot be swapped without requalification. pool_growth 5 on the Dholera fab and Assam OSAT commissioning. roic and cash_conversion null: the domestic base is one 6N nitrous oxide line and a hub under construction, so no operating return exists to score. The 14% pool covers nodes specgas and helium and is kept whole - the entry gives no basis for dividing it, and helium is 100% imported."
+    },
+    {
+      "node": "packaged",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 2,
+        "switching": 1
+      },
+      "basis": "13% of operating profit [INFERENCE] but the entry's own thinnest layer: dealer networks, 200-plus-day working capital, and a customer who can switch supplier with a phone call. pricing_power 1 and switching 1 follow directly from that. barriers 2 - a filling plant is not a moat, which is why the layer is fragmented. cash_conversion 2 on the working-capital cycle. roic null: packaged gas is folded into Linde India's three reported segments and Ellenbarrie's dealer line, and neither discloses a return for it."
+    },
+    {
+      "node": "cryoeq",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "10% of operating profit [INFERENCE] and the one layer where India exports: INOX India's FY26 income was Rs 1,632 crore (+21.2%), EBITDA Rs 388 crore (23.8%) and PAT Rs 258 crore - a 15.8% net margin [CALCULATED] - with a Rs 1,514 crore backlog, 63% of it export [REPORTED-T2]. pricing_power 2 because Chart, Cryolor and CIMC set the export benchmark and 23.8% EBITDA is well below the 38.6% a gas annuity earns. roic 3: the entry's point is that capital turns faster here than in gas, but no ROCE is disclosed. cash_conversion 2 on milestone-billed project work. The 10% pool covers nodes cryoeq and eng (Linde India's project division carries a Rs 2,465 crore backlog) and is kept whole - no basis exists for dividing it."
+    },
+    {
+      "node": "co2",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "8% of operating profit [INFERENCE] but the one pool with a structural shortage: 7-9 mn tonnes a year available against demand that spikes seasonally, priced Rs 3-12 a kg by source, with supply hostage to fertiliser plant uptime and the sugar crushing season [REPORTED-T2]. pricing_power 4 on that shortage; barriers 2 because the constraint is capture and logistics, not the molecule, so recovery is fragmented and entry is easy. bottleneck 4 - the shortage is real but it is not an import dependency. roic and cash_conversion null: carbon dioxide is one of six Linde India product lines with revenue and profit not separately disclosed, and GSFC is a CO2 source rather than a merchant supplier."
+    },
+    {
+      "node": "h2",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "The smallest pool at 6% of operating profit [INFERENCE] and barely a merchant pool at all: refineries and fertiliser plants make about 10 mn tonnes a year captive for themselves, so there is no price to have power over - pricing_power 1 and switching 1. pool_growth 2 because the demand trigger was removed rather than added: MNRE dropped the 10% refinery blending obligation in December 2026 in favour of voluntary sourcing. barriers 3 on imported electrolysers and SMR units, not on the molecule. roic and cash_conversion null: merchant hydrogen is thin and the green hydrogen capacity sanctioned for IOCL, BPCL and HPCL is not yet operating."
     }
   ],
   "scores": {

@@ -373,22 +373,32 @@
   ],
   "valuePools": [
     {
-      "name": "Equipment package (machines and lines)",
-      "share": 42,
-      "note": "A 500 t magnet plant costs Rs 250 crore and most of it is machines; per-unit bands run Rs 10-150 crore. Almost all of it leaves the country today.",
-      "leaks": true
+      "name": "Vacuum furnace systems (strip casting and vacuum sintering)",
+      "share": 25,
+      "note": "Split from the 42% equipment package on the midpoint of the entry's own per-unit bands - strip caster Rs 10-90 crore and sintering furnace Rs 15-150 crore against the jet mill and press bands [CALCULATED]. The two units India already builds, and the highest-value systems in a magnet line.",
+      "leaks": true,
+      "node": "sinter_f"
+    },
+    {
+      "name": "Imported precision units (jet mill, aligning press, GBD line)",
+      "share": 17,
+      "note": "The remainder of the 42% equipment package on the same midpoint basis [CALCULATED]. No identified Indian maker for the jet mill, the aligning press or the grain-boundary-diffusion line; Hosokawa's AFG-R is the reference unit at d50 below 3-5 microns, and the process recipe travels with the machine.",
+      "leaks": true,
+      "node": "jetmill"
     },
     {
       "name": "Integration, installation and commissioning",
       "share": 20,
       "note": "The lowest-capital entry and already an Indian business - MAGTRANS and EPC contractors sell engineering and turnkey delivery rather than machines.",
-      "leaks": false
+      "leaks": false,
+      "node": "integ"
     },
     {
       "name": "Components (pumps, hot zones, graphite elements, PLCs)",
       "share": 18,
       "note": "The layer that decides true local content, and the most repeatable position: consumables and retrofits on machines the customer already owns.",
-      "leaks": true
+      "leaks": true,
+      "node": "components"
     },
     {
       "name": "Service, spares and refurbishment",
@@ -400,7 +410,80 @@
       "name": "Incentive capture (Semicon 2.0 equipment pillar)",
       "share": 8,
       "note": "30% of capex from a Rs 300 crore threshold - above the per-unit band for materials equipment, so the available subsidy to this node is close to zero.",
-      "leaks": false
+      "leaks": false,
+      "node": "policy"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "sinter_f",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The vacuum furnace family - strip casting and vacuum sintering, the two units India already builds (Lakshmi Vacuum, Bengaluru) - carries 25 of the 42 equipment-package points, split by the midpoint of the entry's own per-unit bands (strip caster Rs 10-90 crore, sintering furnace Rs 15-150 crore) against the jet mill and press bands [CALCULATED]. pricing_power 3: the entry's argument is that an Indian builder can win on delivery rather than cost, since ULVAC quotes over 24 months against a two-year subsidy clock [REPORTED-T1]. barriers 4 - sintering at 1,000-1,200 C with tight uniformity across a 300-600 kg load, and Indian builders work at lower specification. bottleneck 4, not 5, because a domestic supplier exists. pool_growth 5 on the REPM pulse: five integrated plants at Rs 2,000-2,500 crore capex each, Rs 10,000-12,500 crore of plant capex inside a two-year window [REPORTED-T2, Grant Thornton Bharat]. roic and cash_conversion null: Lakshmi Vacuum is unlisted with no published financials."
+    },
+    {
+      "node": "jetmill",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "The imported precision units - jet mill, aligning press and grain-boundary-diffusion line - carry the remaining 17 of the 42 points on the same midpoint basis [CALCULATED]. It scores above the furnace family on capture precisely because India has not entered it: no identified Indian maker for the jet mill, the press or the diffusion line, Hosokawa's AFG-R is the reference unit at d50 below 3-5 microns, and the equipment specification and process recipes travel with the machine [REPORTED-T3]. pricing_power 4 for the incumbent OEM on a captive buyer with no alternative. barriers 5 and bottleneck 5 - the entry classes precision as YEARS resilience, and a machine that misses specification produces unsaleable magnets discovered after the plant is built. pool_growth 5 on the same REPM window. switching 4 on the recipe and specification tie. roic and cash_conversion null: the suppliers are foreign and disclose no segment return."
+    },
+    {
+      "node": "integ",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 4,
+        "barriers": 1,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "The 20% pool and already an Indian business: MAGTRANS Systems of Hyderabad sells turnkey NdFeB line integration, and EPC contractors including L&T build materials plants [REPORTED-T3, supplier disclosure Nov 2026]. pricing_power 2 - engineering and commissioning are contested and the machines pass through. barriers 1 by the entry's own framing, the lowest-capital way in. roic 4 [INFERENCE] on that low capital base - engineering turns assets faster than machine fabrication - though no integrator discloses a return. cash_conversion 2 on milestone-billed project work. bottleneck 2. pool_growth 5 on line orders inside the REPM window."
+    },
+    {
+      "node": "components",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "The 18% pool that decides true local content: vacuum pumps, induction power supplies, refractory hot zones, graphite elements, mass-flow controllers and PLCs, almost all imported even into an Indian-built furnace [REPORTED-T3]. The entry calls it the least glamorous and most repeatable position - consumables and retrofits on machines the customer already owns - which is why cash_conversion is 4 against capital equipment's 2. bottleneck 4: spares dependence is already visible in NALCO's gallium plant slipping a month or two on imported consumables. barriers 3 on fabrication and OEM specification, not on design. roic null: the layer is supplied by global component makers with no disclosed Indian segment return."
+    },
+    {
+      "node": "policy",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "The 8% pool is mispriced and the entry says so: Semicon 2.0 pays 30% of capex only from a Rs 300 crore minimum investment, against a Rs 10-150 crore per-unit equipment band, so the subsidy reachable by this node is close to zero - hence pricing_power 2 and op_share 2. barriers 3: a threshold is not a firm-level moat, and the entry notes the whole gap is a threshold that would be cheap to lower to Rs 25-50 crore, which is why pool_growth is 3 and bottleneck 2 (MONTHS, a policy choice). roic and cash_conversion null: an incentive has no capital base. switching 1."
     }
   ],
   "scores": {

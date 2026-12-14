@@ -339,13 +339,15 @@
       "name": "Lithium pass-through",
       "share": 30,
       "note": "About half the product's price is lithium carbonate and India refines none of it. The largest line in the product and the one that leaves the country.",
-      "leaks": true
+      "leaks": true,
+      "node": "li"
     },
     {
       "name": "Conversion fee (calcination, milling, QC)",
       "share": 24,
       "note": "The pool an Indian plant can win and the thinnest one - Chinese LFP prices fell 14% in a month while feedstock costs rose, compressing exactly this margin.",
-      "leaks": false
+      "leaks": false,
+      "node": "cam"
     },
     {
       "name": "Incentive capture (proposed Rs 12,000 cr component scheme)",
@@ -357,13 +359,73 @@
       "name": "DVA premium from cell makers",
       "share": 14,
       "note": "A cell maker that must reach 60% domestic value addition will pay above import parity for qualified Indian cathode. A policy-created pool, not a market one.",
-      "leaks": false
+      "leaks": false,
+      "node": "dva"
     },
     {
       "name": "Precursor, purified phosphoric acid and recycling",
       "share": 10,
       "note": "Adjacent pools India could localise first: industrial acid capacity exists, and black-mass recovery is the only non-mined lithium available to a cathode plant.",
-      "leaks": true
+      "leaks": true,
+      "node": "ppa"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "li",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "The largest pool at 30% of industry operating profit [INFERENCE, from the entry's pool table] but pure pass-through: roughly a quarter of LFP by weight and about half its price is lithium carbonate, battery-grade material was $13.70/kg CIF Asia in October 2026 [REPORTED-T2], and India refines none of it, so the line leaves the country. pricing_power 1 - no Indian participant sets a lithium price. barriers 5 and bottleneck 5 on the same fact: China holds about 74% of global refining. pool_growth 4 on LFP demand of 283-472 ktpa by 2032. switching 4: the offtake is tied to the converter, not contestable. roic and cash_conversion null - this is a purchased input with no Indian business to earn a return."
+    },
+    {
+      "node": "cam",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "The conversion pool at 24% of operating profit [INFERENCE] - the pool an Indian plant can actually win, and the thinnest: LFP ex-works China fell 7.8% in Q3 2026 to $7.02/kg, down 14% in a month while feedstock costs rose, and Indian production runs 47% above landed Chinese cost [REPORTED-T2], hence pricing_power 1. barriers 4 on the 12-24 month cell qualification and a plant capex 235% above Chinese cost; switching 5 because a cathode is sold only after coin and pouch-cell cycling. pool_growth 5 against 7.98 ktpa of Indian capacity and a 283-472 ktpa requirement by 2032. roic and cash_conversion null: no Indian LFP plant is yet in commercial operation - Himadri targets 2,000 t in Q3 FY27 - so no return exists to score."
+    },
+    {
+      "node": "dva",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "The 14% pool [INFERENCE] is a policy rent, not a market one: the 60% domestic-value-addition test on ACC beneficiaries is the actual demand driver, and without it an Indian cell maker has no reason to pay a 47% premium [REPORTED-T2]. pricing_power 4 because the rule, not the seller, sets the premium. barriers 3 rather than 5: the rent accrues to any qualified Indian cathode maker, so it confers no firm-level advantage, and a rule can be redesigned - which is also why pool_growth is 3. bottleneck 4 as the binding demand gate. roic and cash_conversion null: a rule has no capital base. Scored as a segment because the entry's own pool table separates the premium from the conversion fee."
+    },
+    {
+      "node": "ppa",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "The 10% pool covering purified phosphoric acid, iron phosphate and black-mass recovery [INFERENCE] - the adjacent layer the entry says India could localise first, since industrial acid capacity already exists and recycled black mass is the only non-mined lithium available to a cathode plant. pricing_power 2: purified acid and ferrous phosphate prices rose through 2026 on sulphur supply disruption and shrinking inventories, which is cost push the converter absorbs, not margin it keeps. barriers 2 because the acid end is not technology-gated; bottleneck 3 on battery-grade purification. pool_growth 4 on recycled-content mandates starting FY2027-28. roic and cash_conversion null: no listed Indian battery-grade acid or black-mass business discloses a return for this line. Pool kept whole across nodes ppa and recycle - no basis for dividing 10%."
     }
   ],
   "scores": {
