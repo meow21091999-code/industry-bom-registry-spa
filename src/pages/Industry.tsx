@@ -180,6 +180,11 @@ export default function Industry() {
           <span className="chip">{industry.nodes.length} BOM nodes</span>
           <span className="chip">{mappedCompanies} companies</span>
           {rank ? <span className="chip">coverage {rank.coverage}%</span> : null}
+          {industry.updated && industry.updated !== industry.analysis_date ? (
+            <span className="chip chip--gold" title={`last changed ${fmtDate(industry.updated)}`}>
+              updated {fmtDate(industry.updated)}
+            </span>
+          ) : null}
         </div>
       </div>
 
@@ -309,6 +314,23 @@ export default function Industry() {
       ) : null}
 
       {industry.footnote ? <p className="footnote">{industry.footnote}</p> : null}
+
+      {industry.changes?.length ? (
+        <details className="changes">
+          <summary>
+            {industry.changes.length} recorded change{industry.changes.length === 1 ? '' : 's'} since publication
+          </summary>
+          <ul>
+            {[...industry.changes]
+              .sort((a, b) => (a.date < b.date ? 1 : -1))
+              .map((c, i) => (
+                <li key={`${c.date}-${i}`}>
+                  <span className="changes__date">{fmtDate(c.date)}</span> {c.note}
+                </li>
+              ))}
+          </ul>
+        </details>
+      ) : null}
     </>
   )
 }

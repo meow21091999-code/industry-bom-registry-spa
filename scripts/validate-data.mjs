@@ -75,6 +75,29 @@ for (const file of files) {
     if (!data[key]) errors.push(at(`missing "${key}"`))
   }
 
+  // change log: a revision must say what moved and when, and cannot predate the
+  // analysis it revises
+  if (data.updated) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(data.updated)) errors.push(at('"updated" must be YYYY-MM-DD'))
+    else if (String(data.updated) < String(data.analysis_date)) {
+      errors.push(at('"updated" is before "analysis_date"'))
+    }
+  }
+  if (data.changes !== undefined) {
+    if (!Array.isArray(data.changes)) errors.push(at('"changes" must be an array'))
+    else {
+      data.changes.forEach((c, i) => {
+        if (!/^\d{4}-\d{2}-\d{2}$/.test(String(c?.date ?? ''))) errors.push(at(`changes[${i}].date must be YYYY-MM-DD`))
+        if (!c?.note || String(c.note).trim().length < 15) {
+          errors.push(at(`changes[${i}].note must say what changed — the fact, old value, new value and source`))
+        }
+      })
+      if (data.changes.length && !data.updated) {
+        errors.push(at('"changes" is set but "updated" is not — a revision must carry the date it was made'))
+      }
+    }
+  }
+
   // sector is a controlled vocabulary: a near-duplicate name splits the grid,
   // which is how "Electrical & electronics", "Electronics & semiconductors" and
   // "Semiconductors & power electronics" all ended up in one registry

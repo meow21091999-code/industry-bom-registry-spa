@@ -121,6 +121,16 @@ export interface ValueCapture {
   basis?: string
 }
 
+/** One recorded change to an entry: what moved, from what, to what, and on what
+ *  evidence. Revisions are otherwise invisible — analysis_date only moves on a
+ *  full re-analysis, so a corrected tariff or capacity figure would show nothing. */
+export interface EntryChange {
+  /** ISO date the change was published */
+  date: string
+  /** the fact, old value, new value and source — one or two sentences */
+  note: string
+}
+
 export interface Industry {
   slug: string
   title: string
@@ -152,6 +162,10 @@ export interface Industry {
   scoreBasis?: Record<string, string>
   scoreAsOf?: string
   footnote?: string
+  /** last time this entry was changed at all — re-analysis or correction */
+  updated?: string
+  /** most recent first is NOT required; the UI sorts */
+  changes?: EntryChange[]
 }
 
 export interface Category {
