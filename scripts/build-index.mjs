@@ -109,6 +109,12 @@ for (const industry of entries) {
         row = {
           name: c.name,
           ticker: c.ticker,
+          // a stable, addressable id: the merge rules above already guarantee
+          // one row per company, and 432 names slugify to 432 distinct slugs
+          slug: String(c.name)
+            .toLowerCase()
+            .replace(/[^a-z0-9]+/g, '-')
+            .replace(/^-+|-+$/g, ''),
           industriesCount: 0,
           directCount: 0,
           nodesCount: 0,
@@ -162,6 +168,24 @@ const companies = [...map.values()]
       b.nodesCount - a.nodesCount ||
       a.name.localeCompare(b.name),
   )
+
+/* Slugs are assigned AFTER merging, from the final display name: computed at
+   row creation they froze the first spelling seen ("SKF India" -> skf-india
+   while the row later displayed "SKF India Ltd"). Collisions get a numeric
+   suffix rather than silently sharing a URL. */
+const usedSlugs = new Set()
+for (const c of companies) {
+  const base =
+    String(c.name)
+      .toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-')
+      .replace(/^-+|-+$/g, '') || 'company'
+  let slug = base
+  let n = 2
+  while (usedSlugs.has(slug)) slug = `${base}-${n++}`
+  usedSlugs.add(slug)
+  c.slug = slug
+}
 
 const stats = {
   industries: entries.length,

@@ -191,7 +191,13 @@ export default function Companies() {
               {active.industriesCount} {active.industriesCount === 1 ? 'industry' : 'industries'} ·{' '}
               {active.directCount} direct · {active.nodesCount} node mappings
             </div>
-            {active.industries.map((ind) => (
+            <p style={{ marginTop: 10 }}>
+        <Link to={`/company/${active.slug}`} onClick={() => setActive(null)}>
+          Open the full page →
+        </Link>
+      </p>
+
+      {active.industries.map((ind) => (
               <div className="co-block" key={ind.slug}>
                 <div className="co-block__head">
                   <Link to={`/industry/${ind.slug}`} onClick={() => setActive(null)}>

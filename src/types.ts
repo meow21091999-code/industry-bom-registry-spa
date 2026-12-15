@@ -190,6 +190,8 @@ export interface WeightsFile {
 /** A company rolled up across every industry that references it. */
 export interface CompanyRollup {
   name: string
+  /** url-safe id, unique across the roll-up — /company/<slug> */
+  slug: string
   ticker?: string
   industriesCount: number
   directCount: number

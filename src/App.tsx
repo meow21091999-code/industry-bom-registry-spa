@@ -5,6 +5,7 @@ import Ranked from './pages/Ranked'
 import Companies from './pages/Companies'
 import Coverage from './pages/Coverage'
 import Search from './pages/Search'
+import Company from './pages/Company'
 import Industry from './pages/Industry'
 import NotFound from './pages/NotFound'
 
@@ -20,6 +21,7 @@ export default function App() {
           <Route path="/companies" element={<Companies />} />
           <Route path="/coverage" element={<Coverage />} />
           <Route path="/search" element={<Search />} />
+          <Route path="/company/:slug" element={<Company />} />
           <Route path="/industry/:slug" element={<Industry />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
