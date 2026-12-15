@@ -2,7 +2,7 @@
 /** Data contract check for src/data/industries/*.json.
  *  Run: npm run validate:data
  *  Exits non-zero on an error; warnings do not fail the build. */
-import { readFileSync, readdirSync } from 'node:fs'
+import { existsSync, readFileSync, readdirSync } from 'node:fs'
 import { join, dirname } from 'node:path'
 import { fileURLToPath } from 'node:url'
 
@@ -11,10 +11,44 @@ const dir = join(root, 'src/data/industries')
 const weights = JSON.parse(readFileSync(join(root, 'src/data/weights.json'), 'utf8'))
 const sectorVocab = JSON.parse(readFileSync(join(root, 'src/data/sectors.json'), 'utf8')).sectors
 const sectorSet = new Set(sectorVocab)
+
+
+
 const files = readdirSync(dir).filter((f) => f.endsWith('.json'))
 
 const errors = []
 const warnings = []
+
+/* ------------------------------------------------------------------ css guard
+   Three layout bugs came from the same shape: a data-driven string inside a
+   `white-space: nowrap` element widened the page, Android expanded the layout
+   viewport, and every fixed-position popup hung off the right edge. The CSS
+   below is reviewed and safe; a NEW nowrap rule has to be a deliberate choice,
+   because whatever it wraps will eventually receive a long string. */
+const NOWRAP_ALLOWED = new Set([
+  '.sr-only',
+  '.brand__title',
+  '.app-nav__link',
+  '.chip',
+  '.ctrl-btn',
+  '.vc th',
+  '.node-btn__meta',
+  'table.data thead th',
+  '.industry-cell',
+  '.section-nav a',
+  '.mm__pt',
+])
+const cssPath = join(root, 'src/styles/registry.css')
+if (existsSync(cssPath)) {
+  const css = readFileSync(cssPath, 'utf8').replace(/\/\*[\s\S]*?\*\//g, '')
+  for (const m of css.matchAll(/([^{}]+)\{([^{}]*)\}/g)) {
+    const selector = m[1].split('\n').pop().trim().replace(/\s+/g, ' ')
+    if (!/white-space:\s*nowrap/.test(m[2])) continue
+    if (NOWRAP_ALLOWED.has(selector)) continue
+    errors.push(`css: "${selector}" uses white-space: nowrap and is not on the reviewed list — long data in it will widen the page on mobile (see scripts/check-layout.mjs)`)
+  }
+}
+
 const slugs = new Set()
 const industries = []
 

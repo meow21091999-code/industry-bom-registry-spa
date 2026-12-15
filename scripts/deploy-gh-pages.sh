@@ -12,6 +12,13 @@
 
 set -euo pipefail
 
+# Layout guard: a page wider than a phone screen widens the layout viewport on
+# Android and pushes every fixed-position popup off the edge. Skipped only when
+# no browser is available (the script says so), never silently ignored.
+if [ "${SKIP_LAYOUT_CHECK:-0}" != "1" ]; then
+  node scripts/check-layout.mjs || { echo "deploy blocked: layout check failed"; exit 1; }
+fi
+
 REMOTE="${REMOTE:-https://github.com/meow21091999-code/industry-bom-registry-spa.git}"
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
 OUT="$(mktemp -d)"
