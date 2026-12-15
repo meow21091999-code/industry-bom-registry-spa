@@ -377,33 +377,110 @@
   "valuePools": [
     {
       "name": "Heavy rare earths (Dy, Tb)",
+      "node": "dytb",
       "share": 32,
       "note": "The highest-value pool in the complex and the one India does not touch. Offshore prices run 8-17x Chinese domestic, and the premium is a policy artefact that a non-Chinese train could capture.",
       "leaks": true
     },
     {
       "name": "NdPr oxide",
+      "node": "ndpr",
       "share": 28,
       "note": "Roughly 2,000 t needed for the awarded magnet capacity at $98,243/t - about $200 million a year of feedstock that India currently imports. IREL's 400-500 t covers a quarter of it.",
       "leaks": true
     },
     {
       "name": "Monazite mining and mineral separation",
+      "node": "monazite",
       "share": 16,
       "note": "Already Indian and already profitable, but it is a heavy-mineral sand business - ilmenite, rutile, zircon and garnet carry the revenue and rare earths are a by-product stream.",
       "leaks": false
     },
     {
       "name": "Metal conversion and alloying",
+      "node": "metal",
       "share": 12,
       "note": "A smaller pool with a genuine indigenous technology edge: NFTDC's molten-salt electrolysis route is licensed and operating at demonstration scale.",
       "leaks": false
     },
     {
       "name": "Recovery from waste and end-of-life",
+      "node": "recycle",
       "share": 12,
       "note": "The only non-mined source of Dy and Tb, funded by the Rs 1,500 crore recycling scheme and the Ministry of Mines tailings guidelines. Pre-revenue.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "dytb",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "The highest-value pool in the chain at 32% of industry operating profit [INFERENCE from the entry's own valuePools]: offshore Dy oxide trades at $3,400-4,200/kg against $208.86/kg in China and Tb at $7,520-8,350/kg against $881/kg [REPORTED-T2], an 8-17x gap created by export licensing rather than by cost. No Indian train exists at all, which is why barriers and bottleneck are both 5 and why this is the one node where an Indian producer would sell at an offshore price instead of taking a Chinese one. roic and cash_conversion left null: there is no operating heavy-rare-earth train in India, so no return or cash-cycle figure exists to score."
+    },
+    {
+      "node": "ndpr",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "28% of operating profit [INFERENCE] on roughly 2,000 t of magnet-scheme demand at $98,243/t — about $200 million a year — against 400-500 t of IREL output [REPORTED-T2]. pricing_power 2, not 4: the oxide is a quoted commodity and IREL is itself tendering for 1,000 t from outside suppliers, so the price is taken rather than set. barriers 4 and bottleneck 4 rest on the cascade and the 400-500 t capacity ceiling, not on any scarcity of buyers. roic and cash_conversion left null: IREL is an unlisted Department of Atomic Energy PSU publishing no separation-stage return or cash cycle."
+    },
+    {
+      "node": "monazite",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "16% of operating profit [INFERENCE], already Indian and already profitable, but a heavy-mineral sand business in which ilmenite, rutile, zircon and garnet carry the revenue and rare earths are a by-product stream [REPORTED-T2]. barriers 4 because monazite processing is a statutory monopoly, so a private entrant needs a partnership rather than a permit; pricing_power 2 on that same sand-business structure. pool_growth 2: REO-equivalent mine output was flat at 2,900 t through 2022-2025, a 0.0% volume change [CALCULATED from the Ken Research series cited in the entry]. cash_conversion left null: no working-capital data for the mineral-sands line."
+    },
+    {
+      "node": "metal",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "12% of operating profit [INFERENCE], and the smallest pool with a genuine indigenous technology edge: NFTDC's molten-salt electrolysis route is licensed and running at demonstration scale, against few licensors globally [REPORTED-T2]. barriers 4 on that know-how; bottleneck 2 because the node is not flagged as constrained and imported metal is available; pricing_power 3, since the pool is small and priced off the oxide it converts. roic and cash_conversion left null: demonstration scale only, no published return or cash cycle."
+    },
+    {
+      "node": "recycle",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "12% of operating profit [INFERENCE] and the only non-mined source of Dy and Tb, funded by the Rs 1,500 crore recycling scheme and the Ministry of Mines tailings guidelines [REPORTED-T1/T2]. barriers 3 and bottleneck 3: the technology is not unique and the field is early-stage, but feedstock access and a Ministry of Mines approval are real gates. pricing_power 3 rather than 5 — output would sell into the offshore Dy/Tb gap, but pre-revenue status means no realised price exists to point at. pool_growth 4 from a zero base. roic and cash_conversion left null: pre-revenue."
     }
   ],
   "scores": {
@@ -446,6 +523,13 @@
     {
       "slug": "gallium-germanium-india",
       "label": "Gallium & Germanium Recovery - India (the other by-product-from-alumina route)"
+    }
+  ],
+  "updated": "2026-12-16",
+  "changes": [
+    {
+      "date": "2026-12-16",
+      "note": "Added valueCapture (absent before): 5 segments scored — dytb, ndpr, monazite, metal, recycle — and node ids attached to all 5 existing valuePools so each pool maps to its scored segment (shares unchanged, total 100). Scores and scoreBasis untouched. Evidence is the entry's own valuePools, bottleneck and scoreBasis text of 2026-12-03."
     }
   ]
 }

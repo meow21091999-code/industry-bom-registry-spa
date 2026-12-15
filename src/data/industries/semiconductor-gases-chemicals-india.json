@@ -370,24 +370,42 @@
   "valuePools": [
     {
       "name": "Bulk UHP gases (transport-economics business)",
+      "node": "bulk",
       "share": 26,
       "note": "Cheap to make and expensive to move, so a plant beside the fab is the only viable configuration and the first mover in a cluster holds it. INOX's 200 tpd ASU and Linde's Dholera unit are both positioning for the same anchor customer.",
       "leaks": false
     },
     {
       "name": "Specialty gases (NF3, silane, BCl3, WF6)",
+      "node": "spec",
       "share": 24,
       "note": "Higher margin, governed by purity and handling rather than logistics; roughly 25 of the 40-50 required gases have no Indian supplier, so this is the least contested pool on the list.",
       "leaks": true
     },
     {
-      "name": "Photoresist, CMP slurry and high-purity chemicals",
-      "share": 22,
-      "note": "The deepest technology pool, and it is arriving through foreign capital - Fujifilm's Rs 800 crore Dholera plant and Acutaas's Korean JV - rather than through Indian firms.",
+      "name": "Photoresist and developers",
+      "node": "resist",
+      "share": 12,
+      "note": "The deepest technology pool in the chain and the most technology-gated chemical in the fab. Imported in full until Fujifilm's Rs 800 crore Dholera plant and Acutaas's Korean JV qualify. Split out of the combined photoresist/CMP/high-purity-chemicals pool at 12 of its 22 points [INFERENCE].",
+      "leaks": true
+    },
+    {
+      "name": "CMP slurry and post-CMP cleaners",
+      "node": "slurry",
+      "share": 5,
+      "note": "Abrasive-particle engineering held by Fujimi, Cabot, Entegris and Fujifilm; Fujifilm's Dholera plant covers it. Split out of the combined pool at 5 of 22 points [INFERENCE].",
+      "leaks": true
+    },
+    {
+      "name": "Wet chemicals (IPA, acetone, TMAH, acids)",
+      "node": "wet",
+      "share": 5,
+      "note": "Indian fine-chemical capacity exists at industrial grade; the gap is ppb specification and customer qualification. Split out of the combined pool at 5 of 22 points [INFERENCE].",
       "leaks": true
     },
     {
       "name": "Sputtering targets and high-purity metals",
+      "node": "targets",
       "share": 14,
       "note": "100% imported, no Indian producer, Rs 15-50 crore of entry capital and 18-30 months to qualify - the most accessible Indian entry in the chain.",
       "leaks": true
@@ -397,6 +415,92 @@
       "share": 14,
       "note": "The first Indian scheme aimed at materials rather than fabs, from a Rs 50 crore investment threshold, capped at 50% of eligible capex - which is what makes building ahead of contracted offtake financeable.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "bulk",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "26% of operating profit [INFERENCE] and a transport-economics business: cheap to make, expensive to move, so the plant must sit beside the fab and the first mover in a cluster holds it — INOX's 200 tpd Dholera ASU and Linde's Dholera unit are both positioning for the same anchor customer [REPORTED-T2]. pricing_power 3 because the return is utility-style once anchored, while switching scores 5 on that same pipeline lock. bottleneck 2: this node is being localised now rather than constrained. roic and cash_conversion left null — the Dholera hub is an unlisted JV and Linde India discloses no node-level return or cash cycle."
+    },
+    {
+      "node": "spec",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "24% of operating profit [INFERENCE] and the least contested pool in the entry: roughly 25 of the 40-50 gases a fab needs have no Indian supplier even after INOX adds ten, so a qualified producer meets a named customer list rather than a price war [REPORTED-T2]. barriers 5 and switching 4 rest on ppb purity, toxic and pyrophoric handling and 18-30-month qualification; bottleneck 4 because the node stays import-only post-expansion. pool_growth 4, capped by how few fabs actually commission. roic and cash_conversion left null — no supplier discloses segment-level returns or a cash cycle."
+    },
+    {
+      "node": "resist",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "Photoresist carries the majority of the entry's 22% photoresist/slurry/chemicals pool, split here into resist 12, slurry 5 and wet chemicals 5 [INFERENCE, on the entry's own note that photoresist is the most technology-gated of the three]. JSR, Tokyo Ohka, Shin-Etsu and Fujifilm hold the formulations and India imports all of it until Fujifilm's Rs 800 crore Dholera plant and Acutaas's Korean JV qualify [REPORTED-T2]. barriers 5 and switching 5 on the formulation-to-process lock; bottleneck 4 as a flagged constraint. pricing_power 4 from oligopoly structure rather than from any Indian position. roic and cash_conversion left null — the announced plants are pre-revenue."
+    },
+    {
+      "node": "wet",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "5% of the split pool [INFERENCE]: CMOS-grade solvents and etchants where Indian fine-chemical capacity already exists at industrial grade and the gap is the ppb specification and the customer audit, against BASF, Entegris and Chinese suppliers [REPORTED-T2]. pricing_power 2 — a solvent is a solvent once it meets spec — and barriers 3, since synthesis exists and purification is the work. bottleneck 2, the node is not flagged. roic and cash_conversion left null — no segment disclosure from any supplier."
+    },
+    {
+      "node": "slurry",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "5% of the split pool [INFERENCE]: CMP slurry is an abrasive-particle engineering problem held by Fujimi, Cabot, Entegris and Fujifilm, consumed per wafer and tied to the polish process, which is why switching scores 4 on a pool of this size [REPORTED-T2]. barriers 4 on particle and formulation control; pricing_power 3 — oligopoly pricing, but no Indian position to price from. bottleneck 2, the node is not flagged. roic and cash_conversion left null — no Indian producer to disclose either."
+    },
+    {
+      "node": "targets",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "14% of operating profit [INFERENCE] and the entry the analysis itself calls the most accessible: no Indian producer, a 5N+ purity specification with controlled grain size and a diffusion bond, Rs 15-50 crore of entry capital and 18-30 months to qualify, with Linde Advanced Material Technologies evaluating Karnataka [REPORTED-T2]. bottleneck 4 (flagged, 100% imported) and barriers 4 on the specification; pricing_power 3 because Japanese, German and US refiners set the reference price a first mover would sell against. roic and cash_conversion left null — there is no Indian producer to disclose either."
     }
   ],
   "scores": {
@@ -447,6 +551,13 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases - India (the bulk gas industry these fabs draw on)"
+    }
+  ],
+  "updated": "2026-12-16",
+  "changes": [
+    {
+      "date": "2026-12-16",
+      "note": "Added valueCapture (absent before): 6 segments scored — bulk, spec, resist, wet, slurry, targets. Split the combined 'Photoresist, CMP slurry and high-purity chemicals' pool (22) into photoresist 12, CMP slurry 5 and wet chemicals 5, so each scored segment carries its own pool; the four other pools keep their shares and the total stays 100. The incentive-capture pool is left unscored and unlinked. Scores and scoreBasis untouched."
     }
   ]
 }

@@ -1702,51 +1702,173 @@
   "valuePools": [
     {
       "name": "Vehicle assembly, brand & distribution",
+      "node": "vehicle-assembly",
       "share": 23,
       "note": "OEM EBITDA 11.7–24.7% and PAT 7.7–23.8% in FY26 — the deepest pool, and the most competitive.",
       "leaks": false
     },
     {
       "name": "ICE powertrain — engine, transmission, exhaust",
+      "node": "ice-powertrain",
       "share": 20,
       "note": "Largely domestic and export-competitive: engine components 20–30% import-dependent, drive transmission 30–40%.",
       "leaks": false
     },
     {
       "name": "Battery pack & cells",
+      "node": "battery-system",
       "share": 17,
       "note": "The largest pool that leaves India — cells ~85% imported, packs only 10–20% localised.",
       "leaks": true
     },
     {
       "name": "Power electronics & semiconductors",
+      "node": "power-electronics",
       "share": 11,
       "note": "MCUs, IGBT and SiC 80–90% imported; inverter localisation ~22% by value.",
       "leaks": true
     },
     {
       "name": "Chassis, suspension, braking, steering",
+      "node": "chassis-braking",
       "share": 10,
       "note": "Mature domestic base at 5–15% import dependence.",
       "leaks": false
     },
     {
       "name": "Electronics, lighting, wiring & sensors",
+      "node": "vehicle-electronics",
       "share": 7,
       "note": "Assembly is domestic; the silicon and sensors inside are not.",
       "leaks": true
     },
     {
       "name": "Body, stampings, castings & glass",
+      "node": "body-structures",
       "share": 7,
       "note": "Domestic, with rising aluminium die-casting content per vehicle.",
       "leaks": false
     },
     {
       "name": "Aftermarket & service",
+      "node": "aftermarket-circularity",
       "share": 5,
       "note": "₹1.08 lakh cr revenue in FY26 (+9%) on an ageing parc; formalising fast, but electronics spares are import-dependent.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "vehicle-assembly",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "The largest pool at 23% of industry operating profit [INFERENCE] and the one that stays in India: OEM EBITDA 11.7-24.7% and PAT 7.7-23.8% in FY26, with ROCE 14-40% — Maruti 14.0%, M&M 21.0%, Tata Motors 13.2% EBITDA [REPORTED, FY26 results coverage]. pricing_power 4 on brand and distribution, but barriers only 3: 2-4 players hold each segment, yet capital plus a dealer network has not stopped new entrants. bottleneck 2, the node is not constrained. cash_conversion left null — the entry carries no OEM working-capital or cash-cycle figure."
+    },
+    {
+      "node": "ice-powertrain",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "20% of operating profit [INFERENCE] and the most defensible domestic pool: engine components only 20-30% import-dependent and drive transmission 30-40%, with engine components plus drive transmission over half of component exports [REPORTED, ACMA-McKinsey September 2025]. roic 3 on Sansera's FY26 ROCE 12.3% and 18.1% EBITDA [REPORTED]. pool_growth 2 because this is the node electrification displaces rather than one that grows. cash_conversion left null — no working-capital disclosure at segment level."
+    },
+    {
+      "node": "battery-system",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "17% of operating profit [INFERENCE] and the largest pool that leaves India: Rs 41,667 cr of cells imported in FY26 (+64%), about 85% from China, packs only 10-20% localised, and ~12 GWh of domestic cell capacity against 40 GWh awarded [REPORTED, Department of Commerce and MHI data]. bottleneck 5 (YEARS resilience) and pool_growth 5 — the EV component market runs from Rs 41,000 cr in 2025 to Rs 3.02 lakh cr by 2032 at ~38% CAGR (IESA, July 2026). pricing_power 2: pack assembly is fragmented and the cell price is set abroad. roic and cash_conversion left null — Exide's cell subsidiary and Amara Raja's LFP plant are pre-revenue."
+    },
+    {
+      "node": "power-electronics",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "11% of operating profit [INFERENCE] and it leaks almost entirely: 80-90% of semiconductors imported, no automotive-grade fab or module line in India, and 12-24 months of requalification even where a substitute exists [REPORTED]. barriers 5 and bottleneck 5 on that; pricing_power 2 because what Indian firms do here is build-to-print assembly on imported silicon, which the entry itself calls a thin-margin business without design ownership. pool_growth 4 on SiC and 800V content per vehicle. roic and cash_conversion left null — Kaynes and Syrma disclose no node-level return or cash cycle."
+    },
+    {
+      "node": "chassis-braking",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "10% of operating profit [INFERENCE] on a mature domestic base at 5-15% import dependence [REPORTED, ACMA-McKinsey]. pricing_power 2 — Gabriel's FY26 EBITDA is 9.4% and Endurance's 13.5%, Tier-1 margins on a fragmented, OEM-priced part — while roic scores 3 on Gabriel's reported 22.0% ROCE. switching 4 because a brake or suspension part is homologated to the platform. bottleneck 2, not constrained. cash_conversion left null — no segment cash-cycle figure in the entry."
+    },
+    {
+      "node": "vehicle-electronics",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "7% of operating profit [INFERENCE] and the fastest-growing domestic pool in the entry: Motherson Sumi Wiring revenue +32.9% YoY, Lumax Auto Rs 4,870 cr (+34%) at 14.5% EBITDA, Lumax Industries Rs 4,184 cr (+23%) with LED at 61% of revenue [REPORTED, FY26 releases]. pricing_power 3 on that mix shift; barriers 3 because assembly is domestic while the silicon and sensors inside are imported. pool_growth 4. bottleneck 2, not flagged. roic and cash_conversion left null — no ROCE or cash cycle disclosed at node level."
+    },
+    {
+      "node": "body-structures",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": 4,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "7% of operating profit [INFERENCE] on the least defensible end of the chain: body, chassis and BIW only 5-15% imported, fragmented, and priced by OEM stamping contracts — Motherson's 9.2% EBITDA against a reported 35.3% ROCE [REPORTED]. pricing_power 2 and barriers 2 on that fragmentation; roic 4 on the reported ROCE, which is the one attractive parameter here. pool_growth 3 with vehicle volume. cash_conversion left null — no working-capital figure at node level."
+    },
+    {
+      "node": "aftermarket-circularity",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "5% of operating profit but Rs 1.08 lakh cr of revenue in FY26 (+9%) on an ageing parc, with electronics spares import-dependent even where mechanical parts are domestic [REPORTED]. pricing_power 4 because a spare is specification-locked and priced off the OEM part; barriers 3 because the tier is fragmented with a large informal sector. bottleneck 1 — nothing here constrains the industry. pool_growth 4 on parc age. roic and cash_conversion left null — no aftermarket-segment return disclosed."
     }
   ],
   "scores": {
@@ -1792,6 +1914,13 @@
     {
       "slug": "auto-components-india",
       "label": "Auto Components — India"
+    }
+  ],
+  "updated": "2026-12-16",
+  "changes": [
+    {
+      "date": "2026-12-16",
+      "note": "Added valueCapture (absent before): 8 segments scored — vehicle-assembly, ice-powertrain, battery-system, power-electronics, chassis-braking, vehicle-electronics, body-structures, aftermarket-circularity — and a node id attached to each of the 8 existing valuePools (shares unchanged, total 100). Scores and scoreBasis untouched. Evidence is the entry's own FY26 company figures and ACMA-McKinsey import-dependence data of 2026-12-04."
     }
   ]
 }
