@@ -1,0 +1,1277 @@
+{
+  "slug": "manmade-fibre-technical-textiles-india",
+  "title": "Man-Made Fibre & Technical Textiles Chain",
+  "sector": "Chemicals & process industries",
+  "scope": "INDIA",
+  "analysis_date": "2026-12-15",
+  "universe": "NSE / BSE (India) — foreign and private players shown as separated context",
+  "interest": "Investment research & company mapping",
+  "depth": "Breadth-first Phase 1",
+  "summary": "The chain that turns paraxylene, ethylene glycol, wood pulp and propylene into polyester, viscose, nylon and acrylic fibre, then spins, textures, knits, weaves and bonds it into tyre cord, hygiene nonwovens, geogrids, filter media and ballistic panels. India produced 7.85 mn t of MMF in FY25 and is the world's second-largest producer, yet the two thinnest links sit at the ends of the chain: fibre intermediates, where a ₹21,920 cr import bill in FY25 and a ~40% MEG deficit hand pricing power to Gulf and Chinese suppliers, and the machinery that spins and bonds the fibre, 64% of which is imported with China taking two-thirds of that.",
+  "metrics": [
+    {
+      "val": "7.85 mn t",
+      "label": "MMF production, FY25",
+      "sub": "PFY 4.62 mn t · PSF 1.91 · VSF 0.80 · nylon 0.26 · acrylic 0.10",
+      "tone": "gold",
+      "bullets": [
+        "Scope: all man-made fibre and filament yarn produced in India — polyester (PSF, POY, FDY, DTY, IDY), viscose staple and filament, nylon filament and tyre yarn, acrylic, polypropylene. Excludes cotton and excludes fabric and made-ups.",
+        "ASFI monthly statistics bulletin, July 2025: FY25 grand total 78.54 lakh t against 73.35 lakh t in FY24 and 69.52 lakh t in FY23; FY26 provisional 81.80 lakh t, a 4.2% rise.",
+        "Volume growth is moderate and structural: the Ministry of Textiles' National Fibre Mission concept note (December 2025) reports raw MMF output rising from 62.5 lakh t in FY20 to 75 lakh t in FY24, a 4.66% CAGR, and targets 130 lakh t by 2030-31."
+      ]
+    },
+    {
+      "val": "₹21,920 cr",
+      "label": "Fibre-intermediate import bill, FY25",
+      "sub": "3.49 mn t imported; net import ₹21,485 cr; import volume CAGR 24.7% since FY21",
+      "tone": "high",
+      "bullets": [
+        "Scope: fibre intermediates only — PTA, MEG, caprolactam, acrylonitrile. It is the imported feedstock layer beneath India's fibre capacity, not the fibre itself.",
+        "Department of Chemicals & Petrochemicals, Glance 2025: fibre-intermediate installed capacity 6,500 kt, production 5,440 kt, imports 3,487 kt and exports 37 kt in FY25; the import bill rose from ₹6,495 cr in FY21 to ₹21,920 cr in FY25.",
+        "Domestic capacity exists but does not clear demand at import parity: PTA ran at 85.0% utilisation and MEG at 82.9% in FY25, while the PTA industry association puts the MEG structural deficit at ~11.6 lakh t, or close to 40% of demand."
+      ]
+    },
+    {
+      "val": "64%",
+      "label": "Share of textile machinery that is imported",
+      "sub": "₹15,000 cr of a ₹23,500 cr annual requirement; China 66% of imports",
+      "tone": "high",
+      "bullets": [
+        "Scope: textile machinery across spinning, weaving, knitting, processing and nonwovens, averaged over the last two years; excludes spare parts and instrumentation.",
+        "TMMA data compiled by Dr Gurudas Aras (InTEXcon, October 2025): domestic supply ₹8,500 cr (36%) against imports of ₹15,000 cr (64%); FY25 imports ₹14,387 cr, of which China ₹9,471 cr, Japan ₹1,814 cr, Germany ₹1,550 cr, Italy ₹997 cr and Switzerland ₹555 cr.",
+        "The sub-segments that matter here are the worst served: synthetic fibre and filament lines come from Oerlikon, TMT and Chinese suppliers, and technical-textile and nonwoven lines are 80%+ imported from Karl Mayer, Dornier, Trützschler Nonwovens, Andritz, Autefa and Dilo."
+      ]
+    },
+    {
+      "val": "$21–29 bn",
+      "label": "Technical textiles market, competing estimates",
+      "sub": "8–10% a year reported growth; penetration 5–10% of textile use against 30–70% globally",
+      "tone": "default",
+      "bullets": [
+        "Scope: technical textiles consumed in India across the twelve Ministry of Textiles application segments, at producer plus import value, net of exports. Estimates differ mainly on whether made-ups and imports are counted at landed or producer value.",
+        "The spread is genuine and is shown, not averaged: $21.95 bn for FY22 (Ministry of Textiles / IIT Delhi baseline study), $29 bn for FY2024 (Rubix Data Sciences, February 2025), $26.8 bn for FY24 (Fibre2Fashion, December 2026), $24.3 bn for 2025 (Dataintelo, revised November 2026) and $21.4 bn for 2025 (Grand View Research).",
+        "Official production data from the IIT Delhi study puts FY22 output at ₹1,40,300 cr across the twelve segments, with Packtech alone at ₹61,123 cr — which is why the segment mix, not the headline, decides who earns."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "India is the world's second-largest MMF producer and the fifth-largest technical-textile market, but it is a fibre-maker that is not yet a materials-maker: polyester and viscose capacity is real and competitive, while the intermediates beneath it (PX, MEG, caprolactam), the performance fibres above it (aramid, UHMWPE, carbon) and the machines that convert it are imported. Policy has just been reset in the industry's favour — GST on MMF fibre and yarn cut to 5% from September 2025, a ~₹16,000 cr National Fibre Scheme proposed for FY27 — while the QCO regime that protected domestic spinners was withdrawn in November 2025."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "MEG: ~40% structural deficit, ADD of $102–173/t recommended by DGTR in September 2025 and still with the Finance Ministry — resilience MONTHS to YEARS depending on the duty call.",
+        "Paraxylene: ~20% of demand imported even with adequate PTA capacity, and new PTA (GAIL, IOCL 1.2 MMTPA each in 2026; Reliance 3 MMTPA in 2028) arrives before new PX — resilience MONTHS.",
+        "Dissolving pulp: 834,000 t imported in 2025 and one rayon-grade pulp plant in the country — resilience YEARS for anyone outside the Aditya Birla group.",
+        "Machinery: 80%+ of nonwoven and synthetic-fibre lines imported, with lead times and Chinese supply concentration setting project schedules — resilience YEARS.",
+        "Specialty fibres: aramid, UHMWPE, carbon and spandex are largely imported, so Protech and high-end Mobiltech value leaks abroad — resilience YEARS.",
+        "Skills and standards: 69% of surveyed technical-textile firms source raw material mainly from imports, and testing/COE capacity under NTTM is thin relative to certification demand."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "Polyester fibre and yarn is the largest pool (~24% of industry operating profit) but also the most contested — margins fell to 7–7.5% PBILDT after the QCO rollback reopened Chinese yarn imports, which rose 84% YoY in 8MFY26.",
+        "Fibre intermediates (~16%) is the pool that leaks hardest: nearly the whole import bill accrues to Gulf, Korean, Taiwanese and Chinese producers, and the domestic PX/PTA/MEG trio (Reliance, IOCL, GAIL) captures it only when it is integrated.",
+        "Cellulosic fibre (~12%) is a one-company pool in India — Grasim at ~824 KTPA with captive pulp, CS2 and caustic — and it earns a premium because nobody else can make VSF here.",
+        "Technical textile fabrics and made-ups (~12% Mobiltech/Indutech, ~7% Meditech) is where domestic value-added actually compounds: coated fabrics, tyre cord, filter media, hygiene nonwovens.",
+        "Specialty and performance fibres (~11%) is almost entirely an import pool — aramid, UHMWPE and carbon — and therefore the clearest localisation prize in the chain.",
+        "Machinery (~4%) is a pool India has chosen not to contest: ₹15,000 cr a year of imports, 66% from China, with only spinning machinery made domestically at scale."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "Polymerisation and melt spinning (Oerlikon, TMT, Chinese line builders) → draw texturising (Himson, Aalidhra, Bhagat for machines; Filatex, Sanathan, Indo Rama for output) → staple tow lines and crimpers.",
+        "Viscose route is a chemical plant as much as a textile plant: xanthation with CS2, caustic, sulphuric acid spin bath, sodium sulphate by-product, and zero-liquid-discharge effluent — Grasim's Vilayat site carries 65,700 tpa of CS2 and 346,750 tpa of sulphuric acid inside the fence.",
+        "Nonwoven lines are the technical bottleneck: spunbond/meltblown (Reicofil, Shoyang), spunlace, needlepunch, thermal and air-through bonding — almost all imported.",
+        "Finishing and coating: stenters, dyeing, FR finishing, lamination and calendering; high-end processing machines imported, stenters and wet finishing made in India."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "MMF production volume: 4.66% CAGR FY20–FY24 (62.5 → 75 lakh t) [REPORTED, National Fibre Mission, December 2025]; 5.6% CAGR FY23–FY26P (69.52 → 81.80 lakh t) [CALCULATED from ASFI data]; last year +4.2%.",
+        "MMF consumption: 4.43 mn t in FY24, roughly double the 2.41 mn t of FY18 [REPORTED, National Fibre Mission].",
+        "Technical textiles value: 8–10% a year nominal [REPORTED, Ministry of Textiles]; forecasts cluster at 7.2–8.7% in dollar terms [CONFLICTING DATA — Dataintelo 7.2%, MarketsandMarkets 8.7%], all below the official $40 bn domestic / $10 bn export target for 2030.",
+        "Price versus volume: the growth is predominantly volume and mix. Realisations are set by import parity, so a 4–6% volume year at flat-to-lower prices is the normal shape, and the GST cut of September 2025 is a working-capital and affordability gain rather than a price increase."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "MEG anti-dumping decision with the Finance Ministry — recommended at $102–173/t by DGTR on 23 September 2025; a duty lifts domestic MEG run rates and squeezes every downstream polyester converter.",
+        "QCO withdrawal consequences (November 2025) — polyester yarn imports up 84% YoY in 8MFY26; CareEdge expects domestic yarn margins down 100–130 bps to 7–7.5% in FY27.",
+        "National Fibre Scheme — ~₹16,000 cr over five years proposed in the FY27 Budget, targeting a flip from a 60:40 cotton-to-non-cotton mix to 60:40 MMF-to-natural.",
+        "PLI Textiles Round 3 and the relaxed thresholds (₹150 cr / ₹50 cr, incremental turnover 25% → 10%) with the portal reopened to 31 December 2025.",
+        "New PTA supply: GAIL and IOCL 1.2 MMTPA each in 2026 and Reliance 3 MMTPA in 2028 — the point at which PX, not PTA, becomes the binding constraint.",
+        "Grasim's 55,000 tpa lyocell phase at Harihar, commissioning mid-2027 — the first solvent-spun cellulosic capacity of scale in India."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "Performance fibres (aramid, UHMWPE/HPPE, carbon) — no listed Indian producer of scale; the exposure is import or unlisted (context: Hyosung, Teijin, DuPont, Toray).",
+        "Synthetic-fibre and nonwoven machinery — the Indian machine builders that exist (Aalidhra, Himson, Bhagat, Peass, Rabatex) are unlisted; only LMW (spinning) is investable on NSE/BSE.",
+        "Hygiene and Meditech converters — the large domestic players in baby-care and wipes are unlisted or foreign subsidiaries (Nobel Hygiene, Unicharm India, Toray, Ahlstrom).",
+        "Geotech installers and Protech fabricators — Strata, Maccaferri India, MKU and SMPP are unlisted; Garware is the only listed proxy.",
+        "Caprolactam and acrylonitrile — FACT's 120 KTPA caprolactam is inside a listed PSU, but ACN capacity is effectively nil and there is no listed pure-play."
+      ]
+    }
+  ],
+  "diagram": "graph TD\n  A[\"MMF and technical textiles - India\"] --> B[Polyester fibre and yarn]\n  A --> C[Cellulosic fibre]\n  A --> D[Nylon and tyre cord]\n  A --> E[Acrylic fibre]\n  A --> F[Performance and specialty fibres]\n  A --> G[Yarn conversion]\n  A --> H[Fabric formation and nonwovens]\n  A --> I[Finishing and coating]\n  A --> J[Technical textile end segments]\n  A --> K[Machinery]\n  A --> L[Recycling and circularity]\n  B --> B1[Fibre intermediates - PX, PTA, MEG]\n  B --> B2[PSF and PFY - POY, FDY, DTY]\n  B --> B3[PET chips and bottle resin]\n  C --> C1[Dissolving pulp]\n  C --> C2[VSF and modal]\n  C --> C3[Lyocell]\n  D --> D1[Caprolactam]\n  D --> D2[Nylon filament yarn]\n  D --> D3[Tyre cord fabric]\n  F --> F1[Aramid]\n  F --> F2[UHMWPE and HPPE]\n  F --> F3[Carbon fibre]\n  F --> F4[Spandex and elastane]\n  G --> G1[Spinning and twisting]\n  G --> G2[Draw texturising]\n  G --> G3[Air texturising and covering]\n  H --> H1[Weaving and warp knitting]\n  H --> H2[Spunbond and meltblown]\n  H --> H3[Spunlace and needlepunch]\n  H --> H4[Braiding and 3D fabrics]\n  I --> I1[Dyeing]\n  I --> I2[FR and functional finishing]\n  I --> I3[Coating and lamination]\n  J --> J1[Mobiltech and Indutech]\n  J --> J2[Meditech and hygiene]\n  J --> J3[Agrotech, Geotech, Buildtech]\n  J --> J4[Protech]\n  J --> J5[Packtech]\n  K --> K1[Fibre and filament lines]\n  K --> K2[Texturising machines]\n  K --> K3[Nonwoven lines]\n  K --> K4[Looms and warp knit]\n  L --> L1[rPET fibre and yarn]\n  L --> L2[Textile-to-textile recycling]\n  B1 -.->|imported| X1[\"PX, MEG, caprolactam - Gulf, Korea, China\"]\n  F -.->|imported| X2[\"Aramid, UHMWPE, carbon - Japan, Korea, China, Europe\"]\n  K -.->|imported 64 pct| X3[\"Machines - China 66 pct, Germany, Italy, Japan\"]",
+  "ladder": [
+    {
+      "tier": "Raw material",
+      "body": "**Crude-oil derivatives and wood.** Paraxylene and mixed xylene from refineries, ethylene and ethylene oxide to MEG, propylene to polypropylene, benzene to caprolactam, acrylonitrile from propylene and ammonia, and dissolving-grade wood pulp from softwood. India has the refining capacity and the pulp is the one input it cannot supply itself.",
+      "suppliers": "Reliance, IOCL, HMEL, GAIL, BPCL for aromatics and olefins; pulp from Canada, Sweden, Brazil, South Africa, and Grasim's own AV Cell, AV Nackawic and Domsjo mills"
+    },
+    {
+      "tier": "Refining and intermediates",
+      "body": "**PX to PTA, ethylene to MEG, benzene to caprolactam, propylene to ACN.** This is the step where India's trade deficit in the chain is created: 3.49 mn t of fibre intermediates imported in FY25 for ₹21,920 cr, with MEG the widest gap at roughly 40% of demand.",
+      "suppliers": "Reliance (~78% of India's PTA), IOCL (Paradip PX-PTA), GAIL, FACT (caprolactam); imports from China, Korea, Taiwan, Thailand, Kuwait, Saudi Arabia, Singapore"
+    },
+    {
+      "tier": "Polymer and fibre",
+      "body": "**PET chip and melt spinning into PSF, POY, FDY and DTY; viscose xanthation and spin bath into VSF; nylon-6 and nylon-66 into filament and tyre yarn.** India is genuinely competitive here and runs near capacity: 4.62 mn t of polyester filament and 1.91 mn t of polyester staple in FY25.",
+      "suppliers": "Reliance, Indo Rama, Filatex, Sanathan, Bhilosa, Grasim (VSF), Century Enka, SRF, Pasupati Acrylon, Vardhman Acrylics, Ganesha (rPET)"
+    },
+    {
+      "tier": "Yarn conversion",
+      "body": "**Spinning, twisting, draw texturising, air texturising, covering and blending.** The most fragmented tier in the chain — thousands of units across Surat, Bhilwara, Ludhiana, Ichalkaranji, Erode and Pallipalayam — and the tier most exposed to dumped Chinese yarn.",
+      "suppliers": "Filatex, Sanathan, AYM Syntex, RSWM, Sangam India, plus the Pallipalayam viscose-spun-yarn cluster of 60+ mills"
+    },
+    {
+      "tier": "Fabric formation",
+      "body": "**Weaving, circular and warp knitting, and the nonwoven routes — spunbond, meltblown, spunlace, needlepunch, thermal bonding, braiding.** Nonwovens are the technology frontier of this chain and the machinery is imported.",
+      "suppliers": "Welspun, Trident, KPR Mill, Garware Technical Fibres, Ginni Filaments, Spunweb and SIPL (unlisted), Unimin (unlisted)"
+    },
+    {
+      "tier": "Finishing and coating",
+      "body": "**Dyeing, FR and soil-release finishing, PU and PVC coating, lamination, calendering, printing.** Where a commodity fabric becomes a technical product with a specification and a price premium — and where Indian capability is thinnest for high-performance coatings.",
+      "suppliers": "SRF, Garware, Century Enka, Welspun, and a long tail of processors in Surat, Ahmedabad and Erode"
+    },
+    {
+      "tier": "Technical textile products",
+      "body": "**Tyre cord fabric, airbags, seat belts, filter media, conveyor belting, geogrids, shade and fishing nets, hygiene nonwovens, surgical dressings, ballistic panels, FIBC and woven sacks.** Twelve application segments that each carry their own certification and buyer qualification.",
+      "suppliers": "SRF, Century Enka, Garware, Welspun Living, Ginni Filaments, Ganesha, plus unlisted specialists (MKU, SMPP, Strata, Nobel Hygiene)"
+    },
+    {
+      "tier": "Distribution and export",
+      "body": "**India turned net exporter of technical textiles in FY2021.** FY24 technical-textile exports were ₹24,586 cr against imports of ₹20,746 cr, and FIBC, slings, ropes, gauze and wipes were close to 60% of exports in April–October 2025.",
+      "suppliers": "MATEXIL and SRTEPC member exporters; US and EU buyers, with US tariffs on Indian textiles the live risk to garment and home-textile volumes"
+    },
+    {
+      "tier": "Aftermarket and circularity",
+      "body": "**Recycled polyester, textile-to-textile recycling, and the waste stream itself.** Ganesha Ecosphere runs 196,440 MTPA of recycling capacity and Filatex is putting ₹690 cr into 27,000 TPA of textile-to-textile recycling — the circularity stream is becoming a value pool rather than a compliance cost.",
+      "suppliers": "Ganesha Ecosphere, Filatex, Reliance (R|Elan), and an informal network of 300+ scrap suppliers"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "poly",
+      "name": "Polyester fibre and yarn (PSF, POY, FDY, DTY, IDY, PET chips)",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Melt-spins PET polymer into staple fibre and filament yarn — the workhorse of the chain, roughly 60% of India's MMF output. PSF goes into blended spun yarn, PFY into texturised yarn for fabric, and both feed technical textiles such as tyre cord, seat belts and geotextiles.",
+      "importDep": "Low at fibre level — India is a net exporter of PSF and PFY (FY25 exports 277,000 t of PSF against imports of 75,000 t). High one level down, at PTA and MEG.",
+      "concentration": "Concentrated but not tight: Reliance, Indo Rama, Filatex, Sanathan and Bhilosa dominate PFY; capacity 4.21 mn t of POY and 1.93 mn t of PSF in FY25, with utilisation of roughly 77% in POY and 73% in PSF, so oversupply rather than shortage is the norm.",
+      "companies": [
+        {
+          "name": "Filatex India Ltd",
+          "ticker": "NSE: FILATEX / BSE: 526227",
+          "exposure": "direct",
+          "metrics": "417,240 TPA capacity, FY26 sales 388,113 MT at ~97% utilisation, ROCE 19.1%, P/E 25–29x in December 2026; ₹690 cr capex into 55,000 TPA PFY and 27,000 TPA textile-to-textile recycling.",
+          "evidence": "Filatex FY25 results filing (NSE, 23 April 2025) and FY25 annual report; Screener and market data, 11–13 December 2026"
+        },
+        {
+          "name": "Indo Rama Synthetics (India) Ltd",
+          "ticker": "NSE: INDORAMA / BSE: 500207",
+          "exposure": "direct",
+          "metrics": "672,000 TPA integrated polyester capacity, FY26 volume 473,736 MT but utilisation only 68%, ROCE 18%, P/E 9–14x; FY25 total income ₹4,288 cr with PAT of just ₹1.40 cr.",
+          "evidence": "Indo Rama FY25 press release (13 May 2025) and FY25 annual report; market data 13–14 December 2026"
+        },
+        {
+          "name": "Sanathan Textiles Ltd",
+          "ticker": "NSE: SANATHAN / BSE: 544314",
+          "exposure": "direct",
+          "metrics": "488,250 TPA across polyester, cotton and technical yarns; FY26 sales 297,000 MT, PAT ₹77 cr, ROCE 6.9% after Punjab ramp costs, P/E 47–66x — the most expensive name in the segment on the weakest return.",
+          "evidence": "Sanathan FY25 results (NSE, 26 May 2025) and FY25 annual report; market data 11–13 December 2026"
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE: RELIANCE / BSE: 500325",
+          "exposure": "conglomerate",
+          "metrics": "India's largest integrated polyester producer and the dominant PTA supplier; polyester and fibre intermediates are a small slice of a consolidated O2C-plus-retail-plus-Jio business, so the exposure is real but immaterial to group revenue.",
+          "evidence": "RIL FY25 annual report, Oil to Chemicals section; RIL fibre-intermediates business page"
+        }
+      ]
+    },
+    {
+      "id": "inter",
+      "name": "Fibre intermediates — paraxylene, PTA, MEG, caprolactam, acrylonitrile",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Supplies the monomers the fibre plants polymerise: PTA and MEG for PET, caprolactam for nylon-6, acrylonitrile for acrylic. This layer sets the floor on Indian fibre cost and is the single largest import in the chain.",
+      "importDep": "High and worsening — 3,487 kt imported in FY25 for ₹21,920 cr, against 1,441 kt in FY21; MEG is the widest gap at ~40% of demand, and ~20% of paraxylene is imported even though India has adequate PX capacity.",
+      "concentration": "Reliance holds roughly 78% of India's ~6.4 MMTPA PTA capacity; MEG is spread across Reliance (1.7 MMTPA), IOCL and a few others; caprolactam is effectively FACT's 120 KTPA plant at 68% utilisation; acrylonitrile capacity of 24 KTPA produced nothing in FY25.",
+      "companies": [
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE: RELIANCE / BSE: 500325",
+          "exposure": "supplier",
+          "metrics": "~78% of India's PTA capacity and 1.7 MMTPA of MEG; adding 3 MMTPA of PTA and 1 MMTPA of PET at Dahej, targeted from 2028.",
+          "evidence": "CPMA India country report; RIL fibre-intermediates business page; Hertzman Global Intelligence, 2 December 2025"
+        },
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "ticker": "NSE: IOC / BSE: 530965",
+          "exposure": "supplier",
+          "metrics": "Paradip PX (800 KTPA) and PTA (1.2 MMTPA) complex with a co-located MEG unit, built specifically to feed textile-grade polyester; further 1.2 MMTPA PTA expected in H2 2026.",
+          "evidence": "CPMA India country report; Hertzman Global Intelligence, 2 December 2025"
+        },
+        {
+          "name": "GAIL (India) Ltd",
+          "ticker": "NSE: GAIL / BSE: 532155",
+          "exposure": "supplier",
+          "metrics": "1.2 MMTPA PTA capacity expected on stream in H1 2026 — the first new PTA capacity of the current cycle.",
+          "evidence": "Hertzman Global Intelligence, 2 December 2025"
+        },
+        {
+          "name": "Fertilisers and Chemicals Travancore Ltd",
+          "ticker": "NSE: FACT / BSE: 590024",
+          "exposure": "supplier",
+          "metrics": "India's only operating caprolactam producer, 120 KTPA capacity at 68.2% utilisation in FY25; restarted in 2022-23 after a nine-year stoppage and cut imports from 60 kt to 21 kt.",
+          "evidence": "DCPC Glance 2025 capacity table; CPMA India country report"
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "name": "Cellulosic fibre — VSF, modal, lyocell, viscose filament",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converts dissolving-grade wood pulp through xanthation and a sulphuric-acid spin bath into viscose staple fibre, modal and lyocell. It is the biodegradable bridge between cotton and polyester, and the fibre behind India's viscose spun yarn cluster at Pallipalayam.",
+      "importDep": "Fibre itself is domestic — India produced 8.02 lakh t of VSF in FY25 with imports of only 290 t — but the pulp is imported: 834,000 t of dissolving pulp in 2025, and Harihar's 74,000 tpa rayon-grade pulp plant is the only one in the country.",
+      "concentration": "Effectively a single domestic producer, Grasim (Birla Cellulose) at 824 KTPA in India and ~890 KTPA of cellulosic staple capacity in FY26, with captive CS2, caustic and sulphuric acid at Vilayat and Kharach.",
+      "companies": [
+        {
+          "name": "Grasim Industries Ltd",
+          "ticker": "NSE: GRASIM / BSE: 500300",
+          "exposure": "direct",
+          "metrics": "India's only VSF producer of scale: 824 KTPA across Nagda, Kharach, Vilayat and Harihar; CSF revenue ₹15,987 cr in FY25 on 810 kt of sales; first 55,000 tpa lyocell phase at Harihar due mid-2027.",
+          "evidence": "Grasim cellulosic staple fibre business page; Grasim FY25 annual report (Cellulosic Fibres) and Q4 FY25 earnings call, 23 May 2025; Grasim FY26 annual report section"
+        }
+      ]
+    },
+    {
+      "id": "nylon",
+      "name": "Nylon filament yarn and nylon tyre cord",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Nylon-6 and nylon-66 filament for tyre cord, airbags, belting fabrics, parachute and industrial sewing thread. Tyre cord is the strategic use: it is a homologated, specification-locked input to every bias and radial tyre.",
+      "importDep": "Partial — nylon filament production was 256,000 t and nylon tyre yarn 86,000 t in FY25, but nylon-66 polymer and high-tenacity yarn are imported, and high-tenacity nylon yarn imports alone were ₹1,241 cr in FY24.",
+      "concentration": "Oligopoly of a handful: SRF, Century Enka and a small set of tyre-cord fabric weavers, with imports from China, Vietnam and Thailand setting the price.",
+      "companies": [
+        {
+          "name": "SRF Ltd",
+          "ticker": "NSE: SRF / BSE: 503806",
+          "exposure": "direct",
+          "metrics": "Nylon tyre cord fabric, belting and coated fabrics sit in SRF's Technical Textiles Business; the segment is a minority of consolidated revenue, which is dominated by fluorochemicals and packaging films [INFERENCE — segment share not verified in this pass].",
+          "evidence": "SRF FY25 annual report segment disclosures; segment revenue share not quantified here and flagged for verification"
+        },
+        {
+          "name": "Century Enka Ltd",
+          "ticker": "NSE: CENTENKA / BSE: 500280",
+          "exposure": "direct",
+          "metrics": "Nylon filament yarn and tyre cord fabric; a BK Birla group company whose revenue is predominantly nylon and polyester industrial yarn [INFERENCE — FY26 revenue split not verified in this pass].",
+          "evidence": "Century Enka annual report and exchange filings; figures not quoted because they were not verified in this pass"
+        }
+      ]
+    },
+    {
+      "id": "acrylic",
+      "name": "Acrylic fibre and tow",
+      "level": 1,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Acrylic staple for sweaters, blankets, upholstery and blends — the wool substitute. Structurally the weakest fibre in India: capacity 169,000 t against production of 85,300 t in FY25, i.e. roughly 50% utilisation.",
+      "importDep": "Low in volume (11,610 t imported in FY25) but high in price effect — undervalued imports have repeatedly forced minimum import prices and anti-dumping action.",
+      "concentration": "Three domestic producers — Pasupati Acrylon (42,000 TPA), Vardhman Acrylics (21,000 TPA) and Indian Acrylics — all sub-scale against Chinese capacity that expanded again in 2024.",
+      "companies": [
+        {
+          "name": "Pasupati Acrylon Ltd",
+          "ticker": "NSE: PASUPTAC / BSE: 500456",
+          "exposure": "direct",
+          "metrics": "42,000 TPA acrylic capacity, FY25 production 35,198 MT and sales 33,850 MT, revenue ₹621 cr, PAT ₹35.4 cr — the only profitable acrylic producer of the three.",
+          "evidence": "Pasupati Acrylon FY25 annual report; CareEdge rating rationale, June 2026"
+        },
+        {
+          "name": "Vardhman Acrylics Ltd",
+          "ticker": "NSE: VARDHACRLC / BSE: 530175",
+          "exposure": "direct",
+          "metrics": "21,000 TPA capacity, one of India's top three acrylic fibre makers; FY25 revenue ₹281.6 cr and PAT ₹11.8 cr, with margins squeezed by low-priced Asian and Latin American imports.",
+          "evidence": "Vardhman Acrylics FY25 results and annual report; CRISIL rating rationale, February 2026"
+        },
+        {
+          "name": "Indian Acrylics Ltd",
+          "ticker": "BSE: 524586",
+          "exposure": "direct",
+          "metrics": "FY25 revenue ₹389 cr and a net loss of ₹30.9 cr; production fell to 16,592 MT from 24,751 MT as imports took share. Sustained losses and a leveraged balance sheet make this a distressed exposure, not a growth one.",
+          "evidence": "Indian Acrylics FY25 directors' report"
+        }
+      ]
+    },
+    {
+      "id": "pp",
+      "name": "Polypropylene fibre and nonwoven-grade polymer",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "PP homopolymer and fibre for spunbond and meltblown nonwovens, FIBC and woven sacks, ropes and twine. The feedstock for the hygiene, packaging and agro segments and the cheapest route into nonwovens.",
+      "importDep": "Low — polymer is available from Reliance, IOCL and HMEL; the imported part is the machinery and the meltblown-grade specialities.",
+      "concentration": "Polymer is an oligopoly of refiners; PP fibre and spunbond conversion is fragmented and largely unlisted.",
+      "companies": [
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE: RELIANCE / BSE: 500325",
+          "exposure": "supplier",
+          "metrics": "One of India's largest polypropylene producers, supplying fibre and nonwoven grades; a minor part of consolidated revenue.",
+          "evidence": "RIL polymer business disclosures, FY25 annual report"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "name": "Performance and specialty fibres — aramid, UHMWPE/HPPE, carbon, spandex, PPS, bicomponent",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The high-tenacity, high-temperature and elastomeric fibres that make a fabric technical rather than decorative: para and meta-aramid for ballistic and FR protection, UHMWPE for helmets and ropes, carbon fibre for composites, spandex for stretch, PPS and PBI for filtration.",
+      "importDep": "Very high — specialty fibres are roughly 30% of the technical-textile input base and India makes almost none of them at scale; high-performance fibre and yarn imports were ₹1,905 cr in FY24 against technical-textile imports of ₹20,746 cr, and 69% of surveyed technical-textile firms source raw material mainly from imports.",
+      "concentration": "Global oligopoly — Teijin, DuPont, Hyosung, Toray, Kolon, Mitsubishi, Sinopec — with Indian production limited to pilot and small-lot scale under NTTM R&D grants.",
+      "companies": []
+    },
+    {
+      "id": "yarn",
+      "name": "Yarn conversion — spinning, twisting, draw texturising, air texturising, covering",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Turns fibre and filament into saleable yarn: ring and open-end spinning of staple, draw texturising of POY into DTY, air texturising, doubling, twisting and elastane covering. The most fragmented and most price-competitive tier in the chain.",
+      "importDep": "Low for the process, high for the machines — texturising and spinning machines come from Himson, Aalidhra, Bhagat, Oerlikon, TMT, Rieter, LMW and Chinese builders.",
+      "concentration": "Highly fragmented: thousands of units, with the viscose spun yarn cluster at Pallipalayam alone running 60+ mills and about 85% of India's VSY output.",
+      "companies": [
+        {
+          "name": "Sanathan Textiles Ltd",
+          "ticker": "NSE: SANATHAN / BSE: 544314",
+          "exposure": "direct",
+          "metrics": "One of few Indian yarn makers in three verticals — PFY, cotton and technical-textile yarns — with 9,000 MTPA dedicated to technical textiles at Silvassa.",
+          "evidence": "Sanathan FY25 investor presentation and annual report"
+        },
+        {
+          "name": "Filatex India Ltd",
+          "ticker": "NSE: FILATEX / BSE: 526227",
+          "exposure": "direct",
+          "metrics": "Texturised and air-texturised yarn plus narrow woven fabrics on top of its POY/FDY base; value-added variants are the stated margin lever.",
+          "evidence": "Filatex FY25 annual report"
+        }
+      ]
+    },
+    {
+      "id": "fabric",
+      "name": "Fabric formation — weaving, knitting, warp knitting, nonwovens, braiding",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Converts yarn into greige technical fabric: water-jet and air-jet weaving, circular and warp knitting, and the nonwoven routes — spunbond, meltblown, spunlace, needlepunch, thermal and air-through bonding — plus braiding and 3D fabrics for composites.",
+      "importDep": "High on the equipment side and on specialty inputs; the conversion itself is domestic and competitive.",
+      "concentration": "Fragmented in weaving and knitting; concentrated in spunbond, where a few groups (Spunweb/SIPL, Unimin) run multi-line installations.",
+      "companies": [
+        {
+          "name": "Garware Technical Fibres Ltd",
+          "ticker": "NSE: GARFIBRES / BSE: 509557",
+          "exposure": "direct",
+          "metrics": "FY25 consolidated revenue ₹1,540 cr (+16.2%), synthetic cordage ₹1,274 cr and fibre/industrial products ₹300 cr; the geosynthetics business is the stated growth engine.",
+          "evidence": "Garware Technical Fibres FY25 results (15 May 2025) and FY25 annual report segment note"
+        },
+        {
+          "name": "Welspun Living Ltd",
+          "ticker": "NSE: WELSPUNLIV / BSE: 514162",
+          "exposure": "indirect",
+          "metrics": "Home-textile major whose advanced-textiles and hygiene operations make it a converter of technical fabric at scale; the technical share of revenue is not quantified in this pass [INFERENCE].",
+          "evidence": "Welspun Living FY25 annual report business description; segment split not verified here"
+        }
+      ]
+    },
+    {
+      "id": "finish",
+      "name": "Finishing, dyeing, coating, lamination and FR treatment",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Turns greige fabric into a specified product: dyeing and printing, flame-retardant and soil-release finishing, PU and PVC coating, membrane lamination and calendering. The step that converts a commodity price into a specification price.",
+      "importDep": "Partial — stenters and wet-finishing machines are made in India, but high-end coating, lamination and continuous-dyeing lines are imported, as are most performance chemicals.",
+      "concentration": "Fragmented processors with a concentrated high end: SRF and Garware in coated and laminated fabrics, plus European and Japanese licensors of the chemistry.",
+      "companies": [
+        {
+          "name": "SRF Ltd",
+          "ticker": "NSE: SRF / BSE: 503806",
+          "exposure": "direct",
+          "metrics": "Coated and laminated fabrics plus belting fabrics inside the Technical Textiles Business; also a chemicals player, which is where most of the profit sits [INFERENCE].",
+          "evidence": "SRF FY25 annual report segment disclosures"
+        }
+      ]
+    },
+    {
+      "id": "mob",
+      "name": "Mobiltech and Indutech — tyre cord, airbag, seat belt, filtration, conveyor, coated fabric",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "The industrial-technical segments: fabrics that go into vehicles and machines. Together Mobiltech and Indutech were about 72% of technical-textile import value and are the second-largest application block by value after Packtech.",
+      "importDep": "High at the top end — India remains a net importer of tyre cord, airbag, seat-belt and upholstery fabrics, and of high-performance filter media.",
+      "concentration": "Moderately concentrated and qualification-gated: tyre makers and OEMs approve each fabric and yarn source, so a new entrant needs homologation, not just capacity.",
+      "companies": [
+        {
+          "name": "SRF Ltd",
+          "ticker": "NSE: SRF / BSE: 503806",
+          "exposure": "direct",
+          "metrics": "Nylon tyre cord fabric and belting fabrics; one of the two domestic anchors of the segment alongside Century Enka.",
+          "evidence": "SRF FY25 annual report"
+        },
+        {
+          "name": "Century Enka Ltd",
+          "ticker": "NSE: CENTENKA / BSE: 500280",
+          "exposure": "direct",
+          "metrics": "Nylon and polyester industrial yarn and tyre cord fabric; a direct Mobiltech exposure.",
+          "evidence": "Century Enka annual report and exchange filings"
+        },
+        {
+          "name": "Sarla Performance Fibers Ltd",
+          "ticker": "BSE: 526885",
+          "exposure": "direct",
+          "metrics": "Covered and high-tenacity yarns for automotive, narrow fabric and industrial uses; a small-cap specialist rather than a scale player [INFERENCE].",
+          "evidence": "Sarla Performance Fibers annual report; size and share not verified in this pass"
+        }
+      ]
+    },
+    {
+      "id": "med",
+      "name": "Meditech and hygiene nonwovens — diapers, sanitary pads, wipes, drapes, dressings",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Single-use and clinical nonwovens: spunbond and meltblown for hygiene absorbent articles, spunlace for wipes and dressings, SMS for drapes and gowns. The fastest-growing large segment by volume and the most specification-driven.",
+      "importDep": "Partial — fabric conversion is increasingly domestic (Welspun, Ginni, Toray and Ahlstrom capacity), but superabsorbent polymer, meltblown specialities and converting machinery are imported.",
+      "concentration": "Fragmented on the fabric side, concentrated on the brand side, with smaller players holding roughly half of domestic demand.",
+      "companies": [
+        {
+          "name": "Ginni Filaments Ltd",
+          "ticker": "NSE: GINNIFILA / BSE: 590025",
+          "exposure": "direct",
+          "metrics": "One of the few listed nonwoven and hygiene converters, with spunlace and hygiene capacity added in the last cycle; a small-cap with a thin margin base [INFERENCE].",
+          "evidence": "Ginni Filaments annual report business description; financials not verified in this pass"
+        },
+        {
+          "name": "Welspun Living Ltd",
+          "ticker": "NSE: WELSPUNLIV / BSE: 514162",
+          "exposure": "indirect",
+          "metrics": "Advanced-textiles capacity serving hygiene and medical nonwovens alongside its home-textile core; share of revenue not quantified here [INFERENCE].",
+          "evidence": "Welspun Living FY25 annual report business description"
+        }
+      ]
+    },
+    {
+      "id": "agro",
+      "name": "Agrotech, Geotech, Buildtech and Protech — nets, geogrids, geomembranes, ballistic and FR protection",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The infrastructure-and-protection segments: shade and fishing nets, crop covers, geotextiles, geogrids and geomembranes for roads and embankments, and ballistic jackets, helmets and FR clothing for defence and police.",
+      "importDep": "Low to moderate for nets and geosynthetics, which India makes and exports; high for Protech, where para-aramid and UHMWPE fabric is largely imported and about 35% of Army protective-clothing requirement has historically been met through imports.",
+      "concentration": "Garware dominates synthetic cordage and nets; geosynthetics has a handful of specialists plus unlisted MNC subsidiaries; Protech is fragmented and defence-tender driven.",
+      "companies": [
+        {
+          "name": "Garware Technical Fibres Ltd",
+          "ticker": "NSE: GARFIBRES / BSE: 509557",
+          "exposure": "direct",
+          "metrics": "The listed pure-play on Agrotech and Geotech: synthetic cordage at ₹1,274 cr of FY25 segment revenue and geosynthetics the fastest-growing line; segment result ₹283 cr on cordage.",
+          "evidence": "Garware FY25 annual report segment note and results, 15 May 2025"
+        }
+      ]
+    },
+    {
+      "id": "pack",
+      "name": "Packtech — FIBC, woven sacks, flexible packaging fabric",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The largest technical-textile segment by value — FIBC bulk bags, woven HDPE and PP sacks, and flexible packaging fabric — and India's leading technical-textile export category.",
+      "importDep": "Low; India is a net exporter, with FIBC, slings, ropes, gauze and wipes close to 60% of technical-textile exports in April–October 2025.",
+      "concentration": "Fragmented and low-margin, with hundreds of converters around Ahmedabad, Surat and Coimbatore competing on cost.",
+      "companies": []
+    },
+    {
+      "id": "mach",
+      "name": "Machinery — fibre and filament lines, texturising, nonwoven lines, looms, warp knit",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The capital goods that make every node above: polymerisation and melt-spinning lines, staple tow lines, draw-texturising machines, spunbond and meltblown lines, spunlace and needlepunch lines, water-jet and air-jet looms, warp knitting and braiding machines.",
+      "importDep": "Very high — 64% of a ₹23,500 cr annual requirement is imported (₹15,000 cr), China supplies 66% of imports, and technical-textile and nonwoven lines are 80%+ imported.",
+      "concentration": "Oerlikon and TMT in synthetic fibre, Karl Mayer, Dornier, Trützschler Nonwovens, Andritz, Autefa and Dilo in nonwovens, Picanol, Itema and Toyota in weaving; Indian capability is real only in spinning machinery (LMW, Trützschler India, Saurer India, Kirloskar-Toyota, Rieter India) and in texturising (Himson, Aalidhra, Bhagat).",
+      "companies": [
+        {
+          "name": "Lakshmi Machine Works Ltd",
+          "ticker": "NSE: LMW / BSE: 500252",
+          "exposure": "direct",
+          "metrics": "India's largest domestic textile-machinery maker, concentrated in spinning machinery — the one machinery sub-segment where domestic supply dominates. Does not cover nonwoven or synthetic-fibre lines.",
+          "evidence": "TMMA industry compilation, InTEXcon October 2025; LMW annual report business description"
+        }
+      ]
+    },
+    {
+      "id": "chem",
+      "name": "Chemicals and consumables — TiO2, spin finish, dyes and pigments, CS2, caustic soda, sulphur, SAP, masterbatch",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The consumables that never appear in the finished product but decide yield, colour and performance: delustrant TiO2, spin finishes and lubricants, disperse and reactive dyes, carbon disulphide and caustic soda for the viscose route, sulphuric acid, superabsorbent polymer for hygiene, and masterbatch for dope dyeing.",
+      "importDep": "Partial — caustic soda, sulphuric acid and CS2 are domestic (Grasim runs 65,700 tpa of CS2 and 346,750 tpa of sulphuric acid at Vilayat), but superabsorbent polymer, high-end dyes and specialty finishes are imported.",
+      "concentration": "Chlor-alkali is an oligopoly of Grasim, DCM Shriram, GACL and Tata Chemicals; dyes are fragmented but China-concentrated upstream; SAP is almost entirely imported.",
+      "companies": [
+        {
+          "name": "Grasim Industries Ltd",
+          "ticker": "NSE: GRASIM / BSE: 500300",
+          "exposure": "supplier",
+          "metrics": "Captive CS2, caustic soda, sulphuric acid and sodium sulphate inside its viscose sites, which is the core of its cost advantage in cellulosic fibre.",
+          "evidence": "Grasim Vilayat environmental-compliance report, April–September 2025; Grasim FY25 annual report"
+        }
+      ]
+    },
+    {
+      "id": "rec",
+      "name": "Recycling and circularity — rPET fibre and yarn, textile-to-textile recycling",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Converts PET bottle waste and textile waste back into fibre, yarn and food-grade granules. It is simultaneously a compliance obligation under EPR and a genuine margin pool, because rPET granules and recycled filament sell at a premium to virgin.",
+      "importDep": "Low — the feedstock is domestic waste; the gap is in food-grade and textile-to-textile technology, which is being licensed or built.",
+      "concentration": "Ganesha Ecosphere is the scale leader with 196,440 MTPA; Reliance runs R|Elan; Filatex is adding 27,000 TPA of textile-to-textile capacity.",
+      "companies": [
+        {
+          "name": "Ganesha Ecosphere Ltd",
+          "ticker": "NSE: GANECOS / BSE: 514167",
+          "exposure": "direct",
+          "metrics": "FY25 consolidated revenue ₹1,465.5 cr (+30.6%), EBITDA ₹210.6 cr (14.4%), PAT ₹103.1 cr; 196,440 MTPA capacity at ~86% utilisation, with rPET granules the growth engine and plans to reach 286,440 MTPA by FY27.",
+          "evidence": "Ganesha Ecosphere Q4 FY25 investor presentation; CareEdge rating rationale, January 2026; FY25 annual report"
+        },
+        {
+          "name": "Filatex India Ltd",
+          "ticker": "NSE: FILATEX / BSE: 526227",
+          "exposure": "indirect",
+          "metrics": "₹690 cr capex programme includes 27,000 TPA of textile-to-textile recycling alongside 55,000 TPA of new PFY.",
+          "evidence": "Filatex FY25 annual report and Q4 FY25 earnings release"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "name": "Testing, certification and standards — BIS and QCO, NTTM centres of excellence, accredited labs",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "The gate that decides what may be sold: BIS product licences and Quality Control Orders on fibre, yarn and polymer, NTTM-funded centres of excellence and accredited labs for flammability, ballistic, geotextile and medical-textile testing.",
+      "importDep": "Not an import node, but a regulatory chokepoint — and one that has just been loosened, with the QCOs on polyester yarn and on cellulosic staple fibre withdrawn in November 2025.",
+      "concentration": "Government-controlled through BIS and the Office of the Textile Commissioner; private accredited lab capacity is thin, which industry repeatedly names as a growth constraint.",
+      "companies": []
+    },
+    {
+      "id": "util",
+      "name": "Utilities and infrastructure — captive power, steam, water and zero-liquid-discharge effluent",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Fibre plants are energy and water plants with a textile line attached: continuous power and steam for spinning and texturising, and for the viscose route a full effluent train including ZLD, acid recovery and sodium sulphate by-product recovery.",
+      "importDep": "Domestic; the constraint is environmental clearance and the cost of compliance, not imports.",
+      "concentration": "Site-specific and integrated — Grasim's Nagda plant was the world's first viscose plant with zero liquid discharge, and its Vilayat site carries 55 MW of captive generation.",
+      "companies": []
+    },
+    {
+      "id": "down",
+      "name": "Downstream demand — apparel, home textiles, exports and the retail cycle",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "The demand boundary of the chain: MMF apparel and fabric (the PLI scheme's target), home textiles, and export markets. Demand here sets fibre run rates, and it is where the GST cut and US tariffs land.",
+      "importDep": "Not applicable — but import competition in garments and knitted fabric sets the derived demand for Indian yarn.",
+      "concentration": "Fragmented and export-exposed, with US tariffs on Indian textiles the live swing factor for FY27 volumes.",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "inter",
+        "short": "Intermediates"
+      },
+      {
+        "id": "poly",
+        "short": "Polyester"
+      },
+      {
+        "id": "cell",
+        "short": "Cellulosic"
+      },
+      {
+        "id": "nylon",
+        "short": "Nylon"
+      },
+      {
+        "id": "acrylic",
+        "short": "Acrylic"
+      },
+      {
+        "id": "special",
+        "short": "Specialty"
+      },
+      {
+        "id": "yarn",
+        "short": "Yarn"
+      },
+      {
+        "id": "fabric",
+        "short": "Fabric"
+      },
+      {
+        "id": "mob",
+        "short": "Mobiltech"
+      },
+      {
+        "id": "med",
+        "short": "Meditech"
+      },
+      {
+        "id": "agro",
+        "short": "Agro/Geo"
+      },
+      {
+        "id": "mach",
+        "short": "Machinery"
+      },
+      {
+        "id": "rec",
+        "short": "Recycling"
+      }
+    ],
+    "rows": [
+      {
+        "name": "Reliance Industries",
+        "ticker": "NSE: RELIANCE",
+        "cells": {
+          "inter": "D",
+          "poly": "C",
+          "special": "I",
+          "yarn": "I",
+          "rec": "I",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-"
+        }
+      },
+      {
+        "name": "Grasim Industries",
+        "ticker": "NSE: GRASIM",
+        "cells": {
+          "cell": "D",
+          "special": "I",
+          "inter": "-",
+          "poly": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "yarn": "I",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Indo Rama Synthetics",
+        "ticker": "NSE: INDORAMA",
+        "cells": {
+          "poly": "D",
+          "yarn": "D",
+          "inter": "-",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Filatex India",
+        "ticker": "NSE: FILATEX",
+        "cells": {
+          "poly": "D",
+          "yarn": "D",
+          "rec": "I",
+          "inter": "-",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "fabric": "I",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-"
+        }
+      },
+      {
+        "name": "Sanathan Textiles",
+        "ticker": "NSE: SANATHAN",
+        "cells": {
+          "poly": "D",
+          "yarn": "D",
+          "mob": "I",
+          "inter": "-",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "fabric": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "SRF",
+        "ticker": "NSE: SRF",
+        "cells": {
+          "nylon": "D",
+          "mob": "D",
+          "fabric": "D",
+          "inter": "I",
+          "poly": "-",
+          "cell": "-",
+          "acrylic": "-",
+          "special": "-",
+          "yarn": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Century Enka",
+        "ticker": "NSE: CENTENKA",
+        "cells": {
+          "nylon": "D",
+          "mob": "D",
+          "yarn": "D",
+          "inter": "-",
+          "poly": "I",
+          "cell": "-",
+          "acrylic": "-",
+          "special": "-",
+          "fabric": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Garware Technical Fibres",
+        "ticker": "NSE: GARFIBRES",
+        "cells": {
+          "agro": "D",
+          "fabric": "D",
+          "yarn": "I",
+          "inter": "-",
+          "poly": "S",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "I",
+          "mob": "-",
+          "med": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Ganesha Ecosphere",
+        "ticker": "NSE: GANECOS",
+        "cells": {
+          "rec": "D",
+          "poly": "D",
+          "yarn": "D",
+          "inter": "-",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-"
+        }
+      },
+      {
+        "name": "Pasupati Acrylon",
+        "ticker": "NSE: PASUPTAC",
+        "cells": {
+          "acrylic": "D",
+          "inter": "-",
+          "poly": "-",
+          "cell": "-",
+          "nylon": "-",
+          "special": "-",
+          "yarn": "I",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Vardhman Acrylics",
+        "ticker": "NSE: VARDHACRLC",
+        "cells": {
+          "acrylic": "D",
+          "yarn": "I",
+          "inter": "-",
+          "poly": "-",
+          "cell": "-",
+          "nylon": "-",
+          "special": "-",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Indian Acrylics",
+        "ticker": "BSE: 524586",
+        "cells": {
+          "acrylic": "D",
+          "inter": "-",
+          "poly": "-",
+          "cell": "-",
+          "nylon": "-",
+          "special": "-",
+          "yarn": "I",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Welspun Living",
+        "ticker": "NSE: WELSPUNLIV",
+        "cells": {
+          "fabric": "D",
+          "med": "I",
+          "agro": "-",
+          "inter": "-",
+          "poly": "-",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "yarn": "I",
+          "mob": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Ginni Filaments",
+        "ticker": "NSE: GINNIFILA",
+        "cells": {
+          "med": "D",
+          "fabric": "D",
+          "inter": "-",
+          "poly": "-",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "yarn": "I",
+          "mob": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Lakshmi Machine Works",
+        "ticker": "NSE: LMW",
+        "cells": {
+          "mach": "D",
+          "inter": "-",
+          "poly": "-",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "yarn": "S",
+          "fabric": "S",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "Indian Oil Corporation",
+        "ticker": "NSE: IOC",
+        "cells": {
+          "inter": "D",
+          "poly": "S",
+          "yarn": "I",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "GAIL (India)",
+        "ticker": "NSE: GAIL",
+        "cells": {
+          "inter": "D",
+          "poly": "S",
+          "cell": "-",
+          "nylon": "-",
+          "acrylic": "-",
+          "special": "-",
+          "yarn": "-",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      },
+      {
+        "name": "FACT",
+        "ticker": "NSE: FACT",
+        "cells": {
+          "inter": "D",
+          "nylon": "S",
+          "poly": "-",
+          "cell": "-",
+          "acrylic": "-",
+          "special": "-",
+          "yarn": "-",
+          "fabric": "-",
+          "mob": "-",
+          "med": "-",
+          "agro": "-",
+          "mach": "-",
+          "rec": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "MEG — a ~40% structural deficit inside a domestic-capacity story",
+      "risk": "India produced 1.94 mn t of MEG in FY25 against demand of roughly 3.1 mn t, and the PTA industry association puts the structural deficit at ~11.6 lakh t. Imported MEG clears the gap at a discount to domestic price, so domestic run rates sit at 82.9% while the fibre industry pays import parity. DGTR recommended anti-dumping duty of $102–173/t on Kuwait, Saudi Arabia and Singapore on 23 September 2025; the Finance Ministry has not decided. Resilience class: MONTHS if a duty is imposed (requalification of supply is not needed, price is), YEARS if Middle East supply is disrupted. Opportunity inversion: a duty makes domestic MEG expansion bankable for Reliance and IOCL, and makes coal-to-MEG or bio-MEG pilots financeable — the same decision that squeezes converters creates the case for backward integration.",
+      "oppTitle": "Domestic MEG capacity and a merchant MEG market",
+      "opp": "Any duty above $100/t shifts the incremental tonne to Indian producers, and the downstream response — Reliance's Dahej integration, IOCL's Paradip chain — is already built. The localisation prize is roughly 1.2 mn t of MEG a year, worth $0.8–1.0 bn at import parity."
+    },
+    {
+      "title": "Paraxylene — the next constraint, arriving before the PTA it feeds",
+      "risk": "India has adequate PX nameplate but imports about 20% of demand, because refiners prefer to blend reformate into gasoline when fuel cracks are strong. About 5.4 MMTPA of new PTA is scheduled — GAIL and IOCL 1.2 MMTPA each in 2026, Reliance 3 MMTPA in 2028 — against no committed PX of matching size, so PX becomes the binding constraint by 2028. Resilience class: MONTHS for spot supply, YEARS for a new PX complex. Opportunity inversion: PX is the cleanest backward-integration case in the chain, and the one place where a refinery-heavy listed universe already has the platforms.",
+      "oppTitle": "Refinery-integrated PX for the 2028 PTA wave",
+      "opp": "The 5.4 MMTPA PTA wave needs roughly 3.8 MMTPA of PX. Existing refiners can debottleneck aromatics at a fraction of greenfield cost, and the alternative — importing PX from a thin global market — is exactly the strategic risk the 2025 policy cycle tried to price out."
+    },
+    {
+      "title": "Dissolving pulp — one plant, 834,000 t of imports",
+      "risk": "India imported 834,000 t of dissolving pulp in 2025, the single largest pulp grade it buys, and the only rayon-grade pulp plant in the country is Grasim's 74,000 tpa Harihar unit. Grasim covers itself from Canada (AV Cell 130,000 t, AV Nackawic 190,000 t) and Sweden (Domsjo 255,000 t); anyone else building VSF capacity has no domestic pulp at all. Resilience class: YEARS, because pulp mills are 3–5 year builds with their own forest-supply and environmental permits. Opportunity inversion: a second Indian dissolving-pulp line, or a bamboo/sisal pulp route under the National Fibre Mission, is the entry ticket for any new cellulosic fibre entrant.",
+      "oppTitle": "A second dissolving-pulp source, and non-wood pulp",
+      "opp": "The National Fibre Mission explicitly targets non-wood and new-age fibres, and a 150,000–200,000 tpa dissolving-pulp line would underwrite one mid-size VSF or lyocell plant — a ₹2,500–3,500 cr investment that currently has no listed vehicle."
+    },
+    {
+      "title": "Machinery — 64% imported, 66% of that from China",
+      "risk": "Every nonwoven line, every new spunbond or meltblown train, every synthetic-fibre spinning line in India arrives by ship. Nonwoven and technical-textile machinery is 80%+ imported, and the Chinese share of the ₹15,000 cr import bill is 66%. A single delayed spunbond line gates a hygiene project by 12–18 months, and Chinese lead times set the schedule. Resilience class: YEARS for nonwoven and synthetic lines; MONTHS for texturising, where Indian builders exist. Opportunity inversion: this is the largest unclaimed capital-goods market in the chain — ₹15,000 cr a year with only spinning machinery contested domestically.",
+      "oppTitle": "Domestic nonwoven and filament-line manufacturing",
+      "opp": "A licensed joint venture for spunbond/meltblown lines, plus texturising scale-up by Himson, Aalidhra and Bhagat, would address ₹9,000–10,000 cr of the import bill. The precedent is spinning machinery, where LMW, Trützschler India and Saurer India already serve the domestic market."
+    },
+    {
+      "title": "Specialty fibres — the Protech and high-end Mobiltech gap",
+      "risk": "Aramid, UHMWPE, carbon and spandex are ~30% of the technical-textile input base and are almost entirely imported; high-performance fibre imports were ₹1,905 cr in FY24. About 35% of the Army's protective-clothing requirement has historically been imported, and ballistic fabric qualification is a defence-gated process. Resilience class: YEARS — the chemistry, the spinning know-how and the qualification all have to be built. Opportunity inversion: this is the highest-value localisation target in the chain, and the National Fibre Mission and NTTM both name it.",
+      "oppTitle": "Indigenous aramid and UHMWPE capacity",
+      "opp": "A 3,000–5,000 tpa para-aramid or UHMWPE line would serve defence, FR workwear and industrial rope, with defence procurement as the anchor customer that makes the first plant bankable."
+    },
+    {
+      "title": "Policy whiplash — the QCO withdrawal of November 2025",
+      "risk": "The Quality Control Orders on polyester yarn and on cellulosic staple fibre were withdrawn in November 2025, fourteen months after they had cut Chinese polyester yarn imports by 48% in H2FY24. Imports rebounded 84% YoY in 8MFY26 even before the withdrawal, and CareEdge expects domestic polyester-yarn PBILDT margins to fall 100–130 bps to 7–7.5% in FY27. Resilience class: not a supply shock but a margin shock, and a reminder that this industry's profitability is set by trade policy, not by capacity. Opportunity inversion: the same withdrawal cuts input cost for fabric, garment and home-textile exporters facing US tariffs — the downstream half of the chain is the beneficiary.",
+      "oppTitle": "Downstream competitiveness at the expense of upstream margin",
+      "opp": "Cheaper imported yarn restores cost competitiveness for fabric and garment exporters, and it strengthens the case for integrated players who own both ends — the ones who can absorb a 100–130 bps upstream squeeze because they capture the downstream relief."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "Polyester fibre and yarn (PSF, PFY, PET chips)",
+      "node": "poly",
+      "share": 24,
+      "leaks": false,
+      "note": "The largest pool and the most contested. Volume is real — 4.62 mn t of PFY and 1.91 mn t of PSF in FY25 — but the price is set at import parity after the QCO rollback, and CareEdge puts polyester-yarn PBILDT at 7–7.5% for FY27. The pool stays in India; the margin does not."
+    },
+    {
+      "name": "Fibre intermediates (PX, PTA, MEG, caprolactam)",
+      "node": "inter",
+      "share": 16,
+      "leaks": true,
+      "note": "A ₹21,920 cr import bill in FY25, growing at a 24.7% volume CAGR since FY21. This is the pool that leaks hardest and most visibly: the tonne is imported, so the margin accrues to Gulf, Korean, Taiwanese and Chinese producers unless the buyer is integrated back into aromatics."
+    },
+    {
+      "name": "Cellulosic fibre (VSF, modal, lyocell)",
+      "node": "cell",
+      "share": 12,
+      "leaks": false,
+      "note": "A one-company pool: Grasim at 824 KTPA with captive pulp, CS2 and caustic. CSF revenue was ₹15,987 cr in FY25 on 810 kt, and the premium is structural because no second Indian producer exists — the risk to the pool is Chinese import price, not domestic competition."
+    },
+    {
+      "name": "Performance and specialty fibres",
+      "node": "special",
+      "share": 11,
+      "leaks": true,
+      "note": "The highest-value pool per tonne and almost entirely imported: aramid, UHMWPE, carbon and spandex, with high-performance fibre imports at ₹1,905 cr in FY24. Whoever builds the first qualified Indian line captures a pool that currently has no domestic owner."
+    },
+    {
+      "name": "Mobiltech and Indutech fabrics (tyre cord, airbag, filtration, coated fabric)",
+      "node": "mob",
+      "share": 12,
+      "leaks": false,
+      "note": "Qualification-gated and therefore defensible: OEM and tyre-maker approval is the barrier, not capacity. India remains a net importer of tyre cord, airbag and seat-belt fabric, so part of the pool still leaks, but SRF and Century Enka hold the domestic share."
+    },
+    {
+      "name": "Meditech and hygiene nonwovens",
+      "node": "med",
+      "share": 7,
+      "leaks": false,
+      "note": "Growing fastest of the large segments and converting from import to domestic as spunlace and SMS capacity is added. The value above the fabric sits with brands and with imported superabsorbent polymer."
+    },
+    {
+      "name": "Nylon and tyre cord",
+      "node": "nylon",
+      "share": 5,
+      "leaks": false,
+      "note": "A small, stable pool inside a homologated supply chain: 256,000 t of nylon filament and 86,000 t of nylon tyre yarn in FY25, with high-tenacity yarn still imported at ₹1,241 cr in FY24."
+    },
+    {
+      "name": "Packtech (FIBC, woven sacks)",
+      "node": "pack",
+      "share": 4,
+      "leaks": false,
+      "note": "The largest segment by value and the thinnest by margin — hundreds of converters competing on cost, with FIBC and sacks close to 60% of technical-textile exports. Volume, not profit, is what this pool offers."
+    },
+    {
+      "name": "Agrotech, Geotech, Buildtech and Protech",
+      "node": "agro",
+      "share": 3,
+      "leaks": false,
+      "note": "Small pools with real specification premiums: geosynthetics and nets are a Garware-led export business, while Protech's pool largely leaks to imported aramid and UHMWPE fabric."
+    },
+    {
+      "name": "Machinery",
+      "node": "mach",
+      "share": 4,
+      "leaks": true,
+      "note": "₹15,000 cr a year of imports, 66% from China. The pool exists, it is simply not contested by Indian industry outside spinning machinery — the clearest structural leak in the chain after intermediates."
+    },
+    {
+      "name": "Recycling and circularity (rPET fibre and yarn)",
+      "node": "rec",
+      "share": 2,
+      "leaks": false,
+      "note": "Small today and compounding: Ganesha's EBITDA margin of 14.4% on ₹1,466 cr of FY25 revenue is better than any virgin polyester producer in the country, because recycled granules and filament carry a premium and the feedstock is domestic waste."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "poly",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 1,
+        "roic": 3,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 2
+      },
+      "basis": "The biggest pool but the weakest capture: polyester-yarn PBILDT is guided to 7–7.5% in FY27 after the QCO rollback (CareEdge, January 2026), against 13.97% in FY19. Returns are improving but from a low base — Filatex 19.1% ROCE versus Sanathan 6.9% and Indo Rama 18% at 68% utilisation (FY26 disclosures, December 2026). No pricing power because import parity sets the price; no switching cost because yarn is a specification, not a relationship."
+    },
+    {
+      "node": "inter",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 4
+      },
+      "basis": "A high-barrier, high-bottleneck pool that leaks abroad: 3.49 mn t imported for ₹21,920 cr in FY25 (DCPC Glance 2025), a ~40% MEG deficit and a recommended ADD of $102–173/t still undecided. Pricing power is scored 3 not 5 because a duty decision, not the producer, sets the domestic premium; barriers are 5 because a PX-PTA-MEG complex is a multi-billion-dollar, permit-gated build."
+    },
+    {
+      "node": "cell",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "Grasim is the only producer, which should mean pricing power — but FY25 showed the opposite: profitability fell on higher dissolving-pulp, caustic and sulphur costs while Chinese fibre capped realisations, and FY26 was described as U-shaped with H1 margin compression. Barriers 5 (captive pulp, CS2, ZLD permits); pricing 3 because the ceiling is Chinese import parity."
+    },
+    {
+      "node": "special",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Scored on the global specialty-fibre economics that the Indian gap implies, not on Indian financials, which do not exist at scale: aramid and UHMWPE sell on qualification and specification, and import dependence of ~30% of the technical-textile input base (Ministry of Textiles) is the barrier in numbers. ROIC is scored 4 as [INFERENCE] from the global incumbents' specialty-segment margins; the honest reading is that no Indian producer has yet earned it."
+    },
+    {
+      "node": "mob",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "Qualification is the moat: tyre makers and OEMs approve each fabric and yarn source, which gives switching costs a 4 and barriers a 4. India remains a net importer of tyre cord, airbag and seat-belt fabric, so the pool is under-claimed rather than over-served; SRF and Century Enka hold the domestic share but SRF's profit is dominated by fluorochemicals."
+    },
+    {
+      "node": "med",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "The fastest-growing large segment — Dataintelo puts Meditech growth at 8.8% a year and the Ministry's own survey names hygiene as the segment where smaller players hold about half of demand. Capture is mid: fabric conversion is competitive, the specification premium sits with brands, and imported superabsorbent polymer takes a slice."
+    },
+    {
+      "node": "nylon",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "A small pool with genuine lock-in — tyre-cord qualification and OEM approval give switching a 4 — but it is a two-player domestic structure competing against imported high-tenacity yarn that cost ₹1,241 cr in FY24. Growth tracks tyre production, so pool growth is 3."
+    },
+    {
+      "node": "mach",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "₹15,000 cr a year of imported machines at 64% of demand (TMMA/InTEXcon, October 2025) is the definition of a pool with pricing power and barriers — but no Indian producer outside spinning machinery can currently charge for it. Scored as a pool: high barriers and bottleneck, low present capture."
+    }
+  ],
+  "scores": {
+    "economics": 3,
+    "opportunity": 4,
+    "competitive": 3,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 3,
+    "valuation": 2,
+    "risk": 3
+  },
+  "scoreBasis": {
+    "economics": "Scale is genuine — 7.85 mn t of fibre in FY25 and a ₹1,36,130 cr contribution claimed for the MMF economy by the Ministry of Textiles — but the money is thin: polyester-yarn PBILDT 7–7.5% in FY27 (CareEdge), Indo Rama's FY25 PAT of ₹1.40 cr on ₹4,288 cr of income, and Indian Acrylics losing ₹30.9 cr. Scored 3, not 4, because the largest pool earns import-parity margins and the intermediate layer that would add value is imported.",
+    "opportunity": "Technical textiles are 11% of India's textile output against 27% globally, penetration is 5–10% versus 30–70% abroad, and growth of 8–10% a year is official policy (Ministry of Textiles). Policy support is unusually concrete: GST on fibre and yarn cut to 5% from 22 September 2025, a ~₹16,000 cr National Fibre Scheme proposed for FY27, and a stated target of flipping the 60:40 cotton-to-non-cotton mix. Scored 4, not 5, because the market has repeatedly undershot its own targets — the 2023 goal of $40–50 bn within five years did not land.",
+    "competitive": "Concentrated where it matters and fragmented where it does not: Reliance at ~78% of PTA, Grasim as the only VSF producer, and a two-player nylon tyre-cord structure, against thousands of spinners and hundreds of FIBC converters. Scored 3 because that concentration is offset by import competition that resets price at will — Chinese yarn imports rose 84% YoY in 8MFY26 once enforcement weakened.",
+    "value_chain": "The structural weakness of the Indian chain and the reason this entry exists: 64% of textile machinery imported, 3.49 mn t of fibre intermediates imported, ~30% of the technical-textile input base (specialty fibres) imported, and 69% of surveyed technical-textile firms sourcing raw material mainly from imports. India owns the polymer-to-fibre step and rents everything on either side of it.",
+    "capital": "Fibre lines are capital-intensive but not extreme — Filatex's 55,000 TPA PFY plus 27,000 TPA recycling is ₹690 cr, and Indo Rama runs 672,000 TPA on ₹4,288 cr of revenue — while intermediates and pulp are multi-billion-dollar and permit-gated. Working capital is the real burden, which the GST cut addresses directly by aligning fibre, yarn and fabric rates.",
+    "technology": "Melt spinning, texturising and staple processing are mature and well understood in India; the gaps are lyocell (Grasim's first 55,000 tpa phase is due mid-2027), specialty fibre chemistry, and nonwoven line technology, which is entirely licensed or imported. Scored 3: adequate for commodity fibre, absent at the frontier.",
+    "cycle": "Mid-cycle with policy-driven divergence. Domestic polyester margins are being reset downward by the QCO withdrawal at the same moment input costs ease on lower crude, and GST relief is lifting downstream demand. Filatex is up 130% over a year and Indo Rama's profit rose 202% YoY in the latest quarter, so the equity market has already begun to price a recovery that the margin data do not yet confirm.",
+    "valuation": "Scored low on present evidence: Filatex at 25–29x after a 130% one-year rise, Sanathan at 47–66x on a 6.9% ROCE and FY26 PAT of ₹77 cr, and Indo Rama at 9–14x on 68% utilisation. The sector has re-rated ahead of earnings, so the entry point, not the industry, is the problem.",
+    "risk": "Scored 3 (5 = lowest risk): trade policy has moved twice in fourteen months in opposite directions (QCO imposed October 2023, withdrawn November 2025), MEG anti-dumping is undecided, one company controls cellulosic fibre and one controls most PTA, and 66% of machinery imports come from a single country. Offsetting that, demand is domestic and structural and the feedstock is crude-linked rather than scarce."
+  },
+  "scoreAsOf": "2026-12-15",
+  "footnote": "Phase 1 breadth-first dissection, India scope, NSE/BSE universe with foreign and private players shown only as separated context. Materiality floor: all exposures including minor conglomerate segments, so conglomerate wrappers are marked as such and their segment share is stated where reported. Architecture: hybrid — polyester, viscose and nylon are process industries with a recipe and an energy balance, while yarn, fabric and made-ups are discrete assembly. Industry-level figures come from ASFI, DCPC, the Ministry of Textiles, TXC and TMMA; company figures from FY25 and FY26 filings. Where credible sources disagree — notably the technical-textiles market size — the range is shown and not averaged. Machinery-supplier concentration is verified through trade-press and industry-association compilations rather than OEM capex disclosure, so vendor shares should be read as directional.",
+  "derived_from": null,
+  "drill_downs": [],
+  "related": []
+}
