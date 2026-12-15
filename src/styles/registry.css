@@ -238,7 +238,7 @@ code { font-family: var(--font-mono); font-size: 12px; }
 .chip--gold { color: var(--gold); border-color: var(--gold); background: var(--gold-dim); }
 .chip--high { color: var(--high); border-color: var(--high); background: var(--high-dim); }
 .chip--green { color: var(--green); border-color: var(--green); background: var(--green-dim); }
-.chip--btn { cursor: pointer; }
+.chip--btn { cursor: pointer; white-space: normal; max-width: 100%; text-align: left; }
 .chip--btn:hover { border-color: var(--border-bright); color: var(--text); }
 
 /* ---------------------------------------------------------------- controls */
