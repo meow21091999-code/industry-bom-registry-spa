@@ -865,12 +865,14 @@
     {
       "name": "DAP and NPK conversion margin (granulation)",
       "share": 38,
-      "note": "The largest pool and the thinnest: about ₹6,000-6,500 of EBITDA per tonne on ₹60,000-62,000 of realised revenue, roughly 10%. Paradeep ₹2,259 cr EBITDA on ₹21,826 cr; Coromandel ₹3,232 cr on ₹31,480 cr. It is a conversion fee set by one notification, not a market price. [DERIVED] from FY26 filings."
+      "note": "The largest pool and the thinnest: about ₹6,000-6,500 of EBITDA per tonne on ₹60,000-62,000 of realised revenue, roughly 10%. Paradeep ₹2,259 cr EBITDA on ₹21,826 cr; Coromandel ₹3,232 cr on ₹31,480 cr. It is a conversion fee set by one notification, not a market price. [DERIVED] from FY26 filings.",
+      "node": "dap"
     },
     {
       "name": "Captive phosphoric acid (the integration rent)",
       "share": 18,
-      "note": "Accrues only to the roughly half of complexes with their own acid train, and it is the fastest-growing pool because merchant acid repriced hardest. Coromandel's ₹1,100 cr Kakinada acid package and Paradeep's 0.5 → 1.0 Mt P2O5 programme are direct purchases of this pool. [DERIVED]"
+      "note": "Accrues only to the roughly half of complexes with their own acid train, and it is the fastest-growing pool because merchant acid repriced hardest. Coromandel's ₹1,100 cr Kakinada acid package and Paradeep's 0.5 → 1.0 Mt P2O5 programme are direct purchases of this pool. [DERIVED]",
+      "node": "phosacid"
     },
     {
       "name": "Imported finished DAP trading margin",
@@ -881,28 +883,33 @@
     {
       "name": "Distribution and retail reach",
       "share": 12,
-      "note": "Last-mile networks, own-brand pull and the DBT point-of-sale mechanism. The only moat in the chain that capital cannot buy quickly. [DERIVED]"
+      "note": "Last-mile networks, own-brand pull and the DBT point-of-sale mechanism. The only moat in the chain that capital cannot buy quickly. [DERIVED]",
+      "node": "distribution"
     },
     {
       "name": "Sulphuric acid (captive and smelter)",
       "share": 8,
-      "note": "Paradeep's 45% acid capacity addition was its biggest FY26 margin lever, and Hindustan Zinc is forward-integrating 510,000 t/yr of smelter acid into DAP/NPK. A by-product stream becoming a strategic asset. [DERIVED]"
+      "note": "Paradeep's 45% acid capacity addition was its biggest FY26 margin lever, and Hindustan Zinc is forward-integrating 510,000 t/yr of smelter acid into DAP/NPK. A by-product stream becoming a strategic asset. [DERIVED]",
+      "node": "sulphacid"
     },
     {
       "name": "Potash (MOP) trading",
       "share": 5,
       "leaks": true,
-      "note": "100% imported; the value is a trading and logistics margin with no domestic production to attach to. [DERIVED]"
+      "note": "100% imported; the value is a trading and logistics margin with no domestic production to attach to. [DERIVED]",
+      "node": "mop"
     },
     {
       "name": "Ammonia (captive and merchant)",
       "share": 3,
-      "note": "Mostly internal transfer inside integrated producers rather than a standalone profit pool; merchant ammonia is a Gulf-priced commodity with no Indian rent. [DERIVED]"
+      "note": "Mostly internal transfer inside integrated producers rather than a standalone profit pool; merchant ammonia is a Gulf-priced commodity with no Indian rent. [DERIVED]",
+      "node": "ammonia"
     },
     {
       "name": "Phosphogypsum and by-product recovery",
       "share": 2,
-      "note": "4.5-5 t of gypsum per tonne of P2O5, currently a stack and a liability, partially monetisable into cement, gypsum board and ammonium sulphate. Small today, and the only pool that grows as environmental rules tighten. [INFERENCE]"
+      "note": "4.5-5 t of gypsum per tonne of P2O5, currently a stack and a liability, partially monetisable into cement, gypsum board and ammonium sulphate. Small today, and the only pool that grows as environmental rules tighten. [INFERENCE]",
+      "node": "circularity"
     }
   ],
   "scores": {
@@ -938,6 +945,113 @@
     {
       "slug": "gsfc-india",
       "label": "GSFC — Integrated Fertiliser & Industrial Chemicals Complex — INDIA (8 companies mapped in both)"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "dap",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 1,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 1,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "38% of operating profit but roughly a 10% EBITDA margin — Rs 6,000-6,500/t on Rs 60,000-62,000/t realised, Paradeep Rs 2,259 cr on Rs 21,826 cr and Coromandel Rs 3,232 cr on Rs 31,480 cr — and the price is one notification: MRP fixed at Rs 27,000/t against import parity near Rs 78,000/t, with DAP contribution negative even at Rs 47,368/t in H2 FY27. Volume is flat (DAP 9.28 to 9.40 Mt, NPK 14.21 to 14.07 Mt, FY25 to FY26) and the subsidy receivable is the industry's largest balance-sheet item. The plant is not the constraint — complexes ran at 101.8% of nameplate — so the bottleneck score is low. The roic of 2 reads the 10% margin as the return proxy [INFERENCE]; no plant-level ROIC is disclosed."
+    },
+    {
+      "node": "phosacid",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "The integration rent: only about half of India's complexes run a captive acid train, merchant acid roughly doubled through 2026, and both live programmes — Coromandel's Rs 1,100 cr Kakinada package and Paradeep's 0.5 to 1.0 Mt P2O5 — are direct purchases of this pool, which the entry names the fastest-growing pool in the chain. Barriers are the Prayon licence packaged by thyssenkrupp Uhde, 22-30 months of construction and an environmental clearance. Acid is an internal transfer inside a complex, so cash conversion of 3 is an inference; no acid-train ROIC is disclosed, so roic is null."
+    },
+    {
+      "node": "distribution",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "12% of profit and thin per tonne, but Paradeep's 100,000 retailers reaching 11 million farmers across 18 states and Coromandel's own chain are the one moat in the chain capital cannot buy quickly, and the DBT point-of-sale device is the mechanism that pays the subsidy claim. Volume is flat and the product price is administered, so the return is a trading spread plus working-capital float. No ROIC is disclosed for the retail layer, so roic is null."
+    },
+    {
+      "node": "sulphacid",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "Paradeep's 45% acid capacity addition was its single biggest FY26 margin lever and Hindustan Zinc is forward-integrating 510,000 t/yr of smelter acid into DAP/NPK, so a by-product stream is becoming a profit centre; India still imported about 2.0 Mt of sulphuric acid in FY26 and 51% of elemental sulphur is imported, mostly from the Gulf. Smelter acid is a low-marginal-cost by-product, which is the barrier advantage. Mostly an internal transfer inside a complex, so cash conversion of 3 is an inference; no ROIC is disclosed."
+    },
+    {
+      "node": "mop",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 1,
+        "bottleneck": 3,
+        "pool_growth": 1,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "5% of profit and 100% imported — 29.00 LMT in FY26, with long-term contracts for 4.80 LMT from Russia, Germany and Turkmenistan — so it is a trading and logistics margin with no domestic production to attach to, and the only lever is grade design that uses less K, which is why 20-20-0-13 exists. Import is the constraint, but it shows up as a grade-mix decision rather than a plant shutdown. Inventory is 6-8 weeks of seasonal stock, so cash conversion of 2 is an inference; no capital or ROIC data exists for a pure trading line."
+    },
+    {
+      "node": "ammonia",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "3% of profit because most of it is an internal transfer inside integrated producers rather than a standalone pool, and merchant ammonia is a Gulf-priced commodity with no Indian rent: 72% of the ammonia used is imported, about 2.5 Mt/yr, roughly 75% of it from Saudi Arabia, the UAE and Qatar, which makes the Strait of Hormuz the chokepoint. Barriers are gas contracts and refrigerated storage; green ammonia is a 2029 story. No standalone ROIC is disclosed, so roic is null."
+    },
+    {
+      "node": "circularity",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "2% of profit: 4.5-5 t of gypsum per tonne of P2O5, today a stack and a liability, with cement and gypsum-board makers as buyers and no disclosed long-term contract structure — hence weak pricing power. It is the only pool that grows as environmental rules tighten, and Paradeep's expansion is still waiting on clearance after its public hearing. No ROIC or working-capital data exists for the by-product stream, so both are null."
+    }
+  ],
+  "updated": "2026-12-17",
+  "changes": [
+    {
+      "date": "2026-12-17",
+      "note": "Added valueCapture (absent before): 7 segments scored — dap, phosacid, distribution, sulphacid, mop, ammonia, circularity — and a node id attached to 7 of the 8 existing valuePools (shares unchanged, total 100). The imported-DAP trading pool stays unscored because no node represents it. scores and scoreBasis untouched. Evidence is the entry's own FY26 figures: Rs 6,000-6,500/t EBITDA on Rs 60,000-62,000/t realised, DAP contribution negative at Rs 47,368/t in H2 FY27, and the Coromandel and Paradeep acid programmes."
     }
   ]
 }

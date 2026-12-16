@@ -1348,13 +1348,15 @@
       "name": "Urea manufacturing under the administered price",
       "share": 30,
       "note": "The largest pool by operating profit and the most stable: revenue is delivered cost plus a regulated margin, so the return is a function of energy efficiency and gas allocation rather than price. [DERIVED] from the scale of the urea segment relative to P&K in company disclosures; not an audited industry split.",
-      "leaks": false
+      "leaks": false,
+      "node": "urea"
     },
     {
       "name": "DAP and NPK complex manufacturing",
       "share": 22,
       "note": "The pool that most depends on policy: DAP contribution margin was negative even at ₹47,368/t in H2 FY27, while NPK grades with less P2O5 earn a positive spread. Value accrues to whoever owns the acid, not to whoever owns the granulator.",
-      "leaks": false
+      "leaks": false,
+      "node": "dap"
     },
     {
       "name": "Imported feedstock (rock phosphate, phosphoric acid, MOP, sulphur, ammonia)",
@@ -1372,19 +1374,22 @@
       "name": "Distribution, retail and dealer credit",
       "share": 8,
       "note": "Thin per tonne but durable, and the reason market share moves slowly. Earns a trading spread plus working-capital float; does not survive a move to direct benefit transfer in its current form.",
-      "leaks": false
+      "leaks": false,
+      "node": "dist"
     },
     {
       "name": "Speciality, nano and water-soluble fertilisers",
       "share": 5,
       "note": "About 0.4 Mt a year and the only pool with genuine pricing power, growing 6.5% a year. Small enough that no listed company's earnings depend on it, large enough to be the strategic direction of every major player.",
-      "leaks": false
+      "leaks": false,
+      "node": "nano"
     },
     {
       "name": "Process licences, equipment and EPC",
       "share": 3,
       "note": "Small in profit but decisive in control: every ammonia, urea and acid plant in India runs on a foreign process licence. Domestic EPC captures construction value; the licensor captures the annuity.",
-      "leaks": true
+      "leaks": true,
+      "node": "tech"
     }
   ],
   "scores": {
@@ -1426,6 +1431,85 @@
     {
       "slug": "green-hydrogen-electrolysers-india",
       "label": "Green Hydrogen & Electrolysers — INDIA (8 companies mapped in both)"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "urea",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 1,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 2,
+        "cash_conversion": 2,
+        "switching": 4
+      },
+      "basis": "30% of operating profit and the most stable pool: revenue is delivered cost plus a regulated margin, so the return turns on energy efficiency and gas allocation rather than price, against a farm-gate price fixed at Rs 242 per 45 kg bag. Working capital is the weakness — the FY27 subsidy requirement is Rs 2.76 lakh crore against a Rs 1.71 lakh crore budget — and the bottleneck is the gas, 76% of which is imported. 76.2 LMTPA of new urea capacity is being built, so growth is capacity- and substitution-led, not volume-led. The roic of 3 is a read of the regulated-margin structure across about 30 units [INFERENCE]; no unit-level return is disclosed."
+    },
+    {
+      "node": "dap",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 1,
+        "cash_conversion": 2,
+        "switching": 3
+      },
+      "basis": "22% of operating profit and the pool most exposed to policy: DAP contribution margin was negative even at Rs 47,368/t in H2 FY27 while NPK grades carrying less P2O5 earn a positive spread, so value accrues to whoever owns the acid, not whoever owns the granulator. The plants are not the constraint and volume is flat; the margin is set by one NBS notification and paid through the subsidy receivable. No separate ROIC is disclosed for the complex segment, so roic is null rather than proxied."
+    },
+    {
+      "node": "dist",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "8% of profit, thin per tonne but durable: Coromandel and Paradeep each reach more than 100,000 retailers and the cooperative and PACS networks carry most urea, which is why market share moves slowly and why the barrier score is high. It earns a trading spread plus working-capital float, and the entry itself warns the pool does not survive a move to direct benefit transfer in its current form. No ROIC is disclosed for the retail layer, so roic is null."
+    },
+    {
+      "node": "nano",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "About 0.4 Mt a year and the only pool with genuine pricing power, growing 6.5% a year — small enough that no listed company's earnings depend on it, large enough to be the stated strategic direction of every major player. IFFCO created nano urea and Coromandel leads nano DAP, so the barrier is formulation and brand rather than feedstock, and the product is sold at retail rather than through the subsidy, which is the basis for the cash-conversion score [INFERENCE]. No capital or ROIC data exists at this scale, so roic is null."
+    },
+    {
+      "node": "tech",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 2,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "Only 3% of profit but decisive control: every ammonia, urea and phosphoric acid plant in India runs on a foreign process licence — KBR, Haldor Topsoe, thyssenkrupp, Saipem, Toyo, Stamicarbon, Casale, Prayon, Metso Outotec, MECS — and the licensor captures the annuity while domestic EPC captures only construction value. A licensed plant stays tied to its licensor for proprietary equipment, catalyst and revamps, which is the switching-cost evidence. Growth follows the 76.2 LMTPA of urea and about 2.0 Mt of phosphatic capacity under construction. No licensor financials are disclosed, so roic is null; the cash-conversion score of 4 is an inference from a licence-annuity model."
+    }
+  ],
+  "updated": "2026-12-17",
+  "changes": [
+    {
+      "date": "2026-12-17",
+      "note": "Added valueCapture (absent before): 5 segments scored — urea, dap, dist, nano, tech — and a node id attached to 5 of the 7 existing valuePools (shares unchanged, total 100). The imported-feedstock and gas pools stay unscored because they leak abroad. scores and scoreBasis untouched. Evidence is the entry's own FY26-27 figures: farm-gate urea at Rs 242 per 45 kg bag, DAP contribution negative at Rs 47,368/t in H2 FY27, the Rs 2.76 lakh crore FY27 subsidy requirement against a Rs 1.71 lakh crore budget, and 76.2 LMTPA of urea capacity under construction."
     }
   ]
 }
