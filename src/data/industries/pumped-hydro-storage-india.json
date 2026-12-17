@@ -886,49 +886,171 @@
       "name": "Project ownership and the storage capacity contract",
       "share": 38,
       "note": "The largest pool India keeps. ₹108-141 lakh/MW/year for 25-40 years against ₹6 crore/MW of capex, on an asset with a 100-year life. It is a contracted infrastructure yield, not a manufacturing margin, and the risk sits in construction and geology rather than price. Adani Green, Greenko, JSW Energy and Torrent hold about 71% of the planned pipeline.",
-      "leaks": false
+      "leaks": false,
+      "node": "contract"
     },
     {
       "name": "Electro-mechanical equipment — pump-turbine and motor-generator",
       "share": 22,
       "note": "The pool India does not capture. Low hundreds of millions of euros per project, a three-firm global oligopoly, and no Indian order in the current wave despite BHEL's 350 MW capability. It also carries the century-long service annuity, so its true share of lifetime value is higher than its share of capex.",
-      "leaks": true
+      "leaks": true,
+      "node": "em"
     },
     {
       "name": "Civil and hydro-mechanical EPC",
       "share": 20,
       "note": "Roughly half of project cost and genuinely domestic — L&T, Patel Engineering and HCC, with Megha Engineering on state work. Real revenue, single-digit-to-low-double-digit margins, and the schedule risk lands here. The ₹3 lakh crore of civil work implied by the CEA plan to FY2036 is the addressable pool.",
-      "leaks": false
+      "leaks": false,
+      "node": "waterway"
     },
     {
       "name": "Grid interface and transmission",
       "share": 7,
       "note": "Generator transformers, GIS switchgear, protection and 765/400 kV pooling. Fully domestic and competitive — CG Power, Hitachi Energy India, Siemens Energy India, BHEL — and commercially load-bearing because the 25-year ISTS waiver depends on awarding construction by 30 June 2028.",
-      "leaks": false
+      "leaks": false,
+      "node": "grid"
     },
     {
       "name": "Development, land and pre-construction",
       "share": 5,
       "note": "Site identification, land aggregation, forest and environment clearance, DPR and CEA concurrence. Small in absolute value, disproportionately important because it is the binding constraint — a cleared DPR is worth more than the MW it represents.",
-      "leaks": false
+      "leaks": false,
+      "node": "dev"
     },
     {
       "name": "O&M, renovation and life extension",
       "share": 4,
       "note": "A century of service revenue per asset, and it follows the original equipment maker — which is why the E&M import decision compounds. BHEL's renovation business on the pre-2008 fleet is the domestic counterweight and the installed base it can defend.",
-      "leaks": true
+      "leaks": true,
+      "node": "om"
     },
     {
       "name": "Materials — cement, steel, aggregates, explosives",
       "share": 3,
       "note": "High volume, commodity pricing, fully domestic: UltraTech and Ambuja on cement, SAIL and JSW Steel on plate and rebar, Solar Industries on explosives. No pricing power, but a genuine demand pull with no import exposure.",
-      "leaks": false
+      "leaks": false,
+      "node": "steel"
     },
     {
       "name": "Project finance",
       "share": 1,
       "note": "The thinnest pool in the table and the one most likely to grow: ₹5.8 lakh crore of construction finance with no operating-asset aggregation vehicle yet. REC, PFC and IREDA hold the lending; nobody holds the yieldco.",
-      "leaks": false
+      "leaks": false,
+      "node": "finance"
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "contract",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 3,
+        "switching": 5
+      },
+      "basis": "38% of operating profit, the largest pool India keeps [DERIVED from the entry's pool table]. Pricing 2: tariffs are struck in TBCB competitive bidding - JSW's Bhavali at Rs 84.6 lakh/MW/year with MSEDCL and Kandhaura at Rs 77.2 lakh/MW/year with UPPCL, Tata Power's SECI tranche at about Rs 108 lakh/MW/year [REPORTED-T1, Q4 FY26 presentations]. ROIC 3 is [CALCULATED]: Rs 77-141 lakh/MW/year of revenue against about Rs 6 crore/MW of capex is a 12.8-23.5% annual revenue yield on capital before pumping energy and O&M - a contracted infrastructure yield, not a manufacturing margin. Barriers 4: Adani Green, Greenko, JSW Energy and Torrent hold about 71% of the planned pipeline. Growth 5: the CEA roadmap to 2035-36 reaches 105.56 GW at an average Rs 6 crore/MW. Cash 3: 25-40 year PSPAs with state discoms and SECI, so the receivable is a discom receivable. Switching 5: an asset-specific 25-40 year contract."
+    },
+    {
+      "node": "em",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "22% of operating profit - the pool India does not capture [DERIVED]. Pricing 5 and barriers 5: ANDRITZ alone is executing seven Indian projects totalling more than 11 GW, with Voith and GE Vernova holding the rest, while BHEL - qualified to a 350 MW unit with its own hydraulic laboratory at Bhopal - has not won a single PSP order [REPORTED-T1]. Bottleneck 5: the node is flagged a bottleneck in the entry and the E&M import decision compounds through a century of service. Switching 5: the OEM carries the O&M and renovation annuity. Growth 4: the pipeline to 2035-36 is large but the orders are being placed abroad. ROIC and cash conversion are null - the entry carries no capital-employed or margin figure for the OEMs, and none is imputed."
+    },
+    {
+      "node": "waterway",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "20% of operating profit, roughly half of project cost and genuinely domestic - L&T, Patel Engineering and HCC, with Megha Engineering on state work [REPORTED-T1 from the company map]. Pricing 2: single-digit-to-low-double-digit EPC margins. Barriers 3: tunnelling through Deccan basalt and Western Ghats faulting needs certified crews and imported TBMs. Bottleneck 4: schedule and geology risk lands here and skills are flagged a bottleneck in the entry. Growth 5: the Rs 3 lakh crore of civil work implied by the CEA plan to 2035-36 is the addressable pool. Cash 2: EPC retention and state payment cycles. Switching 2: each package is re-tendered. ROIC is null - no segment capital-employed figure is carried."
+    },
+    {
+      "node": "grid",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "7% of operating profit, fully domestic and competitive - CG Power, Hitachi Energy India, Siemens Energy India and BHEL [REPORTED-T1 from the company map]. Pricing 2, barriers 2 and switching 2 on that competitive structure. Bottleneck 3: the 25-year ISTS waiver depends on awarding construction by 30 June 2028, which makes the interface commercially load-bearing rather than technically scarce. Growth 4 is [INFERENCE] from the transmission buildout the pipeline implies. ROIC and cash conversion are null - no segment margin or capital-employed figure is carried."
+    },
+    {
+      "node": "dev",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "5% of operating profit and small in absolute value, but it is the binding constraint: two to two-and-a-half years for the DPR, forest and environment clearance and CEA concurrence, which is why a cleared DPR is worth more than the MW it represents [REPORTED-T1]. Barriers 5 and bottleneck 5 on that basis. Op share 2 and pricing 2: development is a cost recovered through the tariff, not a priced product. Growth 4 is [INFERENCE] from the concurred pipeline of 10.40 GW against a 105.56 GW roadmap. Switching 3. ROIC and cash conversion are null - pre-revenue spend with no disclosed capital base."
+    },
+    {
+      "node": "om",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "4% of operating profit, but a century of service revenue per asset on a roughly 100-year life [REPORTED-T1 from the entry's asset data]. Pricing 3: service follows the OEM, with BHEL's renovation business on the pre-2008 fleet as the domestic counterweight. Switching 4 and barriers 3: the OEM's drawings and certified crews. Growth 4 is [INFERENCE] - the installed base grows with every commissioning. Bottleneck 3. ROIC and cash conversion are null - the entry carries no service-segment margin or capital figure."
+    },
+    {
+      "node": "steel",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 1,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 1
+      },
+      "basis": "3% of operating profit, high volume and commodity priced - UltraTech and Ambuja on cement, SAIL and JSW Steel on plate and rebar, Solar Industries on explosives [REPORTED-T1 from the company map]. Pricing 1: the entry records no pricing power. Barriers 1, bottleneck 1, switching 1 and op share 1 follow. Growth 3 is [INFERENCE] - a genuine demand pull with no import exposure. ROIC and cash conversion are null - no segment figure is carried."
+    },
+    {
+      "node": "finance",
+      "params": {
+        "op_share": 1,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 4,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "1% of operating profit, the thinnest pool in the entry and the one most likely to grow: about Rs 5.8 lakh crore of construction finance to 2035-36 with no operating-asset aggregation vehicle yet, REC, PFC and IREDA holding the lending [REPORTED-T1]. Growth 5 and bottleneck 4 on that basis. Pricing 2 (competitive lending spreads), barriers 2, switching 2, op share 1. ROIC and cash conversion are null - the entry carries no lender-level spread or capital figure."
     }
   ],
   "scores": {
@@ -970,6 +1092,13 @@
     {
       "slug": "speciality-steels-india",
       "label": "Speciality Steels — India (HSLA plate for penstocks and pressure shafts, and the electrical steel behind generator transformers)"
+    }
+  ],
+  "updated": "2026-12-18",
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "note": "Added node-level valueCapture (8 segments scored) and bound 8 valuePools to their node ids; the entry previously carried no valueCapture and no pool carried a node. Segments scored from the entry's own segment disclosure, DGTR/FAI/CEA evidence already in the file; scores, scoreBasis, metrics, nodes and bottlenecks unchanged."
     }
   ]
 }

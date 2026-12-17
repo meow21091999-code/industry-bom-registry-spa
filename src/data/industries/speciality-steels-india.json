@@ -381,37 +381,114 @@
       "name": "CRGO grain-oriented electrical steel",
       "share": 32,
       "note": "The richest pool in the chain: transformer-grade steel priced at Rs 180-195/kg against hot band at a fraction of that, with core-loss grade driving the premium. Roughly 90% of the metal is imported, so most of the pool accrues to JFE, Nippon, POSCO, thyssenkrupp, Baosteel and NLMK rather than to Indian industry.",
-      "leaks": true
+      "leaks": true,
+      "node": "crgo"
     },
     {
       "name": "Automotive alloy long products (gear and through-hardening grades)",
       "share": 22,
       "note": "SBQ bars and billets for gears, shafts, crown wheel and pinion. Domestic and competitive across JSW, Kalyani, Mukand, Sunflag and Vardhman, but fragmented enough that pricing power is limited and OEM approval, not capacity, is the barrier.",
-      "leaks": false
+      "leaks": false,
+      "node": "gearsteel"
     },
     {
       "name": "Forging grades including heavy forging",
       "share": 16,
       "note": "Two very different businesses: a competitive SBQ forging-quality market, and a heavy-forging ingot market that is almost entirely imported. The profit is at the heavy end, and it leaves the country.",
-      "leaks": true
+      "leaks": true,
+      "node": "forging"
     },
     {
       "name": "Bearing steel",
       "share": 12,
       "note": "Concentrated - JSW holds about 30% of the domestic market - and defended by cleanliness specifications rather than by tonnage. The high-end bearing grades are still imported, which is where the incremental margin sits.",
-      "leaks": false
+      "leaks": false,
+      "node": "bearingsteel"
     },
     {
       "name": "CRNO non-oriented electrical steel",
       "share": 12,
       "note": "The fastest-growing volume pool (77-82% of electrical steel demand) but the thinnest margin, because most Indian CRNO capacity is a processing business on imported hot band. The 0.55 MTPA JSW plant and the December 2025 anti-dumping duty are what change that arithmetic.",
-      "leaks": false
+      "leaks": false,
+      "node": "crno"
     },
     {
       "name": "Processing: slitting, laminations, bright bar, heat treatment",
       "share": 6,
       "note": "Low capital, low margin, high fragmentation - and the easiest entry point for a new player. It captures value only when it is tied to a grade nobody else can process.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "crgo",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "The richest pool in the chain at 32% of operating profit [DERIVED]: transformer-grade steel at Rs 180-195/kg against hot band at a fraction of that, with core-loss grade driving the premium. Pricing 4 rather than 5 because the domestic price tracks landed import parity and about 90% of Indian demand is imported - domestic output of 40,000-50,000 t against 400,000-450,000 t of demand [REPORTED-T1]. Barriers 5: roughly five to six qualified mills globally, no Indian steelmaker holds the technology per the entry's Ministry of Steel sourcing, and JSW JFE Electrical Steel is a 50:50 JV whose 350,000 tpa arrives only from FY28 through 2030. Bottleneck 5 and switching 5: BIS licensing plus transformer-maker qualification on certified core loss. Growth 5: 350,000 t of new capacity against a demand pool of 400,000-450,000 t. ROIC and cash conversion are null - the entry carries no capital-employed or margin figure for CRGO and JSW does not disclose the segment separately."
+    },
+    {
+      "node": "gearsteel",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "22% of operating profit, the largest volume pool in automotive long products and domestic across JSW, Kalyani, Mukand, Sunflag and Vardhman [REPORTED-T1 from the company map]. Pricing 2: fragmented across six or more mills against imported bar stock, with no proprietary grade. Barriers 3 and switching 4: OEM approval runs per part and per programme, so requalification is slow, but the metallurgy is available to several mills. Bottleneck 3. Growth 3 is [INFERENCE] from auto-linked volume. ROIC and cash conversion are null - no gear-steel segment margin or capital-employed figure is carried."
+    },
+    {
+      "node": "forging",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "16% of operating profit and two businesses in one pool: a competitive SBQ forging-quality market and a heavy-forging ingot market that is almost entirely imported, where the profit sits [REPORTED-T1]. No evidence supports splitting the 16% between them, so it is scored whole and pricing 3 is that blend - roughly 2 for SBQ, roughly 5 for heavy ingot. Barriers 3 and bottleneck 4 on the heavy end: 9Cr-1Mo, 316LN and 3.5NiCrMoV ingots of tens to hundreds of tonnes for turbine, generator and nuclear work. Growth 4 is [INFERENCE] from defence and nuclear demand against 4.8 MT of Indian forging capacity at about 60% utilisation. Switching 4: forging and nuclear approvals. ROIC and cash conversion are null - no segment figure is carried."
+    },
+    {
+      "node": "bearingsteel",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "12% of operating profit, concentrated - JSW holds about 30% of the domestic market - and defended by cleanliness specifications rather than by tonnage [REPORTED-T1]. Pricing 3: concentration supports price but Chinese bar stock caps it. Barriers 4: bearing life is set by inclusion rating, carbide network and retained austenite, which only a few plants hold heat after heat. Bottleneck 4: the high-end grades are still imported. Switching 4: a bearing maker's qualification and mill certificate. Growth 3 is [INFERENCE]. ROIC and cash conversion are null - no segment figure is carried."
+    },
+    {
+      "node": "crno",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "12% of operating profit and the fastest-growing volume pool - CRNO is 77-82% of electrical steel demand - but the thinnest margin, because most Indian CRNO capacity is a processing business on imported hot band [REPORTED-T1]. Pricing 2 on that basis; barriers 3 (BIS IS 648 licensing and integrated high-silicon capability, which only JSW's 0.55 MTPA plant has); bottleneck 3, with 35-40% of electrical steel demand imported in FY25 and the December 2025 anti-dumping duty changing the arithmetic. Growth 5: high-silicon grades for EV traction and hermetic compressors. Switching 3: motor makers qualify grades but several suppliers exist. ROIC and cash conversion are null - no segment figure is carried."
     }
   ],
   "scores": {
@@ -1051,6 +1128,13 @@
     {
       "slug": "pumped-hydro-storage-india",
       "label": "Pumped Hydro Storage (PSP) — INDIA"
+    }
+  ],
+  "updated": "2026-12-18",
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "note": "Added node-level valueCapture (5 segments scored) and bound 5 valuePools to their node ids; the entry previously carried no valueCapture and no pool carried a node. Segments scored from the entry's own segment disclosure, DGTR/FAI/CEA evidence already in the file; scores, scoreBasis, metrics, nodes and bottlenecks unchanged."
     }
   ]
 }

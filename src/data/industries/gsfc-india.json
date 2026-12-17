@@ -1374,37 +1374,114 @@
       "name": "Urea and the nitrogen subsidy pool",
       "share": 28,
       "note": "The largest pool and the most stable: revenue is delivered cost plus a regulated margin, so the return is a function of energy efficiency and gas allocation, not price. GSFC's fertiliser segment earned ₹435.61 cr on ₹8,423.04 cr in FY26 (5.2%), but slipped to a ₹45.72 cr loss in Q4 as NBS rates fell and sulphur prices rose. [DERIVED] from segment disclosure and product mix; not an audited product-level split.",
-      "leaks": false
+      "leaks": false,
+      "node": "urea"
     },
     {
       "name": "Phosphatic and complex fertiliser (DAP / APS / NPK)",
       "share": 20,
       "note": "The pool that leaks. With only ~60,000 t of phosphoric acid capacity against a Sikka requirement of 3-3.5 lakh t, the P in every bag is bought abroad, so a large share of this pool's economic value accrues to OCP, Jordan Phosphate Mines and merchant acid traders rather than to GSFC. The ₹3,000 cr Sikka complex is the asset that recaptures it — management claims ~20% margin on the make-versus-buy route. [DERIVED]",
-      "leaks": true
+      "leaks": true,
+      "node": "phosphatic"
     },
     {
       "name": "Melamine",
       "share": 10,
       "note": "The highest-quality pool GSFC owns: sole Indian producer, 55,000 t of capacity, a product where Chinese capacity of ~2.2 Mt sets the global price and an anti-dumping duty of up to $403/t would reset it. Value stays with the domestic producer only if the duty is notified — at 77% utilisation and two plants suspended, the pool is currently being captured by Chinese exporters. [DERIVED]",
-      "leaks": true
+      "leaks": true,
+      "node": "melamine"
     },
     {
       "name": "Caprolactam and nylon-6",
       "share": 11,
       "note": "An integrated chain where the value is in the integration rather than the molecule: captive caprolactam feeds captive nylon-6, so GSFC captures monomer plus polymer margin on the same benzene molecule. Both prices fell 20-21% in FY26 on Chinese overcapacity, which is why the spread matters more than the price. [DERIVED]",
-      "leaks": false
+      "leaks": false,
+      "node": "capro"
     },
     {
       "name": "HX crystal, technical-grade urea and traded products",
       "share": 6,
       "note": "The smallest pool but the one that produced the FY26 turnaround: record HX crystal and technical-grade urea volumes plus higher traded ammonia carried the industrial segment to ₹200 cr while caprolactam and nylon prices fell. HX crystal is a genuine sole-producer niche with pharmaceutical and agrochemical offtake, priced on value rather than on a commodity index. [DERIVED]",
-      "leaks": false
+      "leaks": false,
+      "node": "hx"
     },
     {
       "name": "Treasury and unallocated income",
       "share": 25,
       "note": "Of ₹852.58 cr of operating profit, ₹216.91 cr is unallocated income net of unallocated expense — interest, dividends and investment income on a large investment book. A quarter of reported profit is not industrial profit. Screener separately flags ₹312 cr of other income in earnings. This is the single most important adjustment to make before comparing GSFC's multiple with a peer's. [REPORTED-T1] from the audited segment disclosure.",
       "leaks": false
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "urea",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 1,
+        "roic": 2,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 2,
+        "cash_conversion": 1,
+        "switching": 2
+      },
+      "basis": "28% of operating profit, the largest pool in the entry [DERIVED] from the audited segment split, and the most stable because revenue is delivered cost plus a formula margin. Pricing power 1: urea sells at an administered Rs 242 per 45 kg bag. ROIC 2 is [INFERENCE] from the fertiliser segment's Rs 435.61 crore on Rs 8,423.04 crore in FY26 (5.2%) and the company's 7.2% ROCE, since no product-level capital employed is disclosed. Cash 1: subsidy receivables of Rs 2,218 crore at 30 June 2026 turned a debt-free balance sheet into about Rs 1,400 crore of working-capital borrowing [REPORTED-T1, CARE Ratings rationale]. Barriers 4 because gas allocation, not plant, gates a new urea train. Growth 2: Indian nutrient consumption was 33.54 Mt in FY26, up 1.9% [REPORTED-T1, FAI]. Switching 2: DBT point-of-sale makes the brand, not the supplier, the switching cost."
+    },
+    {
+      "node": "phosphatic",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 1,
+        "roic": 1,
+        "barriers": 2,
+        "bottleneck": 4,
+        "pool_growth": 2,
+        "cash_conversion": 2,
+        "switching": 1
+      },
+      "basis": "20% of operating profit and the pool that leaks: with only about 60,000 t of phosphoric acid capacity against a Sikka requirement of 3-3.5 lakh t, the P in every bag is bought from OCP, Jordan Phosphate Mines and merchant acid traders [REPORTED-T1, from the entry's supply data]. Pricing power 1: DAP is held at a fixed Rs 1,350 per bag beyond NBS. ROIC 1 is [INFERENCE] from the segment's 5.2% margin and the Rs 45.72 crore Q4 FY26 loss as NBS rates fell and sulphur rose; product-level capital is not disclosed. Bottleneck 4: phosphoric acid is the tightest node in the company, with a 30-33 month build before relief. Growth 2: the NBS Rabi 2026-27 package supports volume, not price [REPORTED-T1, PIB 12 November 2026]. Cash 2: NBS claims run through the same DBT receivable cycle. Switching 1: a commodity grade bought on price."
+    },
+    {
+      "node": "capro",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": 2,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 3,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "11% of operating profit [DERIVED], and the value is in the integration rather than the molecule: captive caprolactam feeds captive nylon-6, so GSFC captures monomer plus polymer margin on one benzene molecule. Pricing 3: prices fell 20-21% in FY26 on Chinese overcapacity, but GSFC was the sole Indian producer during the DGTR investigation period and a case covering China PR, Russia, Thailand and the USA opened 29 September 2026 with no duty yet [LIVE]. ROIC 2 is [INFERENCE] from the industrial segment's Rs 200 crore on Rs 2,404 crore in FY26 (8.3%) against 7.2% company ROCE; segment capital employed is not disclosed. Barriers 4: no Indian licensor, and benzene must be bought on the merchant market (caprolactam-benzene spread $535/t in FY26, $816/t in Q1 FY27). Cash 3 is [INFERENCE]: market-priced chemical sales carry no subsidy receivable, unlike 78% of revenue. Growth 3: Indian apparent caprolactam demand was 143.3 kt in FY24-25 against 150-152 kt in 2025 [REPORTED-T1]. Switching 3: compounders qualify grades but the polymer is a commodity."
+    },
+    {
+      "node": "melamine",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 2,
+        "roic": 2,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "10% of operating profit [DERIVED] and the highest-quality asset GSFC owns - sole Indian producer, 55,000 MTPA across three plants - but the pool is currently being captured by Chinese exporters at 97% of Indian imports, with utilisation at 77% and two of three plants suspended [REPORTED-T1, DGTR]. Pricing 2: China's roughly 2.2 Mt of capacity sets the global price and the domestic industry was forced to sell below cost; the up-to-$403/t duty was recommended 28 September 2026 and is not yet notified, so the quality of the pool is conditional [LIVE]. ROIC 2 is [INFERENCE] from the 8.3% industrial segment margin and a Rs 800 crore 40,000 tpa train; plant-level capital is not disclosed. Barriers 4: sole Indian producer of a chemistry with no domestic licensor. Growth 4: Indian demand was 1.40-1.50 lakh t against 55,000 t of domestic capacity. Cash 3 is [INFERENCE] for the same non-subsidy reason as caprolactam."
+    },
+    {
+      "node": "hx",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": null,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "6% of operating profit, the smallest scored pool but the one that produced the FY26 turnaround: record HX crystal and technical-grade urea volumes carried the industrial segment to Rs 200 crore while caprolactam and nylon prices fell [REPORTED-T1]. Pricing 4 and barriers 4: GSFC is the country's sole producer of 9,000 MTPA of HX crystal, sold into pharmaceuticals, agrochemicals, dyes and hydrometallurgy on value rather than on an index. Switching 4: pharma and agrochemical offtake requires qualification. ROIC, cash conversion and pool growth are null - the entry carries no product-level margin, capital employed or volume-growth series for HX, and no default is assumed. The 6% pool also contains technical-grade urea and traded products, which are lower-margin; no evidence supports splitting the share, so it stays whole."
     }
   ],
   "scores": {
@@ -1444,6 +1521,13 @@
     {
       "slug": "green-hydrogen-electrolysers-india",
       "label": "Green Hydrogen & Electrolysers — INDIA (9 companies mapped in both)"
+    }
+  ],
+  "updated": "2026-12-18",
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "note": "Added node-level valueCapture (5 segments scored) and bound 5 valuePools to their node ids; the entry previously carried no valueCapture and no pool carried a node. Segments scored from the entry's own segment disclosure, DGTR/FAI/CEA evidence already in the file; scores, scoreBasis, metrics, nodes and bottlenecks unchanged."
     }
   ]
 }
