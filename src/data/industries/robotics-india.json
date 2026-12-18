@@ -4,9 +4,9 @@
   "sector": "Capital goods & machine tools",
   "scope": "INDIA — NSE / BSE listed",
   "analysis_date": "2026-12-18",
-  "universe": "INDIA — NSE / BSE listed companies; players outside that universe shown as context only",
-  "interest": "Investment research — company mapping, all exposures including minor conglomerate segments",
-  "depth": "Phase 1 breadth-first — whole robotics industry (industrial arms and cobots, AMR/AGV and warehouse automation, service and humanoid) mapped as one system",
+  "universe": "NSE / BSE listed",
+  "interest": "Investment research — company mapping",
+  "depth": "Phase 1 breadth-first — whole industry",
   "summary": "India is the world's sixth-largest installer of industrial robots — 9,120 units in 2024, a stock of 52,570 — on a robot density of roughly 27 per 10,000 factory workers against a world average of 132. It is an integrator of imported machines rather than a maker of them: robotic-grade strain-wave gears are effectively 100% imported, industrial servo motors are 60.75% import-intensive, and there is no listed Indian robot OEM, reducer maker, encoder maker or controller maker. The listed exposure is therefore supplier-adjacent — bearings, gears, EMS, engineering services — plus one small integrator, and the country's only true robotics business inside a listed company was sold out of it on 1 March 2026.",
   "metrics": [
     {
@@ -211,14 +211,14 @@
       "concentration": "Global oligopoly — Nabtesco about 60% of heavy RV reducers, Harmonic Drive Systems leading strain-wave; Chinese supply rising fast",
       "companies": [
         {
-          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "name": "Sona Comstar",
           "ticker": "NSE/BSE: SONACOMS",
           "exposure": "supplier",
           "metrics": "Robotics & Physical AI vertical order book of about Rs 8 bn as of July 2026, including Rs 6 bn of new orders across gearbox, motor, sensor and actuator subsystems; gearbox MoU with Neura Robotics and an AMR platform prototype shown at CES 2026",
           "evidence": "Sona BLW Precision Forgings investor presentation filed with NSE, 23 July 2026, and March 2026 presentation; [REPORTED-T1]. The vertical is early-stage and immaterial to consolidated revenue today — [INFERENCE]."
         },
         {
-          "name": "Bonfiglioli Transmissions",
+          "name": "Bonfiglioli Transmissions Ltd",
           "ticker": "NSE: BONFIG / BSE: 544996",
           "exposure": "supplier",
           "metrics": "Precision drive solutions for robotics and industrial automation across a 11,800+ SKU gearbox range, plus servo motors 0.85-60 Nm and VFDs; three Indian plants, about 70% of materials sourced locally in CY2025",
@@ -237,14 +237,14 @@
       "concentration": "Oligopoly — Yaskawa, Panasonic, Mitsubishi, Siemens, Bosch Rexroth, with Inovance and Estun rising",
       "companies": [
         {
-          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "name": "Sona Comstar",
           "ticker": "NSE/BSE: SONACOMS",
           "exposure": "supplier",
           "metrics": "Motors are a core business (starter and traction motors); robotics vertical covers motors and integrated drive units, with an order for an advanced robotics subsystem booked in 2026",
           "evidence": "Sona Comstar investor presentations, March and July 2026 (NSE filings); [REPORTED-T1]. Robot-grade servo capability is a development claim, not a shipped volume — [INFERENCE]."
         },
         {
-          "name": "Bonfiglioli Transmissions",
+          "name": "Bonfiglioli Transmissions Ltd",
           "ticker": "NSE: BONFIG / BSE: 544996",
           "exposure": "supplier",
           "metrics": "Servo motors from 0.85 to 60 Nm and servo drives, sold into packaging, metal processing and material handling automation",
@@ -263,7 +263,7 @@
       "concentration": "Oligopoly — Siemens, Bosch Rexroth, Yaskawa, Delta, Inovance; Indian presence is assembly and distribution",
       "companies": [
         {
-          "name": "Bonfiglioli Transmissions",
+          "name": "Bonfiglioli Transmissions Ltd",
           "ticker": "NSE: BONFIG / BSE: 544996",
           "exposure": "supplier",
           "metrics": "Variable frequency drives and servo drives in the Industry & Automation segment; segment revenue is diversified with no single industry above 10%",
@@ -282,14 +282,14 @@
       "concentration": "Oligopoly — each robot OEM builds its own vertical stack (Fanuc, Yaskawa, ABB, KUKA); independent platforms from Beckhoff and Siemens serve machine builders",
       "companies": [
         {
-          "name": "ABB India",
+          "name": "ABB India Ltd",
           "ticker": "NSE/BSE: ABB",
           "exposure": "supplier",
           "metrics": "Exited robot OEM revenue: robotics business transferred to ABB Robotics India on a slump sale for Rs 1,568.20 crore effective 1 March 2026 (EV/revenue 3.53x, EV/EBITDA 25.87x on 2024), after ABB Group's global robotics divestment to SoftBank. Robotics was about 6% of ABB India revenue and 3% of EBITDA at 9M FY25. Remaining robotics-adjacent revenue is drives, PLCs and electrification sold into robot cells.",
           "evidence": "ABB India Regulation 30 disclosure, 2 March 2026, and analyst call presentation, 5 February 2026 (NSE filings); FY26 results note recording Rs 1,658.48 crore profit on sale as a discontinued operation. [REPORTED-T1]"
         },
         {
-          "name": "Siemens Ltd",
+          "name": "Siemens India",
           "ticker": "NSE/BSE: SIEMENS",
           "exposure": "indirect",
           "metrics": "Digital Industries supplies PLC, motion control and CNC platforms used in automated cells; no robot controller product is disclosed for India",
@@ -437,7 +437,7 @@
           "evidence": "ARAPL annual report FY26; [REPORTED-T1]. Humro revenue is not yet separately disclosed — [INFERENCE] on materiality."
         },
         {
-          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "name": "Sona Comstar",
           "ticker": "NSE/BSE: SONACOMS",
           "exposure": "indirect",
           "metrics": "First AMR platform prototype shown at CES 2026 with in-house development continuing; radar perception stack order for a farm AMR",
@@ -456,14 +456,14 @@
       "concentration": "Nascent globally — Tesla, Figure, Unitree, Agility; in India Addverb (Elixis), Ati Motors (Sherpa Mecha), Muks/Moox (Spaceo), Perceptyne",
       "companies": [
         {
-          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "name": "Sona Comstar",
           "ticker": "NSE/BSE: SONACOMS",
           "exposure": "supplier",
           "metrics": "MoU with Neura Robotics for product development and a gearbox for humanoid platforms demonstrated at CES 2026",
           "evidence": "Sona Comstar investor presentation, March 2026; [REPORTED-T1] on the MoU, [INFERENCE] on eventual revenue."
         },
         {
-          "name": "Schaeffler India",
+          "name": "Schaeffler India Ltd",
           "ticker": "NSE/BSE: SCHAEFFLER",
           "exposure": "supplier",
           "metrics": "Motion-technology and precision-bearing franchise; the wider Schaeffler group is developing gear systems and actuators for humanoid robotics, with India as a manufacturing base for bearings and linear systems",
@@ -482,14 +482,14 @@
       "concentration": "Machine tools: fragmented domestically (Jyoti CNC, LMW, Macpower, Ace Micromatic). Gear grinding: Kapp Niles, Reishauer, Gleason, Klingelnberg",
       "companies": [
         {
-          "name": "Jyoti CNC Automation",
+          "name": "Jyoti CNC Automation Ltd",
           "ticker": "NSE/BSE: JYOTICNC",
           "exposure": "supplier",
           "metrics": "CNC machining centres and turning centres, including 5-axis, that machine robot links, joint housings and fixtures; no gear-grinding product for flexspline tolerance",
           "evidence": "Company product range and FY26 disclosures; see the machine-tools entry in this registry for the fuller supplier map. [REPORTED-T1]"
         },
         {
-          "name": "Grindwell Norton",
+          "name": "Grindwell Norton Ltd",
           "ticker": "NSE/BSE: GRINDWELL",
           "exposure": "supplier",
           "metrics": "Abrasives and super-abrasives for gear grinding, lapping and precision finishing — a consumable the reducer process cannot run without",
@@ -508,28 +508,28 @@
       "concentration": "Global oligopoly — Schaeffler, SKF, NSK, Timken, NTN, Harmonic Drive (integrated); Indian plants of the same groups plus NRB and Menon",
       "companies": [
         {
-          "name": "Schaeffler India",
+          "name": "Schaeffler India Ltd",
           "ticker": "NSE/BSE: SCHAEFFLER",
           "exposure": "supplier",
           "metrics": "INA and FAG precision bearing and linear-motion range made and sold in India; the broadest domestic precision-bearing franchise and the closest listed proxy to robot-joint bearings",
           "evidence": "Company disclosures; robot-joint end-use share is not disclosed — [INFERENCE]. See the bearings entry in this registry."
         },
         {
-          "name": "SKF India",
+          "name": "SKF India Ltd",
           "ticker": "NSE/BSE: SKFINDIA",
           "exposure": "supplier",
           "metrics": "Precision bearings and seals across industrial applications, with local manufacturing",
           "evidence": "Company disclosures; robotics end-use not separately reported — [INFERENCE]"
         },
         {
-          "name": "Timken India",
+          "name": "Timken India Ltd",
           "ticker": "NSE/BSE: TIMKEN",
           "exposure": "supplier",
           "metrics": "Tapered, cylindrical and precision bearing range with Indian manufacturing",
           "evidence": "Company disclosures; robotics end-use not separately reported — [INFERENCE]"
         },
         {
-          "name": "NRB Bearings",
+          "name": "NRB Bearings Ltd",
           "ticker": "NSE/BSE: NRB",
           "exposure": "supplier",
           "metrics": "Needle roller and special bearings; the most automation-exposed of the Indian bearing makers by product mix",
@@ -548,7 +548,7 @@
       "concentration": "Near-monopoly — China above 85% of global sintered NdFeB output; Indian projects (Midwest/IRP consortium, Sona Comstar) are pre-commercial",
       "companies": [
         {
-          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "name": "Sona Comstar",
           "ticker": "NSE/BSE: SONACOMS",
           "exposure": "supplier",
           "metrics": "Named as a domestic magnet supply-chain participant in the NdFeB magnet entry of this registry; magnet and rare-earth-free motor programmes under development",
@@ -567,7 +567,7 @@
       "concentration": "Concentrated globally in specialty mills (Daido, Sanyo Special Steel, Ovako); India has broad alloy-steel capacity but not at this cleanliness class",
       "companies": [
         {
-          "name": "JSW Steel",
+          "name": "JSW Steel Ltd",
           "ticker": "NSE/BSE: JSWSTEEL",
           "exposure": "supplier",
           "metrics": "Alloy and special steel capacity supplying automotive and engineering grades; no flexspline-grade clean steel product is disclosed",
@@ -586,21 +586,21 @@
       "concentration": "EMS fragmented and competitive in India; semiconductors concentrated in Infineon, ST, TI, Renesas",
       "companies": [
         {
-          "name": "Kaynes Technology India",
+          "name": "Kaynes Technology India Ltd",
           "ticker": "NSE/BSE: KAYNES",
           "exposure": "supplier",
           "metrics": "Electronics manufacturing including PCB assembly, box build and semiconductor OSAT, serving industrial, automotive and aerospace customers",
           "evidence": "Company disclosures; no robot-controller programme is disclosed — [INFERENCE] on robotics attribution."
         },
         {
-          "name": "Syrma SGS Technology",
+          "name": "Syrma SGS Technology Ltd",
           "ticker": "NSE/BSE: SYRMA",
           "exposure": "supplier",
           "metrics": "Electronics manufacturing services across industrial, automotive and healthcare",
           "evidence": "Company disclosures; robotics attribution [INFERENCE]"
         },
         {
-          "name": "Cyient DLM",
+          "name": "Cyient DLM Ltd",
           "ticker": "NSE/BSE: CYIENTDLM",
           "exposure": "supplier",
           "metrics": "High-mix electronics manufacturing and box build for safety-critical applications",
@@ -725,7 +725,7 @@
     ],
     "rows": [
       {
-        "name": "ABB India (ABB)",
+        "name": "ABB India Ltd (ABB)",
         "cells": {
           "reducers": "-",
           "servo-motor": "-",
@@ -740,7 +740,7 @@
         }
       },
       {
-        "name": "Siemens Ltd (SIEMENS)",
+        "name": "Siemens India (SIEMENS)",
         "cells": {
           "reducers": "-",
           "servo-motor": "-",
@@ -755,7 +755,7 @@
         }
       },
       {
-        "name": "Schaeffler India (SCHAEFFLER)",
+        "name": "Schaeffler India Ltd (SCHAEFFLER)",
         "cells": {
           "reducers": "S",
           "servo-motor": "-",
@@ -770,7 +770,7 @@
         }
       },
       {
-        "name": "SKF India (SKFINDIA)",
+        "name": "SKF India Ltd (SKFINDIA)",
         "cells": {
           "reducers": "-",
           "servo-motor": "-",
@@ -785,7 +785,7 @@
         }
       },
       {
-        "name": "Timken India (TIMKEN)",
+        "name": "Timken India Ltd (TIMKEN)",
         "cells": {
           "reducers": "-",
           "servo-motor": "-",
@@ -800,7 +800,7 @@
         }
       },
       {
-        "name": "NRB Bearings (NRB)",
+        "name": "NRB Bearings Ltd (NRB)",
         "cells": {
           "reducers": "-",
           "servo-motor": "-",
@@ -815,7 +815,7 @@
         }
       },
       {
-        "name": "Bonfiglioli Transmissions (BONFIG)",
+        "name": "Bonfiglioli Transmissions Ltd (BONFIG)",
         "cells": {
           "reducers": "D",
           "servo-motor": "S",
@@ -905,7 +905,7 @@
         }
       },
       {
-        "name": "Jyoti CNC Automation (JYOTICNC)",
+        "name": "Jyoti CNC Automation Ltd (JYOTICNC)",
         "cells": {
           "reducers": "-",
           "servo-motor": "-",
@@ -920,7 +920,7 @@
         }
       },
       {
-        "name": "Grindwell Norton (GRINDWELL)",
+        "name": "Grindwell Norton Ltd (GRINDWELL)",
         "cells": {
           "reducers": "-",
           "servo-motor": "-",
@@ -1199,6 +1199,13 @@
     {
       "slug": "machine-tools-india",
       "label": "Machine Tools — INDIA"
+    }
+  ],
+  "updated": "2026-12-18",
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "note": "First publication. Company names aligned to the registry's canonical master-list names (ABB India Ltd, Siemens India, Sona Comstar, Schaeffler India Ltd, Bonfiglioli Transmissions Ltd and others) so that the click-through company pages and the /companies roll-up resolve to one row per listed entity."
     }
   ]
 }
