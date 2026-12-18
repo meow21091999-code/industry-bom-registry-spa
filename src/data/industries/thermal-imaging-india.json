@@ -791,45 +791,152 @@
   "valuePools": [
     {
       "name": "Detector and FPA (imported)",
+      "node": "det",
       "share": 26,
       "leaks": true,
       "note": "The largest single value block in the product and almost entirely captured abroad — Lynred, SCD, Teledyne FLIR and Leonardo DRS earn it, and Indian buyers pay export-licensed prices with 40+ week lead times. India's share of this pool is close to zero; it appears here only because it is where the money goes."
     },
     {
       "name": "Systems integration and design IP",
+      "node": "sights",
       "share": 30,
       "leaks": false,
       "note": "Where Indian margin actually sits: Tonbo's 51% gross and 28.9% EBITDA margins in FY26 come from owning design, optics design, embedded software and programme management while outsourcing the factory. The pool is durable but tender-dependent, and its size is capped by the imported detector underneath."
     },
     {
       "name": "IR optics fabrication",
+      "node": "optics",
       "share": 14,
       "leaks": false,
       "note": "Paras's Optics & Optronic Systems segment earned Rs 88.1 cr of segment profit on Rs 199.1 cr of revenue in FY26, about 44% margin, on diamond turning, IR lenses, domes and space mirrors. The most defensible domestic pool because the capability, not the material, is the barrier."
     },
     {
       "name": "Prime contracting and platform integration (DPSU)",
+      "node": "payload",
       "share": 12,
       "leaks": false,
       "note": "BEL books the largest revenue in the chain — Rs 26,680 cr turnover and a Rs 73,882 cr order book — but electro-optics is one of 30 strategic business units, so the thermal share of that profit is small. Value here is programme access, not photonics margin."
     },
     {
       "name": "EMS and electronics build",
+      "node": "ems",
       "share": 6,
       "leaks": false,
       "note": "Kaynes, Avalon, Syrma and Cyient DLM earn standard defence-EMS margins in the high single to low double digits on the box build. Real, recurring, and structurally capped by the commodity nature of assembly."
     },
     {
       "name": "Industrial thermography distribution and service",
+      "node": "ind",
       "share": 8,
       "leaks": true,
       "note": "Teledyne FLIR (33% of the global handheld market) and Hikmicro (30%) capture the product margin; Indian channel partners, calibration labs and service firms earn distribution and service spreads on imported cores. Local value is software, installation and recalibration — real but thin."
     },
     {
       "name": "Test, calibration and qualification services",
+      "node": "cal",
       "share": 4,
       "leaks": false,
       "note": "Blackbody calibration, NETD and MTF measurement, environmental and EMI qualification — a small but high-margin, recurring pool anchored at BEL, DRDO labs and NABL-accredited private labs. Grows with the installed base rather than with new orders."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "det",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "26% of industry operating profit and the largest single value block in the product, captured almost entirely abroad — Lynred, SCD, Teledyne FLIR and Leonardo DRS, with the top five holding about 61% of IR sensor revenue [REPORTED-T3]. pricing_power 5 because export-licensed devices from a four-firm qualified set are priced to value with 40+ week lead times, and buyers have no long-term supply agreements anywhere in the chain. switching 5 and barriers 5: a detector is designed into a sight and requalified with the whole optical train, and India has no commercial FPA fab — the iDEX DISC-14 work is at prototype stage. pool_growth 4 on a military EO/IR market growing 10.4% a year to 2030 [REPORTED-T3]. roic and cash_conversion null — the foreign incumbents do not disclose detector-segment capital or cash, and no Indian entity earns this pool."
+    },
+    {
+      "node": "sights",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 3,
+        "bottleneck": 3,
+        "pool_growth": 4,
+        "cash_conversion": 1,
+        "switching": 3
+      },
+      "basis": "30% of industry operating profit — the largest Indian-held pool — earned on 51% gross and 28.9% EBITDA margins in Tonbo's FY26 [REPORTED-T1], because the company owns design, embedded software and programme management and no factory. roic 4 is [INFERENCE] from that asset-light model plus the disclosed margin; no capital-employed figure is reported. pricing_power 4 because the IDDM regime reserves the work for Indian-designed product, but cash_conversion 1 is the counterweight: a 517-day working-capital cycle and a 22.7% revenue fall in FY26 [REPORTED-T1] mean profit does not turn into cash on any usable schedule. barriers 3 and switching 3 — integration is contestable, with TASL at 16% and BEL and others at 33% of government units [REPORTED-T1], and tenders are re-competed."
+    },
+    {
+      "node": "optics",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "14% of industry operating profit, and the most defensible domestic pool: Paras's Optics & Optronic Systems earned Rs 88.1 crore of segment profit on Rs 199.1 crore of revenue in FY26, about 44% [REPORTED-T1]. roic 4 is [INFERENCE] from that segment margin on a diamond-turning and coating base rather than a wafer fab; no segment capital employed is disclosed. pricing_power 4 because germanium at 9-10x 2023 prices and 40+ week lead times push value toward whoever can fabricate, and only Paras does it end to end in India. bottleneck 4 — feedstock (China at 68.6% of germanium supply in 2025) and coating capacity, not demand. cash_conversion null — the entry gives segment revenue and profit but no working-capital or cash figure."
+    },
+    {
+      "node": "payload",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "12% of industry operating profit, booked largely by BEL on Rs 26,680 crore of turnover and a Rs 73,882 crore order book [REPORTED-T1] — but electro-optics is one of 30 strategic business units, so the thermal share of that profit is small and the value is programme access rather than photonics margin. pricing_power 3 for that reason: a DPSU prices into a nominated programme, not into a market. barriers 4 and switching 4 because platform-level integration (naval IRST, submarine periscopes, airborne gimbals) is anchored to a platform that is not re-sourced. bottleneck 2 — this node does not gate the chain. roic and cash_conversion null — EO/IR is not a disclosed segment."
+    },
+    {
+      "node": "ems",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "6% of industry operating profit at standard defence-EMS margins in the high single to low double digits [INFERENCE] on the box build — real and recurring, structurally capped by the commodity nature of assembly. pricing_power 2 and switching 2: Tonbo's manufacturing agreements with Kaynes and Avalon are non-exclusive [REPORTED-T1], so the customer can dual-source at will. barriers 2 — AS9100 and traceability are a genuine gate but a common one, held by four to five listed Indian firms. bottleneck 1. roic and cash_conversion null — no node-level capital or cash disclosure; Avalon's box-build mix of 54% of revenue is a company figure, not an industry one."
+    },
+    {
+      "node": "ind",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 1,
+        "roic": null,
+        "barriers": 2,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 2
+      },
+      "basis": "8% of industry operating profit, and it leaks: Teledyne FLIR at 33% and Hikmicro at 30% of the global handheld market [REPORTED-T3] capture the product margin, while Indian channel partners, calibration labs and service firms earn distribution and service spreads. pricing_power 1 — Chinese entry-level brands set the price and the Indian side has no product of its own to defend. barriers 2 and switching 2: distribution and service are contestable, and the local value is software, installation and recalibration. pool_growth 3 on handheld thermal reaching US$177.7 mn by 2035 at 12.21% a year [REPORTED-T3]. roic and cash_conversion null — the Indian presence is unlisted subsidiaries and channel partners with no published financials."
+    },
+    {
+      "node": "cal",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 3
+      },
+      "basis": "Only 4% of industry operating profit, but a high-margin, recurring toll booth: blackbody radiometric calibration, NETD and MTF measurement, and JSS 55555 environmental and EMI qualification gate every order before it ships. pricing_power 4 and barriers 4 because the accredited set is short — BEL, DRDO labs and a few NABL-accredited private labs — and the reference benches are imported, so capacity cannot be added quickly. cash_conversion 4 is [INFERENCE] from the calibration-cycle nature of the work: revenue recurs on a fixed interval rather than on award timing. pool_growth 3 — it grows with the installed base, not with new orders. roic null — no facility-level capital is disclosed."
     }
   ],
   "scores": {
@@ -858,5 +965,12 @@
   "footnote": "Phase 1 of a phased dissection; scope INDIA, investment-research interest, India/localisation lens ON. Industry-level figures come from official and industry sources — MoD/DAP, iDEX, DRDO, TRCP-2025, company prospectuses and annual reports, Frost & Sullivan (commissioned by Tonbo), MarketsandMarkets, Mordor, GM Insights, IndexBox, Project Blue, Fastmarkets, Reuters — and are dated in the metric bullets and node evidence. Company figures are as reported in the latest filings: Tonbo FY26 restated consolidated and Q2 FY27, Paras FY26 consolidated, BEL FY26, Tempsens FY26 prospectus, Avalon and Cyient DLM FY26. Market-size figures carry different scopes (military EO/IR systems vs all thermal imaging vs night vision including image intensifiers vs handheld cameras only) and are never summed or averaged; where they conflict the range is shown. Detector and optics cost shares of a sight are derived from prospectus input-cost structure and stated as ranges, not measured teardowns. Data labels: [REPORTED-T1] regulatory/exchange/official, [REPORTED-T2] established media and research houses, [REPORTED-T3] market research and company-commissioned studies, [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [UNAVAILABLE], [CONFLICTING DATA]. Coverage is 9 of 9 categories. Company mapping universe: NSE/BSE only, all exposures including minor conglomerate segments; foreign detector makers and unlisted Indian players (Tata Advanced Systems, MKU, RRP S4E, Prama, DELOPT) are noted as context and excluded from the mapped universe. No parent/child lineage applies and no cross-link was requested, so derived_from, drill_downs and related are all empty.",
   "derived_from": null,
   "drill_downs": [],
-  "related": []
+  "related": [],
+  "updated": "2026-12-19",
+  "changes": [
+    {
+      "date": "2026-12-19",
+      "note": "Backfilled valueCapture — the entry had no node-level value-capture score. Seven segments scored (detector/FPA, sights, IR optics, payload, EMS, industrial thermography, calibration) on the evidence already carried in the entry; roic and cash_conversion left null where no node-level capital or working-capital figure exists. Attached each existing valuePool to its node id so the money map can size the segment; pool shares and names unchanged, total 100%. Evidence: Tonbo FY26 restated and Q2FY27, Paras FY26 segment note, BEL annual report FY26, Tempsens prospectus August 2026."
+    }
+  ]
 }

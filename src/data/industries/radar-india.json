@@ -1006,46 +1006,186 @@
   ],
   "valuePools": [
     {
-      "name": "System integration & programme margin",
-      "share": 30,
-      "note": "BEL's integration and programme-management margin across ground, naval and weather radar. Stays in India, but it is a cost-plus, single-customer margin regulated by MoD negotiation rather than a monopoly rent — EBITDA 27.4% in H1FY27. Share is an analytical estimate of operating profit, [DERIVED].",
-      "leaks": false
+      "name": "Air-defence & ground surveillance programme margin",
+      "node": "air-defence",
+      "share": 18,
+      "leaks": false,
+      "note": "Split out of the former 30% system-integration pool: Ashwini, Arudhra, Atulya, Rajendra, Swathi and the QRSAM set are the ground-radar integration margin BEL books. Stays in India, but it is a cost-plus, single-customer margin regulated by MoD negotiation rather than a monopoly rent — EBITDA 27.4% in H1FY27. [DERIVED]."
+    },
+    {
+      "name": "Naval, weather & aviation system integration",
+      "share": 12,
+      "leaks": false,
+      "note": "The remainder of the former 30% system-integration pool: naval and coastal, Doppler weather radar and airport surveillance integration. BEL-dominant, with Thales, Terma, Saab and Indra still on some platforms, and Mission Mausam plus the 47 operational DWRs setting the cadence. No single scored segment owns it, so it carries no node id. [DERIVED]."
     },
     {
       "name": "RF front-end devices (MMIC, RFIC, filters)",
+      "node": "mmic",
       "share": 22,
-      "note": "The largest leak: 75% of GaN MMICs, 85% of RFIC transceivers and 90% of BAW/SAW filters are imported, and devices carry the highest margin per gram in the whole chain. Accrues to Qorvo, MACOM, Analog Devices, UMS, WIN and Japanese filter makers. [DERIVED] from Techadyant's FY26 import matrix and typical RF content shares.",
-      "leaks": true
+      "leaks": true,
+      "note": "The largest leak: 75% of GaN MMICs, 85% of RFIC transceivers and 90% of BAW/SAW filters are imported, and devices carry the highest margin per gram in the whole chain. Accrues to Qorvo, MACOM, Analog Devices, UMS, WIN and Japanese filter makers. [DERIVED] from Techadyant's FY26 import matrix and typical RF content shares."
     },
     {
-      "name": "Subsystem design & build (private tier)",
-      "share": 15,
-      "note": "Astra, Data Patterns, Centum and Apollo: antenna array units, receiver-exciters, processing boards. Astra's 28.0% FY26 EBITDA margin at Rs 1,156 crore revenue shows this is the best-earning Indian layer, and the Uttam AAAU order gives it five years of visibility. [REPORTED-T1] for margins; share [DERIVED].",
-      "leaks": false
+      "name": "T/R module & array build",
+      "node": "tr-modules",
+      "share": 7,
+      "leaks": false,
+      "note": "Split out of the former 15% subsystem pool: the assembly, test and packaging of T/R modules and AAAUs by BEL and Astra, where only 45% of module content is imported. Astra's Rs 2,205 crore Uttam AAAU order and its 28.0% FY26 EBITDA on Rs 1,156 crore revenue show this is the best-earning Indian layer. [REPORTED-T1] for margins; share [DERIVED]."
+    },
+    {
+      "name": "Antenna aperture & feed networks",
+      "node": "antenna-aperture",
+      "share": 5,
+      "leaks": false,
+      "note": "Also split from the former 15% subsystem pool: slotted-waveguide and printed planar arrays, corporate feed networks and mechanical alignment, assembled in India from imported ferrites and substrates at 15-25% domestic value addition. [DERIVED]."
+    },
+    {
+      "name": "Receiver-exciters & processing boards",
+      "share": 3,
+      "leaks": false,
+      "note": "The last slice of the former 15% subsystem pool: receiver-exciters and signal-processing boards built to print by Data Patterns, Centum and Apollo Micro Systems. Design-led rather than device-led, so it earns a board-margin, not a device-margin. [DERIVED]."
     },
     {
       "name": "Aftermarket, spares & mid-life upgrade",
+      "node": "aftermarket",
       "share": 10,
-      "note": "A 15-25 year installed base generates AMC, spares, obsolescence management and upgrade revenue; Astra's consolidated order book already carries about Rs 231 crore of service orders and BEL reports spares and services as recurring lines. Under-modelled because the market is sized on new-build awards. [DERIVED].",
-      "leaks": false
+      "leaks": false,
+      "note": "A 15-25 year installed base generates AMC, spares, obsolescence management and upgrade revenue; Astra's consolidated order book already carries about Rs 231 crore of service orders and BEL reports spares and services as recurring lines. Under-modelled because the market is sized on new-build awards. [DERIVED]."
     },
     {
       "name": "Test, calibration & qualification services",
+      "node": "test-qual",
       "share": 8,
-      "note": "Range time, EMC, environmental qualification and calibration — a toll booth on every programme, currently owned by BEL, SAMEER, ECIL and DRDO. Partly leaks because the instruments are 100% imported; the service margin itself stays. [DERIVED].",
-      "leaks": false
+      "leaks": false,
+      "note": "Range time, EMC, environmental qualification and calibration — a toll booth on every programme, currently owned by BEL, SAMEER, ECIL and DRDO. Partly leaks because the instruments are 100% imported; the service margin itself stays. [DERIVED]."
     },
     {
       "name": "Software, trackers & mission algorithms",
+      "node": "radar-software",
       "share": 7,
-      "note": "Beam scheduling, clutter rejection, track fusion, classification and increasingly ML-based target recognition — developed in India, exported inside systems, and the cheapest way to extend a radar's life. Sits inside system and subsystem margins rather than as a separate line, so this share is [INFERENCE].",
-      "leaks": false
+      "leaks": false,
+      "note": "Beam scheduling, clutter rejection, track fusion, classification and increasingly ML-based target recognition — developed in India, exported inside systems, and the cheapest way to extend a radar's life. Sits inside system and subsystem margins rather than as a separate line, so this share is [INFERENCE]."
     },
     {
       "name": "Civil & automotive radar (largely imported)",
+      "node": "automotive",
       "share": 8,
-      "note": "Airport surveillance and secondary radar, automotive 77 GHz sensors and perception stacks. AAI surveillance radars have historically been foreign-sourced and ADAS sensors are imported almost entirely, so this pool leaks today — and is the only pool a private Indian entrant can win without a DRDO design authority. [DERIVED].",
-      "leaks": true
+      "leaks": true,
+      "note": "Airport surveillance and secondary radar, automotive 77 GHz sensors and perception stacks. AAI surveillance radars have historically been foreign-sourced and ADAS sensors are imported almost entirely, so this pool leaks today — and is the only pool a private Indian entrant can win without a DRDO design authority. [DERIVED]."
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "air-defence",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 2,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "The largest Indian-held pool at 18% of industry operating profit after the split [DERIVED], and BEL's H1FY27 EBITDA of 27.4% [REPORTED-T1] shows it is real. pricing_power 2, not 5, because it is a cost-plus, single-customer margin set by MoD negotiation rather than a monopoly rent — one system house, one buyer, no price discovery. barriers 5 and switching 5: DRDO/LRDE design authority, CEMILAC clearance and DGAQA acceptance mean nobody else can take a programme once it is awarded, and QRSAM's seven-to-eight-month slip awaiting CCS approval is what a one-buyer cadence looks like. roic and cash_conversion left null — the entry discloses no node-level capital employed or working-capital figure, and BEL does not break radar out as a revenue line."
+    },
+    {
+      "node": "tr-modules",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "7% of industry operating profit on the split [DERIVED]. The most realistic localisation node precisely because it is the least protected: 45% of module content is imported, the lowest share in the RF chain [REPORTED-T3], so assembly value is the part India already holds. pricing_power 3 — BEL and Astra both assemble and build to DRDO designs, so margin is negotiated, not set; barriers 3 for the same reason. bottleneck 4 and pool_growth 4: 980+ T/R modules in Uttam and Astra's Rs 2,205 crore AAAU order give five years of visibility [REPORTED-T1]. roic and cash_conversion null — no segment capital or working-capital disclosure exists for either assembler."
+    },
+    {
+      "node": "antenna-aperture",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "5% of industry operating profit on the split [DERIVED]. Assembled in India by BEL, Astra and ECIL but 70-80% of phase shifters are imported at 15-25% domestic value addition [REPORTED-T3], so the margin on the Indian side is assembly and alignment, not the radiating element. bottleneck 4 — ferrite phase shifters and circulators are the constrained input, with DRDO's SSPL only at the rotary-field C-band development stage. barriers 3: the capital is modest and the qualification is programme-specific rather than capability-specific. roic and cash_conversion null — nothing in the entry discloses capital employed for an aperture line."
+    },
+    {
+      "node": "mmic",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 5,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 5
+      },
+      "basis": "22% of industry operating profit and the single largest leak [DERIVED]: GaN MMICs about 75% and RFIC transceivers about 85% imported [REPORTED-T3], accruing to a four-to-five vendor oligopoly — Qorvo, MACOM, Analog Devices, UMS, WIN. pricing_power 5 because export-licensed devices in a four-firm oligopoly are priced to value, not to cost; switching 5 because a device designed into an AESA is requalified over years, not re-sourced over quarters. barriers 5 and bottleneck 5: India's own capacity is GAETEC at 0.7/0.5 micron GaAs, SSPL at 4-inch SiC and one iDEX-supported private GaN firm — no commercial-volume compound-semiconductor foundry for radar MMICs. roic and cash_conversion null — the entry carries no fab-level return or cash figure, and the incumbents do not disclose radar-device segments. The score describes the position, not an Indian incumbent's address. pool_growth 4 rather than 5: the device pool grows with global AESA demand, but Indian capture of it is gated by programme awards and by the absence of a commercial foundry."
+    },
+    {
+      "node": "aftermarket",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "10% of industry operating profit [DERIVED] over a 15-25 year installed life. pricing_power 4 and switching 5 because the pool is captive to the original system house — obsolescence management on a 2005 FPGA and re-baselining software are things only the designer can do, which is exactly why it is durable. cash_conversion 4 [INFERENCE]: Astra already carries about Rs 231 crore of service orders inside a Rs 2,610 crore book and BEL reports spares and services as recurring lines [REPORTED-T1], and AMC revenue recurs on a fixed calendar rather than on award timing. bottleneck 2 — nothing here constrains the industry. roic null — no service-segment capital is disclosed."
+    },
+    {
+      "node": "test-qual",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "8% of industry operating profit [DERIVED] and a genuine toll booth: a radar that cannot be measured cannot be certified, and range time is scarcer than design engineers. barriers 5 — the accredited list is BEL's three near-field ranges and EMC chamber, SAMEER's 2-110 GHz compact range, ECIL's 1-40 GHz CATF, CSIR-NAL and DRDO ranges [REPORTED-T1], and no new entrant can assemble that quickly. bottleneck 5 — RF test gear is 100% imported and gates throughput as hard as fabrication does. pricing_power 4, not 5, because the buyers are the same state that owns most of the facilities. roic and cash_conversion null — facility-level economics are not disclosed by any operator."
+    },
+    {
+      "node": "radar-software",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 3,
+        "roic": null,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 3,
+        "cash_conversion": null,
+        "switching": 3
+      },
+      "basis": "7% of industry operating profit, and that share is [INFERENCE] because the entry records software sitting inside system and subsystem margins rather than as a separate line. Developed in India with low import dependence — the dependency is toolchains, not code. pricing_power 3 and barriers 3: it is captive to the system houses, so the value is captured by whoever owns the programme rather than priced separately; a small number of specialist firms compete on design. bottleneck 2 — the constraint in this industry is devices and ranges, not algorithms. roic and cash_conversion null — no separable financials exist."
+    },
+    {
+      "node": "automotive",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": null,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": null,
+        "switching": 4
+      },
+      "basis": "8% of industry operating profit [DERIVED], effectively all of it leaked today: no Indian listed manufacturer of automotive radar sensors at scale, ACMA classes radar and 4D imaging as high-import areas [REPORTED-T2]. pricing_power 4 and switching 4 describe the position a global Tier-1 holds — Bosch, Continental, Denso, Valeo and Aptiv price to value and a sensor designed into a platform is not re-sourced mid-cycle. pool_growth 5 is the standout: the April 2026 ADAS mandate for large passenger vehicles and goods carriers, with 77-81 GHz delicensed on 25 November 2025 [REPORTED-T1], pulls volume regardless of who supplies it. bottleneck 3 — this node does not gate the radar industry; it is a separate demand pool. roic and cash_conversion null — no Indian participant to measure."
     }
   ],
   "scores": {
@@ -1073,5 +1213,12 @@
   "scoreAsOf": "2026-12-05",
   "footnote": "Scope: India-delivered radar systems and their supply chain — defence air-defence, airborne AESA, naval and coastal, weather and civil aviation, counter-UAS, spaceborne SAR and the emerging automotive radar layer — with the component, material and test base that serves them. Method: breadth-first Phase 1 at 5 December 2026. Industry-level figures come from government releases, exchange filings and industry research, not from summing listed-company revenues. Where market sizes conflict they are shown side by side with their scopes rather than reconciled. The nine-category scores are industry-level judgements and do not imply a view on any company's shares. Coverage of the scorecard is 9 of 9 categories. Live facts to re-check before acting: QRSAM's CCS approval and award value; BEL's FY27 order inflow against its Rs 55,000 crore guidance; whether the 77-81 GHz automotive rules are finalised in the gazette beyond the 25 November 2025 draft; Mission Mausam radar awards; and the Uttam L1/L2 vendor split.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "updated": "2026-12-19",
+  "changes": [
+    {
+      "date": "2026-12-19",
+      "note": "Backfilled valueCapture — the entry had no node-level value-capture score. Eight segments scored (air-defence, T/R modules, antenna aperture, MMIC, aftermarket, test-qual, radar software, automotive) on the evidence already carried in the entry; roic and cash_conversion left null where no node-level capital or working-capital figure exists. Split three valuePools into per-segment pools so each scored segment can be sized on the money map: system integration 30% into air-defence 18% and naval/weather/aviation 12%; subsystem design and build 15% into T/R modules 7%, antenna aperture 5% and receiver-exciters/processing 3%. Total unchanged at 100%. Evidence: Astra audited results 26 May 2026, BEL Q2FY27 call 6 Nov 2026, Techadyant FY26 import matrix."
+    }
+  ]
 }
