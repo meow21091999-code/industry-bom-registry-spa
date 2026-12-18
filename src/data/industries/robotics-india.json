@@ -1,0 +1,1204 @@
+{
+  "slug": "robotics-india",
+  "title": "Robotics",
+  "sector": "Capital goods & machine tools",
+  "scope": "INDIA — NSE / BSE listed",
+  "analysis_date": "2026-12-18",
+  "universe": "INDIA — NSE / BSE listed companies; players outside that universe shown as context only",
+  "interest": "Investment research — company mapping, all exposures including minor conglomerate segments",
+  "depth": "Phase 1 breadth-first — whole robotics industry (industrial arms and cobots, AMR/AGV and warehouse automation, service and humanoid) mapped as one system",
+  "summary": "India is the world's sixth-largest installer of industrial robots — 9,120 units in 2024, a stock of 52,570 — on a robot density of roughly 27 per 10,000 factory workers against a world average of 132. It is an integrator of imported machines rather than a maker of them: robotic-grade strain-wave gears are effectively 100% imported, industrial servo motors are 60.75% import-intensive, and there is no listed Indian robot OEM, reducer maker, encoder maker or controller maker. The listed exposure is therefore supplier-adjacent — bearings, gears, EMS, engineering services — plus one small integrator, and the country's only true robotics business inside a listed company was sold out of it on 1 March 2026.",
+  "metrics": [
+    {
+      "val": "9,120",
+      "label": "INDIA ROBOT INSTALLATIONS · 2024",
+      "sub": "units · +7.2% year on year · sixth-largest installer worldwide · IFR",
+      "tone": "gold",
+      "bullets": [
+        "IFR World Robotics 2025 (25 September 2025) records 9,123 industrial robots installed in India in 2024, up 7.2% on 8,510 in 2023 — a second consecutive record. Label: [REPORTED-T1], [STRUCTURAL-CYCLICAL].",
+        "Automotive took 4,070 units (45% share), with component suppliers installing 2,100 (+40%) and car makers 1,980 (-3%). Plastic and chemical products followed at 600 (+33%) and metal at 420 (+30%). Label: [REPORTED-T1].",
+        "Scope boundary: industrial robots only, as reported by robot suppliers to IFR. It excludes AMRs, service robots, drones and system-integration value — so it is a unit count, not the market size."
+      ]
+    },
+    {
+      "val": "USD 1.98 bn",
+      "label": "INDIA ROBOTICS MARKET · 2025",
+      "sub": "all robotics, hardware + software + services · IMARC via secondary citation",
+      "tone": "default",
+      "bullets": [
+        "IMARC puts India's total robotics market at USD 1.98 bn in 2025, rising to USD 7.38 bn by 2034, a 15.74% CAGR for 2026-2034. Label: [REPORTED-T3] — the figure reaches this analysis through a secondary blog citation, not the primary report.",
+        "Horizons: 5-year value CAGR (nominal) 15.7% [CALCULATED] from the USD 1.98 bn 2025 base to USD 7.38 bn 2034; 3-year and last-year value growth [UNAVAILABLE] — no year-by-year value series was obtained. Volume growth for the same industry is +7.2% last year and 21.1% over three years [CALCULATED].",
+        "Scope conflict: Next Move Strategy Consulting puts India industrial robotics alone at USD 1.71 bn for 2025 (12.2% CAGR to USD 5.41 bn in 2035) and Grand View Research at USD 4,862.1 m for the same year. Label: [CONFLICTING DATA]. The spread is definitional — hardware only versus hardware plus software plus integration — so the figures are listed side by side and never added or averaged."
+      ]
+    },
+    {
+      "val": "~27",
+      "label": "ROBOTS PER 10,000 FACTORY WORKERS · 2024 ESTIMATE",
+      "sub": "world average 132 · India is not in IFR's headline density table",
+      "tone": "default",
+      "bullets": [
+        "IFR does not publish India in its headline robot-density ranking. The ~27 figure is built from IFR's 52,570 operational stock divided by the Annual Survey of Industries count of 1.96 crore people engaged in registered factories in 2023-24. Label: [CALCULATED] on IFR and ASI inputs, via a third-party reconstruction.",
+        "Against IFR's 2024 world average of 132, Korea at 1,220, Germany at 449 and China at 166, the headroom is the entire investment case. Against total manufacturing employment including the informal sector the number falls into single digits. Label: [DERIVED].",
+        "Scope boundary: the comparison is fair only against IFR's formal-employment basis. Indian car plants were already at 148 robots per 10,000 workers in 2021 — the shortfall sits in their tier-1 and tier-2 suppliers."
+      ]
+    },
+    {
+      "val": "37.9%",
+      "label": "CHINA SHARE OF ROBOT IMPORTS · SEP 2025 – AUG 2026",
+      "sub": "of USD 247.6 m under HS 847950 · Japan 29.5% · Korea 10.1%",
+      "tone": "high",
+      "bullets": [
+        "India imported USD 247.61 m of industrial robots (HS 847950) in the twelve months to August 2026, up 13.74% year on year. China supplied USD 93.57 m (37.87%), Japan USD 73.00 m (29.54%) and Korea USD 25.03 m (10.13%). Label: [REPORTED-T2] on UN Comtrade and national customs data, [CYCLICAL].",
+        "China's share is up 18.22 percentage points since 2020 while Korea's fell 8.40 points — the mix is shifting towards lower-priced Chinese arms, which is a margin story for Indian integrators as much as a supply-risk story.",
+        "Duty structure: 7.5% basic customs duty on HS 847950 plus 18% IGST; semiconductor wafer-handling robots can be duty-free under Notification 45/2025-Customs conditions. Label: [REPORTED-T2]."
+      ]
+    },
+    {
+      "val": "~100%",
+      "label": "PRECISION STRAIN-WAVE GEARS IMPORTED",
+      "sub": "no verified domestic robotic-grade maker · reducers are ~35% of arm BOM",
+      "tone": "high",
+      "bullets": [
+        "There is no verified domestic manufacturer of robotic-grade strain-wave (harmonic) gears. Procurement runs through distributors and direct import, with 12-24 week lead times and 10-15% duty plus GST and freight. Label: [REPORTED-T3], [STRUCTURAL] — a capability gap, not a capacity gap.",
+        "RV reducers for the heavy base axes are similarly concentrated: Nabtesco is estimated at about 60% of heavy RV reducers, Harmonic Drive Systems leads the smaller wrist units. Label: [REPORTED-T3].",
+        "A harmonic drive gearbox lands in India at Rs 35,000 to Rs 1,20,000 per unit in 2026, with duty and freight a large share of that price. Industrial-grade harmonic and cycloidal gearboxes are made domestically (Mohindra Engineers, Mukund Trans-Gears, Cyclo Transmissions, Sumi-Cyclo assembly in Pune) — the precision tier is the gap."
+      ]
+    },
+    {
+      "val": "DRAFT",
+      "label": "NATIONAL ROBOTICS STRATEGY · NO APPROVED OUTLAY",
+      "sub": "draft since September 2023 · MeitY · no mission budget as of late 2026",
+      "tone": "high",
+      "bullets": [
+        "MeitY's Draft National Strategy on Robotics was released for public consultation in September 2023 and proposes a National Robotics Mission, a Robotics Innovation Unit under IndiaAI, manufacturing zones, local-content purchase preference and a tariff roadmap. As of October 2026 it had not been finalised or given a budget. Label: [REPORTED-T3], [LIVE].",
+        "The adjacent money is real and approved: IndiaAI Mission Rs 10,371.92 crore, NM-ICPS Rs 3,660 crore (25 technology innovation hubs, including ARTPARK at IISc and the cobotics hub at IIT Delhi), and a Rs 1,00,000 crore RDI corpus approved in 2025. Label: [REPORTED-T1] via the Principal Scientific Adviser's office.",
+        "Why it matters to an investor: no robotics-specific PLI exists, so demand and localisation are being driven by adjacent schemes (electronics PLI, auto PLI, SAMARTH Udyog Bharat 4.0) rather than by a robotics mission with a cheque book."
+      ]
+    }
+  ],
+  "digest": [
+    {
+      "h": "Snapshot",
+      "text": "India is the world's sixth-largest installer of industrial robots — 9,120 units in 2024, a stock of 52,570, density around 27 per 10,000 factory workers against a world average of 132. It is an assembler and integrator of imported machines, not yet a maker: robotic-grade strain-wave gears are effectively 100% imported, servo motors are 60.75% import-intensive, and no listed Indian company builds a robot, a reducer, an encoder or a robot controller. The only genuine robotics business inside a listed Indian company — ABB India's — was sold to ABB Robotics India on 1 March 2026."
+    },
+    {
+      "h": "Bottlenecks",
+      "bullets": [
+        "Precision reducers — roughly 35% of arm bill-of-materials cost, effectively 100% imported at robotic grade, Nabtesco about 60% of heavy RV and Harmonic Drive leading strain-wave. Resilience class: YEARS, because a new reducer must be designed into a customer's arm and re-validated.",
+        "Servo motors, drives and encoders — industrial servo motors are 60.75% import-intensive and China supplies 56.5% of India's electric-motor imports. Resilience class: MONTHS to YEARS.",
+        "Controller firmware and robot software — no Indian robot controller OEM exists, so the intelligence layer arrives with the imported machine and earns nothing locally.",
+        "Gear-grinding and gear-metrology machine tools plus calibration infrastructure — the deepest hidden import; Jyoti CNC and LMW can cut robot parts, but not to flexspline tolerance.",
+        "Demand scale — 9,120 units a year cannot fill a reducer plant. China installed 354,000 industrial robots in 2025, 59% of the world total."
+      ]
+    },
+    {
+      "h": "Value pools",
+      "bullets": [
+        "System integration and cell engineering is the largest Indian-held pool at an estimated 26% of industry operating profit — but it is a project business: Affordable Robotic & Automation earned a 14.19% EBITDA margin in FY26 on revenue that fell 27.6%.",
+        "Imported OEM hardware margin (~22%) and OEM service and spares (~18%) are the richest pools and both leak — the first to Japan, China and Europe, the second to unlisted foreign service arms such as Fanuc India and ABB Robotics India.",
+        "The component pools — reducers ~10%, servo systems ~9%, controllers and robot software ~7% — leak almost entirely today and are the real localisation prize; they are the only pools where an Indian plant could earn OEM-grade margins.",
+        "AMR and warehouse robotics (~5%) is small but genuinely Indian-owned: Addverb, Ati Motors, Unbox, Falcon Autotech and ARAPL's Humro platform design and build here.",
+        "End-effectors and tooling (~3%) is fragmented and largely imported — the cheapest entry point for an existing Indian machining firm.",
+        "All shares are analytical estimates of operating profit [DERIVED] from BOM cost shares and reported margins, not reported profit pools."
+      ]
+    },
+    {
+      "h": "Market & growth",
+      "bullets": [
+        "Value: USD 1.98 bn in 2025 to USD 7.38 bn in 2034, a 15.74% CAGR — IMARC, cited second-hand, [REPORTED-T3], nominal value, all robotics.",
+        "Volume: 9,120 units in 2024, +7.2% last year [REPORTED-T1]; 21.1% three-year CAGR from 5,142 units in 2021 and 15.7% ten-year CAGR from 2,126 in 2014 [CALCULATED] from IFR World Robotics 2025.",
+        "Scope conflict: Next Move puts India industrial robotics at USD 1.71 bn for 2025 (12.2% CAGR to USD 5.41 bn in 2035) and Grand View at USD 4,862.1 m for 2025 — [CONFLICTING DATA], different definitions, never averaged.",
+        "Price versus physical: value CAGR of 12-16% sits at or below volume CAGR of 13.7-16.3%, so growth is volume-led with flat-to-falling average selling prices as cobots and low-payload arms take share — [DERIVED]."
+      ]
+    },
+    {
+      "h": "Process & equipment",
+      "bullets": [
+        "The binding equipment gap is gear cutting, gear grinding and gear metrology — Kapp Niles, Reishauer, Gleason and Klingelnberg territory. No Indian machine-tool maker offers a production gear grinder for flexspline tolerance.",
+        "What India does have: 5-axis machining and turning (Jyoti CNC, LMW, Macpower), die casting, vacuum heat treatment, lapping, balancing, SMT with AOI and X-ray (Kaynes, Syrma, Cyient DLM), and abrasives (Grindwell Norton, Carborundum Universal).",
+        "What it lacks beyond machines: ISO 7 cleanrooms for encoder and controller build, laser-tracker calibration rigs, ISO 9283 performance test stands, and EMC and functional-safety test houses for IEC 61508 and ISO 13849.",
+        "Consumables are quietly imported too — strain-wave joint grease is a Kyodo Yushi and Nye domain, and there is no Indian maker at that specification."
+      ]
+    },
+    {
+      "h": "Watch items",
+      "bullets": [
+        "The National Strategy on Robotics is still a draft with no approved outlay — [LIVE]; a funded National Robotics Mission is the single biggest demand-side switch available.",
+        "Chinese OEM share of robot imports rose 18.2 points since 2020 to 37.9% — watch whether price competition compresses Indian integrator margins before volumes arrive.",
+        "ISO 10218-1 and -2 were revised; a re-certification wave for new models and cells is a dated compliance cost for integrators.",
+        "Humanoid pilots — Addverb's Elixis-W, Ati Motors' Sherpa Mecha, Muks/Moox Spaceo — are pre-revenue; watch order conversions rather than launches.",
+        "ABB Robotics India now sits outside the listed ABB India; watch whether any Indian listed entity acquires a robot OEM, which would be the first genuine listed pure-play."
+      ]
+    },
+    {
+      "h": "Coverage gaps",
+      "bullets": [
+        "No listed Indian robot OEM, reducer maker, encoder maker, controller maker, gripper maker, safety-component maker or robot test laboratory.",
+        "The two richest pools — imported OEM margin and OEM service — sit in unlisted foreign subsidiaries, so they are uninvestable within NSE/BSE.",
+        "The domestic AMR and humanoid leaders (Addverb, Ati Motors, GreyOrange, Unbox, Falcon Autotech, Muks/Moox, Perceptyne, ASIMOV) are all private."
+      ]
+    }
+  ],
+  "diagram": "graph LR\n  R[\"ROBOTICS · INDIA\"]:::root\n  R --> S1[\"Manipulator structure<br/>castings · links · joints\"]\n  R --> S2[\"Precision reducers<br/>RV + strain-wave\"]:::hi\n  R --> S3[\"Servo motors<br/>+ drives\"]:::hi\n  R --> S4[\"Motion controller<br/>+ robot software\"]:::hi\n  R --> S5[\"Encoders & perception<br/>vision · LiDAR · F/T\"]:::hi\n  R --> S6[\"End-effectors<br/>grippers · torches\"]\n  R --> S7[\"Integration &<br/>cell engineering\"]:::hi\n  R --> S8[\"AMR / AGV &<br/>warehouse robotics\"]\n  R --> S9[\"Humanoid &<br/>dexterous hands\"]\n  R --> S10[\"Safety systems<br/>ISO 10218 · 13849\"]\n  S2 --> M1[\"Clean gear steel<br/>flexspline grade\"]:::hi\n  S2 --> P1[\"Gear cutting, grinding<br/>& metrology\"]:::hi\n  S3 --> M2[\"NdFeB magnets\"]:::hi\n  S3 --> M3[\"Silicon steel ·<br/>magnet wire · copper\"]\n  S4 --> P2[\"PCB assembly<br/>+ power electronics\"]\n  S5 --> P3[\"Cleanroom assembly<br/>+ calibration rigs\"]\n  S1 --> P4[\"Al die-casting ·<br/>5-axis machining\"]\n  S7 --> U1[\"Auto OEMs &<br/>tier-1 (45% of installs)\"]\n  S7 --> U2[\"Electronics · FMCG ·<br/>pharma · metals\"]\n  S8 --> U3[\"Warehousing &<br/>3PL\"]\n  S2 -.->|100% imported| G1[\"Japan · China\"]:::gap\n  S3 -.->|61% import intensity| G1\n  S4 -.->|no Indian OEM| G2[\"Japan · Germany\"]:::gap\n  S5 -.->|no Indian maker| G2\n  classDef hi fill:#1f3a5f,stroke:#0b1c2c,color:#fff\n  classDef gap fill:#4a1d1d,stroke:#2a0d0d,color:#fff\n  classDef root fill:#0b1c2c,stroke:#0b1c2c,color:#fff",
+  "ladder": [
+    {
+      "tier": "Tier 4 — Mining & refining",
+      "body": "**Iron ore, bauxite, copper, rare earths (Nd, Pr, Dy, Tb), cobalt and nickel, fluorspar, crude oil.** India mines iron ore and bauxite and refines copper; rare-earth separation is nascent (see the rare-earth-separation entry) and magnet metal is imported.",
+      "suppliers": "NMDC, Vedanta, Hindalco, Hindustan Copper — none of it robot-specific."
+    },
+    {
+      "tier": "Tier 3 — Materials",
+      "body": "**Alloy and bearing steel, aluminium billet, NdFeB magnets, silicon steel, magnet wire, PCB laminate, engineering plastics, Li-ion cells.** The weakest link is precision clean steel for flexsplines and bearing races — no Indian maker is verified at robotic grade.",
+      "suppliers": "JSW Steel, Kalyani Steels, Hindalco, Sona Comstar (magnets), imported NdFeB and electrical steel."
+    },
+    {
+      "tier": "Tier 2 — Components",
+      "body": "**Reducers, servo motors, drives, encoders, controller boards, precision bearings, grippers, LiDAR, dress-pack cables, castings.** Robotic-grade strain-wave gears are effectively 100% imported; industrial servo motors are 60.75% import-intensive; gears and gearboxes drew USD 764 m of imports in 2025 with China at 64%.",
+      "suppliers": "Nabtesco, Harmonic Drive, Yaskawa, Panasonic, Heidenhain, Fanuc — against Indian adjacency from Schaeffler, SKF, Timken, Bonfiglioli, Sona Comstar."
+    },
+    {
+      "tier": "Tier 1 — Robot OEMs",
+      "body": "**The arm itself.** Fanuc, Yaskawa, ABB, KUKA, Universal Robots, Doosan and now Estun, Inovance and Siasun out of China. No listed Indian OEM exists, and ABB India exited the business on 1 March 2026.",
+      "suppliers": "Imported machines, sold through Indian sales arms and integrators."
+    },
+    {
+      "tier": "System integrators & cell builders",
+      "body": "**Fixtures, conveyors, welding cells, safety fencing, programming, commissioning and warranty.** The largest Indian-held value pool and the layer where domestic capability actually exists — but a project business with 12-16% EBITDA at best.",
+      "suppliers": "Affordable Robotic & Automation, ASIMOV Robotics, Precision Automation & Robotics India, Epoch Elder, plus the project arms of ABB and Siemens."
+    },
+    {
+      "tier": "End users",
+      "body": "**Automotive 45% of 2024 installations, then plastic and chemical products, metal, electronics, FMCG, pharma and warehousing.** Demand is concentrated: component suppliers installed 2,100 units in 2024, up 40%, and car makers 1,980, down 3%.",
+      "suppliers": "Maruti Suzuki, Hyundai, Tata Motors, M&M, tier-1 component makers, Dixon and the electronics PLI base, Flipkart and Amazon fulfilment."
+    },
+    {
+      "tier": "Aftermarket & lifecycle",
+      "body": "**Spares, service contracts, retrofit, refurbishment and robots-as-a-service.** High-margin and growing with the 52,570-unit installed base — and held almost entirely by unlisted OEM service arms, not by listed Indian companies.",
+      "suppliers": "Fanuc India, ABB Robotics India, Yaskawa India, KUKA India; Ati Motors and ARAPL offer leasing on the AMR side."
+    }
+  ],
+  "nodes": [
+    {
+      "id": "robot-oem",
+      "name": "Robot OEM — manipulator body, assembly & commissioning",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Designs and assembles the arm: castings and links, six joints, dress-pack, controller integration, payload and repeatability specification, warranty. In India this layer is import-and-integrate — the global majors plus Chinese entrants supply the machine, and local firms add application engineering and service.",
+      "importDep": "High — the overwhelming majority of units sold in India arrive as complete imported machines; domestic value is limited to assembly, fixtures, programming and service",
+      "concentration": "Global oligopoly — Fanuc, Yaskawa, ABB and KUKA, with Chinese entrants taking 37.9% of India's robot import value by 2025-26",
+      "companies": []
+    },
+    {
+      "id": "structure",
+      "name": "Manipulator structure — castings, links, joints, harness routing",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Aluminium and iron castings, machined links, joint housings, wrists and mounting flanges that carry payload and stiffness. Roughly 10-28% of arm cost, and the most machinable part of the robot for an Indian supplier.",
+      "importDep": "Medium — castings and machining are available domestically at industrial grade; robotic-grade thin-wall aluminium castings with dimensional stability are imported with the OEM",
+      "concentration": "Fragmented globally; no Indian supplier discloses robot-specific casting revenue",
+      "companies": []
+    },
+    {
+      "id": "reducers",
+      "name": "Precision reducers — RV and strain-wave (harmonic)",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Converts a fast, low-torque servo output into slow, high-torque, zero-backlash joint motion. Six reducers per six-axis arm; roughly 35% of bill-of-materials cost and the single highest technology barrier in the machine.",
+      "importDep": "Very high — effectively 100% of robotic-grade strain-wave gears imported, 12-24 week lead times, 10-15% duty plus freight; industrial-grade harmonic and cycloidal units are made domestically but not to robot tolerance",
+      "concentration": "Global oligopoly — Nabtesco about 60% of heavy RV reducers, Harmonic Drive Systems leading strain-wave; Chinese supply rising fast",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "supplier",
+          "metrics": "Robotics & Physical AI vertical order book of about Rs 8 bn as of July 2026, including Rs 6 bn of new orders across gearbox, motor, sensor and actuator subsystems; gearbox MoU with Neura Robotics and an AMR platform prototype shown at CES 2026",
+          "evidence": "Sona BLW Precision Forgings investor presentation filed with NSE, 23 July 2026, and March 2026 presentation; [REPORTED-T1]. The vertical is early-stage and immaterial to consolidated revenue today — [INFERENCE]."
+        },
+        {
+          "name": "Bonfiglioli Transmissions",
+          "ticker": "NSE: BONFIG / BSE: 544996",
+          "exposure": "supplier",
+          "metrics": "Precision drive solutions for robotics and industrial automation across a 11,800+ SKU gearbox range, plus servo motors 0.85-60 Nm and VFDs; three Indian plants, about 70% of materials sourced locally in CY2025",
+          "evidence": "Bonfiglioli RHP (February 2026) and Q3CY26 investor presentation; listed 23 October 2026 at Rs 586, market capitalisation Rs 14,374 crore on 17 December 2026. Product range is planetary, helical and bevel precision drives — not strain-wave — so it is an adjacency, not a substitute. [REPORTED-T1]"
+        }
+      ]
+    },
+    {
+      "id": "servo-motor",
+      "name": "Servo motors — joint actuation",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Six servo motors per arm convert electrical power into joint motion; roughly 20-30% of arm cost. Requires NdFeB magnets, silicon steel laminations, precision winding, low-cogging rotor design and thermal management in a package a few centimetres across.",
+      "importDep": "High — industrial servo motors carry a 60.75% import-dependency index with Japan the lead source; India's overall electric-motor imports were USD 1.73 bn in 2025 with China at 56.5%",
+      "concentration": "Oligopoly — Yaskawa, Panasonic, Mitsubishi, Siemens, Bosch Rexroth, with Inovance and Estun rising",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "supplier",
+          "metrics": "Motors are a core business (starter and traction motors); robotics vertical covers motors and integrated drive units, with an order for an advanced robotics subsystem booked in 2026",
+          "evidence": "Sona Comstar investor presentations, March and July 2026 (NSE filings); [REPORTED-T1]. Robot-grade servo capability is a development claim, not a shipped volume — [INFERENCE]."
+        },
+        {
+          "name": "Bonfiglioli Transmissions",
+          "ticker": "NSE: BONFIG / BSE: 544996",
+          "exposure": "supplier",
+          "metrics": "Servo motors from 0.85 to 60 Nm and servo drives, sold into packaging, metal processing and material handling automation",
+          "evidence": "Bonfiglioli RHP, February 2026, product table; [REPORTED-T1]"
+        }
+      ]
+    },
+    {
+      "id": "servo-drive",
+      "name": "Servo drives & power stage",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Turns controller commands into motor current: IGBT or SiC power stage, gate drivers, current sensing, encoder interface and safety torque-off. Roughly 10% of robot value on Interact Analysis estimates.",
+      "importDep": "High — power semiconductors and drive firmware are imported; Indian assembly of drives exists but at industrial, not robot-grade, servo bandwidth",
+      "concentration": "Oligopoly — Siemens, Bosch Rexroth, Yaskawa, Delta, Inovance; Indian presence is assembly and distribution",
+      "companies": [
+        {
+          "name": "Bonfiglioli Transmissions",
+          "ticker": "NSE: BONFIG / BSE: 544996",
+          "exposure": "supplier",
+          "metrics": "Variable frequency drives and servo drives in the Industry & Automation segment; segment revenue is diversified with no single industry above 10%",
+          "evidence": "Bonfiglioli Q3CY26 investor presentation; [REPORTED-T1]"
+        }
+      ]
+    },
+    {
+      "id": "controller",
+      "name": "Motion controller & control cabinet",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Plans trajectories, closes the position loop, enforces safety limits and exposes the programming interface. About 15-25% of arm cost in hardware, but it is where the OEM's kinematics and process know-how live — the part that cannot be copied by buying components.",
+      "importDep": "Very high — no Indian robot controller OEM exists; PLC, motion-control cards and CNC controls sold in India are foreign platforms",
+      "concentration": "Oligopoly — each robot OEM builds its own vertical stack (Fanuc, Yaskawa, ABB, KUKA); independent platforms from Beckhoff and Siemens serve machine builders",
+      "companies": [
+        {
+          "name": "ABB India",
+          "ticker": "NSE/BSE: ABB",
+          "exposure": "supplier",
+          "metrics": "Exited robot OEM revenue: robotics business transferred to ABB Robotics India on a slump sale for Rs 1,568.20 crore effective 1 March 2026 (EV/revenue 3.53x, EV/EBITDA 25.87x on 2024), after ABB Group's global robotics divestment to SoftBank. Robotics was about 6% of ABB India revenue and 3% of EBITDA at 9M FY25. Remaining robotics-adjacent revenue is drives, PLCs and electrification sold into robot cells.",
+          "evidence": "ABB India Regulation 30 disclosure, 2 March 2026, and analyst call presentation, 5 February 2026 (NSE filings); FY26 results note recording Rs 1,658.48 crore profit on sale as a discontinued operation. [REPORTED-T1]"
+        },
+        {
+          "name": "Siemens Ltd",
+          "ticker": "NSE/BSE: SIEMENS",
+          "exposure": "indirect",
+          "metrics": "Digital Industries supplies PLC, motion control and CNC platforms used in automated cells; no robot controller product is disclosed for India",
+          "evidence": "Siemens India segment disclosures; [INFERENCE] on robotics attribution — the company does not report a robotics line."
+        }
+      ]
+    },
+    {
+      "id": "software",
+      "name": "Robot software, simulation & physical-AI stack",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Offline programming and simulation, motion planning, vision and grasp libraries, fleet management, digital twin, and now the vision-language-action models that drive humanoids and general-purpose arms. Sold with the controller by an OEM, or independently as engineering and platform services.",
+      "importDep": "Medium-high — simulation and programming tools are licensed from foreign vendors (RoboDK, KUKA.Sim, Process Simulate, NVIDIA Isaac); India supplies engineering services and increasingly the AI application layer",
+      "concentration": "Concentrated at the platform level — each OEM's own stack plus NVIDIA Isaac and ROS2; Indian presence is services and application software",
+      "companies": [
+        {
+          "name": "Tata Elxsi",
+          "ticker": "NSE/BSE: TATAELXSI",
+          "exposure": "direct",
+          "metrics": "Design and engineering services with a Robotics and Automation Innovation Lab built with DENSO and AAtek; AI-enabled robotic systems, embedded and autonomy software. Robotics is one of several verticals, not a reported segment.",
+          "evidence": "Company disclosures and Indian emerging-technology classification, 2026; [REPORTED-T3] on the robotics-lab detail, [REPORTED-T1] on the segment being design and engineering services."
+        },
+        {
+          "name": "L&T Technology Services",
+          "ticker": "NSE/BSE: LTTS",
+          "exposure": "direct",
+          "metrics": "Engineering and R&D services across robotics, industrial automation, machine vision, autonomous manufacturing and digital twins — one of the largest Indian engineering benches addressed to robotics",
+          "evidence": "Company disclosures on manufacturing and robotics service lines; robotics revenue is not separately reported — [INFERENCE] on materiality."
+        },
+        {
+          "name": "Cyient",
+          "ticker": "NSE/BSE: CYIENT",
+          "exposure": "indirect",
+          "metrics": "Digital automation, Industry 4.0, autonomous systems and digital-twin engineering services",
+          "evidence": "Cyient FY26 disclosures and third-party emerging-technology classification, 2026; [REPORTED-T3]"
+        }
+      ]
+    },
+    {
+      "id": "encoders",
+      "name": "Encoders & position feedback",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Absolute optical or magnetic encoders, one or two per joint, set positioning accuracy and repeatability. A dual-encoder configuration on cobots and SCARA robots is worth about 1% of robot sales globally on Interact Analysis estimates — small in value, decisive in performance.",
+      "importDep": "Very high — no Indian encoder maker at robot grade; optical encoder production needs cleanroom assembly and optical alignment",
+      "concentration": "Oligopoly — Heidenhain, Renishaw, Tamagawa, Omron, Fanuc (captive)",
+      "companies": []
+    },
+    {
+      "id": "perception",
+      "name": "Machine vision, LiDAR, force/torque sensing",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Cameras, structured-light and ToF depth sensors, 2D/3D LiDAR, force/torque sensors and IMUs that let a robot locate, grasp and avoid. On AMRs this is the largest single cost line after the battery and drive train.",
+      "importDep": "Very high — LiDAR, depth cameras and six-axis force/torque sensors are imported; India contributes algorithms and integration, not sensing hardware",
+      "concentration": "Fragmented at the sensor level but concentrated in practice — SICK, Keyence, Cognex, Hesai, Ouster, ATI",
+      "companies": [
+        {
+          "name": "Tata Elxsi",
+          "ticker": "NSE/BSE: TATAELXSI",
+          "exposure": "indirect",
+          "metrics": "Robotics and Automation Innovation Lab built with DENSO and AAtek; AI-enabled robotic systems, machine vision and embedded engineering services",
+          "evidence": "Company disclosures on the DENSO/AAtek robotics lab, as summarised in Indian market commentary, 2026; [REPORTED-T3] on the robotics attribution, [REPORTED-T1] on the segment being design and engineering services."
+        },
+        {
+          "name": "Cyient",
+          "ticker": "NSE/BSE: CYIENT",
+          "exposure": "indirect",
+          "metrics": "Engineering and digital services across autonomous systems, Industry 4.0 and digital twins; no sensing hardware of its own",
+          "evidence": "Cyient FY26 disclosures and third-party emerging-technology classification, 2026; [REPORTED-T3]"
+        }
+      ]
+    },
+    {
+      "id": "end-effectors",
+      "name": "End-effectors & tooling",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Grippers, vacuum cups, welding torches, dispensing heads, tool changers and fixtures — the part that touches the work and therefore the part a customer specifies. A welding cell's economics are set here, not in the arm.",
+      "importDep": "High — precision grippers, servo tool changers and force-controlled end-effectors are imported; Indian firms build fixtures, torch packages and simple grippers",
+      "concentration": "Fragmented — Schunk, Zimmer, SMC, Destaco globally; Indian supply is fragmented and largely captive to integrators",
+      "companies": []
+    },
+    {
+      "id": "cabling",
+      "name": "Dress-pack cables & connectors",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Continuous-flex power, encoder and Ethernet cables routed through the arm, plus IP67 connectors. The classic hidden failure point: a cable that survives ten million flex cycles is a materials problem, not a copper problem.",
+      "importDep": "Medium — standard industrial cable is made in India at scale; continuous-flex robot dress-pack cable and IP67 circular connectors are imported",
+      "concentration": "Concentrated at the top — Igus, Lapp, Helukabel, Harting, TE",
+      "companies": []
+    },
+    {
+      "id": "safety",
+      "name": "Safety systems & functional safety",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Safety PLCs and relays, light curtains, laser scanners, safe torque-off, speed-and-separation monitoring and the risk assessment that lets a human work beside the machine. Cobot adoption is gated here, not in the mechanics.",
+      "importDep": "Very high — safety-rated components and certified safety controllers are imported; the risk assessment and validation service is local",
+      "concentration": "Oligopoly — SICK, Pilz, Schmersal, Rockwell, Siemens",
+      "companies": []
+    },
+    {
+      "id": "integration",
+      "name": "System integration & cell engineering",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Turns an imported arm into a working cell: process design, fixtures, conveyors, safety fencing, programming, simulation, commissioning and warranty. This is the largest Indian-held value pool and the layer where domestic engineering capability genuinely exists.",
+      "importDep": "Low on engineering, high on the hardware inside the cell — the arm, gripper, safety components and vision are imported, so most of the pass-through cost leaves India",
+      "concentration": "Fragmented — many regional integrators plus the project arms of ABB and Siemens; consolidation is beginning",
+      "companies": [
+        {
+          "name": "Affordable Robotic & Automation",
+          "ticker": "NSE: AFFORDABLE / BSE: 541402",
+          "exposure": "direct",
+          "metrics": "FY26 consolidated revenue Rs 117.67 crore, down 27.6% on a deliberate project-selection shift, with EBITDA margin up to 14.19% and PAT of Rs 6.97 crore; confirmed order book Rs 171 crore at 29 September 2026 (automation Rs 86.5 crore, car parking Rs 84.6 crore). Automation was 68% of FY26 revenue, car parking 26%, warehousing 6%.",
+          "evidence": "ARAPL annual report FY26 and exchange filings, 30 September 2026; BSE scrip page, 2026 — the scrip carries a GSM/trade-to-trade restriction. [REPORTED-T1]. It is the only NSE/BSE company whose main business is robot-based automation, and its market capitalisation is about Rs 272 crore — a micro-cap."
+        }
+      ]
+    },
+    {
+      "id": "amr",
+      "name": "AMR / AGV & warehouse robotics",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Mobile platforms that move bins, pallets and trolleys: chassis, drive units, LiDAR and depth sensing, navigation stack, battery and charging, fleet management. The segment where Indian firms design and build the whole product rather than integrating someone else's arm.",
+      "importDep": "Medium — chassis, motors and battery are increasingly local; LiDAR, compute modules (NVIDIA Jetson) and drive controllers are imported",
+      "concentration": "Fragmented and young — Addverb, Ati Motors, GreyOrange, Unbox, Falcon Autotech, Anscer domestically; Geek+, Hai Robotics, Locus globally",
+      "companies": [
+        {
+          "name": "Affordable Robotic & Automation",
+          "ticker": "NSE: AFFORDABLE / BSE: 541402",
+          "exposure": "indirect",
+          "metrics": "Rs 48 crore strategic investment secured for the Humro autonomous robotics platform, with Rs 36 crore contracted lease order book and a Rs 60 crore outright-sales pipeline; in-house autonomous forklift development started",
+          "evidence": "ARAPL annual report FY26; [REPORTED-T1]. Humro revenue is not yet separately disclosed — [INFERENCE] on materiality."
+        },
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "indirect",
+          "metrics": "First AMR platform prototype shown at CES 2026 with in-house development continuing; radar perception stack order for a farm AMR",
+          "evidence": "Sona Comstar investor presentation, July 2026; [REPORTED-T1]"
+        }
+      ]
+    },
+    {
+      "id": "humanoid",
+      "name": "Humanoid & dexterous manipulation",
+      "level": 1,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Biped or wheeled humanoids and dexterous hands: high-torque-density actuators, harmonic joints, tendon or linear drives, whole-body control and vision-language-action models. Pre-revenue in India, but the one segment where the technology reset could let a new entrant skip the incumbents' gear legacy.",
+      "importDep": "Very high — actuators, harmonic gears, encoders and compute are imported; Indian contribution is design, integration and increasingly the AI stack",
+      "concentration": "Nascent globally — Tesla, Figure, Unitree, Agility; in India Addverb (Elixis), Ati Motors (Sherpa Mecha), Muks/Moox (Spaceo), Perceptyne",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "supplier",
+          "metrics": "MoU with Neura Robotics for product development and a gearbox for humanoid platforms demonstrated at CES 2026",
+          "evidence": "Sona Comstar investor presentation, March 2026; [REPORTED-T1] on the MoU, [INFERENCE] on eventual revenue."
+        },
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "supplier",
+          "metrics": "Motion-technology and precision-bearing franchise; the wider Schaeffler group is developing gear systems and actuators for humanoid robotics, with India as a manufacturing base for bearings and linear systems",
+          "evidence": "Indian market commentary on robotics stocks, October 2026, [REPORTED-T3]; Schaeffler group humanoid programme is [INFERENCE] as to Indian revenue."
+        }
+      ]
+    },
+    {
+      "id": "machining",
+      "name": "Precision machining, gear cutting, grinding & metrology",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "The process layer that decides whether any of the above can be made in India: 5-axis machining of links and housings, gear hobbing and grinding for reducers, lapping of flexsplines, heat treatment, balancing and the metrology to prove it.",
+      "importDep": "High on equipment — 5-axis machining and turning are available domestically, but production gear grinders, gear measuring centres and lapping machines for flexspline tolerance are imported",
+      "concentration": "Machine tools: fragmented domestically (Jyoti CNC, LMW, Macpower, Ace Micromatic). Gear grinding: Kapp Niles, Reishauer, Gleason, Klingelnberg",
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "supplier",
+          "metrics": "CNC machining centres and turning centres, including 5-axis, that machine robot links, joint housings and fixtures; no gear-grinding product for flexspline tolerance",
+          "evidence": "Company product range and FY26 disclosures; see the machine-tools entry in this registry for the fuller supplier map. [REPORTED-T1]"
+        },
+        {
+          "name": "Grindwell Norton",
+          "ticker": "NSE/BSE: GRINDWELL",
+          "exposure": "supplier",
+          "metrics": "Abrasives and super-abrasives for gear grinding, lapping and precision finishing — a consumable the reducer process cannot run without",
+          "evidence": "Company disclosures; abrasives supply to precision gear finishing is [INFERENCE] on end-use attribution, since end industries are not split out."
+        }
+      ]
+    },
+    {
+      "id": "bearings",
+      "name": "Precision bearings — crossed-roller, thin-section, harmonic support",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Crossed-roller and thin-section bearings support each joint and set stiffness and runout; the wave-generator bearing inside a strain-wave gear is among the hardest bearings made. A six-axis arm carries a dozen or more precision bearings.",
+      "importDep": "Medium — precision bearing manufacture exists in India at global quality for industrial and automotive grades; robot-joint-specific thin-section and crossed-roller sizes are largely imported",
+      "concentration": "Global oligopoly — Schaeffler, SKF, NSK, Timken, NTN, Harmonic Drive (integrated); Indian plants of the same groups plus NRB and Menon",
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "supplier",
+          "metrics": "INA and FAG precision bearing and linear-motion range made and sold in India; the broadest domestic precision-bearing franchise and the closest listed proxy to robot-joint bearings",
+          "evidence": "Company disclosures; robot-joint end-use share is not disclosed — [INFERENCE]. See the bearings entry in this registry."
+        },
+        {
+          "name": "SKF India",
+          "ticker": "NSE/BSE: SKFINDIA",
+          "exposure": "supplier",
+          "metrics": "Precision bearings and seals across industrial applications, with local manufacturing",
+          "evidence": "Company disclosures; robotics end-use not separately reported — [INFERENCE]"
+        },
+        {
+          "name": "Timken India",
+          "ticker": "NSE/BSE: TIMKEN",
+          "exposure": "supplier",
+          "metrics": "Tapered, cylindrical and precision bearing range with Indian manufacturing",
+          "evidence": "Company disclosures; robotics end-use not separately reported — [INFERENCE]"
+        },
+        {
+          "name": "NRB Bearings",
+          "ticker": "NSE/BSE: NRB",
+          "exposure": "supplier",
+          "metrics": "Needle roller and special bearings; the most automation-exposed of the Indian bearing makers by product mix",
+          "evidence": "Company disclosures; robot-joint qualification not disclosed — [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "magnets",
+      "name": "NdFeB magnets & rare-earth metals",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Sintered NdFeB magnets, with dysprosium and terbium for temperature stability, give a servo motor its torque density. Roughly 0.1-0.3 kg of magnet per kW of servo capacity.",
+      "importDep": "Very high — India has no commercial sintered NdFeB production; magnet metal and finished magnets are imported, overwhelmingly from China",
+      "concentration": "Near-monopoly — China above 85% of global sintered NdFeB output; Indian projects (Midwest/IRP consortium, Sona Comstar) are pre-commercial",
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings (Sona Comstar)",
+          "ticker": "NSE/BSE: SONACOMS",
+          "exposure": "supplier",
+          "metrics": "Named as a domestic magnet supply-chain participant in the NdFeB magnet entry of this registry; magnet and rare-earth-free motor programmes under development",
+          "evidence": "See the ndfeb-magnets entry in this registry for the project-level evidence; [REPORTED-T2]. No robot-magnet revenue is disclosed."
+        }
+      ]
+    },
+    {
+      "id": "alloy-steel",
+      "name": "Alloy, bearing & clean gear steel",
+      "level": 3,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "Through-hardening and case-carburising alloy steel for gears, bearing steel for races, and ultra-clean steel with controlled inclusion content for flexsplines — where a non-metallic inclusion becomes a fatigue crack and the joint loses its zero-backlash promise.",
+      "importDep": "Medium-high — alloy and bearing steel are made in India; flexspline-grade clean steel with the required inclusion rating is not verified domestically, and few Indian mills can hold it",
+      "concentration": "Concentrated globally in specialty mills (Daido, Sanyo Special Steel, Ovako); India has broad alloy-steel capacity but not at this cleanliness class",
+      "companies": [
+        {
+          "name": "JSW Steel",
+          "ticker": "NSE/BSE: JSWSTEEL",
+          "exposure": "supplier",
+          "metrics": "Alloy and special steel capacity supplying automotive and engineering grades; no flexspline-grade clean steel product is disclosed",
+          "evidence": "Company disclosures; see the speciality-steels entry in this registry. [REPORTED-T1] on capacity, [INFERENCE] on any robot end-use."
+        }
+      ]
+    },
+    {
+      "id": "pcba",
+      "name": "PCB assembly & power electronics",
+      "level": 2,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Controller and drive boards: multilayer PCB, MCU or SoC, IGBT or SiC power modules, gate drivers, sensing and connectors, assembled and tested. India has the SMT base; the semiconductors and the firmware come from outside.",
+      "importDep": "Medium — assembly capability is domestic and growing under the electronics PLI; the silicon, power modules and passives are imported",
+      "concentration": "EMS fragmented and competitive in India; semiconductors concentrated in Infineon, ST, TI, Renesas",
+      "companies": [
+        {
+          "name": "Kaynes Technology India",
+          "ticker": "NSE/BSE: KAYNES",
+          "exposure": "supplier",
+          "metrics": "Electronics manufacturing including PCB assembly, box build and semiconductor OSAT, serving industrial, automotive and aerospace customers",
+          "evidence": "Company disclosures; no robot-controller programme is disclosed — [INFERENCE] on robotics attribution."
+        },
+        {
+          "name": "Syrma SGS Technology",
+          "ticker": "NSE/BSE: SYRMA",
+          "exposure": "supplier",
+          "metrics": "Electronics manufacturing services across industrial, automotive and healthcare",
+          "evidence": "Company disclosures; robotics attribution [INFERENCE]"
+        },
+        {
+          "name": "Cyient DLM",
+          "ticker": "NSE/BSE: CYIENTDLM",
+          "exposure": "supplier",
+          "metrics": "High-mix electronics manufacturing and box build for safety-critical applications",
+          "evidence": "Company disclosures; robotics attribution [INFERENCE]"
+        }
+      ]
+    },
+    {
+      "id": "batteries",
+      "name": "Li-ion cells & packs for AMR",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": false,
+      "fn": "Lithium-ion packs, BMS and opportunity charging for mobile robots; an AMR's duty cycle is set by pack energy and charge strategy as much as by the drive train.",
+      "importDep": "High — cells imported (largely from China); pack assembly and BMS design are increasingly Indian",
+      "concentration": "Cell supply concentrated in CATL, BYD, LG, Samsung SDI; Indian pack assembly fragmented",
+      "companies": [
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "ticker": "NSE/BSE: ARE&M",
+          "exposure": "supplier",
+          "metrics": "Lithium pack assembly and battery business alongside lead-acid; serves industrial and mobility applications",
+          "evidence": "Company disclosures; see the battery entries in this registry. No AMR-specific contract disclosed — [INFERENCE]."
+        }
+      ]
+    },
+    {
+      "id": "greases",
+      "name": "Joint greases, lubricants & process consumables",
+      "level": 3,
+      "priority": "med",
+      "bottleneck": true,
+      "fn": "Strain-wave and RV joints run on a very specific grease — low starting torque, high film strength, wide temperature range, long life without relubrication. Also cutting fluids, lapping compounds, plating and anodising chemicals, adhesives and conformal coatings through the process chain.",
+      "importDep": "Very high on joint grease — a Kyodo Yushi and Nye domain with no Indian equivalent at specification; industrial lubricants and metalworking fluids are made locally",
+      "concentration": "Specialty: two Japanese and US suppliers dominate robot-joint grease; commodity lubricants fragmented",
+      "companies": [
+        {
+          "name": "Gulf Oil Lubricants India",
+          "ticker": "NSE/BSE: GULFOILLUB",
+          "exposure": "supplier",
+          "metrics": "Industrial and automotive lubricants including greases; no robot-joint grease at strain-wave specification is disclosed",
+          "evidence": "Company disclosures; see the bearings and lubricants entries in this registry. [INFERENCE] on any robotics end-use."
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "name": "Test, calibration & certification",
+      "level": 2,
+      "priority": "high",
+      "bottleneck": true,
+      "fn": "ISO 9283 performance testing (repeatability, path accuracy), ISO 10218-1/-2 safety validation, ISO/TS 15066 cobot power-and-force limits, IEC 61000 EMC, IEC 61508 and ISO 13849 functional safety, IP rating, and the laser-tracker calibration that proves any of it. Without this layer, no Indian-built robot can be sold into a serious plant.",
+      "importDep": "Very high — no Indian laboratory is verified for robot performance and safety certification; Indian manufacturers test abroad or rely on OEM self-declaration",
+      "concentration": "Foreign notified bodies and test houses (TUV, SGS, UL, Intertek); Indian NABL labs cover electrical safety and EMC, not robot performance",
+      "companies": []
+    },
+    {
+      "id": "aftermarket",
+      "name": "Service, spares, retrofit & robots-as-a-service",
+      "level": 1,
+      "priority": "high",
+      "bottleneck": false,
+      "fn": "Preventive maintenance, spare parts, breakdown support, retrofit and lifecycle extension across an installed base of 52,570 units — plus leasing and RaaS models that move the customer from capex to opex. The highest-margin pool in the chain and the most defensible, because it follows the installed brand.",
+      "importDep": "Medium — spares are imported with the brand; labour and service engineering are local",
+      "concentration": "Held by OEM service arms — Fanuc India, ABB Robotics India, Yaskawa India, KUKA India — all unlisted; independent service is fragmented",
+      "companies": []
+    },
+    {
+      "id": "recycling",
+      "name": "End-of-life, refurbishment & e-waste",
+      "level": 2,
+      "priority": "low",
+      "bottleneck": false,
+      "fn": "Retirement and refurbishment of arms and controllers, recovery of copper, aluminium, steel, magnets and electronics, and compliance with e-waste rules. Small today because the installed base is young, but it grows with the 52,570-unit stock.",
+      "importDep": "Not applicable at scale — the stream is domestic by construction",
+      "concentration": "Fragmented and informal; formal e-waste recyclers handle the electronics fraction",
+      "companies": []
+    }
+  ],
+  "matrix": {
+    "columns": [
+      {
+        "id": "reducers",
+        "short": "Reducers"
+      },
+      {
+        "id": "servo-motor",
+        "short": "Servo motor"
+      },
+      {
+        "id": "controller",
+        "short": "Controller"
+      },
+      {
+        "id": "encoders",
+        "short": "Encoders"
+      },
+      {
+        "id": "integration",
+        "short": "Integration"
+      },
+      {
+        "id": "amr",
+        "short": "AMR"
+      },
+      {
+        "id": "software",
+        "short": "Software"
+      },
+      {
+        "id": "bearings",
+        "short": "Bearings"
+      },
+      {
+        "id": "machining",
+        "short": "Machining"
+      },
+      {
+        "id": "magnets",
+        "short": "Magnets"
+      }
+    ],
+    "rows": [
+      {
+        "name": "ABB India (ABB)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "S",
+          "encoders": "-",
+          "integration": "S",
+          "amr": "-",
+          "software": "-",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Siemens Ltd (SIEMENS)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "S",
+          "encoders": "-",
+          "integration": "S",
+          "amr": "-",
+          "software": "S",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Schaeffler India (SCHAEFFLER)",
+        "cells": {
+          "reducers": "S",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "D",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "SKF India (SKFINDIA)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "D",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Timken India (TIMKEN)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "D",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "NRB Bearings (NRB)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "D",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Bonfiglioli Transmissions (BONFIG)",
+        "cells": {
+          "reducers": "D",
+          "servo-motor": "S",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Sona Comstar (SONACOMS)",
+        "cells": {
+          "reducers": "S",
+          "servo-motor": "S",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "I",
+          "software": "-",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "S"
+        }
+      },
+      {
+        "name": "Affordable Robotic & Automation (AFFORDABLE)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "D",
+          "amr": "I",
+          "software": "I",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Tata Elxsi (TATAELXSI)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "I",
+          "amr": "-",
+          "software": "D",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "L&T Technology Services (LTTS)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "D",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Cyient (CYIENT)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "I",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Jyoti CNC Automation (JYOTICNC)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "-",
+          "machining": "S",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Grindwell Norton (GRINDWELL)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "-",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "-",
+          "machining": "S",
+          "magnets": "-"
+        }
+      },
+      {
+        "name": "Kaynes Technology (KAYNES)",
+        "cells": {
+          "reducers": "-",
+          "servo-motor": "-",
+          "controller": "S",
+          "encoders": "-",
+          "integration": "-",
+          "amr": "-",
+          "software": "-",
+          "bearings": "-",
+          "machining": "-",
+          "magnets": "-"
+        }
+      }
+    ]
+  },
+  "bottlenecks": [
+    {
+      "title": "Precision reducers — 100% imported at robotic grade",
+      "risk": "Reducers are about 35% of arm bill-of-materials cost and India has no verified robotic-grade strain-wave maker. Lead times run 12-24 weeks, duty and freight add 10-15% plus GST, and Nabtesco holds about 60% of heavy RV reducers. Resilience class: YEARS — a new reducer must be designed into a customer's arm and re-validated before it ships.",
+      "oppTitle": "A domestic precision-reducer plant",
+      "opp": "The landed price of a harmonic drive in India is Rs 35,000-1,20,000 per unit, and the demand base is 9,120 arms a year plus every AMR and humanoid. The realistic entrant is an existing precision-gear or auto-transmission maker with grinding and metrology already qualified — Bonfiglioli and Sona Comstar are the two listed candidates with the closest process base — backed by a scheme that pays for gear grinders and gear metrology rather than for buildings. Industrial-grade harmonic and cycloidal capacity already exists (Mukund Trans-Gears, Cyclo Transmissions, Sumi-Cyclo Pune assembly); the gap is the precision tier, not the gearbox."
+    },
+    {
+      "title": "Servo motors, drives and encoders",
+      "risk": "Industrial servo motors carry a 60.75% import-dependency index with Japan the lead source; India's electric-motor imports were USD 1.73 bn in 2025 with China at 56.5%. Encoders are worse — no Indian maker at robot grade. Resilience class: MONTHS to YEARS, since alternate suppliers exist but re-qualification is slow.",
+      "oppTitle": "Servo motor and encoder lines at existing motor plants",
+      "opp": "India already winds industrial motors at scale, and the missing pieces are NdFeB magnet supply, low-cogging rotor design and encoder integration. A servo line at an existing motor plant — the Bonfiglioli servo range at 0.85-60 Nm is the closest listed precedent — captures the 20-30% of arm cost that currently leaves the country. Encoders need cleanroom assembly and optical alignment, which is a smaller cheque and a faster win than reducers."
+    },
+    {
+      "title": "No Indian robot controller or software platform",
+      "risk": "The controller is 15-25% of arm cost and holds the kinematics, safety logic and process know-how. Every imported arm brings its own controller, so the intelligence layer earns nothing locally. Resilience class: STRUCTURAL for the OEM stack, because the controller is inseparable from the machine.",
+      "oppTitle": "An open motion-control platform for Indian machine builders",
+      "opp": "The global stack is vertically integrated, which is exactly why an independent, open controller could win the long tail: cobot builders, AMR makers, machine-tool retrofitters and the humanoid startups now writing their own stacks. India's software and AI base — IndiaAI Mission at Rs 10,371.92 crore, ARTPARK and the IIT cobotics hub under NM-ICPS — is the asset; the missing piece is functional-safety certification (IEC 61508, ISO 13849), which is a funded-lab problem rather than a research problem."
+    },
+    {
+      "title": "Gear-grinding machine tools and calibration infrastructure",
+      "risk": "India can cut robot parts but cannot grind a flexspline to tolerance or measure it. Production gear grinders and gear measuring centres come from Kapp Niles, Reishauer, Gleason and Klingelnberg; laser trackers and ISO 9283 test rigs are absent. This is the deepest hidden import in the chain and the one no existing scheme addresses. Resilience class: YEARS.",
+      "oppTitle": "A gear-grinding and robot-test capability",
+      "opp": "Two distinct businesses hide here. First, a machine-tool maker extending from 5-axis machining into gear grinding — a longer shot, but the domestic machine-tool base (Jyoti CNC, LMW, Ace Micromatic) is the only credible starting point. Second, a NABL-accredited robot performance and safety test house: cheap by comparison, immediately demanded by every integrator and by the certification wave that follows the revised ISO 10218, and the kind of common facility the draft National Strategy explicitly proposes to fund."
+    },
+    {
+      "title": "Demand scale — 9,120 units cannot fill a component plant",
+      "risk": "A reducer or servo plant needs volume to amortise tooling and qualification. India installed 9,120 industrial robots in 2024; China installed 354,000 in 2025, 59% of the world total. Resilience class: STRUCTURAL until domestic robot output or export orders reach plant scale.",
+      "oppTitle": "Build for export, and for the AMR and humanoid volume",
+      "opp": "The way out of the volume trap is not to wait for Indian arm production but to sell components into the segments where India already builds complete products — AMRs, warehouse robots, cobots, drones, machine-tool retrofits — and into export markets where the buyer does not care about the badge. That is the same path Chinese component makers took: local demand first, export scale second."
+    },
+    {
+      "title": "Skills — gear process engineers, metrology and functional safety",
+      "risk": "Precision gear process knowledge, encoder optics, functional-safety certification and metrology are the roles that cannot be bought at any price on a short timeline. Japan's reducer lead rests on decades of accumulated process knowledge, not on patents alone. Resilience class: YEARS.",
+      "oppTitle": "A process-knowledge apprenticeship layer",
+      "opp": "This is the cheapest bottleneck to attack and the least addressed: joint programmes between a reducer entrant and the IIT and NM-ICPS hub network, with the explicit goal of transferring process knowledge — heat-treat distortion, grinding burn, lapping geometry — rather than publishing research. Training infrastructure is also a service business in its own right, since every integrator needs certified robot programmers."
+    }
+  ],
+  "valuePools": [
+    {
+      "name": "System integration & cell engineering",
+      "node": "integration",
+      "share": 26,
+      "note": "The largest Indian-held pool: fixtures, conveyors, safety, programming, commissioning and warranty around an imported arm. ARAPL's FY26 shows the economics — 14.19% EBITDA margin, but revenue down 27.6% as it walked away from low-quality projects, and a Rs 171 crore order book. Fragmented, project-based and working-capital hungry. Share is an analytical estimate of operating profit, [DERIVED], not a reported figure.",
+      "leaks": false
+    },
+    {
+      "name": "Imported robot OEM hardware margin",
+      "node": "robot-oem",
+      "share": 22,
+      "note": "The arm itself, earning OEM margin that stays with Fanuc, Yaskawa, ABB, KUKA and now Chinese entrants — 37.9% of India's robot import value in the twelve months to August 2026. Large in revenue, entirely leaked in profit. ABB India's sale of its robotics business for Rs 1,568.20 crore on 1 March 2026 is the cleanest evidence that the listed Indian entity was not capturing this pool. [DERIVED].",
+      "leaks": true
+    },
+    {
+      "name": "Service, spares & aftermarket",
+      "node": "aftermarket",
+      "share": 18,
+      "note": "Follows an installed base of 52,570 units: preventive maintenance, spares, breakdown support and retrofit. High-margin and sticky because it follows the brand — and held by unlisted OEM service arms (Fanuc India, ABB Robotics India, Yaskawa India), which is why the pool is large and largely invisible to listed investors. [DERIVED].",
+      "leaks": true
+    },
+    {
+      "name": "Precision reducers",
+      "node": "reducers",
+      "share": 10,
+      "note": "About 35% of arm bill-of-materials cost at OEM-grade margins, and effectively 100% imported at robotic grade with a landed price of Rs 35,000-1,20,000 per unit. The single most valuable localisation prize in the chain and the hardest to take. [DERIVED].",
+      "leaks": true
+    },
+    {
+      "name": "Servo motors & drives",
+      "node": "servo-motor",
+      "share": 9,
+      "note": "20-30% of arm cost for motors plus about 10% for drives, at 60.75% import intensity on industrial servo motors. India has the winding and motor-assembly base and lacks the magnet, rotor and encoder precision. [DERIVED].",
+      "leaks": true
+    },
+    {
+      "name": "Controllers & robot software",
+      "node": "controller",
+      "share": 7,
+      "note": "15-25% of arm cost, sold as an inseparable part of the machine by vertically integrated OEMs. No Indian controller OEM exists, so the pool leaks in full today — and it is the pool where a software-led entrant has the best shot at entry. [DERIVED].",
+      "leaks": true
+    },
+    {
+      "name": "AMR & warehouse robotics",
+      "node": "amr",
+      "share": 5,
+      "note": "Small but genuinely Indian-owned: Addverb, Ati Motors, Unbox, Falcon Autotech and ARAPL's Humro platform design and build complete products here, importing LiDAR and compute. Growth is fastest where labour cost and warehouse scale bite. [DERIVED].",
+      "leaks": false
+    },
+    {
+      "name": "End-effectors & tooling",
+      "node": "end-effectors",
+      "share": 3,
+      "note": "Grippers, torches, fixtures and tool changers — fragmented, customer-specified and largely imported at the precision end. The cheapest entry point for an existing Indian machining or welding firm because the capital is low and the qualification is application-specific. [DERIVED].",
+      "leaks": true
+    }
+  ],
+  "valueCapture": [
+    {
+      "node": "robot-oem",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "22% of industry operating profit [DERIVED] and the highest-quality pool in the chain: an OEM sets the price of a machine whose components it largely controls, and a plant that has qualified an arm does not switch. barriers 5 and switching 5 because the controller, kinematics and service network are inseparable from the machine; pricing_power 5 because a four-firm oligopoly prices to value, not cost. Scores high and is uninvestable in NSE/BSE — no listed Indian OEM exists, which is the whole point of separating capture from coverage."
+    },
+    {
+      "node": "reducers",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 5,
+        "bottleneck": 5,
+        "pool_growth": 4,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "10% of industry operating profit but the strongest structural position of any component: about 35% of arm bill-of-materials cost, effectively 100% import dependence, Nabtesco about 60% of heavy RV, and a 12-24 week lead time that gives the incumbent pricing power. bottleneck 5 — remove it and the arm cannot be built. roic 4 rather than 5 because a new entrant needs gear grinders, metrology and 12-24 months of customer qualification before the first rupee of margin. Pool is foreign today; the score describes the position, not the incumbent's address."
+    },
+    {
+      "node": "controller",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 5,
+        "roic": 4,
+        "barriers": 4,
+        "bottleneck": 3,
+        "pool_growth": 5,
+        "cash_conversion": 4,
+        "switching": 5
+      },
+      "basis": "15-25% of arm cost with software-like economics: the incremental cost of a controller is a board and a licence, and pool_growth 5 because the same stack extends to cobots, AMRs and humanoids. switching 5 — nobody re-platforms a working cell. barriers 4, not 5, because the barrier is certification and installed-base inertia rather than physics, which is what makes it attackable by a new entrant. No Indian controller OEM exists, so the pool is 100% imported today."
+    },
+    {
+      "node": "aftermarket",
+      "params": {
+        "op_share": 4,
+        "pricing_power": 4,
+        "roic": 5,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 5,
+        "switching": 4
+      },
+      "basis": "18% of industry operating profit on a 52,570-unit installed base, with the best cash conversion in the chain — service is billed and collected, not financed like a project. roic 5 because the asset base is a technician network and a spare-parts shelf. barriers 3 and switching 4 because the moat is brand-following rather than technology: an independent can serve out-of-warranty machines, which is exactly why the OEM arms defend it. Held almost entirely by unlisted foreign subsidiaries."
+    },
+    {
+      "node": "integration",
+      "params": {
+        "op_share": 5,
+        "pricing_power": 2,
+        "roic": 3,
+        "barriers": 2,
+        "bottleneck": 1,
+        "pool_growth": 4,
+        "cash_conversion": 2,
+        "switching": 2
+      },
+      "basis": "26% of industry operating profit — the largest Indian-held pool — but the weakest economics of the scored segments: ARAPL earned 14.19% EBITDA in FY26 on revenue down 27.6%, with project working capital and 90-120 day receivables. pricing_power 2 because integrators bid against each other for the same OEM's capex, barriers 2 because the engineering is replicable, cash_conversion 2 because revenue recognition follows dispatch. It is a good business at the top of the cycle and a bad one at the bottom — ARAPL's FY25 consolidated loss shows both halves."
+    },
+    {
+      "node": "servo-motor",
+      "params": {
+        "op_share": 3,
+        "pricing_power": 4,
+        "roic": 3,
+        "barriers": 4,
+        "bottleneck": 4,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 4
+      },
+      "basis": "20-30% of arm cost, 60.75% import intensity, and China at 56.5% of India's USD 1.73 bn motor imports in 2025 — so the pool is real and mostly foreign. pricing_power 4: servo motors are specified, not shopped, and the OEM qualifies the motor with the drive. roic 3 because motor manufacture is capital- and working-capital-intensive relative to the margin, and cash_conversion 3 for the same reason. An Indian entrant starts from a genuine winding base, which is why this scores above integration on quality despite similar pool size."
+    },
+    {
+      "node": "amr",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 2,
+        "barriers": 3,
+        "bottleneck": 1,
+        "pool_growth": 5,
+        "cash_conversion": 1,
+        "switching": 3
+      },
+      "basis": "5% of operating profit today on a segment growing fastest of all — Ati Motors, Addverb and Unbox all describe subscription and RaaS models, which is precisely why cash_conversion is 1: hardware is leased, not sold, so the balance sheet funds the growth. roic 2 because scale economics have not arrived and LiDAR and compute are imported. pool_growth 5 and barriers 3 — the software and fleet integration is defensible, the chassis is not. Private companies, so uninvestable within NSE/BSE except through ARAPL's Humro."
+    },
+    {
+      "node": "end-effectors",
+      "params": {
+        "op_share": 2,
+        "pricing_power": 3,
+        "roic": 3,
+        "barriers": 3,
+        "bottleneck": 2,
+        "pool_growth": 4,
+        "cash_conversion": 3,
+        "switching": 3
+      },
+      "basis": "3% of operating profit, fragmented and customer-specified — pricing_power 3 because a fixture is quoted per project, not per catalogue. barriers 3: the barrier is application know-how (weld quality, part presentation) rather than precision manufacturing, which is why an Indian machining or welding firm can enter without a gear grinder. pool_growth 4 as cobots and AMRs multiply the number of end-effectors per installation. Low capital, fast qualification, small pool."
+    }
+  ],
+  "scores": {
+    "economics": 2,
+    "opportunity": 4,
+    "competitive": 2,
+    "value_chain": 2,
+    "capital": 3,
+    "technology": 3,
+    "cycle": 4,
+    "valuation": 2,
+    "risk": 2
+  },
+  "scoreBasis": {
+    "economics": "The largest Indian-held pool — system integration — earns about 14% EBITDA (ARAPL FY26: 14.19% on revenue down 27.6%) with project working capital, while imported content takes reducers at 35% of arm cost, servo systems at 20-30% and the controller at 15-25%. 2, not 3, because the Indian layer earns project margins on hardware it does not make.",
+    "opportunity": "9,120 units installed in 2024 at +7.2%, a 21.1% three-year volume CAGR, and density around 27 per 10,000 factory workers against a world average of 132 — the headroom is the case. Capped at 4 because the base is under USD 2 bn by every estimate and automotive alone is 45% of installations.",
+    "competitive": "No listed Indian robot OEM; the installed base is supplied by a Fanuc, Yaskawa, ABB and KUKA oligopoly, with Chinese entrants now 37.9% of import value and rising 18.2 points since 2020. Indian integrators are fragmented and compete on price for the same capex.",
+    "value_chain": "India holds integration, application engineering and service. Reducers are effectively 100% imported at robotic grade, industrial servo motors are 60.75% import-intensive, and gears and gearboxes drew USD 764 m of imports in 2025 with China at 64% — the value added in India is thin relative to the machine.",
+    "capital": "Integration is asset-light but working-capital heavy; a reducer plant needs gear grinders, gear metrology and 12-24 months of customer qualification, which is tens of crores rather than hundreds. 3 because capital is genuinely available — IndiaAI at Rs 10,371.92 crore and a Rs 1,00,000 crore RDI corpus — but qualification, not money, is the gate.",
+    "technology": "India has the software, AI and systems-engineering base (ARTPARK, the IIT Delhi cobotics hub, IndiaAI) and the SMT base, but not precision mechatronics process knowledge. 3 because the humanoid and physical-AI reset is a real opening that India's talent can enter, not yet a capability it holds.",
+    "cycle": "Capex is rising across automotive, electronics under the PLI schemes and warehousing, and IFR recorded two consecutive record installation years in 2023 and 2024. 4 not 5 because 45% of demand is automotive, which is itself cyclical, and a capex pause in auto would show up in integrator order books within two quarters.",
+    "valuation": "The theme trades at extreme multiples: ABB India near 103x and Siemens near 114x earnings in 2026 market commentary, Bonfiglioli at about 47-55x P/E and a Rs 14,374 crore market capitalisation eight weeks after a flat listing, ARAPL at about 34x with a GSM trading restriction. 2 because the price already discounts a localisation that has not happened.",
+    "risk": "Import dependence runs through every link — China at 37.9% of robot imports, 52.96% of gear imports and 56.5% of motor imports — while the National Strategy on Robotics is still a draft with no approved outlay and cheap Chinese arms plus the humanoid reset threaten incumbents and entrants alike. 2, where 5 would be the lowest risk."
+  },
+  "scoreAsOf": "2026-12-18",
+  "footnote": "Scope: India, whole robotics industry — industrial arms and cobots, AMR/AGV and warehouse automation, service and humanoid — mapped as one system. Universe: NSE/BSE listed companies; all exposures shown including minor conglomerate segments, with players outside the universe confined to the coverage-gap notes. Data labels: [REPORTED-T1] regulatory and exchange filings, official statistics and standards bodies; [REPORTED-T2] established media and research houses; [REPORTED-T3] market commentary and secondary citations; [CALCULATED] arithmetic shown in the text; [DERIVED] logical derivation; [INFERENCE] analytical judgement; [CONFLICTING DATA] credible sources disagree and the range is shown. Value-pool shares and the value-capture scores are analytical estimates of operating-profit distribution, not reported profit pools, and are labelled [DERIVED] throughout. Market-size figures are quoted with their scope boundary and never summed or averaged across sources. No figure in this entry is a forecast of any company's earnings.",
+  "derived_from": null,
+  "drill_downs": [],
+  "related": [
+    {
+      "slug": "gear-train-india",
+      "label": "Gear Trains & Transmissions — INDIA"
+    },
+    {
+      "slug": "bearings-india",
+      "label": "Bearings — INDIA"
+    },
+    {
+      "slug": "machine-tools-india",
+      "label": "Machine Tools — INDIA"
+    }
+  ]
+}

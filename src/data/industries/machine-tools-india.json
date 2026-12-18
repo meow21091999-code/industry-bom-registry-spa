@@ -1474,6 +1474,17 @@
     {
       "slug": "magnet-line-equipment-india",
       "label": "Magnet & Materials Process Equipment — INDIA"
+    },
+    {
+      "slug": "robotics-india",
+      "label": "Robotics — INDIA"
+    }
+  ],
+  "updated": "2026-12-18",
+  "changes": [
+    {
+      "date": "2026-12-18",
+      "note": "Added the symmetric related link to the new robotics-india entry: robots are a demand source for this chain and share named suppliers with it. No analytical figure, score or node in this entry was changed."
     }
   ]
 }
