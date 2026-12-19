@@ -1806,7 +1806,18 @@
     {
       "slug": "lubricants-india",
       "label": "Lubricants & lubricant base oils — INDIA"
+    },
+    {
+      "slug": "biofuels-india",
+      "label": "Biofuels — ethanol, biodiesel, CBG, SAF (India)"
     }
   ],
-  "drill_downs": []
+  "drill_downs": [],
+  "updated": "2026-12-19",
+  "changes": [
+    {
+      "date": "2026-12-19",
+      "note": "Added symmetric related link to biofuels-india (new entry): SAF refinery co-processing and biofuel blending sit on this chain. No figure changed."
+    }
+  ]
 }

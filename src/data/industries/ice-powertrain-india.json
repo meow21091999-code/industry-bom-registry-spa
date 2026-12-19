@@ -3030,6 +3030,17 @@
     {
       "slug": "lubricants-india",
       "label": "Lubricants & lubricant base oils — INDIA"
+    },
+    {
+      "slug": "biofuels-india",
+      "label": "Biofuels — ethanol, biodiesel, CBG, SAF (India)"
+    }
+  ],
+  "updated": "2026-12-19",
+  "changes": [
+    {
+      "date": "2026-12-19",
+      "note": "Added symmetric related link to biofuels-india (new entry): E20 and flex-fuel compatibility is the demand-side gate for ethanol blending. No figure changed."
     }
   ]
 }
