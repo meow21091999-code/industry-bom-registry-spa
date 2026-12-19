@@ -1219,6 +1219,16 @@
     {
       "date": "2026-12-19",
       "note": "Backfilled valueCapture — the entry had no node-level value-capture score. Eight segments scored (air-defence, T/R modules, antenna aperture, MMIC, aftermarket, test-qual, radar software, automotive) on the evidence already carried in the entry; roic and cash_conversion left null where no node-level capital or working-capital figure exists. Split three valuePools into per-segment pools so each scored segment can be sized on the money map: system integration 30% into air-defence 18% and naval/weather/aviation 12%; subsystem design and build 15% into T/R modules 7%, antenna aperture 5% and receiver-exciters/processing 3%. Total unchanged at 100%. Evidence: Astra audited results 26 May 2026, BEL Q2FY27 call 6 Nov 2026, Techadyant FY26 import matrix."
+    },
+    {
+      "date": "2026-12-19",
+      "note": "Added a symmetric related link to the new counter-uas-systems-india entry: the counter-UAS industry consumes this entry's counter-UAS and perimeter radar node, and the two entries share companies (BEL, Data Patterns, Astra Microwave). No score, node or figure in this entry changed."
+    }
+  ],
+  "related": [
+    {
+      "slug": "counter-uas-systems-india",
+      "label": "Counter-UAS / Anti-Drone Systems — INDIA"
     }
   ]
 }
