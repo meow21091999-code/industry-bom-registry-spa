@@ -1579,6 +1579,17 @@
     {
       "slug": "gsfc-india",
       "label": "GSFC — Integrated Fertiliser & Industrial Chemicals Complex — INDIA (9 companies mapped in both)"
+    },
+    {
+      "slug": "hydrogen-fuel-cell-india",
+      "label": "Hydrogen Fuel Cells — India (shares the membrane, PGM catalyst, bipolar plate and stack-assembly nodes)"
+    }
+  ],
+  "updated": "2026-12-19",
+  "changes": [
+    {
+      "date": "2026-12-19",
+      "note": "Added a symmetric related link to the new hydrogen-fuel-cell-india entry: the two industries share the PFSA membrane, PGM catalyst, bipolar plate and stack-assembly nodes, and hydrogen supply connects them. No analysis figure changed."
     }
   ]
 }
