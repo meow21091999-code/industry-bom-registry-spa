@@ -144,7 +144,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Induction melting under vacuum with rapid solidification on a cooled wheel, producing the fine-grain flake that high-coercivity NdFeB needs. Rs 10-90 crore per unit.",
+      "fn": "Induction melting under vacuum with rapid solidification on a cooled wheel, producing the fine-grain flake that high-coercivity NdFeB needs. Rs 10-90 crore per unit. Coverage 2026-12-22: no listed player in this universe - the strip caster is built in India by Lakshmi Vacuum Technologies (Bengaluru, unlisted) and integrated by MAGTRANS Systems (Hyderabad, unlisted), with Chinese and Japanese furnace OEMs the global reference suppliers. [REPORTED-T3] Lakshmi Vacuum product pages and MAGTRANS product pages, accessed Dec 2026.",
       "importDep": "Built in India by Lakshmi Vacuum",
       "concentration": "Few global suppliers; Indian capability new",
       "companies": []
@@ -155,7 +155,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Sintering and multi-stage annealing at 1,000-1,200 degrees C under high vacuum, with tight temperature uniformity across a 300-600 kg load. Rs 15-150 crore per unit.",
+      "fn": "Sintering and multi-stage annealing at 1,000-1,200 degrees C under high vacuum, with tight temperature uniformity across a 300-600 kg load. Rs 15-150 crore per unit. Coverage 2026-12-22: no listed player in this universe - vacuum sintering furnaces are built in India by Lakshmi Vacuum Technologies (unlisted) and otherwise imported from Chinese, Japanese and German OEMs; the listed European maker, PVA TePla, sits outside this universe.",
       "importDep": "Built in India by Lakshmi Vacuum",
       "concentration": "Chinese, Japanese and German makers; Indian builders at lower specification",
       "companies": []
@@ -166,7 +166,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Fluidised-bed opposed jet milling under nitrogen to a d50 below 3-5 microns, with a steep distribution that raises remanence and coercivity. Hosokawa's AFG-R is the reference unit.",
+      "fn": "Fluidised-bed opposed jet milling under nitrogen to a d50 below 3-5 microns, with a steep distribution that raises remanence and coercivity. Hosokawa's AFG-R is the reference unit. Coverage 2026-12-22: no listed player in this universe - nitrogen jet mills come from Hosokawa Micron (Tokyo-listed, outside this universe) and a few Chinese and European OEMs; Indian integrators such as MAGTRANS Systems (unlisted) supply the line around the mill, not the mill itself.",
       "importDep": "Imported",
       "concentration": "Very few suppliers worldwide",
       "companies": []
@@ -188,7 +188,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Deposits and diffuses dysprosium or terbium into the grain boundaries of a finished magnet, cutting heavy-rare-earth use by 50-70%. No Indian manufacturer and little published equipment specification.",
+      "fn": "Deposits and diffuses dysprosium or terbium into the grain boundaries of a finished magnet, cutting heavy-rare-earth use by 50-70%. No Indian manufacturer and little published equipment specification. Coverage 2026-12-22: no listed player in this universe - grain-boundary diffusion lines are custom-built by Japanese and Chinese magnet-equipment makers or in-house by magnet producers; no Indian company, listed or unlisted, offers one.",
       "importDep": "Imported",
       "concentration": "Concentrated in Japan and China",
       "companies": []
@@ -199,7 +199,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "2,800-3,000 degrees C for 48-72 hours at 5-7 kWh/kg - the anode plant's capital core and throughput limit. No Indian OEM at battery specification.",
+      "fn": "2,800-3,000 degrees C for 48-72 hours at 5-7 kWh/kg - the anode plant's capital core and throughput limit. No Indian OEM at battery specification. Coverage 2026-12-22: no listed player in this universe - graphitisation furnaces come from Chinese OEMs, with Tokai Carbon, Toyo Tanso and SGL Carbon the listed suppliers, all outside this universe. India's listed graphite companies (Graphite India, HEG) make graphite electrodes, not graphitisation furnaces or isostatic hot-zone elements.",
       "importDep": "Imported",
       "concentration": "Chinese furnace makers",
       "companies": []
@@ -224,7 +224,15 @@
       "fn": "Cryogenic separation for UHP nitrogen, oxygen and argon, plus the cabinets, manifolds and abatement that connect gas to a tool.",
       "importDep": "Imported",
       "concentration": "Linde, Air Liquide, Air Products and specialist fabricators",
-      "companies": []
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "India's largest industrial-gas producer; its Project Engineering Division builds air separation, VPSA and nitrogen plants in-house (U-stamp shop at Kolkata, cryogenic-vessel workshop at Jamshedpur) and supplies UHP nitrogen, oxygen and argon with on-site gas cabinets and manifolds - the same division is executing the gas plants for Tata's Dholera fab and Tata OSAT",
+          "evidence": "[REPORTED-T1] Linde India FY2025-26 annual report (Gases and Project Engineering Division sections). Supplies the ASU and gas-delivery layer only; does not build magnet-line furnaces."
+        }
+      ]
     },
     {
       "id": "integ",
@@ -246,7 +254,15 @@
       "fn": "The component layer that decides local content: pumps, induction power supplies, refractory hot zones, graphite heating elements, mass-flow controllers and control systems, almost all imported.",
       "importDep": "Very high",
       "concentration": "Global component suppliers",
-      "companies": []
+      "companies": [
+        {
+          "name": "Siemens Ltd",
+          "ticker": "NSE/BSE: SIEMENS",
+          "exposure": "supplier",
+          "metrics": "PLCs, industrial automation and drive electronics for furnace and line control; management states one in three automation controllers/PLCs installed in India is a Siemens unit - this covers only the control sub-layer of the node",
+          "evidence": "[REPORTED-T1] Siemens Ltd analyst and investor meet transcript, NSE filing 18 Dec 2025; FY2024-26 annual report (Digital Industries portfolio). Vacuum pumps, refractory hot zones and graphite heating elements remain fully imported with no listed Indian supplier."
+        }
+      ]
     },
     {
       "id": "policy",
@@ -254,7 +270,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Semicon 2.0 pays 30% of capex on equipment from a Rs 300 crore minimum investment - far above the Rs 10-150 crore per-unit band for materials equipment, and there is no magnet, cathode or anode equipment scheme.",
+      "fn": "Semicon 2.0 pays 30% of capex on equipment from a Rs 300 crore minimum investment - far above the Rs 10-150 crore per-unit band for materials equipment, and there is no magnet, cathode or anode equipment scheme. Coverage 2026-12-22: no listed player in this universe - this is a scheme, not a company. It is administered by MeitY (Semicon 2.0) and by the Ministry of Heavy Industries (the Rs 7,280 crore sintered-REPM scheme, whose four awardees are the beneficiaries); no equipment-specific scheme exists.",
       "importDep": "Regulatory",
       "concentration": "MeitY; Ministry of Heavy Industries for magnets",
       "companies": []
@@ -534,6 +550,13 @@
     {
       "slug": "cnc-machine-india",
       "label": "CNC Machines - India (grinding and machining cells for magnet and materials lines)"
+    }
+  ],
+  "updated": "2026-12-22",
+  "changes": [
+    {
+      "date": "2026-12-22",
+      "note": "Coverage pass: worked 8 of the 11 unmapped nodes. 2 mapped - asu to Linde India (ASU builder and UHP gas supplier; FY2025-26 annual report) and components to Siemens Ltd (PLCs and automation only; NSE transcript 18 Dec 2025). 6 recorded as having no listed player in this universe: stripcast, sinter_f, jetmill, gbd, graphit and policy - the Indian builders Lakshmi Vacuum Technologies and MAGTRANS Systems are unlisted, jet mills come from Hosokawa (Tokyo-listed, outside the universe), graphitisation furnaces from Chinese OEMs, and the policy node is a scheme rather than a company. Scores, scoreBasis, valueCapture, metrics and digest untouched."
     }
   ]
 }

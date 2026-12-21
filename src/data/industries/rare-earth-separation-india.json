@@ -158,7 +158,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Beach-sand mining and physical separation produce a monazite concentrate alongside ilmenite, rutile, zircon and garnet. IREL has about 1,000,000 t/yr of mineral processing capacity and has been granted letters of intent for three further deposits.",
+      "fn": "Beach-sand mining and physical separation produce a monazite concentrate alongside ilmenite, rutile, zircon and garnet. IREL has about 1,000,000 t/yr of mineral processing capacity and has been granted letters of intent for three further deposits. Coverage 2026-12-22: no listed player in this universe - monazite is a prescribed substance under the Atomic Energy Act and IREL (India) Ltd, an unlisted Department of Atomic Energy PSU, is the sole authorised miner and processor; the private beach-sand miners (V.V. Mineral, Trimex Sands) and the state PSU Kerala Minerals & Metals are unlisted. GMDC's listed Ambadungar project is a hard-rock ankeritic ore body, not monazite. [REPORTED-T2] The Core 18 Sep 2026; DAE Rajya Sabha answer 23 Jul 2026.",
       "importDep": "Domestic resource, restricted processor",
       "concentration": "Monopoly by statute - IREL",
       "companies": []
@@ -169,7 +169,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Monazite is digested with caustic or acid and converted to mixed rare-earth chloride; OSCOM's plant has 11,200 t/yr of installed capacity, commissioned in 2015-16. Output fell about 11% in FY25 on lower rare-earth content in the feed.",
+      "fn": "Monazite is digested with caustic or acid and converted to mixed rare-earth chloride; OSCOM's plant has 11,200 t/yr of installed capacity, commissioned in 2015-16. Output fell about 11% in FY25 on lower rare-earth content in the feed. Coverage 2026-12-22: no listed player in this universe - mixed rare-earth chloride is produced only at IREL's OSCOM plant (11,200 t/yr, commissioned 2015-16), an unlisted DAE PSU; GMDC's mixed rare-earth carbonate route for Ambadungar ore is at pilot scale under BARC technology. [REPORTED-T1] IREL FY2025-26 annual report; GMDC FY2025-26 annual report.",
       "importDep": "Domestic",
       "concentration": "Single plant",
       "companies": []
@@ -183,7 +183,15 @@
       "fn": "Hundreds of mixer-settler stages in series separate adjacent rare earths to 99.9%; the number of stages and the reagent regime are the know-how. This is the capital- and skill-intensive core of the industry.",
       "importDep": "Partial - light-rare-earth train only",
       "concentration": "Very high barrier; Chinese licensors dominate",
-      "companies": []
+      "companies": [
+        {
+          "name": "GMDC (Gujarat Mineral Development Corporation)",
+          "ticker": "NSE/BSE: GMDC",
+          "exposure": "direct",
+          "metrics": "Building the anchor separation plant of about 12,000 t/yr TREO at its rare-earth hub in PCPIR Bharuch on indigenous BARC processing technology; bench and pilot facilities under way at iCEM in FY2025-26 and commercial production guided to 2028-29 - pre-revenue on this node",
+          "evidence": "[REPORTED-T1] GMDC FY2025-26 annual report (REE hub at Bharuch; BARC technology transfer; mining plan and closure plan approved by AMD); [REPORTED-T2] SteelMint 20 Jan 2026 (MD: production only from 2028-29)."
+        }
+      ]
     },
     {
       "id": "ndpr",
@@ -194,7 +202,15 @@
       "fn": "The magnet workhorse at 400-500 t/yr of Indian output against ~2,000 t of awarded magnet demand. Priced at $98,243/t on 2 December 2026.",
       "importDep": "Partial",
       "concentration": "China dominant; IREL the sole Indian producer",
-      "companies": []
+      "companies": [
+        {
+          "name": "GMDC (Gujarat Mineral Development Corporation)",
+          "ticker": "NSE/BSE: GMDC",
+          "exposure": "direct",
+          "metrics": "Planned NdPr oxide capacity of about 1,800 t/yr inside the 12,000 t/yr TREO Bharuch plant, fed by the Ambadungar hard-rock deposit (~1.29 million tonnes in-situ REO); no output before 2028-29",
+          "evidence": "[REPORTED-T1] GMDC FY2025-26 annual report and FY2024-25 integrated report (1,800 TPA Nd-Pr oxide capacity); [REPORTED-T2] SteelMint 20 Jan 2026."
+        }
+      ]
     },
     {
       "id": "dytb",
@@ -202,7 +218,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The elements that carry coercivity at temperature and the widest price gap in the complex - 8-17x between Chinese domestic and offshore. India produces none.",
+      "fn": "The elements that carry coercivity at temperature and the widest price gap in the complex - 8-17x between Chinese domestic and offshore. India produces none. Coverage 2026-12-22: no listed player in this universe - IREL, an unlisted PSU, commissioned India's first plant-scale dysprosium oxide facility in FY2025-26 on BARC technology and runs no commercial terbium train; offshore heavy rare earths come from China and Myanmar. [REPORTED-T1] IREL FY2025-26 annual report; [REPORTED-T2] The Core 18 Sep 2026.",
       "importDep": "Total",
       "concentration": "China and Myanmar; no Indian train",
       "companies": []
@@ -213,7 +229,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": false,
-      "fn": "NdPr oxide is fluorinated and electrolysed to metal, or reduced calciothermically, before alloying. NFTDC's molten-salt electrolysis route is the indigenous technology and has been transferred to a magnet producer.",
+      "fn": "NdPr oxide is fluorinated and electrolysed to metal, or reduced calciothermically, before alloying. NFTDC's molten-salt electrolysis route is the indigenous technology and has been transferred to a magnet producer. Coverage 2026-12-22: no listed player in this universe - oxide-to-metal conversion rests on NFTDC's molten-salt electrolysis route (an autonomous R&D centre, unlisted) licensed to a magnet producer, and on Japanese and Chinese converters such as Santoku, which sit outside this universe.",
       "importDep": "Partial - indigenous technology, pilot scale",
       "concentration": "Few licensors; NFTDC is India's only route",
       "companies": []
@@ -224,7 +240,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Monazite processing produces a thorium stream and radioactive effluent; the Atomic Energy Act and AERB clearances are the real gate on expanding capacity, not the chemistry.",
+      "fn": "Monazite processing produces a thorium stream and radioactive effluent; the Atomic Energy Act and AERB clearances are the real gate on expanding capacity, not the chemistry. Coverage 2026-12-22: no listed player in this universe - the gate here is regulatory rather than industrial. Thorium nitrate and the radioactive effluent stream are handled by IREL under Atomic Energy Act licensing, with AERB clearance and DAE oversight; no private or listed operator is permitted to run the stream.",
       "importDep": "Regulatory, not physical",
       "concentration": "AERB and DAE",
       "companies": []
@@ -257,7 +273,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Recovering Dy and Tb from scrap magnets and catalysts is the only non-mined heavy-rare-earth route available to India, and is funded under the recycling scheme rather than the separation budget.",
+      "fn": "Recovering Dy and Tb from scrap magnets and catalysts is the only non-mined heavy-rare-earth route available to India, and is funded under the recycling scheme rather than the separation budget. Coverage 2026-12-22: no listed player in this universe - magnet and catalyst recovery is run by private recyclers, chiefly Attero Recycling (Noida) and Lohum (Greater Noida); the nearest listed exposure is Neo Performance Materials (Toronto-listed) outside this universe. [REPORTED-T2] Mint 24 Dec 2025; Business Standard 13 Feb 2026.",
       "importDep": "Substitutes imports",
       "concentration": "Early-stage",
       "companies": []
@@ -525,11 +541,15 @@
       "label": "Gallium & Germanium Recovery - India (the other by-product-from-alumina route)"
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "changes": [
     {
       "date": "2026-12-16",
       "note": "Added valueCapture (absent before): 5 segments scored — dytb, ndpr, monazite, metal, recycle — and node ids attached to all 5 existing valuePools so each pool maps to its scored segment (shares unchanged, total 100). Scores and scoreBasis untouched. Evidence is the entry's own valuePools, bottleneck and scoreBasis text of 2026-12-03."
+    },
+    {
+      "date": "2026-12-22",
+      "note": "Coverage pass: worked 8 of the 10 unmapped nodes. 2 mapped - sx and ndpr to GMDC (12,000 t/yr TREO Bharuch separation plant and about 1,800 t/yr NdPr oxide, production guided to 2028-29; FY2025-26 annual report, SteelMint 20 Jan 2026). 6 recorded as having no listed player in this universe: monazite, cracking, dytb, thorium, metal and recycle - IREL is the statutory monopoly and is unlisted, NFTDC is an autonomous body, and magnet recycling is run by the private firms Attero and Lohum. Scores, scoreBasis, valueCapture, metrics and digest untouched."
     }
   ]
 }

@@ -154,7 +154,15 @@
       "fn": "Very large volumes, cheap to make, expensive to move - so the plant must sit beside the fab. INOX's Dholera hub includes a 200 tpd air separation unit with UHP nitrogen expected within months.",
       "importDep": "Being localised now",
       "concentration": "INOX, Linde, Air Liquide",
-      "companies": []
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Owns and operates the ASU network and merchant bulk supply of N2, O2, Ar and H2 with cluster pipelines; FY2025-26 reports liquid-nitrogen growth led by electronics and new semiconductor packaging capacity, and a high-purity N2O purification unit commissioned at Hyderabad for the solar and electronics segments",
+          "evidence": "[REPORTED-T1] Linde India FY2025-26 annual report (Gases business review). Its bulk-gas competitor INOX Air Products is unlisted."
+        }
+      ]
     },
     {
       "id": "spec",
@@ -165,7 +173,29 @@
       "fn": "Synthesised gases used in deposition, etch and doping, consumed in small volumes and often toxic, pyrophoric or corrosive. Roughly 25 of the 40-50 required gases have no Indian supplier.",
       "importDep": "Very high",
       "concentration": "Air Liquide, Linde, Air Products, Taiyo Nippon Sanso; Chinese suppliers for fluorinated gases",
-      "companies": []
+      "companies": [
+        {
+          "name": "Stallion India Fluorochemicals",
+          "ticker": "NSE/BSE: STALLION",
+          "exposure": "supplier",
+          "metrics": "Commissioned a semiconductor and specialty-gas debulking and blending facility at Khalapur (1,200 t/yr) on 21 Sep 2026, with a 7,200 t/yr Mambattu plant including helium due by end-Q3 FY27; blends and repackages imported molecules and does not synthesise NF3 or silane",
+          "evidence": "[REPORTED-T1] Stallion BSE/NSE filing 19 Sep 2026 (commencement of commercial operations); Q1 FY27 investor presentation 14 Aug 2026."
+        },
+        {
+          "name": "Navin Fluorine International",
+          "ticker": "NSE/BSE: NAVINFLUOR",
+          "exposure": "indirect",
+          "metrics": "Fluorination-led entry: piloting next-generation chamber-cleaning gases and developing electronic-grade HF and BF3 grades, with Rs 90 crore of fresh capex earmarked for advanced-materials capability; no fab-qualified specialty gas in commercial supply yet",
+          "evidence": "[REPORTED-T2] Business Today 20 Dec 2026; ET Electronics World 11 Dec 2026; company Q2 FY27 call commentary."
+        },
+        {
+          "name": "Gujarat Fluorochemicals",
+          "ticker": "NSE/BSE: FLUOROCHEM",
+          "exposure": "indirect",
+          "metrics": "Incorporated GFCL Semiconductor & Advanced Materials Ltd on 26 Jun 2026 and markets semiconductor-grade fluorocarbons (C4F6, NF3, F2/N2 mixes) off its fluorine platform; product slate and capex for the electronic-chemicals plant were not disclosed as of the 3 Nov 2026 call",
+          "evidence": "[REPORTED-T1] GFL Q2/H1 FY27 earnings call transcript, BSE filing 3 Nov 2026; GFL semiconductor gases brochure."
+        }
+      ]
     },
     {
       "id": "wet",
@@ -176,7 +206,22 @@
       "fn": "CMOS-grade solvents and etchants. Indian fine-chemical capacity exists at industrial grade; the gap is the ppb specification and the customer qualification.",
       "importDep": "High",
       "concentration": "BASF, Entegris and Chinese suppliers",
-      "companies": []
+      "companies": [
+        {
+          "name": "TANFAC Industries",
+          "ticker": "NSE: TANFACIND; BSE: 506854",
+          "exposure": "indirect",
+          "metrics": "India's first and only producer of solar-grade diluted HF (20,000 t/yr commissioned Jun and Oct 2025, purity below 10 ppb, about Rs 1,068 crore of orders to FY29); electronic-grade DHF for semiconductors is a stated longer-term project, not yet in production",
+          "evidence": "[REPORTED-T1] TANFAC FY2025-26 annual report and Q4 FY26 call transcript 12 May 2026; NSE listing from 15 Dec 2026 (Indian Chemical News 17 Dec 2026)."
+        },
+        {
+          "name": "Gujarat Alkalies and Chemicals",
+          "ticker": "NSE/BSE: GUJALKALI",
+          "exposure": "indirect",
+          "metrics": "Board approved a 5,000 t/yr high-purity electronic-grade hydrogen peroxide plant at Dahej on 29 May 2026 at Rs 67 crore, commissioned about 18 months from technology kick-off - not yet producing",
+          "evidence": "[REPORTED-T1] GACL Regulation 30 disclosure 29 May 2026; [REPORTED-T2] The Hindu BusinessLine 29 May 2026."
+        }
+      ]
     },
     {
       "id": "resist",
@@ -187,7 +232,15 @@
       "fn": "The light-sensitive polymer system applied before exposure - the most technology-gated chemical in the fab. Fujifilm's Rs 800 crore Dholera plant and Acutaas's Korean JV are the two Indian-linked routes.",
       "importDep": "Total until the announced plants start",
       "concentration": "JSR, Tokyo Ohka, Shin-Etsu, Fujifilm",
-      "companies": []
+      "companies": [
+        {
+          "name": "Acutaas Chemicals",
+          "ticker": "NSE/BSE: ACUTAAS",
+          "exposure": "indirect",
+          "metrics": "Baba Fine Chemicals (55%-owned) is India's only maker of certain ultra-high-purity photoresist chemicals - precursors, photo-acid generators and key starting materials sold to photoresist formulators rather than finished resist; the Indichem JV plant at Gongju, Korea was commissioned 28 Aug 2026 with revenue from FY28",
+          "evidence": "[REPORTED-T2] HDFC Securities company update 21 Sep 2026; Mint 17 Jan 2026; [REPORTED-T1] Acutaas Q2 FY27 call transcript, BSE. No finished-photoresist producer is listed in India."
+        }
+      ]
     },
     {
       "id": "slurry",
@@ -206,7 +259,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "High-purity metal discs consumed by PVD tools, requiring 5N+ purity, controlled grain size and a diffusion bond to a backing plate. No Indian producer; Linde Advanced Material Technologies is evaluating Karnataka.",
+      "fn": "High-purity metal discs consumed by PVD tools, requiring 5N+ purity, controlled grain size and a diffusion bond to a backing plate. No Indian producer; Linde Advanced Material Technologies is evaluating Karnataka. Coverage 2026-12-22: no listed player in this universe - no semiconductor-grade sputtering targets are made in India, and supply is a Japanese, German and US oligopoly (JX Advanced Metals, Materion, Tosoh, Plansee), with Linde Advanced Material Technologies evaluating a Karnataka plant. Innomet Advanced Materials (NSE Emerge: INNOMET) has ordered a spark-plasma-sintering furnace for target work but is not yet a supplier. [REPORTED-T3] Nitisagar Advisory 28 Aug 2026; Innomet H1 FY27 presentation 3 Nov 2026.",
       "importDep": "Total",
       "concentration": "Japanese, German and US refiners",
       "companies": []
@@ -217,7 +270,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Sub-ppb impurity detection is what turns a chemical into a fab material; an APIMS-grade lab is a capital item in its own right and the gate every product must pass.",
+      "fn": "Sub-ppb impurity detection is what turns a chemical into a fab material; an APIMS-grade lab is a capital item in its own right and the gate every product must pass. Coverage 2026-12-22: no listed player in this universe - APIMS, GC-DID and FTIR qualification capacity sits with the unlisted Indian arms of SGS, Intertek and Bureau Veritas and with government and academic laboratories; the instruments themselves are imported.",
       "importDep": "Imported instruments",
       "concentration": "Imported instruments; thin Indian accredited capacity",
       "companies": []
@@ -231,7 +284,15 @@
       "fn": "The cryogenic plant and the distribution system - gas cabinets, manifolds, purity monitoring - that connect a gas plant to a fab tool.",
       "importDep": "Imported equipment",
       "concentration": "Linde, Air Liquide, Air Products; imported ASU fabricators",
-      "companies": []
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Builds air separation, VPSA and nitrogen plants in-house through its Project Engineering Division (U-stamp shop at Kolkata, Jamshedpur workshop with about 2,000 KL/yr of cryogenic-vessel capacity) and is executing the gas plants for Tata's Dholera fab and Tata OSAT in Assam",
+          "evidence": "[REPORTED-T1] Linde India FY2025-26 annual report (Project Engineering Division). The only NSE/BSE-listed ASU builder; INOX Air Products is unlisted and Air Liquide's ASU fabrication is foreign."
+        }
+      ]
     },
     {
       "id": "customer",
@@ -242,7 +303,22 @@
       "fn": "Twelve ISM projects worth Rs 1.64 lakh crore approved; five OSATs in production; the two Tata projects holding 72% of approved capital still under construction. Demand is real but concentrated in one customer cluster.",
       "importDep": "Domestic demand creation",
       "concentration": "Tata Electronics anchors Dholera",
-      "companies": []
+      "companies": [
+        {
+          "name": "CG Power and Industrial Solutions",
+          "ticker": "NSE/BSE: CGPOWER",
+          "exposure": "direct",
+          "metrics": "CG Semi, its JV with Renesas and Stars Microelectronics, began commercial production at the G1 OSAT in Sanand on 4 Jul 2026 with peak capacity of 300 million units a year, and is investing over Rs 7,600 crore across G1 and G2 - a direct specialty-gas and wet-chemical customer",
+          "evidence": "[REPORTED-T1] CG Semi press release 4 Jul 2026; [REPORTED-T2] The Hindu BusinessLine 4 Jul 2026."
+        },
+        {
+          "name": "Kaynes Technology",
+          "ticker": "NSE/BSE: KAYNES",
+          "exposure": "direct",
+          "metrics": "Kaynes Semicon's Rs 3,300 crore Sanand OSAT has been in commercial production since early 2026 with design capacity of 2.3 billion units a year, shipping IPM5 power modules for Alpha and Omega Semiconductor",
+          "evidence": "[REPORTED-T2] The Hindu BusinessLine 18 Sep 2026; AOS press release 14 Apr 2026. Micron's Sanand ATMP and Tata Electronics' Dholera fab anchor the same demand but sit outside this universe - Micron is Nasdaq-listed and Tata Electronics is unlisted."
+        }
+      ]
     },
     {
       "id": "policy",
@@ -553,11 +629,15 @@
       "label": "Industrial Gases - India (the bulk gas industry these fabs draw on)"
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2026-12-22",
   "changes": [
     {
       "date": "2026-12-16",
       "note": "Added valueCapture (absent before): 6 segments scored — bulk, spec, resist, wet, slurry, targets. Split the combined 'Photoresist, CMP slurry and high-purity chemicals' pool (22) into photoresist 12, CMP slurry 5 and wet chemicals 5, so each scored segment carries its own pool; the four other pools keep their shares and the total stays 100. The incentive-capture pool is left unscored and unlinked. Scores and scoreBasis untouched."
+    },
+    {
+      "date": "2026-12-22",
+      "note": "Coverage pass: worked 8 of the 9 unmapped nodes. 10 company entries added across 6 nodes (9 distinct companies): Linde India (bulk, asu), Stallion India Fluorochemicals, Navin Fluorine International and Gujarat Fluorochemicals (spec), TANFAC Industries and Gujarat Alkalies and Chemicals (wet), Acutaas Chemicals (resist), CG Power and Industrial Solutions and Kaynes Technology (customer). 2 recorded as having no listed player in this universe: targets (JX Advanced Metals, Materion, Tosoh and Plansee supply; Innomet still developing) and lab (unlisted SGS, Intertek and Bureau Veritas arms). Sources: FY2025-26 annual reports, NSE/BSE filings Sep-Dec 2026, HDFC Securities 21 Sep 2026, Business Today 20 Dec 2026. Scores, scoreBasis, valueCapture, metrics and digest untouched."
     }
   ]
 }
