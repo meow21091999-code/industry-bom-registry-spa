@@ -168,3 +168,42 @@ export const EXPOSURE_LABEL: Record<Exposure, string> = {
   supplier: 'Supplier',
   conglomerate: 'Conglomerate',
 }
+
+/* ------------------------------------------------------- company page links */
+
+const CORP_SUFFIX = /\b(ltd|limited|inc|incorporated|plc|pvt|private|corp|corporation|co|company|llp)\b/g
+const EXCHANGES = new Set(['NSE', 'BSE', 'NSEBSE', 'MCX', 'NYSE', 'NASDAQ'])
+
+const normName = (v: string) =>
+  String(v)
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]+/g, ' ')
+    .replace(CORP_SUFFIX, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+
+/** "NSE/BSE: SKFINDIA" -> "SKFINDIA"; skips exchange names and BSE scrip codes. */
+const symbol = (t?: string) => {
+  if (!t) return ''
+  const tokens = String(t)
+    .toUpperCase()
+    .split(/[^A-Z0-9&]+/)
+    .filter((x) => x && !EXCHANGES.has(x) && !/^\d+$/.test(x) && x.length >= 2)
+  return tokens[0] ?? ''
+}
+
+/** The /company/<slug> for a company as an entry spells it.
+ *
+ *  Ticker first, because that is the identity; the name is a fallback. Returns
+ *  undefined when the match is ambiguous — a wrong link is worse than no link. */
+export function companySlugFor(name: string, ticker?: string): string | undefined {
+  const sym = symbol(ticker)
+  if (sym) {
+    const hit = COMPANIES.find((c) => symbol(c.ticker) === sym)
+    if (hit) return hit.slug
+  }
+  const key = normName(name)
+  if (!key) return undefined
+  const byName = COMPANIES.filter((c) => normName(c.name) === key)
+  return byName.length === 1 ? byName[0].slug : undefined
+}

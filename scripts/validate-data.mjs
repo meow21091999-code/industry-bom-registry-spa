@@ -145,7 +145,6 @@ for (const file of files) {
         errors.push(at(`company "${c.name}": exposure must be direct | indirect | supplier | conglomerate`))
       }
     }
-    if ((n.companies ?? []).length === 0) warnings.push(at(`node "${n.id}" has no companies (renders as a gap)`))
   }
 
   for (const [id, score] of Object.entries(data.scores ?? {})) {
@@ -207,6 +206,18 @@ for (const file of files) {
   if (data.diagram && !data.diagram.trim().startsWith('graph')) {
     warnings.push(at('"diagram" does not look like mermaid flowchart source'))
   }
+  // one line per entry, not one per node: 600+ empty-node warnings buried the
+  // warnings that matter (a bad score id, a broken lineage link)
+  const emptyNodes = (data.nodes ?? []).filter((n) => (n.companies ?? []).length === 0)
+  if (emptyNodes.length) {
+    const pct = Math.round(((data.nodes.length - emptyNodes.length) / Math.max(data.nodes.length, 1)) * 100)
+    warnings.push(
+      at(
+        `${emptyNodes.length} of ${data.nodes.length} nodes have no company (${pct}% mapped) — see /coverage`,
+      ),
+    )
+  }
+
   industries.push(data)
 }
 

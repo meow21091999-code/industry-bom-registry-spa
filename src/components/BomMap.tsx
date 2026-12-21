@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react'
 import { Link } from 'react-router-dom'
+import { companySlugFor } from '../data'
 import type { BomNode, Exposure } from '../types'
 
 const EXPOSURE_TAG: Record<Exposure, string> = {
@@ -111,7 +112,16 @@ export default function BomMap({ nodes, rootTitle }: { nodes: BomNode[]; rootTit
               active.companies.map((c) => (
                 <div className="co" key={`${active.id}-${c.name}`}>
                   <div className="co__head">
-                    <span className="co__name">{c.name}</span>
+                    {(() => {
+                      const slug = companySlugFor(c.name, c.ticker)
+                      return slug ? (
+                        <Link className="co__name" to={`/company/${slug}`} style={{ color: 'var(--blue)' }}>
+                          {c.name}
+                        </Link>
+                      ) : (
+                        <span className="co__name">{c.name}</span>
+                      )
+                    })()}
                     {c.ticker ? <span className="co__ticker">{c.ticker}</span> : null}
                   </div>
                   <div className="co__tags">
