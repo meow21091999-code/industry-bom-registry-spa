@@ -13,7 +13,7 @@ const CELL_CLASS: Record<MatrixCell, string> = {
 }
 
 type Row = { company?: string; name?: string; ticker?: string; cells: Record<string, MatrixCell> }
-type SortKey = 'name' | 'weighted' | 'value'
+type SortKey = 'name' | 'breadth' | 'depth' | 'value'
 
 /** Company x node matrix, ranked.
  *
@@ -44,7 +44,7 @@ export default function Matrix({
   capture?: ValueCapture[]
   pools?: ValuePool[]
 }) {
-  const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: 'weighted', dir: -1 })
+  const [sort, setSort] = useState<{ key: SortKey; dir: 1 | -1 }>({ key: 'breadth', dir: -1 })
   if (!matrix?.columns?.length) return null
 
   const w = WEIGHTS.matrixWeights?.exposure ?? { D: 1, S: 0.6, I: 0.5, C: 0.25 }
@@ -61,25 +61,32 @@ export default function Matrix({
 
   const rows = useMemo(() => {
     const computed = matrix.rows.map((r) => {
-      let weighted = 0
+      let breadth = 0 // profit-weighted coverage: share of the pool touched
+      let exposureSum = 0 // exposure weights over the same nodes, for depth
       let value = 0
       let valueNodes = 0
       let scoredNodes = 0
       for (const c of matrix.columns) {
         const cell = (r.cells[c.id] ?? '-') as MatrixCell
         if (cell === '-') continue
-        weighted += weightOf(cell)
         const share = shareByNode.get(c.id)
+        // a node with no profit share earns nothing here: it used to add a full
+        // exposure point for being listed against a node the registry knows
+        // nothing economically about
         if (share === undefined) continue
+        const w = weightOf(cell)
+        breadth += share * w
+        exposureSum += w
         valueNodes += 1
         const cap = captureByNode.get(c.id)
         if (cap !== undefined) scoredNodes += 1
-        value += (share / 100) * (cap !== undefined ? cap / 5 : 1) * weightOf(cell)
+        value += (share / 100) * (cap !== undefined ? cap / 5 : 1) * w
       }
       return {
         ...r,
         name: r.company ?? r.name ?? '—',
-        weighted: Math.round(weighted * 100) / 100,
+        breadth: Math.round(breadth * 10) / 10,
+        depth: valueNodes ? Math.round((exposureSum / valueNodes) * 100) / 100 : null,
         value: valueNodes ? Math.round(value * 1000) / 10 : null,
         valueNodes,
         scoredNodes,
@@ -87,7 +94,13 @@ export default function Matrix({
     })
     const cmp = (a: (typeof computed)[number], b: (typeof computed)[number]) => {
       if (sort.key === 'name') return a.name.localeCompare(b.name) * sort.dir
-      if (sort.key === 'weighted') return (a.weighted - b.weighted) * sort.dir || a.name.localeCompare(b.name)
+      if (sort.key === 'breadth') return (a.breadth - b.breadth) * sort.dir || a.name.localeCompare(b.name)
+      if (sort.key === 'depth') {
+        // a company with no profit-share data has no depth — always last
+        const ad = a.depth ?? -1
+        const bd = b.depth ?? -1
+        return (ad - bd) * sort.dir || a.name.localeCompare(b.name)
+      }
       // unranked (no profit-share data) always sorts last
       const av = a.value ?? -1
       const bv = b.value ?? -1
@@ -118,10 +131,16 @@ export default function Matrix({
             <tr>
               <Th k="name" label="Company" />
               <Th
-                k="weighted"
-                label="Weighted"
+                k="breadth"
+                label="Breadth"
                 className="c"
-                title="How much of this chain the company deals in. Direct 1.0 · supplier 0.6 · indirect 0.5 · conglomerate 0.25"
+                title="How much of the chain's profit pool the company touches, weighted by how directly it participates: node's share of operating profit × exposure weight (direct 1.0 · supplier 0.6 · indirect 0.5 · conglomerate 0.25). Nodes with no profit share earn nothing."
+              />
+              <Th
+                k="depth"
+                label="Depth"
+                className="c"
+                title="Average exposure per node it touches, over the nodes that carry a profit share. 1.00 = direct everywhere it appears; lower means it leans on indirect or supplier positions. A narrow company can score 1.00, which is why breadth is shown beside it."
               />
               <Th
                 k="value"
@@ -150,7 +169,10 @@ export default function Matrix({
                       </>
                     ) : null}
                   </td>
-                  <td className="c num">{r.weighted.toFixed(2)}</td>
+                  <td className="c num" title={`${r.valueNodes} node${r.valueNodes === 1 ? '' : 's'} with a profit share`}>
+                    {r.valueNodes ? r.breadth.toFixed(1) : <span className="dim">—</span>}
+                  </td>
+                  <td className="c num">{r.depth === null ? <span className="dim">—</span> : r.depth.toFixed(2)}</td>
                   <td className="c num" title={`${r.valueNodes} node${r.valueNodes === 1 ? '' : 's'} with a profit share`}>
                     {r.value === null ? (
                       <span className="dim">—</span>
