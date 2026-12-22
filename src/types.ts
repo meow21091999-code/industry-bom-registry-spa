@@ -180,6 +180,10 @@ export interface WeightsFile {
   risk: { id: string; name: string }
   scale: Record<string, string>
   overall: { structural: number; current: number }
+  matrixWeights?: {
+    note?: string
+    exposure: Record<'D' | 'S' | 'I' | 'C', number>
+  }
   valueCapture: {
     note?: string
     params: { id: keyof ValueCaptureParams; name: string; short: string; weight: number }[]

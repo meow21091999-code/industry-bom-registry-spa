@@ -955,3 +955,5 @@ section.block[id] { scroll-margin-top: 104px; }
 .changes ul { margin: 10px 0 0; padding-left: 16px; display: grid; gap: 7px; }
 .changes li { font-size: 12px; line-height: 1.55; color: var(--text-dim); }
 .changes__date { font-family: var(--font-mono); font-size: 10px; color: var(--gold); margin-right: 6px; }
+
+.dim { color: var(--text-dim); }

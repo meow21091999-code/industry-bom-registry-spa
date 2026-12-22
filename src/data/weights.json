@@ -121,5 +121,14 @@
       "3": "Mixed — real but fragile",
       "5": "Excellent — durable capture"
     }
+  },
+  "matrixWeights": {
+    "note": "How much each exposure type counts when ranking companies in the company x node matrix. Direct is the strongest claim on a node; a conglomerate segment the weakest.",
+    "exposure": {
+      "D": 1.0,
+      "S": 0.6,
+      "I": 0.5,
+      "C": 0.25
+    }
   }
 }

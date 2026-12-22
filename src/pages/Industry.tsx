@@ -261,7 +261,12 @@ export default function Industry() {
             title="Company × Node Matrix"
             note="D direct · I indirect · S supplier · C conglomerate · — none"
           />
-          <Matrix matrix={industry.matrix} />
+          <Matrix
+            matrix={industry.matrix}
+            nodes={industry.nodes}
+            capture={industry.valueCapture}
+            pools={industry.valuePools}
+          />
         </section>
       ) : null}
 
