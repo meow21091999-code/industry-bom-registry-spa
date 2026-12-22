@@ -4,6 +4,13 @@
   "sector": "Critical minerals & advanced materials",
   "scope": "INDIA",
   "analysis_date": "2026-12-03",
+  "updated": "2026-12-23",
+  "changes": [
+    {
+      "date": "2026-12-23",
+      "note": "Coverage pass: 8 of 10 nodes worked. Mapped 5 companies into previously empty nodes — NALCO and Hindalco on Bayer liquor, NALCO on the extraction circuit and on 4N refining, Hindustan Zinc on flue dust and on germanium refining, Ion Exchange (India) on the ion-exchange resin step, Vimta Labs on ppb-level analysis, Astra Microwave on GaN/GaAs device demand. 2 nodes recorded as having no listed player (China export licensing — a regulatory gate; germanium refining outside HZL). 1 node left open (red mud / fly ash recovery). Sources: Business Standard 13 Nov 2026, IBM Indian Minerals Yearbook Gallium 2019, HZL EOI 24 Sep 2026 and BusinessLine 20 Oct 2026, Ion Exchange product literature 2026, Vimta capabilities presentation Oct 2026, Astra Microwave investor presentation Nov 2026. No score, metric, digest or valueCapture field touched."
+    }
+  ],
   "universe": "INDIA - NSE / BSE listed",
   "interest": "Investment research",
   "depth": "Depth-first Phase 2",
@@ -161,7 +168,22 @@
       "fn": "Gallium accumulates in the recycled caustic liquor of an alumina refinery until it reaches 30-80 ppm, and 200-300 ppm in long-running circuits; extraction becomes economic above roughly 80-100 ppm. The refinery has already done the concentration work.",
       "importDep": "Domestic - India refines alumina at scale",
       "concentration": "Four Indian alumina refineries",
-      "companies": []
+      "companies": [
+        {
+          "name": "NALCO",
+          "ticker": "NSE/BSE: NATIONALUM",
+          "exposure": "direct",
+          "metrics": "Damanjodi alumina refinery (2.1 Mtpa rated, rising to 3.1 Mtpa on the fifth-stream expansion) generates the Bayer liquor; the gallium plant draws spent process liquor off that circuit, and the CMD puts Odisha bauxite at 30-80 ppm gallium.",
+          "evidence": "[REPORTED-T2] Business Standard 13 Nov 2026; [REPORTED-T2] PL Capital sector report 19 Mar 2026. Refinery capacity [REPORTED-T1] NALCO investor presentation 14 Sep 2026."
+        },
+        {
+          "name": "Hindalco Industries",
+          "ticker": "NSE/BSE: HINDALCO",
+          "exposure": "direct",
+          "metrics": "Operates the alumina refineries whose Bayer circuits carry the gallium; Renukoot recovered gallium in the past, but no current gallium output is disclosed.",
+          "evidence": "[REPORTED-T1] Indian Bureau of Mines, Indian Minerals Yearbook, Gallium (June 2019): Hindalco Renukoot and NALCO Damanjodi recovered gallium from Bayer liquor in the past; no current production reported."
+        }
+      ]
     },
     {
       "id": "ix",
@@ -172,7 +194,22 @@
       "fn": "A chelating resin or solvent-extraction circuit pulls gallium out of the liquor, then cementation and caustic leaching produce a crude gallium concentrate. NALCO's route is an indigenous ion-exchange process developed with BARC and HWB.",
       "importDep": "Domestic technology, imported resin and spares",
       "concentration": "Very few process licensors worldwide",
-      "companies": []
+      "companies": [
+        {
+          "name": "NALCO",
+          "ticker": "NSE/BSE: NATIONALUM",
+          "exposure": "direct",
+          "metrics": "Runs the extraction circuit itself: an indigenous ion-exchange process developed with BARC and the Heavy Water Board, plant at Damanjodi commissioned from November 2026 at 10-20 t/yr of 99.99% gallium.",
+          "evidence": "[REPORTED-T2] Business Standard 13 Nov 2026; SiliconIndia 14 Nov 2026; [REPORTED-T1] IBM Yearbook 2019 for the BARC MoU lineage."
+        },
+        {
+          "name": "Ion Exchange (India)",
+          "ticker": "NSE/BSE: IONEXCHANGE",
+          "exposure": "supplier",
+          "metrics": "Supplies the hydrometallurgy resin families the step depends on — INDION SIR (iminodiacetic chelating), BSR/BSRM and 730/740 cation resins for metal recovery from process liquors — plus alumina-refinery process chemicals. No disclosed supply to the NALCO gallium circuit.",
+          "evidence": "[REPORTED-T1] Ion Exchange product literature, INDION hydrometallurgy resin range and Mining & Minerals segment page, 2026. Gallium-specific resin supply to NALCO [INFERENCE]; the BARC/IMMT route uses a hydroxamic-acid resin, not the INDION iminodiacetic range [REPORTED-T1] IMMT case study 2006."
+        }
+      ]
     },
     {
       "id": "refine_ga",
@@ -180,10 +217,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Crude gallium is electrorefined and zone-refined to 4N-6N purity. China holds about 60% of high-purity refining capacity despite ~99% of primary output, so this step is less concentrated than the metal itself.",
+      "fn": "Crude gallium is electrorefined and zone-refined to 4N-6N purity. China holds about 60% of high-purity refining capacity despite ~99% of primary output, so this step is less concentrated than the metal itself. No other listed player in this universe refines gallium to 4N or above; 6N-7N material is bought from Chinese, Japanese and European refiners, and the refining equipment itself is imported [INFERENCE].",
       "importDep": "Imported equipment",
       "concentration": "Chinese, Japanese and European refiners",
-      "companies": []
+      "companies": [
+        {
+          "name": "NALCO",
+          "ticker": "NSE/BSE: NATIONALUM",
+          "exposure": "direct",
+          "metrics": "The Damanjodi plant is specified to deliver 99.99% (4N) gallium metal, so electrorefining and zone refining sit in-house; no 5N-6N capability is disclosed.",
+          "evidence": "[REPORTED-T2] Business Standard 13 Nov 2026; [REPORTED-T1] IBM Yearbook 2019 records the 99.99% target; [REPORTED-T2] PL Capital 19 Mar 2026."
+        }
+      ]
     },
     {
       "id": "znres",
@@ -191,10 +236,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Germanium concentrates in the flue dust from zinc roasting at 1,000-5,000 ppm, and in lignite fly ash at 100-500 ppm. HZL's 10 Mtpa tailings project is the Indian attempt.",
+      "fn": "Germanium concentrates in the flue dust from zinc roasting at 1,000-5,000 ppm, and in lignite fly ash at 100-500 ppm. HZL's 10 Mtpa tailings project is the Indian attempt. No other listed player in this universe runs a zinc roaster of scale, so the flue-dust stream is HZL-only; germanium in Indian lignite fly ash remains at pilot stage with NALCO and CSIR-IMMT [REPORTED-T2].",
       "importDep": "Domestic feedstock, no domestic recovery",
       "concentration": "HZL is India's only integrated zinc producer",
-      "companies": []
+      "companies": [
+        {
+          "name": "Hindustan Zinc",
+          "ticker": "NSE/BSE: HINDZINC",
+          "exposure": "direct",
+          "metrics": "India's only integrated zinc producer: roaster flue dust at 1,000-5,000 ppm germanium and the tailings stream are the domestic feedstock; the 10 Mtpa tailings reprocessing plant is the recovery route.",
+          "evidence": "[REPORTED-T2] The Hindu BusinessLine 20 Oct 2026; HZL EOI 24 Sep 2026. No germanium recovery from flue dust today [INFERENCE]."
+        }
+      ]
     },
     {
       "id": "ge_refine",
@@ -202,10 +255,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Acid leaching, solvent extraction or ion exchange to a concentrate, then chlorination to tetrachloride and reduction to metal, zone-refined to 5N-6N.",
+      "fn": "Acid leaching, solvent extraction or ion exchange to a concentrate, then chlorination to tetrachloride and reduction to metal, zone-refined to 5N-6N. No other listed player in this universe operates germanium extraction or refining: the chlorination-to-tetrachloride, reduction and zone-refining steps have no Indian capacity, and supply sits with Chinese, Belgian (Umicore), Canadian (Teck) and Russian refiners [REPORTED-T2].",
       "importDep": "No Indian capacity",
       "concentration": "Chinese, Belgian, Canadian and Russian refiners",
-      "companies": []
+      "companies": [
+        {
+          "name": "Hindustan Zinc",
+          "ticker": "NSE/BSE: HINDZINC",
+          "exposure": "indirect",
+          "metrics": "10 Mtpa tailings reprocessing plant targeting germanium alongside zinc, lead and silver, operational in about two years; EOI of 24 Sep 2026 for germanium, gallium, antimony and REE partners. No germanium output or refining line disclosed today.",
+          "evidence": "[REPORTED-T2] The Hindu BusinessLine 20 Oct 2026; HZL EOI 24 Sep 2026. Leaching-to-zone-refining chain not built [INFERENCE]; immaterial to HZL revenue [INFERENCE]."
+        }
+      ]
     },
     {
       "id": "lab",
@@ -213,10 +274,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "A 4N gallium or 5N germanium sale requires trace analysis at parts-per-billion and a customer audit. The analytical capability is the qualification gate and the instruments are imported.",
+      "fn": "A 4N gallium or 5N germanium sale requires trace analysis at parts-per-billion and a customer audit. The analytical capability is the qualification gate and the instruments are imported. No listed player in this universe manufactures or operates GDMS or APIMS instrumentation: the instruments are imported (Agilent, Thermo Fisher, Nu Instruments, CAMECA), and the ppb-to-ppt certification service for high-purity gallium and germanium is run offshore by foreign analytical houses [INFERENCE].",
       "importDep": "Total for instruments",
       "concentration": "Imported instruments; thin Indian accredited capacity",
-      "companies": []
+      "companies": [
+        {
+          "name": "Vimta Labs",
+          "ticker": "NSE/BSE: VIMTALABS",
+          "exposure": "indirect",
+          "metrics": "Ultra-trace metal analysis on 12 ICP-MS units plus ICP-OES and AAS for speciality chemicals and pharma, under NABL / ISO 17025 and OECD GLP; no GDMS or APIMS capability disclosed, which is what 5N-6N metal certification needs.",
+          "evidence": "[REPORTED-T1] Vimta capabilities presentation (Oct 2026) and trace-metals service page; [REPORTED-T2] company profile confirming NSE/BSE listing, 2026. Instrument inventory [REPORTED-T1]."
+        }
+      ]
     },
     {
       "id": "gan",
@@ -224,10 +293,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "The end market: GaN for RF and power electronics, GaAs for RF and LEDs, germanium for infrared optics, fibre-optic tetrachloride and satellite solar cells. India's demand is met by imported devices.",
+      "fn": "The end market: GaN for RF and power electronics, GaAs for RF and LEDs, germanium for infrared optics, fibre-optic tetrachloride and satellite solar cells. India's demand is met by imported devices. No listed player in this universe makes GaN or GaAs wafers, epiwafers or dies: device demand is met by imports from the global IDMs and foundries (Win Semiconductors, Qorvo, Sumitomo and others) [INFERENCE].",
       "importDep": "Total",
       "concentration": "Global IDMs",
-      "companies": []
+      "companies": [
+        {
+          "name": "Astra Microwave Products",
+          "ticker": "NSE/BSE: ASTRAMICRO",
+          "exposure": "indirect",
+          "metrics": "Designs GaN and GaAs MMICs up to 40 GHz through Aelius Semiconductors (Singapore, fabless, fabrication at foreign foundries) and has started prototype fabrication for GaN-based radar on the Virupaksha Su-30MKI upgrade — demand-side and design, not device manufacture.",
+          "evidence": "[REPORTED-T1] Astra Microwave investor presentation Nov 2026 and FY25 annual report; [REPORTED-T2] JRK research note 2026. No GaN wafer or die fabrication in India [REPORTED-T1]."
+        }
+      ]
     },
     {
       "id": "redmud",
@@ -246,7 +323,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "A licence is required for gallium and germanium exports to every destination since August 2023; the US-specific ban has been suspended only to 27 January 2027. The licence regime is the source of the offshore premium.",
+      "fn": "A licence is required for gallium and germanium exports to every destination since August 2023; the US-specific ban has been suspended only to 27 January 2027. The licence regime is the source of the offshore premium. No listed player in this universe operates this node — it is a regulatory gate, not a supply node: MOFCOM licenses every gallium and germanium export, so the only listed-company exposure is to the price the licence sets, carried on the metal node above [REPORTED-T1].",
       "importDep": "Regulatory",
       "concentration": "MOFCOM",
       "companies": []
@@ -326,6 +403,28 @@
       },
       {
         "name": "Linde India",
+        "cells": {
+          "gaga": "-",
+          "liquor": "-",
+          "ix": "-",
+          "ge_refine": "-",
+          "lab": "S",
+          "redmud": "-"
+        }
+      },
+      {
+        "name": "Ion Exchange (India)",
+        "cells": {
+          "gaga": "-",
+          "liquor": "-",
+          "ix": "S",
+          "ge_refine": "-",
+          "lab": "-",
+          "redmud": "-"
+        }
+      },
+      {
+        "name": "Vimta Labs",
         "cells": {
           "gaga": "-",
           "liquor": "-",

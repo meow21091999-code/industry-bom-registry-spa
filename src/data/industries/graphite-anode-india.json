@@ -4,6 +4,13 @@
   "sector": "Battery & energy-storage materials",
   "scope": "INDIA",
   "analysis_date": "2026-12-03",
+  "updated": "2026-12-23",
+  "changes": [
+    {
+      "date": "2026-12-23",
+      "note": "Coverage pass: 8 of 9 nodes worked. Mapped HEG Advanced Materials (NSE: HEGAM, formerly HEG Ltd) on graphitisation and as a second Indian anode producer — a company the entry missed entirely; Himadri on pitch/meso-coke precursor and on carbon coating; Amara Raja (60 MWh customer qualification plant) and Exide (LFP revenue from Oct 2026) on the cell-qualification gate; NTPC as grid supplier; Nile and Gravita on black-mass recovery. 3 nodes recorded as having no listed player (shaping/baking, merchant graphitisation tolling, needle coke). Sources: HEGAM Q2 FY27 presentation Nov 2026, TACC press release 11 Nov 2026, NSE circular 16 Sep 2026, Amara Raja press release 16 Jul 2026, Livemint 12 Nov 2026, HSCL Q4 FY26 call, Refining India Conference 2026, TACC interview 21 Dec 2026. No score, metric, digest or valueCapture field touched."
+    }
+  ],
   "universe": "INDIA - NSE / BSE listed",
   "interest": "Investment research",
   "depth": "Depth-first Phase 2",
@@ -144,10 +151,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "The carbon feedstock. India's advantage: coal tar pitch from domestic steel and pet coke from domestic refineries. The constraint: EV-grade needle coke is imported and its price tracks crude and sulphur.",
+      "fn": "The carbon feedstock. India's advantage: coal tar pitch from domestic steel and pet coke from domestic refineries. The constraint: EV-grade needle coke is imported and its price tracks crude and sulphur. No listed player in this universe produces anode-grade needle coke: India has no domestic needle coke plant and imports it from the US, UK and Japan, while domestic anode-grade petroleum coke demand is put above 300,000 t and needle coke demand at 213 kt by 2030 [REPORTED-T2 Refining India Conference 2026; TACC interview 21 Dec 2026].",
       "importDep": "Partial - pitch domestic, needle coke imported",
       "concentration": "Chinese and Japanese needle coke producers",
-      "companies": []
+      "companies": [
+        {
+          "name": "Himadri Speciality Chemical",
+          "ticker": "NSE/BSE: HSCL",
+          "exposure": "direct",
+          "metrics": "Coal tar pitch distillation debottlenecked to 600,000 tpa, liquid pitch export terminals at Haldia and Mangalore, and an in-house meso-coke precursor coke that feeds its own anode plant — the only listed Indian player with pitch-to-anode integration.",
+          "evidence": "[REPORTED-T1] HSCL Q4 FY26 earnings call transcript; himadri.com synthetic-graphite product page (captive meso-coke). Pitch capacity [REPORTED-T1]."
+        }
+      ]
     },
     {
       "id": "graphitise",
@@ -155,10 +170,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "2,800-3,000 degrees C for 48-72 hours in Acheson or continuous furnaces, at 5-7 kWh/kg. The capital core of the plant and its throughput limit; continuous designs cut energy to 3-4 kWh/kg at some cost in crystallinity.",
+      "fn": "2,800-3,000 degrees C for 48-72 hours in Acheson or continuous furnaces, at 5-7 kWh/kg. The capital core of the plant and its throughput limit; continuous designs cut energy to 3-4 kWh/kg at some cost in crystallinity. The furnace hardware and the graphite crucibles are imported: TACC puts crucible imports at about USD 17 mn a year, to be in-housed at 44 kt. No listed player in this universe supplies battery-specification graphitisation furnaces — they come from Chinese furnace makers, so the plant is local while its capital equipment is not [REPORTED-T1 HEGAM Q2 FY27 presentation].",
       "importDep": "Imported",
       "concentration": "Chinese furnace makers; no Indian OEM at battery specification",
-      "companies": []
+      "companies": [
+        {
+          "name": "HEG Advanced Materials",
+          "ticker": "NSE/BSE: HEGAM",
+          "exposure": "direct",
+          "metrics": "Fifty-plus years of graphitisation and the furnace line inside its 20,000 tpa synthetic anode plant at Dewas (61% built, COD June 2027, expandable to 44,000 tpa); 200 t Mandideep demo plant has run more than a year with material qualified by global cell makers; Rs 609.50 crore ECMS incentive approved 11 Nov 2026.",
+          "evidence": "[REPORTED-T1] HEGAM Q2 FY27 investor presentation Nov 2026; TACC press release 11 Nov 2026; AGM transcript 29 Jul 2026; NSE circular 16 Sep 2026 (symbol HEG to HEGAM, name change 2 Sep 2026)."
+        }
+      ]
     },
     {
       "id": "shape",
@@ -166,7 +189,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Precursor is milled, shaped and baked before graphitisation, then classified to a target particle size distribution that sets rate capability.",
+      "fn": "Precursor is milled, shaped and baked before graphitisation, then classified to a target particle size distribution that sets rate capability. No listed player in this universe runs shaping, baking and classification as a merchant business — the step is captive inside the two Indian anode plants (Himadri at Mahistikry, HEGAM through TACC at Dewas), and the kilns, mills and classifiers are imported from Chinese, Japanese and Korean equipment makers [REPORTED-T1 HEGAM Q2 FY27 presentation; INFERENCE on the equipment set].",
       "importDep": "Partially domestic",
       "concentration": "Fragmented",
       "companies": []
@@ -177,10 +200,18 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "A thin carbon coating improves rate capability and first-cycle efficiency; the formulation is part of the product specification.",
+      "fn": "A thin carbon coating improves rate capability and first-cycle efficiency; the formulation is part of the product specification. No other listed player in this universe offers coating as a merchant step; the coating kilns themselves are imported [INFERENCE].",
       "importDep": "Imported know-how, domestic application",
       "concentration": "Proprietary per producer",
-      "companies": []
+      "companies": [
+        {
+          "name": "Himadri Speciality Chemical",
+          "ticker": "NSE/BSE: HSCL",
+          "exposure": "direct",
+          "metrics": "Carbon coating is inside its own line: the company states the platform from raw-material processing to finished anode active material is in-house, with no licensed technology.",
+          "evidence": "[REPORTED-T1] HSCL Q4 FY26 earnings call transcript; Himadri synthetic-graphite product page."
+        }
+      ]
     },
     {
       "id": "qual",
@@ -188,10 +219,25 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Four sample stages (A-D) over 1.5-2 years before a cell maker releases an anode, as Himadri's management describes it. A plant can run and sell nothing.",
+      "fn": "Four sample stages (A-D) over 1.5-2 years before a cell maker releases an anode, as Himadri's management describes it. A plant can run and sell nothing. No listed player in this universe is an independent cell-qualification lab: the 12-24 month cycling gate is held by the cell makers themselves, which is why an Indian anode maker can be built and still be unqualified [INFERENCE].",
       "importDep": "Domestic cell labs thin",
       "concentration": "Cell makers as gatekeepers",
-      "companies": []
+      "companies": [
+        {
+          "name": "Amara Raja Energy & Mobility",
+          "ticker": "NSE/BSE: ARE&M",
+          "exposure": "direct",
+          "metrics": "Runs the gate: a 60 MWh customer qualification plant at the Telangana Giga Corridor commissioned July 2026 (about Rs 500 crore), B-sample cells to OEMs from August 2026, and a 2 GWh Giga 1 line next. Anode suppliers are designed in only after its cell-level cycling.",
+          "evidence": "[REPORTED-T1] Amara Raja press release 16 Jul 2026; Q1 FY27 call 11 Aug 2026; [REPORTED-T2] EVreporter 24 Jul 2026 and Livemint 12 Nov 2026."
+        },
+        {
+          "name": "Exide Industries",
+          "ticker": "NSE/BSE: EXIDEIND",
+          "exposure": "direct",
+          "metrics": "First 6 GWh of its Li-ion plant started September 2026; LFP 102 Ah cells began earning revenue in October 2026 while NMC cells sit in customer lifecycle testing — a second independent qualification gate in India.",
+          "evidence": "[REPORTED-T2] Livemint 12 Nov 2026 quoting the 5 Nov 2026 earnings call."
+        }
+      ]
     },
     {
       "id": "tolling",
@@ -199,7 +245,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Chinese tolling at $1,144-1,364/t is the price benchmark, and a merchant graphitisation plant needs no customer qualification of its own - it sells capacity, not a specification.",
+      "fn": "Chinese tolling at $1,144-1,364/t is the price benchmark, and a merchant graphitisation plant needs no customer qualification of its own - it sells capacity, not a specification. No listed player in this universe offers merchant graphitisation to anode specification: graphitisation is captive inside the anode plants, and the listed electrode makers' furnaces are tooled for electrode stock. Toll conversion for Indian anode developers is done in China [INFERENCE].",
       "importDep": "Domestic opportunity",
       "concentration": "Chinese tollers set the price",
       "companies": []
@@ -213,7 +259,15 @@
       "fn": "12-18 kWh/kg makes electricity the dominant variable cost after feedstock; at Rs 7-8/kWh that is about $1.10/kg, comparable to China, so a renewable PPA is the only lever on this line.",
       "importDep": "Domestic",
       "concentration": "State tariffs and open access",
-      "companies": []
+      "companies": [
+        {
+          "name": "NTPC",
+          "ticker": "NSE/BSE: NTPC",
+          "exposure": "supplier",
+          "metrics": "India's largest generator (coal plus renewables) and a grid supplier to industrial load; it is not a contracted supplier to any Indian anode plant, whose power comes through a state discom connection (TACC's is a 220 kV line) or open-access renewables.",
+          "evidence": "[REPORTED-T1] NTPC disclosures 2026; HEGAM Q2 FY27 presentation for the 220 kV connection. Direct supply relationship to an anode plant [INFERENCE]."
+        }
+      ]
     },
     {
       "id": "recycle",
@@ -221,10 +275,25 @@
       "level": 2,
       "priority": "low",
       "bottleneck": false,
-      "fn": "Recovered graphite from black mass and off-spec furnace output re-enters as lower-grade material; recycled-content mandates begin FY2027-28.",
+      "fn": "Recovered graphite from black mass and off-spec furnace output re-enters as lower-grade material; recycled-content mandates begin FY2027-28. No listed player in this universe recovers battery-grade anode graphite from spent anode today — the black-mass processors stop at shredding and hydrometallurgy for the metals, and the graphite fraction is a residue [INFERENCE].",
       "importDep": "Substitutes imports",
       "concentration": "Recyclers unlisted",
-      "companies": []
+      "companies": [
+        {
+          "name": "Nile",
+          "ticker": "NSE/BSE: NILE",
+          "exposure": "indirect",
+          "metrics": "Nile Li-Cycle: 10,000 MTPA lithium-ion line, phase 1 since March 2024 and phase 2 commercial from October 2026, plus a 500 t/yr hydrometallurgical plant in trial runs. Black mass carries the anode graphite, but no graphite-specific recovery line is disclosed.",
+          "evidence": "[REPORTED-T1] Nile FY26 disclosures; [REPORTED-T2] cross-referenced to the Battery & Magnet Recycling entry, reviewed 23 Dec 2026. Graphite recovery [INFERENCE]."
+        },
+        {
+          "name": "Gravita India",
+          "ticker": "NSE/BSE: GRAVITA",
+          "exposure": "indirect",
+          "metrics": "6,000 MTPA lithium-ion recycling line at Mundra commissioned January 2026 for about Rs 14 crore, described by the company as a pilot to be scaled; no anode-graphite purification step disclosed.",
+          "evidence": "[REPORTED-T1] Gravita FY26 disclosures; [REPORTED-T2] cross-referenced to the Battery & Magnet Recycling entry, reviewed 23 Dec 2026."
+        }
+      ]
     }
   ],
   "matrix": {
@@ -308,6 +377,17 @@
           "coat": "-",
           "qual": "-",
           "energy": "S"
+        }
+      },
+      {
+        "name": "HEG Advanced Materials",
+        "cells": {
+          "aam": "D",
+          "precursor": "I",
+          "graphitise": "D",
+          "coat": "D",
+          "qual": "I",
+          "energy": "-"
         }
       }
     ]
