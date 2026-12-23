@@ -788,6 +788,17 @@
     {
       "slug": "semiconductor-manufacturing-india",
       "label": "Semiconductor Manufacturing — India (fabs, OSAT, and the wafers, chemicals, gases and equipment that feed them)"
+    },
+    {
+      "slug": "ems-india",
+      "label": "Electronics Manufacturing Services — India (the assemblers that consume display modules)"
+    }
+  ],
+  "updated": "2026-12-23",
+  "changes": [
+    {
+      "date": "2026-12-23",
+      "note": "Added a symmetric related link to the new ems-india entry (Electronics Manufacturing Services — INDIA, published 2026-12-23). No figure changed."
     }
   ]
 }
