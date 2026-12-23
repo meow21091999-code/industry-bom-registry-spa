@@ -160,7 +160,7 @@
       "companies": [
         {
           "name": "Midwest Energy",
-          "ticker": "BSE: 544587",
+          "ticker": "BSE: 526570",
           "exposure": "direct",
           "metrics": "1,200 MTPA under the REPM scheme at Rs 505.05/kg; 500 t/yr Bollaram plant commissioned Nov 2026, sales from Jan 2027; plans 5,500 t/yr by 2029 and Rs 5,000 cr revenue by FY30",
           "evidence": "[REPORTED-T1] BSE disclosure 19 Nov 2026; [REPORTED-T2] Business Standard 29 Nov 2026. Only listed Indian company with a commissioned magnet plant. Quality flags: listed Oct 2025 (under 18 months); 1,200 MTPA award still at LOI stage pending Rs 40 crore performance security; ~65% debt funding on phases 1-2."
@@ -190,7 +190,7 @@
       "companies": [
         {
           "name": "Midwest Energy",
-          "ticker": "BSE: 544587",
+          "ticker": "BSE: 526570",
           "exposure": "direct",
           "metrics": "Integrated oxide-to-magnet route using molten-salt electrolysis metallisation licensed from NFTDC",
           "evidence": "[REPORTED-T1] PIB 30 May 2024 (TDB sanction for the NFTDC technology transfer); [REPORTED-T2] Business Standard 29 Nov 2026."
@@ -203,7 +203,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Dysprosium and terbium raise a magnet's coercivity so it holds strength at 150-200 degrees C - the requirement for EV traction motors, wind generators and defence actuators. Modern practice diffuses Dy/Tb into the grain boundaries rather than alloying it through the bulk, which cuts heavy-rare-earth use by 50-70%. India has no commercial Dy or Tb separation and must import both.",
+      "fn": "Dysprosium and terbium raise a magnet's coercivity so it holds strength at 150-200 degrees C - the requirement for EV traction motors, wind generators and defence actuators. Modern practice diffuses Dy/Tb into the grain boundaries rather than alloying it through the bulk, which cuts heavy-rare-earth use by 50-70%. India has no commercial Dy or Tb separation and must import both. No listed player in this universe produces Dy or Tb: IREL (unlisted, Department of Atomic Energy) commissioned a plant-scale dysprosium oxide facility in FY26 on BARC base technology and runs a terbium oxide pilot (TRL 5), while its 23 Feb 2026 EOI sought 300 t of Dy2O3 and 200 t of Tb2O3 from external suppliers; no listed Indian company separates heavy rare earths.",
       "importDep": "Total - no domestic heavy-rare-earth separation; IREL's EOI of 23 Feb 2026 sought 300 t of Dy oxide and 200 t of Tb oxide from external suppliers",
       "concentration": "China and Myanmar dominate; heavy rare earths are the tightest link in the whole chain",
       "companies": []
@@ -273,7 +273,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Monazite in the Kerala, Tamil Nadu, Odisha and Andhra coastal sands is the only large Indian rare-earth source - about 13.15 Mt of monazite ore, 7.23 Mt of rare-earth oxide equivalent. It contains thorium, so only IREL may process it; that legal monopoly is both the asset and the ceiling on the whole chain.",
+      "fn": "Monazite in the Kerala, Tamil Nadu, Odisha and Andhra coastal sands is the only large Indian rare-earth source - about 13.15 Mt of monazite ore, 7.23 Mt of rare-earth oxide equivalent. It contains thorium, so only IREL may process it; that legal monopoly is both the asset and the ceiling on the whole chain. No listed player in this universe mines or processes monazite: the Atomic Energy Act reserves it to IREL (unlisted, DAE), which runs the Chavara, Manavalakurichi and OSCOM mineral separation plants; KMML (Kerala PSU) and private sand miners such as Trimex are unlisted, and IREL's 23 Feb 2026 EOI sought 5,000 t of monazite sand or rare-earth concentrate from suppliers.",
       "importDep": "Domestic resource, restricted processor",
       "concentration": "Monopoly by statute - IREL, a Department of Atomic Energy PSU",
       "companies": []
@@ -284,7 +284,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Hundreds of mixer-settler stages in series separate chemically similar rare earths to 99.9% purity. IREL's Aluva division does this for light rare earths at 400-500 t/yr of NdPr; there is no commercial heavy-rare-earth train in India.",
+      "fn": "Hundreds of mixer-settler stages in series separate chemically similar rare earths to 99.9% purity. IREL's Aluva division does this for light rare earths at 400-500 t/yr of NdPr; there is no commercial heavy-rare-earth train in India. No listed player in this universe operates solvent-extraction separation: IREL (unlisted) at Aluva is the only producer, at 400-500 t/yr of NdPr oxide, and there is no commercial heavy-rare-earth train in India; separation capacity is a statutory PSU monopoly, not a listed exposure.",
       "importDep": "Partial - light rare earths domestic, heavy rare earths imported",
       "concentration": "Very high capital and know-how barrier; China dominates globally",
       "companies": []
@@ -335,7 +335,22 @@
       "fn": "The single largest cost line in a cell and the one that decides chemistry. LFP dominates Indian plans because it is cheaper and safer; NMC is the energy-dense alternative. China holds 98% of LFP CAM production.",
       "importDep": "Very high - domestic capacity 7.98 ktpa against 283-472 ktpa needed by 2032",
       "concentration": "China ~98% of LFP CAM",
-      "companies": [],
+      "companies": [
+        {
+          "name": "Himadri Speciality Chemical",
+          "ticker": "NSE/BSE: HSCL",
+          "exposure": "direct",
+          "metrics": "LFP cathode active material: 2,000 MTPA first milestone targeted Q3 FY27, Phase 1 of 40,000 MTPA in Odisha at Rs 1,125 cr, vision 200,000 MTPA; 400 t pilot plant commissioned",
+          "evidence": "[REPORTED-T1] Himadri BSE filing 6 Dec 2023 (200,000 MTPA LFP vision); Q1 FY27 earnings call 16 Jul 2026 (2,000 MTPA by Q3 FY27); [REPORTED-T2] Fortune India 1 May 2026; The Hindu BusinessLine 10 Feb 2026."
+        },
+        {
+          "name": "Gujarat Fluorochemicals",
+          "ticker": "NSE/BSE: FLUOROCHEM",
+          "exposure": "indirect",
+          "metrics": "LFP CAM through 96.9%-owned GFCL EV Products (Jolva, Gujarat): plant commissioned and stabilised in FY26, in customer qualification; also LiPF6, binders and electrolytes",
+          "evidence": "[REPORTED-T1] Gujarat Fluorochemicals Q3 FY26 investor presentation (LFP CAM plant stabilised, sample dispatches); [REPORTED-T2] GFCL EV research note 11 Dec 2026 (96.9% owned; LFP in customer qualification)."
+        }
+      ],
       "drill": {
         "slug": "lfp-cathode-material-india",
         "label": "Cathode active material (LFP / NMC)"
@@ -362,10 +377,18 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Refined lithium chemicals and the co-precipitated precursor that cathode is calcined from. India's lithium refining capacity is effectively zero, so even a domestic CAM plant imports its lithium - which is why the Rs 2,814 crore capex scheme targets two 30 kt lithium plants.",
+      "fn": "Refined lithium chemicals and the co-precipitated precursor that cathode is calcined from. India's lithium refining capacity is effectively zero, so even a domestic CAM plant imports its lithium - which is why the Rs 2,814 crore capex scheme targets two 30 kt lithium plants. No listed player in this universe refines lithium: Indian lithium refining sits with unlisted firms — Lohum (Greater Noida, 1,000 t/yr lithium carbonate equivalent, India's first battery-grade refinery, Mar 2025; 30,000 t planned), Altmin (Kakinada, 30,000 tpa lithium carbonate refinery with SCCL, about $200 mn) and Attero. The listed exposure is import and electrolyte-salt conversion (Neogen Chemicals) and the KABIL JV (NALCO 40%, Hindustan Copper 30%, MECL 30%), which is still at the exploration stage.",
       "importDep": "Total for lithium - 18,200 t of lithium compounds imported in 2025 worth $1.2 bn, 68% from China, 24% from Chile",
       "concentration": "China ~74% of lithium refining; Albemarle, SQM and Ganfeng dominate upstream",
-      "companies": []
+      "companies": [
+        {
+          "name": "Neogen Chemicals",
+          "ticker": "NSE/BSE: NEOGEN",
+          "exposure": "indirect",
+          "metrics": "India's largest importer of lithium carbonate and lithium hydroxide for three decades; building lithium electrolyte salts and electrolytes (Neogen Ionics, Dahej/Pakhajan) — a converter, not a lithium refiner",
+          "evidence": "[REPORTED-T1] Neogen Chemicals Q4 FY26 earnings presentation, May 2026 (largest importer of lithium carbonate and lithium hydroxide; 1,500 MTPA lithium electrolyte salts)."
+        }
+      ]
     },
     {
       "id": "electrolyte",
@@ -465,7 +488,15 @@
       "fn": "Recovered from zinc smelting residues and coal fly ash; used in infrared optics, fibre-optic tetrachloride, satellite solar cells and SiGe. India has no primary germanium production; HZL's tailings plant is the first serious attempt.",
       "importDep": "Total - no primary production",
       "concentration": "China the largest producer; Belgium and Canada also refine",
-      "companies": [],
+      "companies": [
+        {
+          "name": "Hindustan Zinc",
+          "ticker": "NSE/BSE: HINDZINC",
+          "exposure": "indirect",
+          "metrics": "10 Mtpa tailings reprocessing plant, Rs 3,823 cr approved, target 4QFY28 — to recover zinc, lead, silver plus germanium and gallium; no germanium output today",
+          "evidence": "[REPORTED-T1] HZL 4Q FY26 investor presentation, 24 Apr 2026; [REPORTED-T2] The Hindu BusinessLine 20 Oct 2026; Business Standard 13 Dec 2026."
+        }
+      ],
       "drill": {
         "slug": "gallium-germanium-india",
         "label": "Germanium"
@@ -510,10 +541,25 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "A fab needs 40-50 gases at ppb purity with uninterrupted supply and full analysis and audit capability. INOX Air Products makes about 12 and is adding 10; about 25 remain import-only. Its Rs 500 crore electronic specialty gas hub at Dholera is aimed at Tata Electronics' fab.",
+      "fn": "A fab needs 40-50 gases at ppb purity with uninterrupted supply and full analysis and audit capability. INOX Air Products makes about 12 and is adding 10; about 25 remain import-only. Its Rs 500 crore electronic specialty gas hub at Dholera is aimed at Tata Electronics' fab. INOX Air Products, the other domestic producer (about 12 gases, 10 more planned, Rs 500 cr Dholera hub), is unlisted — so Indian fab-gas supply is Linde (listed) plus INOX Air Products (unlisted) against imports.",
       "importDep": "Very high - over 90% imported",
       "concentration": "Air Liquide, Linde, Air Products, Taiyo Nippon Sanso; Chinese suppliers for some fluorinated gases",
-      "companies": [],
+      "companies": [
+        {
+          "name": "Linde India",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "direct",
+          "metrics": "Supplies ultra-high-purity bulk and electronics specialty gases (NF3, silane, BCl3, SF6, doping and lithography gases); building an air separation unit at Dholera for the Tata Electronics fab (H2 2027) and an 8-acre packaging-gas site at Sanand",
+          "evidence": "[REPORTED-T2] BW Businessworld 28 Sep 2026; TradeBrains 23 Dec 2026; [REPORTED-T1] Linde India electronics specialty gases product page."
+        },
+        {
+          "name": "Navin Fluorine International",
+          "ticker": "NSE/BSE: NAVINFLUOR",
+          "exposure": "indirect",
+          "metrics": "Semiconductor specialty gases for etching, doping, cleaning and deposition (including BF3 and electronic-grade HF); Rs 0.9 bn qualification capex approved, commercial from Q2 FY28 — pilot stage",
+          "evidence": "[REPORTED-T2] Business Today 20 Dec 2026; HDFC Securities company update 31 Aug 2026; [REPORTED-T1] Navin Fluorine Q3 FY26 earnings call 9 Feb 2026."
+        }
+      ],
       "drill": {
         "slug": "semiconductor-gases-chemicals-india",
         "label": "Fab-grade specialty gases (NF3, silane, BCl3, SF6, high-purity N2/Ar/H2)"
@@ -576,7 +622,22 @@
       "fn": "Acrylonitrile is polymerised to PAN, spun, oxidised at 200-300 degrees C and carbonised at 1,000-1,500 degrees C (higher for aerospace grades). Qualification, not capacity, is the barrier: a defence or aerospace programme takes years to swap a qualified Toray grade.",
       "importDep": "Total today - every tonne consumed in India is imported",
       "concentration": "Toray, Teijin, Mitsubishi and a fast-growing Chinese industry that now makes roughly half the world's carbon fibre",
-      "companies": []
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "direct",
+          "metrics": "20,000 MTPA carbon fibre plant at Hazira under construction — described at the 49th AGM (19 Jun 2026) as among the world's largest; not yet producing",
+          "evidence": "[REPORTED-T1] RIL 49th AGM, 19 Jun 2026 (carbon fibre facility at Hazira); [REPORTED-T2] Business Standard 19 Jun 2026; RIL Annual Report 2025-26."
+        },
+        {
+          "name": "Ganesh Benzoplast",
+          "ticker": "NSE/BSE: GANESHBE",
+          "exposure": "supplier",
+          "metrics": "Rs 51.33 cr EPC order from Reliance for mechanical, piping and equipment erection on the Hazira carbon fibre project (6 Feb 2026)",
+          "evidence": "[REPORTED-T1] Ganesh Benzoplast BSE disclosure, 6 Feb 2026."
+        }
+      ]
     },
     {
       "id": "superalloy",
@@ -979,6 +1040,36 @@
           "superalloy": "-",
           "recycle": "S"
         }
+      },
+      {
+        "name": "Gujarat Fluorochemicals",
+        "cells": {
+          "repm": "-",
+          "reemid": "-",
+          "cam": "I",
+          "aam": "-",
+          "gallium": "-",
+          "germanium": "-",
+          "semimat": "-",
+          "carbonfibre": "-",
+          "superalloy": "-",
+          "recycle": "-"
+        }
+      },
+      {
+        "name": "Ganesh Benzoplast",
+        "cells": {
+          "repm": "-",
+          "reemid": "-",
+          "cam": "-",
+          "aam": "-",
+          "gallium": "-",
+          "germanium": "-",
+          "semimat": "-",
+          "carbonfibre": "S",
+          "superalloy": "-",
+          "recycle": "-"
+        }
       }
     ]
   },
@@ -1310,6 +1401,17 @@
     {
       "slug": "magnet-line-equipment-india",
       "label": "Magnet & Materials Process Equipment — India (the machines every plant buys)"
+    }
+  ],
+  "updated": "2026-12-24",
+  "changes": [
+    {
+      "date": "2026-12-24",
+      "note": "Coverage pass: 8 of 44 nodes worked. Mapped 5 nodes to listed companies — cam (Himadri Speciality Chemical NSE/BSE: HSCL; Gujarat Fluorochemicals NSE/BSE: FLUOROCHEM via GFCL EV), precursor (Neogen Chemicals NSE/BSE: NEOGEN), specgas (Linde India NSE/BSE: LINDEINDIA; Navin Fluorine NSE/BSE: NAVINFLUOR), carbonfibre (Reliance Industries NSE/BSE: RELIANCE; Ganesh Benzoplast NSE/BSE: GANESHBE) and germanium (Hindustan Zinc NSE/BSE: HINDZINC) — and recorded 3 nodes as having no listed player in this universe: repm_dy, monazite, separate (precursor carries both a listed importer and a recorded absence of any listed lithium refiner). Added matrix rows for Gujarat Fluorochemicals (cam: I) and Ganesh Benzoplast (carbonfibre: S). Sources: IREL Annual Report 2025-26 and EOI 23 Feb 2026; ORF 18 Dec 2026; Himadri Q1 FY27 call 16 Jul 2026; GFL Q3 FY26 presentation; Neogen Q4 FY26 presentation May 2026; Business Standard 15 Sep 2026; Linde India specialty gases page and BW Businessworld 28 Sep 2026; Business Today 20 Dec 2026; RIL 49th AGM 19 Jun 2026; Ganesh Benzoplast BSE disclosure 6 Feb 2026; HZL 4Q FY26 presentation 24 Apr 2026. No scores, scoreBasis, valueCapture, metrics or digest changed."
+    },
+    {
+      "date": "2026-12-24",
+      "note": "Ticker correction: Midwest Energy carried BSE: 544587 in the repm and repm_alloy nodes — 544587 is Midwest Limited, a separate listed granite company. Corrected to BSE: 526570, the scrip code on Midwest Energy's own BSE filings of 10 and 14 December 2026, matching the correction already made in the ndfeb-magnets-india entry."
     }
   ]
 }

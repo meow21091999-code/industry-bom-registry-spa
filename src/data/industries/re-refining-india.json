@@ -173,7 +173,22 @@
       "fn": "Collects used lubricating oil, re-refines it to base oil meeting BIS 18722, and generates the EPR certificates that every Indian base-oil and lubricant producer must buy.",
       "importDep": "Substitutes imports — RRBO displaces imported virgin base oil",
       "concentration": "Fragmented MSME base with a thin registered tier",
-      "companies": []
+      "companies": [
+        {
+          "name": "Castrol India",
+          "ticker": "NSE/BSE: CASTROLIND",
+          "exposure": "indirect",
+          "metrics": "Launched India's first engine oil blended with locally procured re-refined base oil in CY2025; signed a 27 Jan 2026 MoU with HPCL to evaluate a used-oil collection and re-refining ecosystem. No re-refining plant of its own",
+          "evidence": "[REPORTED-T1] Castrol India Annual Report 2025 (NSE filing 25 Feb 2026): 'India's first-of-its-kind engine oil blended with locally procured Re-Refined Base Oil (RRBO)'; Castrol India press release to NSE, 27 Jan 2026 (HPCL RRBO ecosystem MoU)."
+        },
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE/BSE: IOC",
+          "exposure": "indirect",
+          "metrics": "MoU with Re Sustainability (12 Mar 2026) for a nationwide used-oil collection and re-refining ecosystem — SPV, 100 KTA collection target, 50-100 KTA RRBO plant within three years; tendered 7,500 MT of Group I RRBO EPR certificates (2026)",
+          "evidence": "[REPORTED-T1] Re Sustainability press release, 12 Mar 2026; IOCL GeM tender GEM/2026/B/7584617 for procurement of EPR certificates for Group I re-refined base oil."
+        }
+      ]
     },
     {
       "id": "collect",
@@ -184,7 +199,29 @@
       "fn": "Gathering drain oil from workshops, fleets and plants. The gatekeeper of the whole chain: a re-refinery without secured feedstock runs at half load regardless of its technology.",
       "importDep": "None",
       "concentration": "Highly fragmented; large informal share",
-      "companies": []
+      "companies": [
+        {
+          "name": "Castrol India",
+          "ticker": "NSE/BSE: CASTROLIND",
+          "exposure": "indirect",
+          "metrics": "Launched India's first engine oil blended with locally procured re-refined base oil in CY2025; signed a 27 Jan 2026 MoU with HPCL to evaluate a used-oil collection and re-refining ecosystem. No re-refining plant of its own",
+          "evidence": "[REPORTED-T1] Castrol India Annual Report 2025 (NSE filing 25 Feb 2026): 'India's first-of-its-kind engine oil blended with locally procured Re-Refined Base Oil (RRBO)'; Castrol India press release to NSE, 27 Jan 2026 (HPCL RRBO ecosystem MoU)."
+        },
+        {
+          "name": "Hindustan Petroleum Corporation",
+          "ticker": "NSE/BSE: HINDPETRO",
+          "exposure": "indirect",
+          "metrics": "HPCL-Castrol India MoU (27 Jan 2026) to map used-oil collection channels and evaluate re-refining at scale; HPCL also ran a used-lubricant collection pilot with Tata Motors",
+          "evidence": "[REPORTED-T1] Castrol India press release to NSE, 27 Jan 2026; [REPORTED-T2] Mordor Intelligence, India automotive lubricants market report, 2026."
+        },
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE/BSE: IOC",
+          "exposure": "indirect",
+          "metrics": "MoU with Re Sustainability (12 Mar 2026) for a nationwide used-oil collection and re-refining ecosystem — SPV, 100 KTA collection target, 50-100 KTA RRBO plant within three years; tendered 7,500 MT of Group I RRBO EPR certificates (2026)",
+          "evidence": "[REPORTED-T1] Re Sustainability press release, 12 Mar 2026; IOCL GeM tender GEM/2026/B/7584617 for procurement of EPR certificates for Group I re-refined base oil."
+        }
+      ]
     },
     {
       "id": "garage",
@@ -192,7 +229,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The 35–45% of used oil that never enters a formal channel. Every step-up in the EPR target pushes the system toward formalising this tier.",
+      "fn": "The 35–45% of used oil that never enters a formal channel. Every step-up in the EPR target pushes the system toward formalising this tier. No listed player in this universe operates this tier: independent garages and unorganised collectors are informal and unlisted. Formalisation runs through lubricant marketers' take-back MoUs (Castrol-HPCL, 27 Jan 2026; IOC-Re Sustainability, 12 Mar 2026) and CPCB-registered aggregators such as IFP Petro, Bharat Oil & Waste Management and BIOCIL, all unlisted.",
       "importDep": "None",
       "concentration": "Entirely fragmented",
       "companies": []
@@ -240,7 +277,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Cuts the oil into viscosity bands under vacuum so it does not crack. The standard route for Indian re-refiners and the basis of the three-stage designs most MSME plants run.",
+      "fn": "Cuts the oil into viscosity bands under vacuum so it does not crack. The standard route for Indian re-refiners and the basis of the three-stage designs most MSME plants run. No listed player in this universe builds wiped-film distillation trains for used oil: the reference evaporators come from Alfa Laval (delisted from BSE/NSE in April 2012) and European suppliers, and Indian fabrication is unlisted (IFP Petro, Bharat Oil, RR Industries, Fine Refiners). HLE Glascoat (NSE: HLEGLAS) makes filter-dryers and paddle dryers but not wiped-film evaporators, so it is not mapped here.",
       "importDep": "Partial — evaporators and vacuum systems imported",
       "concentration": "Equipment from a few international suppliers",
       "companies": []
@@ -251,7 +288,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The finishing step that decides output quality. Clay polishing gets to Group I; hydroprocessing is what Group II requires, and it is the capability under 25% of Indian capacity has.",
+      "fn": "The finishing step that decides output quality. Clay polishing gets to Group I; hydroprocessing is what Group II requires, and it is the capability under 25% of Indian capacity has. No listed player in this universe owns hydrofinishing capability: the hydroprocessing and solvent-extraction technologies are licensed from foreign process houses (Avista Oil, Technoilogy, Axens, Honeywell UOP, Haldor Topsoe), and the only Indian hydrotreater built so far is at RR Industries (Ahmedabad, unlisted). The listed lubricant marketers (Savita, Apar) buy or evaluate re-refined oil; they do not re-refine.",
       "importDep": "High — technology, catalyst and hydrogen",
       "concentration": "Few international licensors",
       "companies": []
@@ -262,10 +299,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "The commercial output, specified under BIS 18722 and priced against virgin base oil. Group I RRBO is established; Group II RRBO of 100–200 KT is the FY31 requirement nobody has built for.",
+      "fn": "The commercial output, specified under BIS 18722 and priced against virgin base oil. Group I RRBO is established; Group II RRBO of 100–200 KT is the FY31 requirement nobody has built for. No listed player in this universe produces RRBO: output sits with unlisted re-refiners — IFP Petro (Ghaziabad; 100,000 MTPA solvent-extraction plant; supplier to IOCL, BPCL, HPCL and Balmer Lawrie), Bharat Oil & Waste Management, Fluxon Petrochemicals, VAS Petrochemicals and BIOCIL. Fine Refiners (Bhavnagar, 1,800 MTA EPR-registered) filed a BSE SME DRHP on 16 Mar 2026 and is not yet listed.",
       "importDep": "Substitutes imports",
       "concentration": "A handful of credible producers, then a long tail",
-      "companies": []
+      "companies": [
+        {
+          "name": "Castrol India",
+          "ticker": "NSE/BSE: CASTROLIND",
+          "exposure": "indirect",
+          "metrics": "Launched India's first engine oil blended with locally procured re-refined base oil in CY2025; signed a 27 Jan 2026 MoU with HPCL to evaluate a used-oil collection and re-refining ecosystem. No re-refining plant of its own",
+          "evidence": "[REPORTED-T1] Castrol India Annual Report 2025 (NSE filing 25 Feb 2026): 'India's first-of-its-kind engine oil blended with locally procured Re-Refined Base Oil (RRBO)'; Castrol India press release to NSE, 27 Jan 2026 (HPCL RRBO ecosystem MoU)."
+        }
+      ]
     },
     {
       "id": "rrto",
@@ -284,7 +329,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The compliance product. Certificates are generated on the CPCB portal per tonne re-refined and sold to obligated producers inside a band of 30–100% of the ₹12/kg environmental compensation.",
+      "fn": "The compliance product. Certificates are generated on the CPCB portal per tonne re-refined and sold to obligated producers inside a band of 30–100% of the ₹12/kg environmental compensation. No listed player in this universe runs the EPR certificate layer: certificates are generated and transferred on the CPCB portal (eprusedoil.cpcb.gov.in), and the private marketplaces — EPR Bazaar (Nyanvi EcoClean), EPR Circle (Circle8 Cleantech), Recyclaro, Recykal and EcoNexa — are all unlisted. The sellers are unlisted CPCB-registered re-refiners.",
       "importDep": "None",
       "concentration": "~33 registered recyclers nationally",
       "companies": []
@@ -364,7 +409,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Distillation trains, wiped-film evaporators, hydrotreaters, hydrogen supply and vacuum systems. The equipment layer is imported and the licensor list is short — a real barrier to building 550–1,000 KT in six years.",
+      "fn": "Distillation trains, wiped-film evaporators, hydrotreaters, hydrogen supply and vacuum systems. The equipment layer is imported and the licensor list is short — a real barrier to building 550–1,000 KT in six years. No listed player in this universe supplies re-refining plants: distillation trains, wiped-film evaporators, hydrotreaters and hydrogen supply are imported and the licensor list is short (Avista Oil, Technoilogy, Axens, Honeywell UOP, Haldor Topsoe); Indian turnkey builders (IFP Petro, RR Industries) are unlisted.",
       "importDep": "High",
       "concentration": "Few international technology licensors",
       "companies": []
@@ -545,7 +590,7 @@
         "name": "Hindustan Petroleum Corporation",
         "ticker": "NSE: HPCL",
         "cells": {
-          "collect": "-",
+          "collect": "I",
           "distil": "-",
           "hydro": "-",
           "rrbo": "S",
@@ -756,6 +801,13 @@
         "switching": 2
       },
       "basis": "Asphalt flux and fuel oil from the 10-20% of input that leaves as residue — 6 points of profit, small and local, but the entry calls it the difference between a viable and an unviable small plant. Priced as a commodity by-product, so pricing power 2 and barriers 2; pool growth 3 follows throughput rather than an independent driver. ROIC and cash conversion are null — the entry carries no evidence on either, and the whole point of this segment is that it rescues a marginal plant rather than earning a return of its own."
+    }
+  ],
+  "updated": "2026-12-24",
+  "changes": [
+    {
+      "date": "2026-12-24",
+      "note": "Coverage pass: 8 of 16 nodes worked. Mapped 3 nodes to listed companies — reref, collect and rrbo — adding Castrol India (NSE/BSE: CASTROLIND), Hindustan Petroleum (NSE/BSE: HINDPETRO) and Indian Oil (NSE/BSE: IOC), all indirect, and set HPCL's collection matrix cell to I. Recorded 5 nodes as having no listed player in this universe: garage, hydro, distil, epr, equip. Sources: Castrol India Annual Report 2025 and NSE press release 27 Jan 2026; Re Sustainability press release 12 Mar 2026; IOCL GeM tender GEM/2026/B/7584617; IFP Petro, Bharat Oil, Fluxon, VAS and BIOCIL disclosures; Fine Refiners BSE SME DRHP 16 Mar 2026; CPCB used-oil EPR portal FAQ; Alfa Laval delisting notice Apr 2012. No scores, scoreBasis, valueCapture, metrics or digest changed."
     }
   ]
 }
