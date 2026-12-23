@@ -9,6 +9,10 @@
     {
       "date": "2026-12-23",
       "note": "Coverage pass: 8 of 10 nodes worked. Mapped 5 companies into previously empty nodes — NALCO and Hindalco on Bayer liquor, NALCO on the extraction circuit and on 4N refining, Hindustan Zinc on flue dust and on germanium refining, Ion Exchange (India) on the ion-exchange resin step, Vimta Labs on ppb-level analysis, Astra Microwave on GaN/GaAs device demand. 2 nodes recorded as having no listed player (China export licensing — a regulatory gate; germanium refining outside HZL). 1 node left open (red mud / fly ash recovery). Sources: Business Standard 13 Nov 2026, IBM Indian Minerals Yearbook Gallium 2019, HZL EOI 24 Sep 2026 and BusinessLine 20 Oct 2026, Ion Exchange product literature 2026, Vimta capabilities presentation Oct 2026, Astra Microwave investor presentation Nov 2026. No score, metric, digest or valueCapture field touched."
+    },
+    {
+      "date": "2026-12-23",
+      "note": "Valuation scored 4 (was null, on the prior view that no listed pure-play existed). Basis: the mapped companies do carry a listed expression and it is cheap — NALCO 7.6x P/E and 2.2x book against a 9.8-10.1x metals industry P/E, Hindustan Zinc 10.7-11.5x against its own 16.5x five-year median P/E, Vedanta 6.6x, Hindalco 15.5x (22 Dec 2026). Sources: Screener.in, Univest, Plentitude, ETMoney, Dec 2026."
     }
   ],
   "universe": "INDIA - NSE / BSE listed",
@@ -579,7 +583,7 @@
     "capital": 4,
     "technology": 4,
     "cycle": 5,
-    "valuation": null,
+    "valuation": 4,
     "risk": 3
   },
   "scoreBasis": {
@@ -590,10 +594,10 @@
     "capital": "A 10-20 t/yr gallium plant is pilot-scale capital bolted onto an existing refinery, not a greenfield complex - the cheapest entry in the entire critical-minerals map. 4, not 5: germanium's tailings route is capital-heavier and the analytical lab is a separate cost.",
     "technology": "India owns the process: NALCO's ion-exchange route is indigenous, developed with BARC and the Heavy Water Board, and does not depend on a Chinese or Japanese licence. 4, not 5: the analytical capability and the refining equipment are still imported.",
     "cycle": "The two Chinese licensing deadlines - 10 January 2027 for the rare-earth package and 27 January 2027 for the gallium/germanium/antimony suspension - sit weeks away, and NALCO's plant is commissioning into them. 5, not 4: both the price and the policy event are dated and imminent.",
-    "valuation": "No listed pure-play exists: NALCO's gallium is a pilot inside an aluminium major, and HZL's germanium is a project inside a zinc major. Coverage is absent rather than unfavourable.",
+    "valuation": "The listed exposure is cheap against both the sector and its own history, and the gallium-germanium option is not in the price. On 22 Dec 2026 NALCO traded at 7.6x P/E and 2.2x book with a 3.8% dividend yield against a metals industry P/E of 9.8-10.1x, Hindustan Zinc at 10.7-11.5x with EV/EBITDA 7.1x against its own five-year median of 16.5x, Vedanta at 6.6x and Hindalco at 15.5x and 1.4x book (Screener.in, Univest, Plentitude, ETMoney, 22 Dec 2026). 4, not 5: the earnings being discounted are commodity aluminium and zinc, so the multiple is low partly because the cash flows are cyclical, and the 10-20 t gallium pilot at Damanjodi is too small to move either company's earnings yet. Data point only, not a recommendation.",
     "risk": "Feedstock concentration limits, a small absolute market, imported analytical instruments and a premium that depends on Chinese licensing staying restrictive. 3, not 2: the capital at risk is small, the technology is indigenous and the price gap is unusually wide."
   },
-  "scoreAsOf": "2026-12-03",
+  "scoreAsOf": "2026-12-23",
   "footnote": "Phase 2 drill-down of the 'Semiconductor & electronics materials' system in the Advanced Materials & Critical Minerals entry, covering gallium and germanium recovery specifically. Scope INDIA, NSE/BSE universe, investment research, depth-first. Metal prices are quoted on incompatible bases - Chinese domestic ex-VAT, FOB China, CIF Europe and Rotterdam bonded - and the spread between reporters is wide enough that levels are shown as ranges rather than reconciled; the direction of the gap is consistent across all sources. The Rs 32,928 crore red-mud estimate is [REPORTED-T3] and should be treated as an order-of-magnitude figure. Data labels: [REPORTED-T1], [REPORTED-T2], [REPORTED-T3], [CALCULATED], [DERIVED], [CONFLICTING DATA], [INFERENCE].",
   "derived_from": {
     "slug": "advanced-materials-critical-minerals-india",

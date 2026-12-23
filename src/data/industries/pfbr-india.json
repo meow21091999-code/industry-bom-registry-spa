@@ -4,6 +4,13 @@
   "sector": "Nuclear power",
   "scope": "INDIA",
   "analysis_date": "2026-12-02",
+  "updated": "2026-12-23",
+  "changes": [
+    {
+      "date": "2026-12-23",
+      "note": "Valuation scored 2 (was null). Basis: the six mapped suppliers on 22 Dec 2026 — Walchandnagar 117.5x, MTAR 118.8-168.2x, MIDHANI 47.7-52.2x, BHEL 92.4x, L&T 33.0x (57th percentile of its own range), Kirloskar Brothers 34.3x. BHAVINI itself is unlisted and has no operating revenue, so the read is on the supplier set. Sources: BSE Industrials list, ETMoney, livemint, Upstox, valueinvesting.io, GuruFocus, 18-22 Dec 2026."
+    }
+  ],
   "universe": "NSE / BSE",
   "interest": "Investment research / company mapping",
   "depth": "Breadth-first Phase 1",
@@ -1198,7 +1205,7 @@
     "capital": 2,
     "technology": 4,
     "cycle": 4,
-    "valuation": null,
+    "valuation": 2,
     "risk": 2
   },
   "scoreBasis": {
@@ -1209,10 +1216,10 @@
     "capital": "Rs 16.4 crore/MWe realised and Rs 22 crore/MWe forward, 8 to 8.5 year construction, one non-revenue-generating asset on BHAVINI's books and 22 years of capital at work before first electricity. Score 2.",
     "technology": "Gen-3+ sodium-cooled pool reactor at 40% thermal efficiency against 28% for a PHWR, with a breeding blanket and a planned metallic-fuel successor at breeding ratio 1.35-1.4 and 9.4-year doubling time. India is one of three countries operating a fast reactor at this scale. Score 4.",
     "cycle": "The cycle turned in April 2026: first criticality, then low-power physics, turbine overhaul, grid injection planned from December 2026 and full commissioning by March 2027, with the FBR-1&2 sanction decision now live. Momentum is real but the revenue event has not happened. Score 4.",
-    "valuation": null,
+    "valuation": "The programme has no listed owner — BHAVINI is unlisted and cost-plus — so the read is on the six mapped suppliers. On 22 Dec 2026 Walchandnagar traded at 117.5x on a 3.9% ROCE, MTAR at 118.8-168.2x depending on the earnings basis (239.8x on annual data), MIDHANI at 47.7-52.2x against its own five-year median of 46.2x, and BHEL at 92.4x, each on nuclear revenue of a few percent. 2, not 1: the two names that carry the reactor-assembly and fabrication work are not at extremes — L&T at 33.0x sits in the 57th percentile of its own range since 2019 against a ten-year median of 26.7x, and Kirloskar Brothers at 34.3x is below a machinery median of 44x. Same read as the PHWR and SMR entries. Data point only, not a recommendation.",
     "risk": "Single buyer, first-of-a-kind technology, 15 years of schedule slippage, a live grid-connection dispute and a fuel cycle that depends on a reprocessing plant now due in 2029 rather than 2014. Score 2 - high risk, but well understood and fully documented in public filings."
   },
-  "scoreAsOf": "2026-12-02",
+  "scoreAsOf": "2026-12-23",
   "footnote": "Method: recursive BOM decomposition of the PFBR and the Indian fast reactor programme, breadth-first Phase 1, India localisation lens ON, NSE/BSE company map with all exposures including minor conglomerate segments, players outside the universe shown as context. Industry figures come from official and industry sources first - DAE and PIB replies to Parliament (February, March, July, August 2026), the DAE first-criticality release of 7 April 2026, BHAVINI's presentation to the Government of Kerala (CFBR-3456-R1), Nuclear Fuel Complex technical material, AERB conference papers, and company disclosures for MTAR, MIDHANI, Walchandnagar and Kirloskar Brothers. Company-level attribution is evidence-based only: where a node's supplier is unlisted it is recorded as a coverage gap rather than forced into a listed proxy. Value-pool shares are shares of programme contract value, not of operating profit, because the buyer is a state monopsony and no profit series exists. Sibling entry: phwr-india covers the thermal fleet that supplies this reactor's plutonium; the two are separate technologies and neither is a drill-down of the other.",
   "derived_from": null,
   "drill_downs": [],

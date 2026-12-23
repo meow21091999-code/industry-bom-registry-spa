@@ -4,6 +4,13 @@
   "sector": "Power & energy infrastructure",
   "scope": "INDIA",
   "analysis_date": "2026-12-03",
+  "updated": "2026-12-23",
+  "changes": [
+    {
+      "date": "2026-12-23",
+      "note": "Valuation scored 3 (was null). Basis: direct BESS names on 22 Dec 2026 — Pace Digitek 10.5-10.9x, Oriana Power 6.3x, Amara Raja 15.9x, Waaree 15.0x, Exide 32.3x, Servotech 31.4x — against a cell/PCS layer at Hitachi Energy 114.7x, CG Power 103.2x, ABB 95.4x, with earnings quality weak (Exide ROE 7.3%, Pace Digitek PEG 5.4, Servotech negative operating cash flow). Sources: Trendlyne, Sharekhan, Investing.com, NDTV Profit, ETMoney, value research, Dec 2026."
+    }
+  ],
   "universe": "INDIA — NSE / BSE listed",
   "interest": "Investment research",
   "depth": "Breadth-first Phase 1",
@@ -1240,7 +1247,7 @@
     "capital": 2,
     "technology": 2,
     "cycle": 4,
-    "valuation": null,
+    "valuation": 3,
     "risk": 2
   },
   "scoreBasis": {
@@ -1251,10 +1258,10 @@
     "capital": "Project capex is Rs 1.3-1.8 crore per MWh (Rs 1.6-2.3 crore greenfield), so a 1 GWh project is Rs 1,300-1,800 crore of asset; the Rs 14,500 crore VGF is leverage on Rs 97,600 crore of investment, about 15%. Assembly is capital-light by comparison — Amara Raja's 10 GWh BESS line is Rs 250-300 crore — but earns single-digit margins with a 90-100 day cash cycle. Cell lines are the capital-heavy node at roughly Rs 225 crore per GWh committed under PLI terms. 2, not 3: the capital is available and the returns are contracted, but working capital and a 15-25 year asset life put the risk on the balance sheet for a long time.",
     "technology": "LFP is a mature, commoditising chemistry and India's position in it is derivative: the technology arrives inside an imported cell, and the licensing route has been closing — Reliance's talks with CATL and Hithium collapsed and Amara Raja's Gotion licence ended under Chinese export controls. The genuine technical frontier, grid-forming inverters and long-duration alternatives, is being specified by NTPC's 40,580 MWh tender and demonstrated in a 100 MWh vanadium flow battery at Khavda. 2, not 1: the system-integration and grid-forming control layer is a real skill India is building, and it is the layer the DCR counts.",
     "cycle": "Early-cycle boom with the policy put just struck. The 4 November 2026 VGF scheme, the 30 September 2026 PM-DHARA approval and the October 2026 tender surge of 14,600 MW all landed inside ten weeks of the analysis date. Tariffs have firmed rather than collapsed — 2-hour capacity at Rs 1.81-2.40 lakh/MW/month, 4-hour at Rs 3.04-4.35 lakh — while cell prices rose for four consecutive months to September 2026. 4, not 5: the industry is at the point where announced capacity typically disappoints, and only 21.6% of identified Indian battery manufacturing capacity is actually running.",
-    "valuation": null,
+    "valuation": "The direct BESS exposure is not expensive; the equipment around it is. On 22 Dec 2026 Pace Digitek traded at 10.5-10.9x against a five-year range of 8.5-16.1x, Oriana Power at 6.3x against 19.6x a year earlier, Amara Raja at 15.9x with EV/EBITDA 7.5x, Waaree Energies at 15.0x with EV/EBITDA 8.2x, Exide at 32.3x with EV/EBITDA 16.4x and 22.1x forward, and Servotech at 31.4x with EV/EBITDA 28.3x. The cell and PCS layer carries the multiple: Hitachi Energy India 114.7x, CG Power 103.2x, ABB India 95.4x. 3, not 4: the cheap names are cheap on earnings that flatter — Exide's ROE is 7.3%, Pace Digitek's PEG is 5.4 on a Piotroski score of 1, Servotech's operating cash flow is negative — while 52-55% of project cost is an imported cell. Data point only, not a recommendation.",
     "risk": "The concentration risk is extreme and identifiable: 84% of cell imports from one country, a licensing regime that could return on 10 January 2027, an export VAT rebate ending 1 January 2027, and 40% DCR guidelines still unpublished. Execution risk is equally live — PLI-ACC has delivered about 1-1.4 GWh of a 50 GWh target with no incentive paid, and MHI itself cites missing technology, skills, equipment and upstream components. Offsetting this, demand is contracted for 15-25 years and government-funded three ways. 2, not 1: the risk is concentrated and dateable rather than diffuse, which makes it manageable and watchable."
   },
-  "scoreAsOf": "2026-12-03",
+  "scoreAsOf": "2026-12-23",
   "footnote": "Phase 1 of a phased dissection. Scope INDIA, NSE/BSE listed universe, investment-research interest, breadth-first. Data labels: [REPORTED-T1] regulatory, exchange and official statistics; [REPORTED-T2] established media and research houses; [REPORTED-T3] supplier or trade commentary; [DERIVED], [INFERENCE], [CONFLICTING DATA] where marked. Volume and value are kept separate throughout and CAGRs are labelled where calculated. Where sources disagree — operational capacity in particular — the range is shown rather than averaged. Regulatory calendar is not maintained as a separate section: dated decisions sit inside the sections that own them and in the digest's watch items.",
   "related": [
     {

@@ -4,6 +4,13 @@
   "sector": "Digital infrastructure & telecom",
   "scope": "INDIA",
   "analysis_date": "2026-12-02",
+  "updated": "2026-12-23",
+  "changes": [
+    {
+      "date": "2026-12-23",
+      "note": "Valuation scored 2 (was null). Basis: listed chain multiples on 22 Dec 2026 — Hitachi Energy India 114.7x, CG Power 103.2x, ABB India 95.4x, Siemens 72.0x against a 54-55x electrical-equipment industry P/E; Netweb 68.5x, E2E 76.5x, Black Box 82.9x; the five listed data-centre names at a 70.7x median P/E (18 Dec 2026); operator proxy Anant Raj 24.4x trailing, 16.9x forward, 20.3x EV/EBITDA against a 13-23x global range. Sources: ETMoney, Angel One, Zigpull, sectoralpha, stockanalysis.com, Dec 2026."
+    }
+  ],
   "universe": "INDIA — NSE / BSE listed",
   "interest": "Investment research",
   "depth": "Breadth-first Phase 1",
@@ -2209,7 +2216,7 @@
     "capital": 2,
     "technology": 2,
     "cycle": 4,
-    "valuation": null,
+    "valuation": 2,
     "risk": 2
   },
   "scoreBasis": {
@@ -2220,10 +2227,10 @@
     "capital": "Rs 55-65 crore per MW for a Tier III shell, Rs 250-450 crore per MW once GPU fit-out is included, Rs 55,000-65,000 crore of operator capex over FY26-FY28 (CRISIL) against Rs 2.3-2.5 lakh crore over the longer pipeline (ICRA), and leverage at 4.6-4.7x. High capex intensity with long gestation and thin equity buffers scores low on this lens: 2.",
     "technology": "India is a technology adopter here, not a creator: no accelerator, no memory, no HV GIS at the top of the range, and no commercial liquid-cooling product yet. The genuine technology positions are narrow — optical transmission (Tejas), server integration (Netweb) and chiller engineering (Blue Star, Voltas) — and the liquid-cooling transition is the one window still open. 2, with an upgrade path if a domestic CDU or coolant reaches commercial scale.",
     "cycle": "The strongest point in the cycle so far: national colocation vacancy at 14.9% but 4.4% in Mumbai's core cluster, utilisation at 90-95% for three fiscals, pre-leased capacity doubled to 1.15 GW in H1 2026, and 130 MW added in H1 2026 against about 200 MW due in H2. Supply is being absorbed as fast as it is commissioned. 4, not 5, because the tightness is city-specific — Hyderabad and Bengaluru sit at 28% vacancy.",
-    "valuation": null,
+    "valuation": "The listed expression is priced for growth at every layer that builds the facility. On 22 Dec 2026 Hitachi Energy India traded at 114.7x and CG Power at 103.2x, ABB India at 95.4x, Siemens at 72.0x and Siemens Energy India at 67.2x, against an electrical-equipment industry P/E of 54-55x (ETMoney, Angel One, Zigpull, 18-23 Dec 2026), and the compute layer at Netweb 68.5x, E2E Networks 76.5x on a diluted loss and Black Box 82.9x; the five listed data-centre names carried a median P/E of 70.7x on 18 Dec 2026 (sectoralpha). 2, not 1: the only listed operator proxy is cheaper than the equipment it buys — Anant Raj at 24.4x trailing and 16.9x forward P/E, 20.3x EV/EBITDA and 2.4x book on 22 Dec 2026, at the top of a 13-23x global data-centre EV/EBITDA range rather than above it — though its data-centre business is still 7.6% of revenue pending the demerger. Data point only, not a recommendation.",
     "risk": "Risk is high on several independent axes at once: power availability is a decade-long constraint against a three-year build cycle, roughly 75% of cost is imported with the GPU layer fully exposed to US export control, six operators carry Rs 27,062 crore of debt at 4.6-4.7x leverage with no established GPU-collateral market, water constrains siting in the three cities holding most capacity, and there is no notified national policy — the MeitY draft of 2020 remains a draft. 2, with the mitigation that demand and pre-leasing are unusually strong."
   },
-  "scoreAsOf": "2026-12-02",
+  "scoreAsOf": "2026-12-23",
   "footnote": "Phase 1 of a phased dissection; breadth-first, India scope, NSE/BSE universe, materiality floor of 5% of revenue or a disclosed material capacity commitment. Industry-level figures come from industry and official sources (Cushman & Wakefield, CBRE, JLL, ICRA, CRISIL, CareEdge, KPMG, FICCI-EY, PL Capital, HSBC Global Research, MeitY/state policy documents, Commerce Ministry trade data) and are dated in the metric bullets. Company figures are as reported in the latest filings — FY26 annual reports and Q2 FY27 calls where available — and every company-node claim carries its evidence basis in prose. Where a node sits inside an unlisted subsidiary of a listed parent (AdaniConneX, Nxtra), the exposure is marked conglomerate and attributed to the listed entity's consolidated financials rather than presented as a pure-play. Valuation is left unscored: no verified trailing P/E or EV/EBITDA set was assembled for the data-centre-exposed basket, and a guessed multiple would be worse than a null. Sources are named in prose, never as citation markers.",
   "derived_from": null,
   "drill_downs": [],
