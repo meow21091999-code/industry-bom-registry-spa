@@ -347,7 +347,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Woven E-glass cloth in 7628, 2116 and 1080 styles (and low-Dk NE-glass for high-speed boards) that reinforces the epoxy substrate - ~32% of CCL raw-material cost and the least substitutable input.",
+      "fn": "Woven E-glass cloth in 7628, 2116 and 1080 styles (and low-Dk NE-glass for high-speed boards) that reinforces the epoxy substrate - ~32% of CCL raw-material cost and the least substitutable input. Coverage (25 Dec 2026): no listed player in this universe — electronic-grade glass yarn and cloth is imported; China Jushi (SSE: 600176) started the world's largest single electronic-grade line at Huai'an in March 2026 and is adding 320 million metres a year of electronic cloth, with Nittobo, Asahi Kasei and Taiwan Glass also supplying. India's only glass-fabric venture, Arvind PD Glass Composites (Arvind Ltd's 2011 joint venture with PD Fiber Glass), makes composite fabric for wind and transport, not electronic-grade cloth, and no Indian entrant has been announced.",
       "importDep": "100% imported. India has glass-fibre capacity but no electronics-grade yarn or weaving capability at laminate quality.",
       "concentration": "Globally concentrated - Nittobo, Nan Ya, Taiwan Glass, CPIC and AGY dominate electronic-grade cloth.",
       "companies": []
@@ -361,7 +361,15 @@
       "fn": "Brominated or phosphorus-based flame-retardant epoxy, dicyandiamide hardeners, silica fillers and the varnish formulation that sets Tg, CTI, Dk and Df - ~22% of CCL raw-material cost including glue and chemicals.",
       "importDep": "Partial - India produces epoxy resin in volume, but electronic-grade FR-4 formulations and low-Dk resins are imported or licensed.",
       "concentration": "Resin supply is broad; the formulation IP is not.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Atul Ltd",
+          "ticker": "NSE/BSE: ATUL",
+          "exposure": "supplier",
+          "metrics": "India's largest epoxy resin, curing agent and reactive diluent maker (Lapox brand) — its product literature names copper-clad laminates among applications and offers B-staged FR-4 laminate systems; Polymers segment sales ₹1,445 crore in FY25, up 21%.",
+          "evidence": "Atul Polymers product catalogue — FR-4 laminate systems (L-68 / K-66 / K-13) and copper clad laminates listed among applications; Atul Integrated Annual Report 2024-25, page 72 — Polymers sales ₹1,445 crore, India ₹860 crore."
+        }
+      ]
     },
     {
       "id": "chem",
@@ -372,7 +380,15 @@
       "fn": "Plating baths (copper sulphate, sulphuric acid, HCl, hydrogen peroxide), permanganate desmear, palladium activation, ENIG chemistry (nickel sulphate, gold potassium cyanide, hypophosphite), OSP, immersion silver and tin, plus effluent treatment chemicals.",
       "importDep": "High - the proprietary additive packages are imported even where the commodity acids are domestic.",
       "concentration": "Three to four global houses - Atotech/MKS, Uyemura, MacDermid Alpha, Dow - supply the additive systems and the process know-how.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Grauer & Weil (India) Ltd",
+          "ticker": "NSE: GRAUWEIL · BSE: 505710",
+          "exposure": "direct",
+          "metrics": "PCB plating chemistry — desmear, electroless copper (PTH), acid copper and tin pattern plating, ENIG and ENEPIG, immersion tin and silver; about 35% share of India's electroplating-chemicals market.",
+          "evidence": "Growel PCB plating solutions and electronics-and-PCB product pages (growel.com, accessed 25 Dec 2026); CARE Ratings rationale, 13 Mar 2025 — ~35% market share in electroplating chemicals; BSE annual report — 'Electronics and PCB Solutions' among the chemical division's capabilities."
+        }
+      ]
     },
     {
       "id": "consum",
@@ -380,7 +396,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Dry-film photoresist, solder-mask and legend inks, carbide micro-drills and router bits, entry and exit backing sheets, lamination tooling, pumice and brushes. None of it stays in the board, all of it gates yield.",
+      "fn": "Dry-film photoresist, solder-mask and legend inks, carbide micro-drills and router bits, entry and exit backing sheets, lamination tooling, pumice and brushes. None of it stays in the board, all of it gates yield. Coverage (25 Dec 2026): no listed player in this universe — dry-film photoresist, solder mask and legend inks, carbide micro-drills, backing sheets and lamination tooling are all imported from Japanese, Korean, Taiwanese and Chinese suppliers; no listed Indian company makes any of them, and the unlisted Indian tooling trade only distributes and reconditions.",
       "importDep": "High - dry film and solder mask are imported from Japan and Taiwan; carbide drills from Japan, Korea and China.",
       "concentration": "Narrow - Asahi Kasei, Resonac, DuPont for resist; Taiyo and Tamura for mask; Union Tool and Kyocera for drills.",
       "companies": []
@@ -391,10 +407,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Mechanical and laser drilling, LDI and contact imaging, DES and plating lines, vacuum lamination presses, treater lines for prepreg and CCL, AOI, X-ray, flying-probe electrical test, and profiling and V-scoring. New lines carry 6-18 month lead times.",
+      "fn": "Mechanical and laser drilling, LDI and contact imaging, DES and plating lines, vacuum lamination presses, treater lines for prepreg and CCL, AOI, X-ray, flying-probe electrical test, and profiling and V-scoring. New lines carry 6-18 month lead times. Coverage (25 Dec 2026): the only listed Indian PCB-equipment maker is Grauer & Weil through Kamtress; the rest of the line — laser and mechanical drills, LDI imaging, DES, vacuum lamination presses, treater lines, AOI and X-ray — is imported, with unlisted Indian builders (Relitec, Indus Robotics, Parshwanath Robotics) covering only CNC drilling and routing. ASM Technologies (BSE: 526433) holds an ECMS approval for ₹565 crore of capital equipment, but for semiconductor and electronics lines, not PCB process equipment.",
       "importDep": "Near total. No Indian manufacturer of PCB or CCL production equipment at line scale.",
       "concentration": "Schmoll and Hitachi Via Mechanics (drilling), Orbotech/KLA (LDI, AOI), Burkle and Lauffer (presses), Atotech and Uyemura (plating), Takaya and Nidec-Read (test).",
-      "companies": []
+      "companies": [
+        {
+          "name": "Grauer & Weil (India) Ltd",
+          "ticker": "NSE: GRAUWEIL · BSE: 505710",
+          "exposure": "indirect",
+          "metrics": "PCB wet-process equipment through wholly owned subsidiary Kamtress Automation System (KAS): vertical continuous plating lines, horizontal wet-process machines, surface-finishing systems, PCB handling and loaders/unloaders, with 36 years in the PCB industry.",
+          "evidence": "Growel Engineering PCB plating lines page (engineering.growel.com, accessed 25 Dec 2026) — KAS is a wholly owned subsidiary of Grauer & Weil and supplies VCP lines, horizontal wet process and handling equipment."
+        }
+      ]
     },
     {
       "id": "design",
@@ -405,7 +429,15 @@
       "fn": "PCB layout, signal-integrity and DFM review, CAM tooling (Gerber to drill and rout programs), test-program generation and impedance modelling. Low capital, high skill, and the step that decides yield before a board is made.",
       "importDep": "Low on tools, moderate on skills - CAM and simulation software is licensed from foreign vendors.",
       "concentration": "Fragmented.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Cyient Ltd",
+          "ticker": "NSE: CYIENT",
+          "exposure": "indirect",
+          "metrics": "PCB layout, stack-up, signal and power integrity, DFM review and manufacturing data packages (Gerber, ODB++, IPC-2581) inside a much larger engineering-services business.",
+          "evidence": "Cyient Semiconductors design-services page — board design, layout and manufacturing support (accessed 25 Dec 2026); Cyient semiconductor brochure — PCB layout, signal routing and integrity, PCB fabrication, assembly and test."
+        }
+      ]
     },
     {
       "id": "std",
@@ -424,7 +456,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Wet-process and plating engineers, lamination and registration specialists, CAM engineers, AOI and reliability technicians, NDT and quality staff. Kaynes has publicly flagged a shortage of engineers experienced in advanced PCB fabrication.",
+      "fn": "Wet-process and plating engineers, lamination and registration specialists, CAM engineers, AOI and reliability technicians, NDT and quality staff. Kaynes has publicly flagged a shortage of engineers experienced in advanced PCB fabrication. Coverage (25 Dec 2026): no listed player in this universe — wet-process, plating, lamination and CAM engineers are trained on the job inside the fabs and by unlisted training providers; no listed Indian company sells PCB-fabrication skills, and Kaynes has publicly flagged the shortage.",
       "importDep": "Not imported - but also not available. The experience sits in Taiwan, Korea, China and Austria, which is why every new Indian plant is built with a technology partner.",
       "concentration": "Tight for experienced hires; abundant for entry-level.",
       "companies": []
@@ -438,7 +470,15 @@
       "fn": "Copper, gold and palladium recovery from board scrap and end-of-life electronics; spent etchant and copper-bearing sludge treatment under the Hazardous Waste rules; internal laminate and prepreg trim recovery.",
       "importDep": "Domestic - informal sector dominant, formal capacity thin.",
       "concentration": "Fragmented and largely informal.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Eco Recycling Ltd",
+          "ticker": "BSE: 530643 · NSE: ECORECO",
+          "exposure": "direct",
+          "metrics": "India's first CPCB-authorised listed e-waste recycler — dismantles end-of-life equipment into PCB, metal and plastic fractions and recovers gold, silver, copper and palladium; R2v3 certified; a ₹100 crore critical-minerals recovery project is under evaluation.",
+          "evidence": "Eco Recycling investor presentation Q4 FY2025-26 — five-step e-waste process, PCB fraction, precious-metal recovery, BSE 530643; Annual Report 2025-26 — ₹100 crore critical-minerals recovery project and the 58-entity critical-mineral recycling ecosystem."
+        }
+      ]
     }
   ],
   "matrix": {
@@ -633,6 +673,51 @@
           "equip": "-",
           "design": "-",
           "recy": "-"
+        }
+      },
+      {
+        "name": "Grauer & Weil",
+        "ticker": "GRAUWEIL",
+        "cells": {
+          "ccl": "-",
+          "barepcb": "-",
+          "hdiflex": "-",
+          "foil": "-",
+          "glass": "-",
+          "chem": "D",
+          "equip": "I",
+          "design": "-",
+          "recy": "-"
+        }
+      },
+      {
+        "name": "Cyient",
+        "ticker": "CYIENT",
+        "cells": {
+          "ccl": "-",
+          "barepcb": "-",
+          "hdiflex": "-",
+          "foil": "-",
+          "glass": "-",
+          "chem": "-",
+          "equip": "-",
+          "design": "I",
+          "recy": "-"
+        }
+      },
+      {
+        "name": "Eco Recycling",
+        "ticker": "ECORECO",
+        "cells": {
+          "ccl": "-",
+          "barepcb": "-",
+          "hdiflex": "-",
+          "foil": "-",
+          "glass": "-",
+          "chem": "-",
+          "equip": "-",
+          "design": "-",
+          "recy": "D"
         }
       }
     ]
@@ -876,11 +961,15 @@
       "label": "Electronics Manufacturing Services — India (the PCBA buyers of bare boards and laminate)"
     }
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-25",
   "changes": [
     {
       "date": "2026-12-23",
       "note": "Added a symmetric related link to the new ems-india entry (Electronics Manufacturing Services — INDIA, published 2026-12-23). No figure changed."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Coverage work, 25 Dec 2026: mapped 5 previously empty nodes — chem and equip (Grauer & Weil, the latter through wholly owned subsidiary Kamtress), resin (Atul), design (Cyient), recy (Eco Recycling) — and recorded 3 with no listed player in this universe: glass, consum, skills. Sources: Growel PCB plating and engineering pages; CARE Ratings rationale 13 Mar 2025; Atul product catalogue and Integrated Annual Report 2024-25; Cyient design-services page and semiconductor brochure; Eco Recycling Q4 FY26 investor presentation and Annual Report 2025-26; Yicai / Shanghai Stock Exchange on China Jushi, 14 May 2026; ASM Technologies Annual Report 2025-26. No score, scoreBasis, valueCapture, metric or digest changed."
     }
   ]
 }

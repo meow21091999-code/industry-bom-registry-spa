@@ -292,7 +292,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The biodiesel feedstock. UCO is the preferred route under FSSAI's RUCO programme; palm stearin, PFAD and acid oils come from imported crude palm oil, which imports the price volatility too.",
+      "fn": "The biodiesel feedstock. UCO is the preferred route under FSSAI's RUCO programme; palm stearin, PFAD and acid oils come from imported crude palm oil, which imports the price volatility too. Coverage (25 Dec 2026): no listed player in this universe — UCO collection and aggregation is done by unlisted firms (Ecoil/KNP Arises, Blue Stone Energy, M11 Energy Transition, Turbonova, Uranus Oil, NSR Industries); the FSSAI RUCO enrolled-manufacturer list names no listed company, and listed biodiesel makers such as Kotyark collect their own UCO.",
       "importDep": "High — palm-derived streams depend on crude palm oil imports",
       "concentration": "UCO collection is fragmented and informal; palm streams depend on Indonesian and Malaysian supply",
       "companies": []
@@ -526,7 +526,15 @@
       "fn": "Amylase and glucoamylase for 1G starch conversion; cellulase and hemicellulase cocktails for 2G; specialised yeast and nutrients. A small share of cost and a large share of technical risk.",
       "importDep": "Very high — cellulase at Panipat is Novozymes CellicCTec3, imported from Denmark",
       "concentration": "Global oligopoly: Novonesis, IFF/Danisco and AB Enzymes",
-      "companies": []
+      "companies": [
+        {
+          "name": "Advanced Enzyme Technologies Ltd",
+          "ticker": "NSE: ADVENZYMES · BSE: 540025",
+          "exposure": "direct",
+          "metrics": "India's largest enzyme maker; sells the SacchariSEB cellulase, endo-glucanase, beta-glucosidase and mannanase range for cellulosic ethanol and amylases for grain ethanol; biofuels enzymes are one line inside a 400-product portfolio.",
+          "evidence": "Advanced Enzyme Technologies product pages for cellulosic ethanol (SacchariSEB range) and FY25 annual report — 400+ formulations from 65 enzymes, biofuels listed among served industries; Novozymes and DSM remain the dominant global 2G cellulase suppliers."
+        }
+      ]
     },
     {
       "id": "yeast",
@@ -589,7 +597,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Thin stillage evaporation, DDGS drying and decanter centrifuges — energy-intensive and a frequent bottleneck on plant throughput.",
+      "fn": "Thin stillage evaporation, DDGS drying and decanter centrifuges — energy-intensive and a frequent bottleneck on plant throughput. Coverage (25 Dec 2026): no listed player in this universe — the decanters, evaporators and DDGS dryers are sold in India by Alfa Laval (India) Pvt Ltd, which was delisted from BSE and NSE in April 2012 and is now the unlisted Indian arm of Sweden's Alfa Laval; it reports 600+ ethanol and sugar decanters and 60+ CBG decanters installed in India. GEA Westfalia and the other imported brands are likewise unlisted in India.",
       "importDep": "High for decanters and high-efficiency evaporators",
       "concentration": "Alfa Laval, GEA and a few global process houses",
       "companies": []
@@ -603,7 +611,15 @@
       "fn": "Digesters, and the scrubbing step that lifts biogas from 55-60% to 96%+ methane by water, amine or membrane. The upgrading skid is the CBG plant's technical core.",
       "importDep": "Digesters domestic; membranes and analysers imported",
       "concentration": "Fragmented EPC; membrane suppliers concentrated",
-      "companies": []
+      "companies": [
+        {
+          "name": "Praj Industries Ltd",
+          "ticker": "NSE/BSE: PRAJIND",
+          "exposure": "direct",
+          "metrics": "RenGas technology and EPC for CBG — three plants running on press mud and two on Napier grass and rice straw; in-principle approval for a ₹100 crore CBG joint venture with BPCL (29 Oct 2026) and a 100 TPD CBG joint venture with JK India eAgriTech's UPHEMA (10 Dec 2026).",
+          "evidence": "Praj Industries investor presentation (Feb 2026) and PNGRB presentation (17 Feb 2026) — RenGas, feedstock lines and upgrading options; BSE intimation 29 Oct 2026 (BPCL JV); Praj press release 10 Dec 2026 (UPHEMA JV)."
+        }
+      ]
     },
     {
       "id": "comp",
@@ -614,7 +630,22 @@
       "fn": "250-bar compression, cascade trailers and pipeline injection. Transport is what makes a 10 TPD plant in a cane belt commercially viable; GAIL's synchronisation scheme and the 2024 pipeline infrastructure scheme fund it.",
       "importDep": "Compressors partly imported",
       "concentration": "A few compressor OEMs; cascade fabrication domestic",
-      "companies": []
+      "companies": [
+        {
+          "name": "Time Technoplast Ltd",
+          "ticker": "NSE: TIMETECHNO · BSE: 532856",
+          "exposure": "direct",
+          "metrics": "Type IV composite CNG/CBG cascades, PESO-approved — Morai (Gujarat) plant commissioned in FY26 with capacity for about 1,080 cascades (65,000 cylinders) a year; CNG composite revenue about ₹395 crore in FY24-25 and an order book of about ₹195 crore at June 2026.",
+          "evidence": "Time Technoplast FY26 annual report and corporate presentation (June 2026) — cascade capacity, order book and CNG composite revenue; order announcement of ₹115.56 crore for Type IV cascades from a PSU (17 March 2026)."
+        },
+        {
+          "name": "Everest Kanto Cylinder Ltd",
+          "ticker": "NSE: EKC · BSE: 532684",
+          "exposure": "direct",
+          "metrics": "Seamless steel CNG and industrial gas cylinders — about 1.5 million cylinders a year across Tarapur, Kandla SEZ, Dubai and Pittsburgh; management names biogas cascades as a live demand line.",
+          "evidence": "Everest Kanto Cylinder covering letter to NSE (30 May 2022) — capacity and plants; Q2 FY25 earnings call (27 Nov 2024) — biogas cascade demand commentary."
+        }
+      ]
     },
     {
       "id": "hefa",
@@ -625,7 +656,43 @@
       "fn": "Hydrotreatment and isomerisation of used oils and fats into SAF, or co-processing in an existing refinery's diesel hydrotreater. 12.15 crore litres of the 84.76 crore litre SAF capacity is refinery co-processing.",
       "importDep": "High — licensed units and catalysts imported",
       "concentration": "Global licensors: Honeywell UOP, Axens, Topsoe, Haldor",
-      "companies": []
+      "companies": [
+        {
+          "name": "Bharat Petroleum Corporation Ltd",
+          "ticker": "NSE/BSE: BPCL",
+          "exposure": "direct",
+          "metrics": "Mumbai refinery runs the largest ISCC-CORSIA certified co-processing unit in India at 61,000 tonnes a year; a standalone HEFA unit at Kochi (20 kt/yr) and alcohol-to-jet at Bina are planned.",
+          "evidence": "S&P Global Energy and SAF Association report, 28 Sep 2026 — four certified co-processing facilities, BPCL Mumbai 61,000 mt; ICAO ACT-SAF India feasibility study — planned HEFA and AtJ units."
+        },
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "ticker": "NSE/BSE: IOC",
+          "exposure": "direct",
+          "metrics": "Panipat refinery co-processing unit certified ISCC-CORSIA at 30,000 tonnes a year; an alcohol-to-jet unit (LanzaJet process, 90 kt/yr) is planned.",
+          "evidence": "S&P Global Energy / SAF Association report, 28 Sep 2026 — IOCL Panipat 30,000 mt certified; ICAO ACT-SAF India study — planned AtJ at Panipat."
+        },
+        {
+          "name": "Hindustan Petroleum Corporation Ltd",
+          "ticker": "NSE/BSE: HPC",
+          "exposure": "direct",
+          "metrics": "Visakh refinery co-processing unit certified ISCC-CORSIA at 10,000 tonnes a year.",
+          "evidence": "S&P Global Energy / SAF Association report, 28 Sep 2026 — HPCL Visakh 10,000 mt."
+        },
+        {
+          "name": "Mangalore Refinery and Petrochemicals Ltd",
+          "ticker": "NSE/BSE: MRPL",
+          "exposure": "direct",
+          "metrics": "Katipalla refinery co-processing unit certified ISCC-CORSIA at 5,500 tonnes a year; a 20 m3/day HEFA unit on IIP technology awaits ASTM approval.",
+          "evidence": "S&P Global Energy / SAF Association report, 28 Sep 2026 — MRPL Katipalla 5,500 mt; ICAO ACT-SAF India study — MRPL Mangalore HEFA."
+        },
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "indirect",
+          "metrics": "Jamnagar and Kutch green-fuels platform is designed to produce sustainable aviation fuel alongside green ammonia and methanol as part of a 3 MMTPA green-hydrogen programme to 2032; SAF volumes not yet disclosed.",
+          "evidence": "Reliance Industries Annual Report 2025-26 — Kutch/Jamnagar complex to produce and export green ammonia, green methanol and SAF; no commissioned SAF capacity disclosed."
+        }
+      ]
     },
     {
       "id": "storage",
@@ -699,7 +766,29 @@
       "fn": "The demand-side gate above 20%. E20-compatible vehicles are already sold; E85 needs certified flex-fuel engines and material changes. No mandate above 20% exists, so this node is the option value in the chain.",
       "importDep": "Not applicable",
       "concentration": "Indian OEMs concentrated in a few groups",
-      "companies": []
+      "companies": [
+        {
+          "name": "Hero MotoCorp Ltd",
+          "ticker": "NSE/BSE: HEROMOTOCO",
+          "exposure": "direct",
+          "metrics": "Launched India's first flex-fuel motorcycles on 3 June 2026 — Splendor+ Flex Fuel (₹82,710) and HF Deluxe Flex Fuel (₹72,792), E20 to E85, on sale in Delhi and Maharashtra from July 2026; says it can make the whole range E85-compliant within two years.",
+          "evidence": "Hero MotoCorp press release, 3 June 2026; ET Auto interview with CEO Harshavardhan Chitale, 3 June 2026."
+        },
+        {
+          "name": "Maruti Suzuki India Ltd",
+          "ticker": "NSE/BSE: MARUTI",
+          "exposure": "direct",
+          "metrics": "WagonR Flex Fuel, launched 4 June 2026, is India's first flex-fuel car — homologated for E85 and engineered for E20 to E100.",
+          "evidence": "Moneycontrol, 6 June 2026 — WagonR Flex Fuel launch and the E85 rollout; Ministry of Petroleum and Natural Gas statement."
+        },
+        {
+          "name": "TVS Motor Company Ltd",
+          "ticker": "NSE/BSE: TVSMOTOR",
+          "exposure": "indirect",
+          "metrics": "Flex-fuel Raider 125 and Apache shown; deliveries of flex-fuel two-wheelers now guided for FY28.",
+          "evidence": "PTI / ET Auto, 13 Dec 2026 — TVS flex-fuel deliveries from FY28; HT Auto, 14 Dec 2026."
+        }
+      ]
     },
     {
       "id": "omc",
@@ -710,7 +799,29 @@
       "fn": "The price-setting mechanism: an annual quantity-bid tender at feedstock-specific rates, quarterly cycles, allocation rules subject to litigation, and GST at 5% under HSN 2207. The industry's revenue line is written here.",
       "importDep": "Not applicable",
       "concentration": "Three OMCs plus MRPL and NRL",
-      "companies": []
+      "companies": [
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "ticker": "NSE/BSE: IOC",
+          "exposure": "direct",
+          "metrics": "Largest ethanol off-taker in the programme and one of the three OMCs that set the annual feedstock-specific bid price.",
+          "evidence": "Recorded in this entry's blending node — OMC ethanol tender and administered pricing; HPCL FY26 disclosure of the 0.18% FY26 biodiesel blend."
+        },
+        {
+          "name": "Bharat Petroleum Corporation Ltd",
+          "ticker": "NSE/BSE: BPCL",
+          "exposure": "direct",
+          "metrics": "Issues the annual ethanol quantity-bid tender on behalf of all OMCs — the price-setting counterparty for the whole industry.",
+          "evidence": "Recorded in this entry's blending node — BPCL issues the annual industry ethanol tender on behalf of all OMCs."
+        },
+        {
+          "name": "Hindustan Petroleum Corporation Ltd",
+          "ticker": "NSE/BSE: HPC",
+          "exposure": "direct",
+          "metrics": "Third-largest ethanol off-taker; publishes the lowest biodiesel blend rate of the three OMCs (0.18% FY26, 0.08% H1 FY27).",
+          "evidence": "Recorded in this entry's blending node — HPCL biodiesel blending disclosures."
+        }
+      ]
     }
   ],
   "matrix": {
@@ -1025,7 +1136,7 @@
           "eth2g": "D",
           "cbg": "I",
           "bd": "D",
-          "saf": "I",
+          "saf": "D",
           "feed": "-",
           "equip": "-",
           "enzymes": "-",
@@ -1043,7 +1154,7 @@
           "eth2g": "D",
           "cbg": "I",
           "bd": "D",
-          "saf": "I",
+          "saf": "D",
           "feed": "-",
           "equip": "-",
           "enzymes": "-",
@@ -1061,7 +1172,7 @@
           "eth2g": "D",
           "cbg": "I",
           "bd": "D",
-          "saf": "I",
+          "saf": "D",
           "feed": "-",
           "equip": "-",
           "enzymes": "-",
@@ -1105,6 +1216,150 @@
           "util": "-",
           "circ": "-",
           "flex": "-"
+        }
+      },
+      {
+        "company": "Time Technoplast",
+        "ticker": "TIMETECHNO",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "S",
+          "bd": "-",
+          "saf": "-",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "-",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "-"
+        }
+      },
+      {
+        "company": "Everest Kanto Cylinder",
+        "ticker": "EKC",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "S",
+          "bd": "-",
+          "saf": "-",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "-",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "-"
+        }
+      },
+      {
+        "company": "Advanced Enzyme Technologies",
+        "ticker": "ADVENZYMES",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "-",
+          "bd": "-",
+          "saf": "-",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "D",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "-"
+        }
+      },
+      {
+        "company": "MRPL",
+        "ticker": "MRPL",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "-",
+          "bd": "-",
+          "saf": "D",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "-",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "-"
+        }
+      },
+      {
+        "company": "Reliance Industries",
+        "ticker": "RELIANCE",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "-",
+          "bd": "-",
+          "saf": "I",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "-",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "-"
+        }
+      },
+      {
+        "company": "Hero MotoCorp",
+        "ticker": "HEROMOTOCO",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "-",
+          "bd": "-",
+          "saf": "-",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "-",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "D"
+        }
+      },
+      {
+        "company": "Maruti Suzuki",
+        "ticker": "MARUTI",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "-",
+          "bd": "-",
+          "saf": "-",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "-",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "D"
+        }
+      },
+      {
+        "company": "TVS Motor",
+        "ticker": "TVSMOTOR",
+        "cells": {
+          "eth1g": "-",
+          "eth2g": "-",
+          "cbg": "-",
+          "bd": "-",
+          "saf": "-",
+          "feed": "-",
+          "equip": "-",
+          "enzymes": "-",
+          "blend": "-",
+          "util": "-",
+          "circ": "-",
+          "flex": "I"
         }
       }
     ]
@@ -1367,11 +1622,15 @@
       "label": "Refining & petrochemicals (SAF co-processing)"
     }
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-25",
   "changes": [
     {
       "date": "2026-12-19",
       "note": "New entry. Biofuels (India) published with nine-category scores, node-level value capture and company map; related links added to ice-powertrain-india and refining-petrochemicals-india."
+    },
+    {
+      "date": "2026-12-25",
+      "note": "Coverage work, 25 Dec 2026: mapped 6 previously empty nodes — comp (Time Technoplast, Everest Kanto), enzymes (Advanced Enzyme Technologies), hefa (BPCL, IOCL, HPCL, MRPL, Reliance), omc (IOCL, BPCL, HPCL), biogasup (Praj), flex (Hero MotoCorp, Maruti Suzuki, TVS Motor) — and recorded 2 with no listed player in this universe: dryers (Alfa Laval India delisted April 2012) and uco. Sources: Time Technoplast FY26 annual report and 17 Mar 2026 order filing; Everest Kanto NSE letter and Q2 FY25 call; Advanced Enzyme product pages and FY25 annual report; S&P Global Energy / SAF Association report 28 Sep 2026; ICAO ACT-SAF India study; RIL Annual Report 2025-26; Praj investor presentation Feb 2026 and BPCL JV intimation 29 Oct 2026; Hero MotoCorp release 3 Jun 2026; Moneycontrol 6 Jun 2026; PTI 13 Dec 2026; Business Standard 11 Apr 2012 (Alfa Laval delisting); FSSAI RUCO enrolled-manufacturer list. Matrix saf cells for IOCL/BPCL/HPCL moved I to D. No score, scoreBasis, valueCapture, metric or digest changed."
     }
   ]
 }

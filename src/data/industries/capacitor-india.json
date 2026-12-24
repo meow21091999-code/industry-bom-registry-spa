@@ -213,7 +213,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The volume component of the electronics age: hundreds to thousands of chips per board for decoupling and filtering. Made by tape-casting dielectric, printing nickel electrodes, stacking, firing and terminating.",
+      "fn": "The volume component of the electronics age: hundreds to thousands of chips per board for decoupling and filtering. Made by tape-casting dielectric, printing nickel electrodes, stacking, firing and terminating. Coverage (25 Dec 2026): no listed player in this universe — India has no commercial MLCC plant. Murata (TSE: 6981) opened a Chennai site in 2025 that packages and ships MLCCs and has broken ground on a new factory; MeitY's ECMS approvals of 30 March 2026 cover non-SMD and SMD passive capacitors for Vishay Components India (parent NYSE: VSH). Neither is an Indian-listed maker. Supply is imported from Japan, Korea, Taiwan and China.",
       "importDep": "US$412.4 mn in CY2025 — 33.3% of all capacitor imports [REPORTED-T2]. No Indian dielectric, body or stacking plant exists; Murata's Chennai site packages and ships only.",
       "concentration": "Murata ~40%, Samsung Electro-Mechanics ~18–22%, Taiyo Yuden ~10–11%, TDK ~7–12%, Yageo ~10% [REPORTED-T2, 2025–26 estimates]; top three about 70%.",
       "companies": []
@@ -224,7 +224,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The dielectric and the electrode of every MLCC: sub-micron BaTiO3 with dopants, and base-metal nickel powder fine enough to print in layers of a micron.",
+      "fn": "The dielectric and the electrode of every MLCC: sub-micron BaTiO3 with dopants, and base-metal nickel powder fine enough to print in layers of a micron. Coverage (25 Dec 2026): no listed player in this universe — barium titanate dielectric and base-metal nickel electrode powder come from Japanese and Korean producers (Sakai Chemical, Nippon Soda, Toda Kogyo, JFE Mineral, Sumitomo Metal Mining — none listed in India), and no Indian source of either is recorded.",
       "importDep": "Fully imported. No Indian producer of capacitor-grade BaTiO3 or MLCC nickel powder.",
       "concentration": "Sakai Chemical, Ferro and Murata in-house for dielectric; JFE and Toho for nickel powder — a handful of qualified suppliers worldwide.",
       "companies": []
@@ -279,7 +279,15 @@
       "fn": "High-purity foil electrochemically etched to multiply surface area, then anodised to form the dielectric. This is the single most capacitor-specific material in the chain and the hardest to substitute.",
       "importDep": "Imported — the deepest hidden dependency in Indian capacitor manufacturing. Keltron runs an in-house foil forming plant for low and high voltage; there is no merchant Indian formed-foil supplier of scale.",
       "concentration": "JCC and Showa Denko (Japan), HEC (China), and captive lines inside Japanese and Korean capacitor makers — a genuine three-country oligopoly.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Incap Ltd",
+          "ticker": "BSE: 517370",
+          "exposure": "indirect",
+          "metrics": "In-house etched and formed anode-foil line inside its Vijayawada capacitor plant — 'Anode Foil Etched & Formed' ₹1.10 crore, 4.68% of FY26 sales; the rest of India's capacitor foil is imported.",
+          "evidence": "Incap FY26 product-mix disclosure (Anode Foil Etched & Formed ₹1.10 crore, 4.68% of sales), tabulated in SRE Research's Incap raw-material file; Incap states its capacitor raw materials are wholly imported (StockScans Incap business overview, updated July 2026); Keltron Component Complex (unlisted Kerala PSU) runs its own low- and high-voltage foil forming plant (keltroncomp.org, accessed 25 Dec 2026)."
+        }
+      ]
     },
     {
       "id": "elchem",
@@ -301,7 +309,15 @@
       "fn": "Motor-run and fan capacitors, AC and DC film for inverters, snubber and DC-link parts. Metallized self-healing film makes them fail safe, which is why they dominate mains-connected and power-electronics duty.",
       "importDep": "India is a net exporter in this family: TDK India (Nashik, 60,000 m², 2,000+ people, more than 60% exported, film-metallization R&D on site), Deki Electronics (Noida, largest Indian film line — 750 mn to 1.2 bn units/yr depending on the disclosure), Exxelia Alcon (Nashik, screw-terminal electrolytics and power film).",
       "concentration": "Fragmented globally; India has credible capacity in AC and power film and imports ultra-thin high-temperature grades.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Pan Electronics (India) Ltd",
+          "ticker": "BSE: 517397",
+          "exposure": "direct",
+          "metrics": "MPP film capacitors and metallized PP/PET dielectric film from a Bengaluru plant with three metallization lines; micro-cap — net sales ₹1 crore in the June 2026 quarter, market cap ₹10 crore.",
+          "evidence": "Pan Electronics (India) Ltd company profile — metallized dielectric film since 1986 and MPP capacitors, Bengaluru plant (panelectronicsindia.com, accessed 25 Dec 2026); scale per MarketsMojo company page, 1 Sep 2026. Globe Capacitors (Faridabad), the largest MPP film AC motor capacitor maker, and Keltron Component Complex are unlisted."
+        }
+      ]
     },
     {
       "id": "dielect",
@@ -386,7 +402,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": true,
-      "fn": "High capacitance per volume with stable performance, used where board space is tight and reliability matters: phones, medical, defence, automotive.",
+      "fn": "High capacitance per volume with stable performance, used where board space is tight and reliability matters: phones, medical, defence, automotive. Coverage (25 Dec 2026): no listed player in this universe — MeitY approved India's first SMD passive plant for tantalum-based capacitors on 30 March 2026 but did not name the applicant, and the parts are otherwise imported from the global tantalum-capacitor oligopoly.",
       "importDep": "US$14–15 mn imported by the HS6 cut (1.9% of the bill in a BACI-based 2024 estimate). India's first SMD passive plant for tantalum-based capacitors was approved under ECMS in March 2026; the applicant was not publicly named.",
       "concentration": "KEMET (Yageo), Kyocera-AVX, Vishay and Panasonic — four suppliers, effectively.",
       "companies": []
@@ -397,7 +413,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The sintered anode is the capacitor: high-purity tantalum powder of controlled particle size, pressed, sintered and anodised, with a tantalum wire embedded.",
+      "fn": "The sintered anode is the capacitor: high-purity tantalum powder of controlled particle size, pressed, sintered and anodised, with a tantalum wire embedded. Coverage (25 Dec 2026): no listed player in this universe — capacitor-grade tantalum powder and anode wire come from Taniobis (JX Metals), Global Advanced Metals and Ningxia Orient; India has no tantalum ore, powder or anode-wire producer.",
       "importDep": "No Indian source at any stage. Ore from DRC, Rwanda, Brazil and Nigeria; powder from Japan and the US.",
       "concentration": "Global Advanced Metals, Cabot and Ningxia — a three-supplier world for capacitor-grade powder.",
       "companies": []
@@ -441,7 +457,22 @@
       "fn": "Power-factor correction and reactive-power compensation for industry and utilities, plus DC-link and snubber capacitors inside drives, inverters, UPS and EV chargers.",
       "importDep": "Domestic. TDK India (Nashik) builds LV and MV power capacitors, APFC panels and reactive-power systems; Exxelia Alcon builds DC-link and power film for drives, UPS, induction heating, welding and MRI/CT. Fixed power capacitors still imported: US$27.6 mn in the twelve months to July 2026, China 45.7%, with Jan–Jul 2026 up 82% year on year.",
       "concentration": "Global: ABB, Siemens Energy, Schneider, Eaton, Hitachi Energy and TDK. India has a protected domestic base under the BIS Quality Control Order.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Universal Cables Ltd",
+          "ticker": "NSE: UNIVCABLES",
+          "exposure": "indirect",
+          "metrics": "Capacitor division set up with Toshiba: LT and HT power capacitors up to 132 kV class fixed shunt capacitors and automatic switched capacitors for 415 V to 33 kV systems; capacitors sit alongside a much larger cable business.",
+          "evidence": "Universal Cables company profile — capacitor division set up in collaboration with Toshiba, Japan, for paper and power capacitors (Screener company page, accessed 25 Dec 2026)."
+        },
+        {
+          "name": "Quality Power Electrical Equipments Ltd",
+          "ticker": "NSE: QPOWER · BSE: 544367",
+          "exposure": "indirect",
+          "metrics": "Assembles metal-enclosed capacitor banks up to 33 kV and capacitor banks up to 245 kV inside its power-quality systems line; listed 24 February 2025, so disclosure history is under 24 months.",
+          "evidence": "Quality Power DRHP (NSE filing, 16 Sep 2024) — metal-enclosed capacitor banks and capacitor banks in the product portfolio; May 2025 earnings presentation gives capacitor banks to 245 kV and MECB to 33 kV; listing date per BSE scrip page."
+        }
+      ]
     },
     {
       "id": "hvtest",
@@ -460,7 +491,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Winders, element flatteners, impregnation and sealing lines, encapsulation, forming and sorting — the tooling that decides cost per unit at Indian wage levels.",
+      "fn": "Winders, element flatteners, impregnation and sealing lines, encapsulation, forming and sorting — the tooling that decides cost per unit at Indian wage levels. Coverage (25 Dec 2026): no listed player in this universe — film and electrolytic winding and testing machines are built by unlisted Indian special-purpose firms (Jognic's and Synthesis Winding Technologies, Bengaluru; Koti Systems), while MLCC stacking, firing and termination lines are imported from Japan, Korea and China.",
       "importDep": "Almost entirely imported. Keltron's plant runs 300+ machines sourced from Japan, Taiwan and Italy; film metallizers and slitters are imported; MLCC lines are not available to Indian buyers on commercial terms.",
       "concentration": "Japan, Korea, Taiwan, Germany and China; there is no Indian capacitor-machinery industry of scale.",
       "companies": []
@@ -768,6 +799,51 @@
           "metfilm": "-",
           "dem": "I"
         }
+      },
+      {
+        "name": "Pan Electronics (India)",
+        "ticker": "517397",
+        "cells": {
+          "mlcc": "-",
+          "alu": "-",
+          "film": "D",
+          "powercap": "-",
+          "tant": "-",
+          "supercap": "-",
+          "dielect": "-",
+          "metfilm": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Universal Cables",
+        "ticker": "UNIVCABLES",
+        "cells": {
+          "mlcc": "-",
+          "alu": "-",
+          "film": "-",
+          "powercap": "I",
+          "tant": "-",
+          "supercap": "-",
+          "dielect": "-",
+          "metfilm": "-",
+          "dem": "-"
+        }
+      },
+      {
+        "name": "Quality Power Electrical Equipments",
+        "ticker": "QPOWER",
+        "cells": {
+          "mlcc": "-",
+          "alu": "-",
+          "film": "-",
+          "powercap": "I",
+          "tant": "-",
+          "supercap": "-",
+          "dielect": "-",
+          "metfilm": "-",
+          "dem": "-"
+        }
       }
     ]
   },
@@ -1011,6 +1087,13 @@
     {
       "slug": "resistors-india",
       "label": "Resistors — India (the other passive; same buyers, same import deficit, same ECMS wave)"
+    }
+  ],
+  "updated": "2026-12-25",
+  "changes": [
+    {
+      "date": "2026-12-25",
+      "note": "Coverage work, 25 Dec 2026: mapped 3 previously empty nodes — foil (Incap, in-house anode-foil line), film (Pan Electronics, BSE: 517397), powercap (Universal Cables; Quality Power Electrical Equipments) — and recorded 5 nodes with no listed player in this universe: mlcc, cerpow, tant, tapow, equip. Sources: Incap FY26 product-mix disclosure; Pan Electronics company profile; Universal Cables profile; Quality Power DRHP and May 2025 presentation; PIB ECMS release 30 Mar 2026; IndiaBUILD MLCC record (20 Jul 2026); The Hindu BusinessLine on Murata Chennai (8 Aug 2025). No score, scoreBasis, valueCapture, metric or digest changed."
     }
   ]
 }
