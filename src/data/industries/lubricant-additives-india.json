@@ -7,7 +7,7 @@
   "universe": "INDIA — NSE / BSE listed",
   "interest": "Investment research",
   "depth": "Depth-first drill-down",
-  "summary": "Lubricant additives are the smallest and most valuable thing in a lubricant: about a tenth of the mass and roughly a third of the material cost, and the entire performance specification sits inside them. Globally the business is a four-firm oligopoly — Lubrizol, Infineum, Chevron Oronite and Afton — holding over 80% of capacity across 31 plants. India imports 76,426 tonnes of prepared additive a year worth ₹2,871 crore, growing 9.1% a year in volume, and manufactures only through two plants: Indian Additives Ltd at Manali, a 50:50 CPCL–Chevron Oronite joint venture running at 85% utilisation, and Lubrizol India at Turbhe, a 37-acre site making more than 150 products. Both run on licensed technology and import the majority of their own raw material. The investable gap is stark — no additive maker is separately listed on NSE or BSE, and the only listed pure-play exposure in the whole chain is a polyisobutylene supplier feeding the dispersant chemistry.",
+  "summary": "Lubricant additives are the smallest and most valuable thing in a lubricant: about a tenth of the mass and roughly a third of the material cost, and the entire performance specification sits inside them. Globally the business is a four-firm oligopoly — Lubrizol, Infineum, Chevron Oronite and Afton — holding over 80% of capacity across 31 plants. India imports 76,426 tonnes of prepared additive a year worth ₹2,871 crore, growing 9.1% a year in volume, and manufactures only through two plants: Indian Additives Ltd at Manali, a 50:50 CPCL–Chevron Oronite joint venture running at 85% utilisation, and Lubrizol India at Turbhe, a 37-acre site making more than 150 products. Both run on licensed technology and import the majority of their own raw material. The investable gap is stark — no additive-package maker is separately listed on NSE or BSE. Listed exposure is limited to component makers — Ganesh Benzoplast's lubricant additive division at Tarapur and Yasho Industries' ZDDP line — plus the two listed JV owners of Indian Additives (CPCL and, through it, Indian Oil) and a polyisobutylene supplier feeding the dispersant chemistry; no listed company is an additive-package pure-play.",
   "metrics": [
     {
       "val": "₹2,871 cr",
@@ -169,7 +169,29 @@
       "fn": "The chemistry that gives a lubricant its specification — performance, protection, drain interval and emissions compliance — supplied to Indian blenders as tested DI packages.",
       "importDep": "High — ₹2,871 cr imported in FY26",
       "concentration": "Four-firm global oligopoly; two domestic plants",
-      "companies": []
+      "companies": [
+        {
+          "name": "Chennai Petroleum Corporation Ltd",
+          "ticker": "NSE: CHENNPETRO",
+          "exposure": "conglomerate",
+          "metrics": "Holds 50% of Indian Additives Ltd (Manali, Chennai), the second-largest domestic lubricant-additive maker — 57,000 MTPA blending capacity and ~85% utilisation in H1 FY25; the JV is immaterial to CPCL's refinery-scale revenue. Chevron Oronite owns the other 50% and runs the operations and the Oronite-brand technology.",
+          "evidence": "CPCL joint-ventures page, cpcl.co.in (accessed 26 Dec 2026); CARE Ratings rationale on Indian Additives Ltd, 10 February 2025."
+        },
+        {
+          "name": "Ganesh Benzoplast Ltd",
+          "ticker": "NSE: GANESHBE · BSE: 500153",
+          "exposure": "direct",
+          "metrics": "Lubricant Additive Division at MIDC Tarapur through wholly-owned GBL Chemical Ltd — 24,000 MTPA across two units, one dedicated to oil additives; product list covers ZDDP, PIBSA/PIBSI, sodium/calcium/barium/magnesium sulfonates, friction modifiers, TBN boosters and additive packages for automotive and industrial lubricants. Describes itself as the only Indian manufacturer producing the complete range of lubricant additives and components. Chemicals Division revenue ₹1,855 mn in FY26 (45% of consolidated ₹4,114 mn), which also carries benzoic acid and benzoate plasticizers — additive revenue is not separately disclosed.",
+          "evidence": "Ganesh Benzoplast Annual Report FY2025-26 (Chemicals Division segment and product portfolio); investor presentation June 2026; NSE symbol GANESHBE."
+        },
+        {
+          "name": "Kothari Petrochemicals",
+          "ticker": "NSE: KOTHARIPET",
+          "exposure": "supplier",
+          "metrics": "48,000 MTPA of polyisobutylene at Manali, Chennai — the PIB backbone of the dispersant chemistry, sold to lubricant additive makers; a feedstock supplier, not an additive maker.",
+          "evidence": "Kothari Petrochemicals management discussion, FY25."
+        }
+      ]
     },
     {
       "id": "di",
@@ -180,7 +202,29 @@
       "fn": "The formulated product a blender actually buys. Owning the package means owning the specification; buying it means the blender is a mixer with a brand.",
       "importDep": "Total at the technology level",
       "concentration": "Four firms, over 80% of world capacity",
-      "companies": []
+      "companies": [
+        {
+          "name": "Chennai Petroleum Corporation Ltd",
+          "ticker": "NSE: CHENNPETRO",
+          "exposure": "conglomerate",
+          "metrics": "Holds 50% of Indian Additives Ltd (Manali, Chennai), the second-largest domestic lubricant-additive maker — 57,000 MTPA blending capacity and ~85% utilisation in H1 FY25; the JV is immaterial to CPCL's refinery-scale revenue. Chevron Oronite owns the other 50% and runs the operations and the Oronite-brand technology.",
+          "evidence": "CPCL joint-ventures page, cpcl.co.in (accessed 26 Dec 2026); CARE Ratings rationale on Indian Additives Ltd, 10 February 2025."
+        },
+        {
+          "name": "Indian Oil Corporation Ltd",
+          "ticker": "NSE: IOC",
+          "exposure": "conglomerate",
+          "metrics": "The listed chain runs IOC → CPCL (its majority-owned refining subsidiary) → Indian Additives Ltd (50%); additive packages reach a listed entity two steps removed and are immaterial to IOC's refining and marketing revenue.",
+          "evidence": "CARE Ratings rationale on Indian Additives Ltd, 10 February 2025 (CPCL described as a subsidiary of IOCL); CPCL joint-ventures page."
+        },
+        {
+          "name": "Ganesh Benzoplast Ltd",
+          "ticker": "NSE: GANESHBE · BSE: 500153",
+          "exposure": "direct",
+          "metrics": "Lubricant Additive Division at MIDC Tarapur through wholly-owned GBL Chemical Ltd — 24,000 MTPA across two units, one dedicated to oil additives; product list covers ZDDP, PIBSA/PIBSI, sodium/calcium/barium/magnesium sulfonates, friction modifiers, TBN boosters and additive packages for automotive and industrial lubricants. Describes itself as the only Indian manufacturer producing the complete range of lubricant additives and components. Chemicals Division revenue ₹1,855 mn in FY26 (45% of consolidated ₹4,114 mn), which also carries benzoic acid and benzoate plasticizers — additive revenue is not separately disclosed.",
+          "evidence": "Ganesh Benzoplast Annual Report FY2025-26 (Chemicals Division segment and product portfolio); investor presentation June 2026; NSE symbol GANESHBE."
+        }
+      ]
     },
     {
       "id": "pcmo_pkg",
@@ -235,7 +279,36 @@
       "fn": "The individual chemistries inside a package. Some are made in India; the high-value ones are not, and the split between them is where localisation actually stands.",
       "importDep": "High",
       "concentration": "Big four captively, plus over 20 merchant suppliers",
-      "companies": []
+      "companies": [
+        {
+          "name": "Ganesh Benzoplast Ltd",
+          "ticker": "NSE: GANESHBE · BSE: 500153",
+          "exposure": "direct",
+          "metrics": "Lubricant Additive Division at MIDC Tarapur through wholly-owned GBL Chemical Ltd — 24,000 MTPA across two units, one dedicated to oil additives; product list covers ZDDP, PIBSA/PIBSI, sodium/calcium/barium/magnesium sulfonates, friction modifiers, TBN boosters and additive packages for automotive and industrial lubricants. Describes itself as the only Indian manufacturer producing the complete range of lubricant additives and components. Chemicals Division revenue ₹1,855 mn in FY26 (45% of consolidated ₹4,114 mn), which also carries benzoic acid and benzoate plasticizers — additive revenue is not separately disclosed.",
+          "evidence": "Ganesh Benzoplast Annual Report FY2025-26 (Chemicals Division segment and product portfolio); investor presentation June 2026; NSE symbol GANESHBE."
+        },
+        {
+          "name": "Yasho Industries Ltd",
+          "ticker": "NSE: YASHO · BSE: 541167",
+          "exposure": "direct",
+          "metrics": "ZDDP — primary, secondary and mixed-alkyl (YALUB Z series) — made at Vapi, Gujarat; management said ZDDP utilisation was above optimal in the December 2025 quarter. FY26 revenue ₹830 cr, industrial chemicals ₹715.8 cr (89% of goods revenue); states it makes pure components only and does not formulate. Signed a 15-year, customer-funded lubricant-additives supply agreement with a global MNC (~₹150 cr a year from Q1 FY28, plant at Pakhajan).",
+          "evidence": "Yasho Industries Annual Report 2025-26 (revenue note 26; lubricant additives agreement note 48); Yasho lubricant brochure (YALUB Z series); Q4 FY26 earnings call, 22 May 2026."
+        },
+        {
+          "name": "Chennai Petroleum Corporation Ltd",
+          "ticker": "NSE: CHENNPETRO",
+          "exposure": "conglomerate",
+          "metrics": "Holds 50% of Indian Additives Ltd (Manali, Chennai), the second-largest domestic lubricant-additive maker — 57,000 MTPA blending capacity and ~85% utilisation in H1 FY25; the JV is immaterial to CPCL's refinery-scale revenue. Chevron Oronite owns the other 50% and runs the operations and the Oronite-brand technology.",
+          "evidence": "CPCL joint-ventures page, cpcl.co.in (accessed 26 Dec 2026); CARE Ratings rationale on Indian Additives Ltd, 10 February 2025."
+        },
+        {
+          "name": "Kothari Petrochemicals",
+          "ticker": "NSE: KOTHARIPET",
+          "exposure": "supplier",
+          "metrics": "48,000 MTPA of polyisobutylene at Manali, Chennai — the PIB backbone of the dispersant chemistry, sold to lubricant additive makers; a feedstock supplier, not an additive maker.",
+          "evidence": "Kothari Petrochemicals management discussion, FY25."
+        }
+      ]
     },
     {
       "id": "detergent",
@@ -284,7 +357,22 @@
       "fn": "Zinc dialkyldithiophosphate — the classic anti-wear and antioxidant. Under pressure from phosphorus limits because it poisons catalytic converters, so the chemistry is being re-engineered.",
       "importDep": "Partial",
       "concentration": "Big four plus specialists",
-      "companies": []
+      "companies": [
+        {
+          "name": "Yasho Industries Ltd",
+          "ticker": "NSE: YASHO · BSE: 541167",
+          "exposure": "direct",
+          "metrics": "ZDDP — primary, secondary and mixed-alkyl (YALUB Z series) — made at Vapi, Gujarat; management said ZDDP utilisation was above optimal in the December 2025 quarter. FY26 revenue ₹830 cr, industrial chemicals ₹715.8 cr (89% of goods revenue); states it makes pure components only and does not formulate. Signed a 15-year, customer-funded lubricant-additives supply agreement with a global MNC (~₹150 cr a year from Q1 FY28, plant at Pakhajan).",
+          "evidence": "Yasho Industries Annual Report 2025-26 (revenue note 26; lubricant additives agreement note 48); Yasho lubricant brochure (YALUB Z series); Q4 FY26 earnings call, 22 May 2026."
+        },
+        {
+          "name": "Ganesh Benzoplast Ltd",
+          "ticker": "NSE: GANESHBE · BSE: 500153",
+          "exposure": "direct",
+          "metrics": "Lubricant Additive Division at MIDC Tarapur through wholly-owned GBL Chemical Ltd — 24,000 MTPA across two units, one dedicated to oil additives; product list covers ZDDP, PIBSA/PIBSI, sodium/calcium/barium/magnesium sulfonates, friction modifiers, TBN boosters and additive packages for automotive and industrial lubricants. Describes itself as the only Indian manufacturer producing the complete range of lubricant additives and components. Chemicals Division revenue ₹1,855 mn in FY26 (45% of consolidated ₹4,114 mn), which also carries benzoic acid and benzoate plasticizers — additive revenue is not separately disclosed.",
+          "evidence": "Ganesh Benzoplast Annual Report FY2025-26 (Chemicals Division segment and product portfolio); investor presentation June 2026; NSE symbol GANESHBE."
+        }
+      ]
     },
     {
       "id": "vi",
@@ -292,7 +380,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Polymers that hold viscosity steady as temperature rises, and wax modifiers that keep oil pourable in winter. Olefin copolymer and polymethacrylate are the main families.",
+      "fn": "Polymers that hold viscosity steady as temperature rises, and wax modifiers that keep oil pourable in winter. Olefin copolymer and polymethacrylate are the main families. Coverage (26 Dec 2026): no listed player in this universe — olefin-copolymer and polymethacrylate viscosity modifiers are made by the four global additive firms (Lubrizol, Infineum, Chevron Oronite, Afton) and imported. India's independent VII suppliers (Lubechem Additives, Adipro International) are unlisted, and GBL Chemical's FY26 product list stops at ZDDP, PIBSA, sulfonates, friction modifiers and TBN boosters; Ganesh Benzoplast's company page does list viscosity-index improvers, so the position needs a direct check with the company.",
       "importDep": "High — polymer chemistry largely imported",
       "concentration": "Big four plus polymer specialists",
       "companies": []
@@ -397,7 +485,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "API, ACEA and JASO categories plus each OEM's own tests. The approval is the product; without it the chemistry is unsellable into a warranted vehicle.",
+      "fn": "API, ACEA and JASO categories plus each OEM's own tests. The approval is the product; without it the chemistry is unsellable into a warranted vehicle. Coverage (26 Dec 2026): no listed player in this universe — the approvals belong to standards bodies (API, ACEA, JASO) and OEM technical centres, and the bench work is done at the additive firms' own or offshore laboratories; India's testing capacity is the Automotive Research Association of India (Pune) and iCAT, neither a listed company. The approval travels with the imported package.",
       "importDep": "None — but the standards are set abroad",
       "concentration": "Standards bodies and OEM technical centres",
       "companies": []
@@ -411,7 +499,15 @@
       "fn": "Nitrogen for blanketing, hydrogen for some hydrogenation steps, steam, cooling and a red-category effluent plant — additive synthesis is a chemical plant, not a blending shed.",
       "importDep": "Low — gases supplied domestically",
       "concentration": "Industrial gas majors",
-      "companies": []
+      "companies": [
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Onsite, bulk and packaged industrial gases — oxygen, nitrogen, argon, specialty gases and helium — plus the Project Engineering arm that builds air-separation and nitrogen plants; FY26 commissioned the IOCL Panipat nitrogen plant and runs a helium transfill station at Taloja (upgraded to 300 bar). Serves chemical, refinery and steel customers through pipeline clusters.",
+          "evidence": "Linde India Annual Report 2025-26 (gases business, IOCL Panipat nitrogen project, ASU network); Linde India helium product page (accessed 26 Dec 2026); Linde India Annual Report 2020-21 (Taloja helium transfill)."
+        }
+      ]
     },
     {
       "id": "packaging",
@@ -422,7 +518,22 @@
       "fn": "Additives move in 200L drums, IBCs and ISO tanks, often across borders, which is why Singapore's plant cluster serves all of Asia.",
       "importDep": "Partial",
       "concentration": "Fragmented",
-      "companies": []
+      "companies": [
+        {
+          "name": "Time Technoplast Ltd",
+          "ticker": "NSE: TIMETECHNO",
+          "exposure": "supplier",
+          "metrics": "Polymer drums (5–250 L), jerry cans, pails and 1,000 L IBCs under the Techpack brand; FY26 revenue ₹6,114 cr — industrial packaging ₹3,744 cr (60%) and IBC ₹808 cr (13%); India IBC capacity 6.3 lakh units a year, third-largest IBC maker worldwide, with the Silvassa automated IBC line at 150,000 units rising to 300,000.",
+          "evidence": "Time Technoplast Annual Report 2025-26 (business mix, IBC capacity) and Q4 FY26 earnings call, 29 May 2026; exchange filing 30 September 2026 on the Silvassa IBC line."
+        },
+        {
+          "name": "TPL Plastech Ltd",
+          "ticker": "NSE: TPLPLASTEH · BSE: 526582",
+          "exposure": "supplier",
+          "metrics": "75%-owned subsidiary of Time Technoplast; plastic drums, jerry cans and IBCs from five plants (Silvassa, Ratlam, Bhuj, Vizag, Dahej), with a new ~150,000 IBC/yr Bhuj line commissioned on 20 August 2026.",
+          "evidence": "TPL Plastech Q3/9M FY26 release, 11 February 2026 (75% subsidiary of Time Technoplast); Bhuj commissioning coverage, 20 August 2026."
+        }
+      ]
     },
     {
       "id": "eol",
@@ -691,5 +802,12 @@
     "slug": "lubricants-india",
     "label": "Lubricants & Lubricant Base Oils — India"
   },
-  "drill_downs": []
+  "drill_downs": [],
+  "updated": "2026-12-26",
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "note": "Coverage work, 26 Dec 2026: worked 8 of the 14 unmapped nodes. Mapped 6 — additives (CPCL and Ganesh Benzoplast), di (CPCL, Indian Oil via CPCL, Ganesh Benzoplast), comp (Ganesh Benzoplast, Yasho Industries, CPCL, Kothari), zddp (Yasho Industries, Ganesh Benzoplast), utilities (Linde India), packaging (Time Technoplast, TPL Plastech). Recorded 2 nodes as having no listed player in this universe: vi (VI improvers — imported from the four global additive firms) and spec (API/ACEA/JASO approvals — standards bodies and OEM labs). The summary's claim that no additive maker is listed was narrowed to match the new mappings: Ganesh Benzoplast and Yasho Industries are listed component makers, neither an additive-package pure-play. Sources: CPCL joint-ventures page; CARE Ratings rationale on Indian Additives Ltd 10 Feb 2025; TNPCB consent list for Indian Additives; Ganesh Benzoplast Annual Report FY2025-26; Yasho Industries Annual Report 2025-26 and Q4 FY26 call 22 May 2026; Linde India Annual Report 2025-26; Time Technoplast Annual Report 2025-26 and Q4 FY26 call 29 May 2026; TPL Plastech release 11 Feb 2026. No score, scoreBasis, valueCapture, metric or digest changed."
+    }
+  ]
 }

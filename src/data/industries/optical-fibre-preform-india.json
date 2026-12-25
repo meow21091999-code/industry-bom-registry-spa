@@ -231,7 +231,15 @@
       "fn": "SiCl4 is the silicon source for the glass network; POCl3, C2F6, SF6, Cl2 and BCl3 tailor refractive index, viscosity and etching. All must be electronic grade - parts-per-billion metal contamination ruins attenuation.",
       "importDep": "Partial: chlorosilane capacity exists in India for industrial grades, but fibre-grade purification is imported or toll-purified",
       "concentration": "Global chemical majors; Indian electronic-grade capacity is thin and not fibre-qualified at scale",
-      "companies": []
+      "companies": [
+        {
+          "name": "Sterlite Technologies Ltd",
+          "ticker": "NSE: STRTECH",
+          "exposure": "direct",
+          "metrics": "The only listed Indian maker of optical-fibre-grade silicon tetrachloride — CRISIL recorded 'facilities to produce silicon tetrachloride, the basic raw material for quartz glass manufacturing', and the FY26 annual report lays the chain out as pure silicon → SiCl4 formation → chemical vapour deposition → sintering. Captive: it feeds STL's own preform lathes at Aurangabad rather than being sold on the merchant market.",
+          "evidence": "CRISIL rating rationale on Sterlite Technologies, 7 September 2020; STL Annual Report FY2026 (process flow and SiCl4 plant effluent treatment); STL optical-fibre value-chain note, 22 November 2026."
+        }
+      ]
     },
     {
       "id": "gecl4",
@@ -239,7 +247,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Dopant that raises the refractive index of the fibre core so light total-internally-reflects. Without steady GeCl4, preform deposition stops; only 8-15% of the germanium fed in ends up in the finished fibre.",
+      "fn": "Dopant that raises the refractive index of the fibre core so light total-internally-reflects. Without steady GeCl4, preform deposition stops; only 8-15% of the germanium fed in ends up in the finished fibre. Coverage (26 Dec 2026): no listed player in this universe — India has no germanium or GeCl4 production. Fibre-grade GeCl4 comes from China (Yunnan Chihong Zinc & Germanium; China makes over 60% of world supply, under an export-licensing regime since August 2023) and from Umicore (Euronext: UMI), which also refines fibre-plant scrap. Hindustan Zinc (NSE: HINDZINC) lodged an expression of interest for a germanium recovery project in September 2026 (see the gallium-germanium entry) but no capacity exists.",
       "importDep": "Fully imported: India has no reported germanium production or refining and germanium sits on the 2023 critical minerals list",
       "concentration": "Near-monopoly upstream: China refines >90% of world germanium and supplies >60% of GeCl4",
       "companies": []
@@ -250,7 +258,7 @@
       "level": 3,
       "priority": "med",
       "bottleneck": false,
-      "fn": "High-purity glass tubes (20-42 mm OD) on which MCVD soot is deposited inside, or the target rod for OVD/VAD; also natural and synthetic quartz for sleeving and crucibles.",
+      "fn": "High-purity glass tubes (20-42 mm OD) on which MCVD soot is deposited inside, or the target rod for OVD/VAD; also natural and synthetic quartz for sleeving and crucibles. Coverage (26 Dec 2026): no listed player in this universe — fibre-grade synthetic silica substrate and jacket tubes come from Heraeus Covantics (Germany, unlisted) and Shin-Etsu Quartz Products, a subsidiary of Shin-Etsu Chemical (TSE: 4063). Indian quartz fabricators such as LabQuartz make labware, not fibre-grade synthetic silica, and Indian preform makers import their tubes.",
       "importDep": "High: fibre-grade synthetic silica tubes are not made in India",
       "concentration": "Oligopoly - Heraeus, Tosoh and a small set of quartz specialists",
       "companies": []
@@ -264,7 +272,15 @@
       "fn": "Helium cools the fibre immediately below the draw furnace and purges the deposition lathe; oxygen, hydrogen, chlorine, argon and fluorine-bearing gases run the burners and the consolidation furnace.",
       "importDep": "High for helium (no Indian primary helium at fibre grade); industrial gases such as oxygen and nitrogen are domestic",
       "concentration": "Helium is a by-product oligopoly (Qatar, US, Russia); spot prices rose about 50% into 2026",
-      "companies": []
+      "companies": [
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "Bulk, onsite and packaged industrial gases — oxygen, nitrogen, argon, specialty gases and helium — through a pipeline and cryogenic distribution network; runs a helium transfill station at Taloja (upgraded to 300 bar) and a specialty-gases business serving electronics, and commissioned the IOCL Panipat nitrogen plant in FY26. India produces no helium: it is imported and transfilled.",
+          "evidence": "Linde India Annual Report 2025-26 (gases business, specialty gases, IOCL Panipat nitrogen project); Linde India helium page (accessed 26 Dec 2026); Linde India Annual Report 2020-21 (Taloja helium transfill)."
+        }
+      ]
     },
     {
       "id": "coating",
@@ -272,7 +288,7 @@
       "level": 3,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Dual acrylate coatings applied wet-on-wet at draw protect the 125 micron glass from micro-bend and moisture; coloured inks identify fibres in a cable. Cure speed sets line speed.",
+      "fn": "Dual acrylate coatings applied wet-on-wet at draw protect the 125 micron glass from micro-bend and moisture; coloured inks identify fibres in a cable. Cure speed sets line speed. Coverage (26 Dec 2026): no listed player in this universe — UV-curable primary and secondary coatings come from Covestro (DeSolite, ETR: 1COV), Shin-Etsu Chemical (TSE: 4063) and Luvantix ADM (Korea, unlisted). No Indian coating maker is recorded; Indian fibre makers import their coatings and inks.",
       "importDep": "High: coatings and inks are imported formulations; no Indian fibre-grade supplier at scale",
       "concentration": "Oligopoly of specialty chemical majors",
       "companies": []
@@ -403,7 +419,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "OVD/VAD deposition systems, MCVD and PCVD lathes, glass-working, sleeving and collapsing lathes, sintering furnaces, and draw towers with induction furnaces, coating applicators, capstans and take-up.",
+      "fn": "OVD/VAD deposition systems, MCVD and PCVD lathes, glass-working, sleeving and collapsing lathes, sintering furnaces, and draw towers with induction furnaces, coating applicators, capstans and take-up. Coverage (26 Dec 2026): no listed player in this universe — preform lathes (MCVD/OVD/VAD) and draw towers are built by Rosendahl Nextrom (Austria, private) and SG Controls (UK, private); the OEMs already sit in this entry's context list, and STL's Aurangabad MCVD lathes are German-supplied.",
       "importDep": "Fully imported: no Indian OEM builds preform or draw lines",
       "concentration": "Very high: Rosendahl Nextrom (Finland) is the reference supplier for MCVD, OVD/VAD and telecom draw towers; Japanese and Chinese OEMs supply the rest",
       "companies": []
@@ -414,7 +430,7 @@
       "level": 2,
       "priority": "low",
       "bottleneck": false,
-      "fn": "Attenuation and OTDR, chromatic and polarisation-mode dispersion, geometry, proof testing, and MTCTE conformance through TEC-designated labs.",
+      "fn": "Attenuation and OTDR, chromatic and polarisation-mode dispersion, geometry, proof testing, and MTCTE conformance through TEC-designated labs. Coverage (26 Dec 2026): no listed player in this universe — OTDR, attenuation and dispersion test sets come from VIAVI Solutions (NASDAQ: VIAV), Anritsu (TSE: 6754) and EXFO (Canada, private); conformance is certified through TEC-designated labs and MTCTE, none of them listed.",
       "importDep": "High for instruments; certification is domestic through TEC and its designated labs",
       "concentration": "Instrument market is a global oligopoly; Indian CABs are limited in number",
       "companies": []
@@ -425,7 +441,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Recovery of germanium from deposition and draw waste streams (80-95% of process germanium is recycled today), glass scrap re-melt, and cable pull-out recovery.",
+      "fn": "Recovery of germanium from deposition and draw waste streams (80-95% of process germanium is recycled today), glass scrap re-melt, and cable pull-out recovery. Coverage (26 Dec 2026): no listed player in this universe — germanium recovery from fibre and preform waste is led by Umicore (Euronext: UMI) and the Chinese refiners; in India the scrap trade is informal and no listed recycler handles germanium (Attero and the e-waste recyclers are unlisted).",
       "importDep": "High: recovery and refining sit offshore; India has no listed recovery player",
       "concentration": "Fragmented scrap trade plus Chinese and European refiners",
       "companies": []
@@ -812,6 +828,13 @@
     {
       "slug": "advanced-materials-critical-minerals-india",
       "label": "Advanced Materials & Critical Minerals — INDIA"
+    }
+  ],
+  "updated": "2026-12-26",
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "note": "Coverage work, 26 Dec 2026: worked all 8 unmapped nodes. Mapped 2 — sicl4 to Sterlite Technologies (makes its own optical-fibre-grade SiCl4 at Aurangabad) and gases to Linde India (helium transfill and specialty gases). Recorded 6 nodes as having no listed player in this universe: gecl4 (China and Umicore supply; India has no germanium production), substrate (Heraeus Covantics, Shin-Etsu Quartz), coating (Covestro, Shin-Etsu, Luvantix ADM), equipment (Rosendahl Nextrom, SG Controls), testing (VIAVI, Anritsu, EXFO), recycle (Umicore; informal in India). Sources: CRISIL rationale on Sterlite Technologies 7 Sep 2020; STL Annual Report FY2026; Linde India Annual Report 2025-26 and helium page; Heraeus Covantics and Shin-Etsu Quartz substrate-tube literature; Covestro DeSolite and Shin-Etsu coating pages; Rosendahl Nextrom and SG Controls product pages; VIAVI and Anritsu test portfolios; USGS Germanium Minerals Yearbook and S&P Global germanium report, December 2026. No score, scoreBasis, valueCapture, metric or digest changed."
     }
   ]
 }

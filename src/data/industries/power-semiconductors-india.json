@@ -180,10 +180,18 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Turns a silicon wafer into working power die — MOSFET, IGBT, thyristor and diode cells — through diffusion, implant, lithography, metallisation and backside processing. This is the step that decides whether India makes devices or only packages them, and no commercial power-device fab operates in the country today.",
+      "fn": "Turns a silicon wafer into working power die — MOSFET, IGBT, thyristor and diode cells — through diffusion, implant, lithography, metallisation and backside processing. This is the step that decides whether India makes devices or only packages them. Coverage (26 Dec 2026): the only listed Indian front end of any scale is RIR Power Electronics' Halol plant, which runs wafer diffusion for 28-125 mm devices in one small, defence-heavy line; no merchant high-volume power-device fab operates in the country, and Hind Rectifiers' disclosures do not say whether it fabs its own wafers.",
       "importDep": "Total — 100% of power die used in India is imported",
       "concentration": "Global oligopoly: Infineon 17.3%, onsemi 7.2%, ST 4.7%, Mitsubishi 4.3%, Silan 4.2% of the narrow 2025 market",
-      "companies": []
+      "companies": [
+        {
+          "name": "RIR Power Electronics Ltd",
+          "ticker": "BSE: 517035 · NSE: RIR",
+          "exposure": "direct",
+          "metrics": "Runs India's only silicon power-device front end: the Halol, Gujarat plant (12,000 sq m) carries wafer diffusion, vacuum evaporation, alloying and electroplating for devices from 28 mm to 125 mm, alongside rectifiers, modules and power systems; FY26 revenue ₹90.87 cr, PAT ₹6.72 cr. Small-scale and defence-heavy — it is one line, not a merchant fab.",
+          "evidence": "RIR Power Electronics 56th Annual Report FY2024-25 (Halol facility and process list); 57th Annual Report FY26; BSE scrip 517035, NSE symbol RIR."
+        }
+      ]
     },
     {
       "id": "sicfab",
@@ -201,6 +209,13 @@
           "exposure": "direct",
           "metrics": "SiC fab at Bhubaneswar, Odisha — cleanroom complete, equipment installation guided to July 2026, epitaxial wafer production targeted Q2-Q3 FY27; FY26 revenue ₹90.87 cr, PAT ₹6.72 cr",
           "evidence": "RIR Q4 FY26 earnings release, 29 May 2026, and 57th Annual Report FY26. The Odisha unit is an epi-wafer and device project, not a boule grower; the company has guided commissioning twice."
+        },
+        {
+          "name": "Archean Chemical Industries Ltd",
+          "ticker": "NSE: ACI · BSE: 543657",
+          "exposure": "direct",
+          "metrics": "India's first ISM-approved compound semiconductor fab through SiCSem (70%-held step-down subsidiary) at Info Valley, Bhubaneswar — ₹2,067 crore Phase 1, 60,000 SiC wafers and 96 million SiC MOSFETs/diodes a year, Fiscal Support Agreement signed 11 May 2026, construction started; process technology licensed from Clas-SiC Wafer Fab (UK), in which Archean holds ~21.8%.",
+          "evidence": "Archean Chemical exchange intimation, 12 May 2026 (FSA with India Semiconductor Mission); investor presentation, 2 November 2026; SiCSem company page."
         }
       ]
     },
@@ -210,10 +225,18 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Grows the SiC crystal boule, slices and polishes it into a substrate, then deposits the epitaxial layer the device is built on. Defect density here sets device yield, so substrate quality is a gate on the whole SiC chain.",
+      "fn": "Grows the SiC crystal boule, slices and polishes it into a substrate, then deposits the epitaxial layer the device is built on. Defect density here sets device yield, so substrate quality is a gate on the whole SiC chain. Coverage (26 Dec 2026): the only listed Indian presence is RIR Power Electronics' SiC epi-wafer reactors (installed 16 September 2026); SiC boule growth, slicing and polishing have no listed Indian maker — substrates come from Wolfspeed (NYSE: WOLF), Coherent (NYSE: COHR), SICC and TankeBlue, all outside this universe.",
       "importDep": "Total — India has no merchant substrate supply",
       "concentration": "Four suppliers hold 82% of 2024 revenue: Wolfspeed 33.7%, TanKeBlue 17.3%, SICC 17.1%, Coherent 13.9% (TrendForce)",
-      "companies": []
+      "companies": [
+        {
+          "name": "RIR Power Electronics Ltd",
+          "ticker": "BSE: 517035 · NSE: RIR",
+          "exposure": "indirect",
+          "metrics": "Installed two SiC epitaxial wafer reactors at its Bhubaneswar campus on 16 September 2026 — India's first SiC epi-wafer line — with commercial production awaiting final approvals; guided ~750 epi wafers by end-December 2026 and 20,000 by end-2027. It grows no boule and does not slice substrates: the substrate itself stays imported.",
+          "evidence": "RIR exchange filing, 16 September 2026; Business Standard, 17 September 2026; RIR 57th Annual Report FY26 (₹618 crore phased project)."
+        }
+      ]
     },
     {
       "id": "gan-epi",
@@ -355,7 +378,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Direct-bond-copper and active-metal-brazed alumina or aluminium-nitride substrates that carry the die and isolate it electrically. Roughly a tenth of module cost, and the input most exposed to a single foreign source.",
+      "fn": "Direct-bond-copper and active-metal-brazed alumina or aluminium-nitride substrates that carry the die and isolate it electrically. Roughly a tenth of module cost, and the input most exposed to a single foreign source. Coverage (26 Dec 2026): no listed player in this universe — DBC and AMB substrates are made in India only by unlisted firms (INCERAM Innovations, BHOSCH Electronics / BEAT at Pune, izmo Microsystems), and volume supply is imported from Rogers (NYSE: ROG), Heraeus, Ferrotec and Kyocera (TSE: 6971).",
       "importDep": "Total — no Indian manufacturer at scale",
       "concentration": "Concentrated in Japan, Germany and China (Rogers, Heraeus, Denka, Kyocera, Ferrotec)",
       "companies": []
@@ -399,10 +422,25 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The tool set that makes the chain possible: implanters, diffusion furnaces, lithography, die bonders, sinter presses, heavy wire bonders, moulding machines, dicing saws. India makes none of it, and lead times on single tools gate how fast any announced plant can actually ramp.",
+      "fn": "The tool set that makes the chain possible: implanters, diffusion furnaces, lithography, die bonders, sinter presses, heavy wire bonders, moulding machines, dicing saws. India makes none of it, and lead times on single tools gate how fast any announced plant can actually ramp. Coverage (26 Dec 2026): listed Indian exposure is partial and indirect — ASM Technologies' ASM HHV joint venture (tools, sub-systems, crystal-puller development) and INOX India (cryogenic and ultra-high-purity gas equipment and piping). Deposition, lithography, implant, die-bond and wire-bond tools are not made in India; they come from Applied Materials (NASDAQ: AMAT), Lam Research (NASDAQ: LRCX), Tokyo Electron (TSE: 8035), KLA (NASDAQ: KLAC) and ASML (Euronext: ASML).",
       "importDep": "Total — every tool in an Indian OSAT is imported",
       "concentration": "Extreme: ASMPT, ASM and K&S in bonding, Boschman in sintering, Disco in dicing, Chroma in power ATE, Applied and LAM in front end",
-      "companies": []
+      "companies": [
+        {
+          "name": "ASM Technologies Ltd",
+          "ticker": "BSE: 526433 · NSE: ASMTEC",
+          "exposure": "indirect",
+          "metrics": "Semiconductor equipment through ASM HHV Engineering, its 50:50 joint venture with Hind High Vacuum — tools, sub-systems and components for fabs and OSATs, plus an indigenous silicon crystal puller in development and wafer-handling/storage systems already on repeat orders. MeitY ECMS approval in March 2026 for a ₹565 crore high-precision capital-equipment project with a 25% incentive (~₹141 crore). FY26 revenue ₹529 cr, up 83%.",
+          "evidence": "ASM Technologies Annual Report 2025-26 and Q4 FY26 investor presentation, May 2026; ASM HHV joint-venture announcement, 1 February 2022; MeitY ECMS approval, March 2026."
+        },
+        {
+          "name": "INOX India Ltd",
+          "ticker": "NSE: INOXINDIA",
+          "exposure": "supplier",
+          "metrics": "Cryogenic storage, vacuum-jacketed transfer lines and ultra-high-purity gas piping for fabs — orders from Tata Electronics' Dholera and Assam plants, Micron and Foxconn, and the initial piping scope at the Dholera fab from Q2 FY27 (first phase ~500-600 km of piping). Also supplies vacuum-jacketed transfer lines and launched an ultra-high-purity ammonia ISO tank container for chip and solar plants.",
+          "evidence": "INOX India Q2 FY27 earnings call, 4 November 2026; Moneycontrol, 22 September 2026; Q1 FY27 earnings call, 4 August 2026."
+        }
+      ]
     },
     {
       "id": "test",
@@ -410,10 +448,25 @@
       "level": 3,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Double-pulse switching test, power cycling, HTRB and HTGB life tests, thermal imaging, X-ray and CT void inspection, and the AEC-Q101/Q104 qualification an automotive customer demands before design-in. Scarce labs are a real gate on Indian module makers winning EV business.",
+      "fn": "Double-pulse switching test, power cycling, HTRB and HTGB life tests, thermal imaging, X-ray and CT void inspection, and the AEC-Q101/Q104 qualification an automotive customer demands before design-in. Scarce labs are a real gate on Indian module makers winning EV business. Coverage (26 Dec 2026): listed Indian exposure is in-house rather than merchant — Kaynes Semicon's REL & FA division and CG Semi's Sanand test labs. Third-party labs serving this node are SGS India (subsidiary of SGS SA, SIX: SGSN), URS Labs (unlisted) and ARAI (unlisted institution), so the merchant qualification work is done outside this universe.",
       "importDep": "High — ATE, handlers and reliability chambers imported; NABL-accredited power-cycling capacity thin",
       "concentration": "Fragmented service labs; equipment concentrated in Chroma, Keysight, NI and Spea",
-      "companies": []
+      "companies": [
+        {
+          "name": "Kaynes Technology India Ltd",
+          "ticker": "NSE: KAYNES",
+          "exposure": "indirect",
+          "metrics": "Kaynes Semicon's REL & FA division runs reliability and failure analysis in-house: HTOL, temperature cycling and HAST, power cycling validation for SiC and IGBT devices, AEC-Q stress-condition alignment, curve-trace diagnostics and cross-section/SEM-EDX failure analysis.",
+          "evidence": "Kaynes Semicon REL & FA capability page, kaynessemicon.com (accessed 26 Dec 2026)."
+        },
+        {
+          "name": "CG Power and Industrial Solutions Ltd",
+          "ticker": "NSE: CGPOWER",
+          "exposure": "indirect",
+          "metrics": "Its semiconductor subsidiary CG Semi (Sanand, Gujarat) runs AEC-Q100/Q101 qualification, high-current and high-voltage test platforms for EV and renewable power modules, and thermal cycling, humidity, vibration and burn-in reliability chambers.",
+          "evidence": "CG Semi testing capability page, cgsemi.com/testing (accessed 26 Dec 2026)."
+        }
+      ]
     },
     {
       "id": "gases",
@@ -432,10 +485,25 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "The fastest-growing demand node: traction inverters, DC-DC converters, onboard chargers and fast chargers. IGBT and MOSFET content is roughly 37% of an inverter's bill of materials, which makes this the node that pulls the whole chain.",
+      "fn": "The fastest-growing demand node: traction inverters, DC-DC converters, onboard chargers and fast chargers. IGBT and MOSFET content is roughly 37% of an inverter's bill of materials, which makes this the node that pulls the whole chain. Coverage (26 Dec 2026): Sona Comstar is the listed traction-inverter maker in this universe (two- and three-wheelers, and the DENSO JV for four-wheelers); Exicom covers EV charging. Four-wheeler traction inverters otherwise come from global tier-1s and unlisted Indian JVs (Tata AutoComp, Valeo India).",
       "importDep": "High — inverters and modules largely imported or assembled from imported die",
       "concentration": "Vehicle OEMs concentrated; inverter supply split between in-house and imports",
-      "companies": []
+      "companies": [
+        {
+          "name": "Sona BLW Precision Forgings Ltd (Sona Comstar)",
+          "ticker": "NSE: SONACOMS · BSE: 543300",
+          "exposure": "direct",
+          "metrics": "Air-cooled traction inverters, traction motors and e-axles for two- and three-wheelers — management says it is the Indian market leader in that segment — and from July 2026 a 49%-held joint venture with DENSO (DENSO 51%) for liquid-cooled traction inverters for four-wheelers and above. EV business carved out to Sona eDrive; DENSO takes 49% of the two- and three-wheeler JV at an enterprise value of ₹1,750 crore.",
+          "evidence": "Sona Comstar exchange filing and press release, 22 July 2026; ETAuto interview, 24 August 2026."
+        },
+        {
+          "name": "Exicom Tele-Systems Ltd",
+          "ticker": "NSE: EXICOM",
+          "exposure": "indirect",
+          "metrics": "AC and DC EV chargers across the charger value chain, plus telecom critical power; integrated design, manufacture and after-sales service.",
+          "evidence": "Exicom Tele-Systems Annual Report 2025-26."
+        }
+      ]
     },
     {
       "id": "solar",
@@ -443,10 +511,25 @@
       "level": 1,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Central and string inverters, wind converters and battery-storage power conversion. India's largest single power-device demand pool after consumer, and the one with the clearest security argument — inverter communications are now mandated to connect only to national servers.",
+      "fn": "Central and string inverters, wind converters and battery-storage power conversion. India's largest single power-device demand pool after consumer, and the one with the clearest security argument — inverter communications are now mandated to connect only to national servers. Coverage (26 Dec 2026): Waaree Energies and Premier Energies are the listed Indian inverter makers; the largest share of Indian solar inverters is still imported from Sungrow, Huawei, Sineng and SMA, all outside this universe.",
       "importDep": "High — three Chinese firms shipped 85.5% of India's central inverters in Q1 2026",
       "concentration": "Chinese inverter OEMs dominant; Indian assembly rising under ALMM and PM Surya Ghar rules",
-      "companies": []
+      "companies": [
+        {
+          "name": "Waaree Energies Ltd",
+          "ticker": "NSE: WAAREEENER · BSE: 544277",
+          "exposure": "indirect",
+          "metrics": "Solar inverters at Sarodhi, Valsad — 3.05 GW commissioned, raised to 4.15 GW when a 1.10 GW line started on 30 September 2026; 1 kW to 350 kW string, hybrid and micro inverters. Inverter revenue ~₹180 crore in FY26, small against group module revenue.",
+          "evidence": "Waaree Energies exchange intimation, 30 September 2026; Annual Report 2025-26 (inverter capacity and revenue); investor presentation, 7 May 2026."
+        },
+        {
+          "name": "Premier Energies Ltd",
+          "ticker": "NSE: PREMIERENE · BSE: 544238",
+          "exposure": "indirect",
+          "metrics": "Entered inverters by buying 51% of KSolare Energy (Pune) in October 2025 — 500,000 residential inverters a year, doubling by December 2026 — with a 3 GW inverter plant planned by December 2026; allied products guided to ~25% of group revenue.",
+          "evidence": "Premier Energies Q4 FY26 investor presentation, 15 May 2026; Motilal Oswal initiation, 10 February 2026; Annual Report FY2024-25."
+        }
+      ]
     },
     {
       "id": "rail",
@@ -495,10 +578,18 @@
       "level": 1,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Power-device process engineers, packaging and sintering specialists, reliability engineers and qualified test technicians. Thin in India and not buyable at short notice — CG Semi and Kaynes have both had to build training pipelines from scratch.",
+      "fn": "Power-device process engineers, packaging and sintering specialists, reliability engineers and qualified test technicians. Thin in India and not buyable at short notice — CG Semi and Kaynes have both had to build training pipelines from scratch. Coverage (26 Dec 2026): no listed company exists for this node except INOX India, which runs a semiconductor pipeline skill centre (SemiOrbit) to qualify welders for fab gas-piping; power-device process engineers, sintering specialists and reliability engineers are trained in-house by the device makers and by unlisted ITI/NSDC programmes.",
       "importDep": "High — senior process talent largely hired from abroad or from global OSATs",
       "concentration": "Scarce; a handful of centres (CG Semi, Kaynes, IITs, C-DAC) create the pipeline",
-      "companies": []
+      "companies": [
+        {
+          "name": "INOX India Ltd",
+          "ticker": "NSE: INOXINDIA",
+          "exposure": "indirect",
+          "metrics": "Runs a semiconductor pipeline skill centre (SemiOrbit) near its Vadodara works, qualifying 30-40 welders a month for fab gas-piping work — management said the first batch has qualified and is being placed on semiconductor projects, and that a fab project needs 200-300 such workers.",
+          "evidence": "INOX India Q2 FY27 earnings call, 4 November 2026; Q1 FY27 earnings call, 4 August 2026."
+        }
+      ]
     },
     {
       "id": "recycle",
@@ -919,5 +1010,12 @@
   "scoreAsOf": "2026-12-07",
   "footnote": "Method: India-focused, investment-research lens, NSE/BSE universe with context players shown separately, all exposures including minor conglomerate segments. Scope boundary for every market figure is stated on the card it appears on — Indian consumption of packaged power discretes and modules is a different number from Indian consumption including power ICs, and the two are never added. Value-pool shares are [DERIVED] from stated cost structures and the imported share of consumption, not from disclosed segment profits, because no Indian participant discloses a power-semiconductor segment. Company revenue and margin figures are [REPORTED] from FY26 filings and releases; forward guidance (RIR commissioning, CG Semi G2) is company-stated and may slip. Prices as of 4 December 2026. No company is presented as a power-semiconductor pure-play: every listed name here earns most of its revenue elsewhere.",
   "derived_from": null,
-  "drill_downs": []
+  "drill_downs": [],
+  "updated": "2026-12-26",
+  "changes": [
+    {
+      "date": "2026-12-26",
+      "note": "Coverage work, 26 Dec 2026: worked 8 of the 16 unmapped nodes. Mapped 7 — sifab (RIR Power Electronics, Halol wafer diffusion for 28-125 mm devices), sic-sub (RIR's SiC epi-wafer reactors, installed 16 Sep 2026), equip (ASM Technologies via ASM HHV; INOX India), test (Kaynes Technology via Kaynes Semicon; CG Power via CG Semi), skills (INOX India's SemiOrbit skill centre), ev (Sona Comstar; Exicom), solar (Waaree Energies; Premier Energies). Recorded 1 node as having no listed player in this universe: dbc (DBC/AMB substrates — INCERAM, BEAT and izmo are unlisted; Rogers, Heraeus, Ferrotec and Kyocera supply imports). Also added Archean Chemical (NSE: ACI) to the already-mapped sicfab node, whose SiCSem fab was missing, and corrected sifab.fn, which said no commercial power-device fab operates in India — RIR's Halol plant does run wafer diffusion. Sources: RIR 56th and 57th annual reports and filing 16 Sep 2026; Business Standard 17 Sep 2026; ASM Technologies Annual Report 2025-26; INOX India Q2 FY27 earnings call 4 Nov 2026 and Moneycontrol 22 Sep 2026; Kaynes Semicon REL & FA page; CG Semi testing page; Sona Comstar filing 22 Jul 2026; Exicom Annual Report 2025-26; Waaree intimation 30 Sep 2026; Premier Energies Q4 FY26 presentation 15 May 2026; Archean intimation 12 May 2026. No score, scoreBasis, valueCapture, metric or digest changed."
+    }
+  ]
 }
