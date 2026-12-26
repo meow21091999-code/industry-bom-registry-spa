@@ -371,7 +371,15 @@
       "fn": "The plant, the cleanroom, the mould, the steriliser and the test lab — everything required to make a device but not part of it. India's constraint has moved from this layer to the component layer above it, but sterilisation, testing and precision machining remain genuine queues.",
       "importDep": "High — moulding machines, extruders, laser cutters, 5-axis machining centres, cleanroom systems and EO chambers are imported",
       "concentration": "Equipment from Arburg, Engel, Fanuc, DMG Mori, Trumpf, Steris, Tuttnauer, Getinge; Indian fabricators supply the balance of plant",
-      "companies": []
+      "companies": [
+        {
+          "name": "Windsor Machines Ltd",
+          "ticker": "NSE/BSE: WINDMACHIN",
+          "exposure": "supplier",
+          "metrics": "India's largest plastic-processing machinery maker - injection moulding machines (healthcare named among its applications), pipe extrusion and blown-film lines; added CNC turning, VMC and SPM through the Global CNC acquisition (merger sanctioned 19 Mar 2026). One listed supplier against an imported equipment base (Arburg, Engel, Fanuc, DMG Mori, Trumpf)",
+          "evidence": "[REPORTED-T1] Windsor Machines BSE/NSE press release 11 Nov 2024 (Global CNC acquisition, Rs 343.11 crore; GCPL FY24 revenue Rs 162 crore); NCLT Ahmedabad amalgamation sanction reported 1 Apr 2026; company profile (stockanalysis.com, Dec 2026) naming healthcare among injection-moulding applications."
+        }
+      ]
     },
     {
       "id": "aft",
@@ -393,7 +401,15 @@
       "fn": "The vacuum tube that generates the beam — stationary anode for radiography, rotating anode for CT and fluoroscopy. Sets image quality, dose and tube life, and is the single most replaced part in an imaging fleet.",
       "importDep": "Very high — rotating-anode tubes wholly imported; India does assembly, re-tubing and refurbishment. 2024 import value led by China (US$21 mn), the US (US$12 mn) and Japan (US$7.4 mn), together 51%.",
       "concentration": "Global oligopoly — Varex, Canon, Siemens, GE, Dunlee, Toshiba/Canon",
-      "companies": []
+      "companies": [
+        {
+          "name": "Bharat Electronics Ltd",
+          "ticker": "NSE/BSE: BEL",
+          "exposure": "conglomerate",
+          "metrics": "26% partner in GE BE Pvt Ltd (GEBEL), the Whitefield X-ray-tube joint venture with GE HealthCare (74%); GEBEL makes CT and radiographic X-ray tubes, high-voltage tanks and CT detector modules and had FY26 revenue above Rs 1,000 crore; BEL's Pune unit makes conventional X-ray tubes. Immaterial to BEL's defence-electronics revenue",
+          "evidence": "[REPORTED-T1] BEL joint-venture page (bel-india.in, accessed 27 Dec 2026); Business Standard 21 Nov 1997 (GE 74% / BEL 26%); Tracxn company profile for GE BE Pvt Ltd (updated Oct 2026 - active, 713 employees, FY26 revenue above Rs 1,000 crore). [REPORTED-T2] Forbes India 14 May 2024 names GE BEL as GE HealthCare's second India joint venture, making X-ray tubes since 1997."
+        }
+      ]
     },
     {
       "id": "fpd",
@@ -401,7 +417,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The amorphous-silicon or CMOS panel plus CsI or GOS scintillator that converts X-rays to image. The largest single cost line in a digital radiography system after the tube.",
+      "fn": "The amorphous-silicon or CMOS panel plus CsI or GOS scintillator that converts X-rays to image. The largest single cost line in a digital radiography system after the tube. Coverage (27 Dec 2026): no listed player in this universe - the AMTZ flat-panel detector line, and the CsI coating line and medical-grade glass tube line opened in 2025, belong to Varex Imaging Manufacturing India Pvt Ltd, a subsidiary of Varex Imaging Corporation (Nasdaq: VREX), not an NSE/BSE-listed entity; the rest of the panel supply is imported from the global oligopoly (Trixell, Canon, Konica Minolta, Samsung, iRay).",
       "importDep": "Very high — but shifting: Varex commissioned a flat-panel detector line at AMTZ and in 2025 added India's first CsI coating line and a medical-grade glass tube line",
       "concentration": "Global oligopoly — Varex, Trixell, Canon, Konica Minolta, Samsung, iRay",
       "companies": []
@@ -434,10 +450,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": true,
-      "fn": "The superconducting magnet, its helium cryostat and the gradient and RF coils. A 1.5T magnet is a several-tonne, liquid-helium-cooled assembly whose supply chain is a handful of global firms.",
+      "fn": "The superconducting magnet, its helium cryostat and the gradient and RF coils. A 1.5T magnet is a several-tonne, liquid-helium-cooled assembly whose supply chain is a handful of global firms. Coverage (27 Dec 2026): the one listed Indian supplier is INOX India (cryostat, below); the superconducting magnet wire, gradient and RF coils have no listed Indian maker (GE, Siemens, Philips, Canon and a few magnet specialists), and the magnet assembly at AMTZ sits with unlisted or foreign players (Time Medical India, the DIODE superconducting-magnet centre).",
       "importDep": "Very high — magnets, cryostats and helium imported; Fischer and a few others assemble at AMTZ",
       "concentration": "Very high — GE, Siemens, Philips, Canon and a few magnet specialists",
-      "companies": []
+      "companies": [
+        {
+          "name": "INOX India Ltd (INOXCVA)",
+          "ticker": "NSE/BSE: INOXINDIA",
+          "exposure": "supplier",
+          "metrics": "Built India's first indigenously designed zero-boil-off 4K helium cryostat for a whole-body 1.5T superconducting MRI magnet at Vadodara in April 2023, under MeitY's IMRI project (IUAC/SAMEER); the magnet coils, gradient and RF coils remain imported",
+          "evidence": "[REPORTED-T1] INOXCVA press release 10 Apr 2023 (I-Amrit 1.5 cryostat, 6th country to make an MRI magnet system); INOX India Ltd is listed on NSE and BSE."
+        }
+      ]
     },
     {
       "id": "probe",
@@ -445,7 +469,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": true,
-      "fn": "The transducer array — piezoelectric ceramic or single-crystal elements, matching layers and the cable assembly. A consumable-like part that fails with use and carries a large share of the service revenue.",
+      "fn": "The transducer array — piezoelectric ceramic or single-crystal elements, matching layers and the cable assembly. A consumable-like part that fails with use and carries a large share of the service revenue. Coverage (27 Dec 2026): no listed player in this universe - PZT elements come from Sparkler Piezoceramics (Pune, private, 40-50 t/yr) and Central Electronics Ltd (unlisted Government of India CPSE, Sahibabad); probe assemblies are made by private firms such as Biometric Cables (Chennai), and the array and probe heads are imported.",
       "importDep": "Very high — probes and PZT elements imported; probe repair is a nascent Indian service business",
       "concentration": "Concentrated with probe specialists and OEM captives",
       "companies": []
@@ -513,7 +537,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "USP Class VI / ISO 10993-compliant PVC compound, polypropylene, polycarbonate, polyethylene, silicone, TPU, ABS and PEEK, plus UHMWPE for bearing surfaces. The input that decides whether a syringe, a blood bag or an IV set is genuinely Indian.",
+      "fn": "USP Class VI / ISO 10993-compliant PVC compound, polypropylene, polycarbonate, polyethylene, silicone, TPU, ABS and PEEK, plus UHMWPE for bearing surfaces. The input that decides whether a syringe, a blood bag or an IV set is genuinely Indian. Coverage (27 Dec 2026): no listed player in this universe - medical-grade PVC and TPE compounds are made in India by unlisted firms - KLJ Polymers and Chemicals Ltd (Silvassa, 118,000 tpa polymer compounds, USP Class VI / ISO 10993 grades) and MCPP India Pvt Ltd (Mitsubishi Chemical group, Silvassa) - while the medical-grade base resins are imported; no NSE/BSE-listed compounder or resin maker is recorded.",
       "importDep": "Very high — medical-grade compounds imported; Indian petrochemical capacity produces industrial grades, and the compounding houses that add the plasticiser and stabiliser package are largely foreign-owned",
       "concentration": "High — Westlake, Tekni-Plex, Avient, Celanese, DSM, Invibio",
       "companies": []
@@ -588,10 +612,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Ethylene-oxide chambers, Co-60 gamma irradiators, E-beam and hydrogen-peroxide plasma — the last step before a sterile device can be released, and a shared queue that every new plant joins.",
+      "fn": "Ethylene-oxide chambers, Co-60 gamma irradiators, E-beam and hydrogen-peroxide plasma — the last step before a sterile device can be released, and a shared queue that every new plant joins. Coverage (27 Dec 2026): no listed contract steriliser in this universe - contract EO and gamma capacity sits with unlisted firms (Microtrol Sterilisation Services, 12 EO and 2 gamma sites; Gammabrau, Indore; VAPL, Nagpur; Steris Surgical Solutions); the only listed Indian operator is Poly Medicure's captive gamma facility (below).",
       "importDep": "High on equipment and Co-60 source; the chambers are imported and the isotope is sourced abroad",
       "concentration": "Concentrated — a few contract sterilisers plus in-house chambers; the parks scheme funds common sterilisation facilities",
-      "companies": []
+      "companies": [
+        {
+          "name": "Poly Medicure Ltd",
+          "ticker": "NSE/BSE: POLYMED",
+          "exposure": "indirect",
+          "metrics": "Runs a captive gamma sterilisation facility among its plant capabilities; a captive step for its own disposables, not a contract sterilisation service. Contract sterilisers remain unlisted",
+          "evidence": "[REPORTED-T1] Poly Medicure investor presentation filed with BSE 8 Aug 2025 (plant chart lists a \"Gamma Sterilization Facility\")."
+        }
+      ]
     },
     {
       "id": "clean",
@@ -610,10 +642,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": true,
-      "fn": "ISO 10993 biocompatibility, IEC 60601 electrical safety, EMC, ISO 11135/11137 sterilisation validation, ISO 11607 packaging, mechanical and fatigue testing, and the NABL/ BIS accreditation behind them.",
+      "fn": "ISO 10993 biocompatibility, IEC 60601 electrical safety, EMC, ISO 11135/11137 sterilisation validation, ISO 11607 packaging, mechanical and fatigue testing, and the NABL/ BIS accreditation behind them. Coverage (27 Dec 2026): the only listed Indian biocompatibility lab is Vanta Bioscience (below); most ISO 10993 labs are unlisted (Auriga Research/Arbro, Accuprec, Chromed Biosciences, Adita Biosys, Bioneeds, Radiant Research), and electrical safety, EMC and top-end validation testing sits with Indian subsidiaries of foreign-listed groups (SGS, Intertek, TUV SUD, Bureau Veritas).",
       "importDep": "Partial — capacity exists but is thin at the top end; specialised tests still go abroad",
       "concentration": "Concentrated — a small set of NABL-accredited labs and the park-level common facilities",
-      "companies": []
+      "companies": [
+        {
+          "name": "Vanta Bioscience Ltd",
+          "ticker": "BSE SME: 540729 (VANTABIO)",
+          "exposure": "direct",
+          "metrics": "Preclinical CRO offering ISO 10993 biocompatibility testing for medical devices (cytotoxicity, irritation, sensitisation, genotoxicity, implantation); FY26 revenue Rs 1.82 crore - small, single-site (Chennai)",
+          "evidence": "[REPORTED-T1] Vanta Bioscience FY26 annual report (BSE filing 21 Sep 2026): revenue from operations Rs 18.16 mn, listed on the BSE SME platform; company website biocompatibility service page (accessed 27 Dec 2026). Quality flags: SME platform, FY25 loss of Rs 2.66 crore, tiny scale against the testing pool."
+        }
+      ]
     },
     {
       "id": "film",
@@ -1081,5 +1121,12 @@
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — Air Separation, Specialty Gases & Cryogenic Distribution — INDIA"
     }
-  ]
+  ],
+  "changes": [
+    {
+      "date": "2026-12-27",
+      "note": "Coverage work, 27 Dec 2026: mapped 5 previously empty nodes - xtube (Bharat Electronics, 26% of GE BE Pvt Ltd, NSE/BSE: BEL), mag (INOX India, NSE/BSE: INOXINDIA, MRI cryostat), ster (Poly Medicure, NSE/BSE: POLYMED, captive gamma facility), metrol (Vanta Bioscience, BSE SME: 540729, ISO 10993 biocompatibility), mfg (Windsor Machines, NSE/BSE: WINDMACHIN, injection moulding machines) - and recorded 3 nodes as having no listed player in this universe: fpd (Varex India, Nasdaq parent), probe (Sparkler, Central Electronics, private), resin (KLJ Polymers, MCPP India, unlisted). Sources: bel-india.in JV page; Business Standard 21 Nov 1997; Tracxn GE BE profile Oct 2026; The Hindu 25 Jul 2025 and The Hans India 16 Dec 2025 (Varex AMTZ); INOXCVA press release 10 Apr 2023; Sparkler and CEL websites; KLJ Polymers and MCPP India websites; Poly Medicure BSE presentation 8 Aug 2025; Vanta Bioscience FY26 annual report; Windsor Machines press release 11 Nov 2024. No score, scoreBasis, valueCapture, metric or digest changed."
+    }
+  ],
+  "updated": "2026-12-27"
 }

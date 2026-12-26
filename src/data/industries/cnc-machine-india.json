@@ -270,7 +270,15 @@
       "fn": "Converts controller commands into micron-level axis motion; accuracy, repeatability and speed all come from this chain, and every element in it is imported.",
       "importDep": "High — the most concentrated import dependency inside the machine",
       "concentration": "Global oligopoly in every element",
-      "companies": []
+      "companies": [
+        {
+          "name": "MTAR Technologies Ltd",
+          "ticker": "NSE: MTAR",
+          "exposure": "supplier",
+          "metrics": "India's sole manufacturer of ball screws (and roller screws), supplying CNC machines and medical equipment; the only listed Indian element of the feed-drive chain - guideways, servo motors, encoders and CNC controls are imported (see child nodes)",
+          "evidence": "[REPORTED-T1] MTAR Technologies product page, Ball Screws & Roller Screws (mtar.in, accessed 27 Dec 2026): \"the sole manufacturer of ball screws in India\", applications listed include CNC machines. Same supplier as the ballscrews node."
+        }
+      ]
     },
     {
       "id": "ballscrews",
@@ -300,7 +308,15 @@
       "fn": "Recirculating roller or ball guide blocks and rails that carry the table and saddle; preload class and rail straightness decide vibration and surface finish.",
       "importDep": "High — THK, Hiwin, PMI, Bosch Rexroth and Schneeberger dominate; Indian supply is trading and light assembly",
       "concentration": "Global oligopoly",
-      "companies": []
+      "companies": [
+        {
+          "name": "Schaeffler India Ltd",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "supplier",
+          "metrics": "Listed Indian arm of the Schaeffler group; its industrial division (35% of turnover) carries linear bearings and linear guidance / guideway assemblies - group-manufactured, sold and serviced in India. India's own guideway output is trading and light assembly",
+          "evidence": "[REPORTED-T1] Schaeffler India Integrated Annual Report 2023: industrial division offers \"Linear technology - ball and roller bearing, and guideway assemblies, hydrostatic linear guidance systems\"; [REPORTED-T2] THK India Pvt Ltd (subsidiary of THK Co., Tokyo - not listed in India) has a Sri City facility; Hiwin, PMI, Bosch Rexroth and Schneeberger supply the rest."
+        }
+      ]
     },
     {
       "id": "servo",
@@ -334,7 +350,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Measures actual position so the controller can correct it; glass scale accuracy and signal interpolation set the machine's resolution.",
+      "fn": "Measures actual position so the controller can correct it; glass scale accuracy and signal interpolation set the machine's resolution. Coverage (27 Dec 2026): no listed player in this universe - Indian encoder makers are unlisted (Electronica Mechatronic Systems, Jayashree Encoders/JENCODER, Puretronics, Encoders India, Elmec) and make rotary and coarse linear encoders; CNC-grade glass linear scales and rotary encoders come from Heidenhain (private), Renishaw (LSE: RSW), Mitutoyo and Fanuc (Tokyo) and Siemens.",
       "importDep": "Very high — Heidenhain, Renishaw, Mitutoyo, Fanuc and Siemens",
       "concentration": "Global oligopoly",
       "companies": []
@@ -348,7 +364,15 @@
       "fn": "Sintered neodymium-iron-boron magnets give servo motors their torque density; without them the same frame size delivers far less acceleration.",
       "importDep": "Very high — China dominates rare-earth magnet supply and has used export licensing as leverage",
       "concentration": "Near-monopoly upstream",
-      "companies": []
+      "companies": [
+        {
+          "name": "Midwest Energy Ltd",
+          "ticker": "BSE: 526570",
+          "exposure": "supplier",
+          "metrics": "Sintered NdFeB magnet line at Bollaram (500 t/yr) inaugurated 14 Dec 2026; 1,200 MTPA LoI at Rs 505.05/kg; plans 5,500 t/yr by 2029. Servo-motor-grade qualification not yet disclosed; the company is loss-making and has no assured IREL oxide",
+          "evidence": "[REPORTED-T1] BSE filings 19 Nov 2026 and 10 Dec 2026, as recorded in the registry's ndfeb-magnets-india entry (which corrects the ticker to BSE 526570 - not BSE 544587). Quality flags: net loss Rs 13.8 crore TTM, LoI not yet a Letter of Award, 1:10 split Sep 2026."
+        }
+      ]
     },
     {
       "id": "spindle",
@@ -440,7 +464,15 @@
       "fn": "The brain and nervous system — interprets G-code, closes every loop, and increasingly carries the diagnostics and connectivity the buyer now expects.",
       "importDep": "Very high — the largest single technology gap in the Indian industry",
       "concentration": "Duopoly in India",
-      "companies": []
+      "companies": [
+        {
+          "name": "Siemens Ltd",
+          "ticker": "NSE: SIEMENS",
+          "exposure": "supplier",
+          "metrics": "Sells SINUMERIK CNC controls, SINAMICS drives and servo motors into Indian machine builders - the same supplier as the controller and servo nodes; the controls are group-manufactured, not made in India. No NSE/BSE-listed company manufactures a CNC control system in India",
+          "evidence": "[REPORTED-T2] Siemens India digital industries portfolio; controller market shares reported Oct 2026 (Siemens about 25% of India's CNC controller market); machine-tool exposure is a small slice of Siemens India's consolidated revenue [INFERENCE]."
+        }
+      ]
     },
     {
       "id": "controller",
@@ -489,7 +521,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The silicon under the controller: motion-control DSPs and FPGAs, IGBT/MOSFET power stages, and the boards they sit on.",
+      "fn": "The silicon under the controller: motion-control DSPs and FPGAs, IGBT/MOSFET power stages, and the boards they sit on. Coverage (27 Dec 2026): no listed player in this universe - motion-control DSPs and FPGAs and IGBT/MOSFET power stages come from TI, ADI, AMD (Xilinx), Infineon and Renesas; no Indian-listed semiconductor maker or designer operates on this node, and board-level assembly is available from listed EMS firms (Kaynes, Syrma) rather than from a control-electronics OEM.",
       "importDep": "Very high — imported at board and chip level",
       "concentration": "Global oligopoly",
       "companies": []
@@ -601,7 +633,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Hand scraping of mating surfaces and micron-level alignment cannot be bought or automated quickly; the skill sits with a few hundred people per builder.",
+      "fn": "Hand scraping of mating surfaces and micron-level alignment cannot be bought or automated quickly; the skill sits with a few hundred people per builder. Coverage (27 Dec 2026): no listed player in this universe - precision assembly and scraping skills are trained in-house by the builders and at government and industry institutes (CMTI, NTTF, IITs); no listed training or staffing company is mapped to this node.",
       "importDep": "Not importable at any price in the short run",
       "concentration": "Thin and ageing; trained mostly in-house",
       "companies": []
@@ -716,7 +748,7 @@
       "level": 3,
       "priority": "med",
       "bottleneck": true,
-      "fn": "The raw materials of cutting: tungsten carbide powder for inserts, industrial diamond and cubic boron nitride grit for super abrasives.",
+      "fn": "The raw materials of cutting: tungsten carbide powder for inserts, industrial diamond and cubic boron nitride grit for super abrasives. Coverage (27 Dec 2026): no listed player in this universe - tungsten carbide powder is made by unlisted Indian firms (United Wolfram, Surat; Jayanth Tungsten, Tumkur; Avis Metal Industries, Surat, 250 t/yr tungsten powder) from imported tungsten, and diamond and CBN grit is imported; listed Wendt India and Carborundum Universal buy the grit and make the tools, they do not make the powder.",
       "importDep": "Very high — tungsten and cobalt concentrate are imported, with China dominant in tungsten",
       "concentration": "China-centred upstream",
       "companies": []
@@ -1405,5 +1437,12 @@
       "slug": "magnet-line-equipment-india",
       "label": "Magnet & Materials Process Equipment — INDIA"
     }
-  ]
+  ],
+  "changes": [
+    {
+      "date": "2026-12-27",
+      "note": "Coverage work, 27 Dec 2026: mapped 4 previously empty nodes - feeddrive (MTAR Technologies, NSE: MTAR, ball screws), lmg (Schaeffler India, NSE/BSE: SCHAEFFLER, linear bearings and guideway assemblies), ndfeb (Midwest Energy, BSE: 526570, NdFeB magnet line), control (Siemens Ltd, NSE: SIEMENS, SINUMERIK controls and drives) - and recorded 4 nodes as having no listed player in this universe: encoders, semis, skills, wc. Sources: mtar.in ball screws page; Schaeffler India Integrated Annual Report 2023; THK India profile; BSE filings 19 Nov and 10 Dec 2026 (via the ndfeb-magnets-india entry); Siemens India digital industries portfolio; Electronica EMS, JENCODER, Puretronics websites; United Wolfram, Jayanth Tungsten and Avis Metal Industries websites. No score, scoreBasis, valueCapture, metric or digest changed."
+    }
+  ],
+  "updated": "2026-12-27"
 }

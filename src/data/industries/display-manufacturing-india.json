@@ -194,7 +194,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The screen itself: a glass substrate carrying a thin-film transistor backplane, a liquid-crystal or OLED emitting layer, colour filter and cell assembly. It is the single largest cost line in a display module and it does not exist in India at any scale.",
+      "fn": "The screen itself: a glass substrate carrying a thin-film transistor backplane, a liquid-crystal or OLED emitting layer, colour filter and cell assembly. It is the single largest cost line in a display module and it does not exist in India at any scale. Coverage (27 Dec 2026): no listed player in this universe - no TFT-LCD or AMOLED panel fab operates in India and none is approved: Vedanta Displays Ltd (wholly owned by Vedanta Ltd, NSE/BSE: VEDL) has a proposed Gen 8.6 A-Si fab at Dholera with Innolux as technology partner, submitted under the display-fab scheme but not approved as of 7 Oct 2026; the approved Crystal Matrix unit (5 May 2026, Dholera) is a GaN Mini/Micro-LED compound-semiconductor fab, not a panel fab. Panels are imported from BOE, TCL CSOT, HKC, Samsung Display and LG Display.",
       "importDep": "Complete — 100% imported (China, Korea, Taiwan, Vietnam); no operating TFT-LCD or OLED panel fab in India",
       "concentration": "Global oligopoly: BOE 27%, TCL CSOT 24.5% and HKC 15.8% of LCD TV panels in H1 2026 (over two-thirds combined, mainland China 72.4%); Samsung Display 36% and BOE 18% of AMOLED shipments in Q2 2026",
       "companies": []
@@ -231,7 +231,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The chip that converts image data into the row and column voltages that address each pixel, bonded on glass or on flex at the panel edge. Made in ordinary mature-node wafer fabs, then packaged — and India has approved packaging but no wafer source.",
+      "fn": "The chip that converts image data into the row and column voltages that address each pixel, bonded on glass or on flex at the panel edge. Made in ordinary mature-node wafer fabs, then packaged — and India has approved packaging but no wafer source. Coverage (27 Dec 2026): no listed player in this universe - DDIC design sits in Taiwan and Korea (Novatek TWSE:3034, Himax Nasdaq:HIMX, Raydium, LX Semicon, Magnachip) and the wafer foundry with them; India has no listed DDIC design house, and the approved display-driver packaging unit at Jewar is not a listed company.",
       "importDep": "Complete for wafers — all DDIC die imported; packaging becomes domestic only when the Jewar OSAT opens in 2028",
       "concentration": "Wafer supply concentrated in Taiwan, Korea and China (Novatek, Himax, Samsung LSI, DB HiTek, SMIC); Indian back-end is a single approved project",
       "companies": []
@@ -264,7 +264,15 @@
       "fn": "The optically active consumables of a module: polariser film, retardation and brightness-enhancement films, anisotropic conductive film that makes the driver bond, optically clear adhesive for lamination. Small in cost share, decisive in yield.",
       "importDep": "Complete — polariser, ACF and OCA are 100% imported; some Indian assemblers laminate polariser in-house but buy the film abroad",
       "concentration": "Japan-dominated (Nitto Denko, Sumitomo Chemical, Dexerials, 3M) with Korean and Chinese alternatives; no Indian producer",
-      "companies": []
+      "companies": [
+        {
+          "name": "3M India Ltd",
+          "ticker": "NSE: 3MINDIA",
+          "exposure": "supplier",
+          "metrics": "Markets 3M's brightness-enhancement films (BEF/DBEF), reflective polariser and optically clear adhesive to Indian display makers; the films are group-manufactured abroad, not made in India. Polariser film itself is Japan-dominated (Nitto Denko, Sumitomo Chemical, Dexerials)",
+          "evidence": "[REPORTED-T1] 3M India display enhancement product page (3mindia.in, accessed 27 Dec 2026) listing 3M BEF, DBEF and DBEF with OCA for LCD backlights; Nitto Denko India polarising film NPF page (nitto.com/in, accessed 27 Dec 2026) - Nitto Denko is not listed in India."
+        }
+      ]
     },
     {
       "id": "blu",
@@ -272,7 +280,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Light source and light-management stack behind a transmissive LCD: LED packages, light guide plate, diffuser, reflector and films. Absent from OLED, mandatory for LCD — which is still about 59% of smartphone panel shipments.",
+      "fn": "Light source and light-management stack behind a transmissive LCD: LED packages, light guide plate, diffuser, reflector and films. Absent from OLED, mandatory for LCD — which is still about 59% of smartphone panel shipments. Coverage (27 Dec 2026): no listed player in this universe - display-grade backlight units and light-guide plates are made at small scale by unlisted Indian firms (Sahara Opto, Sartech, Lampex, Keetronics) and the LED packages, diffusers and reflector films are imported from Korean, Chinese, Taiwanese and Japanese suppliers; Indian LED packaging is lighting-grade.",
       "importDep": "High — BLU assemblies and optical films imported; the nil-BCD entry for backlight units used in automotive, medical and industrial display assemblies confirms they were a cost problem",
       "concentration": "Fragmented across Korean, Chinese, Taiwanese and Japanese suppliers; Indian LED packaging exists for lighting, not for display-grade BLUs",
       "companies": []
@@ -302,7 +310,7 @@
       "level": 3,
       "priority": "med",
       "bottleneck": true,
-      "fn": "The chemistry underneath the panel: indium tin oxide targets and coated substrates, liquid-crystal mixtures, OLED emitters and hosts, encapsulation materials, photoresists, wet chemicals and electronic-grade gases.",
+      "fn": "The chemistry underneath the panel: indium tin oxide targets and coated substrates, liquid-crystal mixtures, OLED emitters and hosts, encapsulation materials, photoresists, wet chemicals and electronic-grade gases. Coverage (27 Dec 2026): no listed player in this universe - India has no primary indium production and no indium recovery at its zinc smelters (Hindustan Zinc, NSE/BSE: HINDZINC, sells zinc, lead, silver and sulphuric acid, not indium); ITO targets and coated substrates are imported (JX Advanced Metals, Mitsui, Umicore, Tosoh), and the small Indian sputtering-target makers (Ultrananotech, Vritra, Otto Chemie) are unlisted; liquid-crystal and OLED materials come from Merck, JSR, Idemitsu and UDC.",
       "importDep": "Complete — localisation of polariser, substrate glass, optical film, liquid crystal and OLED materials is below 12% by value; India has no primary indium production and imports targets and coated substrates",
       "concentration": "Japan, Korea and China supply over 65% of India's display-material imports; Merck, JSR, Idemitsu, UDC, Nitto and Chinese target makers dominate their niches",
       "companies": []
@@ -313,7 +321,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The machines that make the module: ACF bonders, COG/COF and hot-bar bonders, OCA laminators, AOI and Mura inspection, optical measurement — and, for the absent fab layer, lithography, deposition, etch and laser lift-off.",
+      "fn": "The machines that make the module: ACF bonders, COG/COF and hot-bar bonders, OCA laminators, AOI and Mura inspection, optical measurement — and, for the absent fab layer, lithography, deposition, etch and laser lift-off. Coverage (27 Dec 2026): no listed player in this universe - display bonding, lamination, AOI and Mura inspection tools are imported from Korean, Japanese and Chinese specialists, and the fab tools (lithography, deposition, etch, laser lift-off) come from a handful of global OEMs; no Indian-listed manufacturer of display process equipment is recorded.",
       "importDep": "Complete — no Indian manufacturer of display bonding, lamination or inspection equipment; ECMS capital-goods approvals cover general electronics equipment, not display-specific tools",
       "concentration": "Korean, Japanese and Chinese specialists for module tools; for fab tools, a handful of global OEMs",
       "companies": []
@@ -406,7 +414,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": true,
-      "fn": "The engineers and technicians who tune bonding force and temperature, control Mura and particle defects, and hold yield on a module line — and, for a future fab, the array and OLED process engineers India does not train at scale.",
+      "fn": "The engineers and technicians who tune bonding force and temperature, control Mura and particle defects, and hold yield on a module line — and, for a future fab, the array and OLED process engineers India does not train at scale. Coverage (27 Dec 2026): no listed player in this universe - no listed Indian training or engineering-services provider is mapped to this node; module-line process engineers are trained in-house or by expatriate process teams, with the government and industry skills bodies (ESSCI, NIELIT) unlisted.",
       "importDep": "High — module lines are staffed by engineers trained abroad or by expatriate process teams; no Indian display-specific process curriculum at scale",
       "concentration": "Thin; the binding constraint on ramping several module lines simultaneously",
       "companies": []
@@ -794,11 +802,15 @@
       "label": "Electronics Manufacturing Services — India (the assemblers that consume display modules)"
     }
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-27",
   "changes": [
     {
       "date": "2026-12-23",
       "note": "Added a symmetric related link to the new ems-india entry (Electronics Manufacturing Services — INDIA, published 2026-12-23). No figure changed."
+    },
+    {
+      "date": "2026-12-27",
+      "note": "Coverage work, 27 Dec 2026: mapped 1 previously empty node - films (3M India, NSE: 3MINDIA, brightness-enhancement films and OCA sold in India, group-made) - and recorded 6 nodes as having no listed player in this universe: opencell, ddic, blu, mats, equip, skills. Sources: India Stand display-fab tracker (7 Oct 2026) and Dholera guide (25 Aug 2026) on the absence of an approved panel fab; Vedanta Displays business page; PIB 30 Mar 2026 (ECMS display modules); 3M India display enhancement page; Nitto Denko India; Sahara Opto, Sartech, Lampex, Keetronics websites; Hindustan Zinc integrated report FY24; Mobility Foresights India ITO market note; Novatek/Himax listings. No score, scoreBasis, valueCapture, metric or digest changed."
     }
   ]
 }
