@@ -189,7 +189,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Converts polished wafers into finished circuits through 40-80 repetitions of deposition, photolithography, etch, implant, CMP and clean; the highest-capital, highest-value node in the chain.",
+      "fn": "Converts polished wafers into finished circuits through 40-80 repetitions of deposition, photolithography, etch, implant, CMP and clean; the highest-capital, highest-value node in the chain. Coverage note (28 December 2026): no listed player in this universe operates a wafer fab. The Dholera fab is Tata Electronics (Tata Sons, unlisted) with PSMC (TWSE: 6770) as technology partner; the listed Indian companies in the chain sit in OSAT/packaging (CG Power's CG Semi, Kaynes) or materials. Global: TSMC, Samsung, Intel, UMC.",
       "importDep": "High — the plant is being built; every process tool, chemical and gas is imported",
       "concentration": "Global oligopoly — TSMC, Samsung, Intel at the leading edge; India enters at 28-110nm",
       "companies": []
@@ -259,7 +259,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Flip-chip, fan-out, 2.5D/3D and glass-substrate packaging — the layer that decides whether India's OSATs stay in legacy wire-bond work or move to where AI-era packaging value sits.",
+      "fn": "Flip-chip, fan-out, 2.5D/3D and glass-substrate packaging — the layer that decides whether India's OSATs stay in legacy wire-bond work or move to where AI-era packaging value sits. Coverage note (28 December 2026): no listed player in this universe. India's announced packaging capacity is OSAT-class — Tata Electronics at Jagiroad (unlisted) and Micron's Sanand ATMP (Nasdaq: MU, outside this universe) — and no 2.5D/3D, fan-out or glass-substrate line exists; ABF substrates and glass cores are imported (Ibiden, Shinko, AT&S).",
       "importDep": "High — package substrates (ABF), glass cores and advanced packaging materials are imported",
       "concentration": "Global oligopoly in ABF substrates (Ibiden, Shinko, AT&S) and early-stage in glass",
       "companies": []
@@ -341,7 +341,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Chemical-mechanical planarisation slurries, high-purity metal-organic precursors for CVD/ALD, and physical-vapour-deposition targets — the consumables that set yield and defect density.",
+      "fn": "Chemical-mechanical planarisation slurries, high-purity metal-organic precursors for CVD/ALD, and physical-vapour-deposition targets — the consumables that set yield and defect density. Coverage note (28 December 2026): no listed player in this universe. No semiconductor-grade CMP slurry, precursor or PVD target is made in India at commercial scale — Nitisagar Advisory puts import dependence at 100% (August 2026) and IndexBox (April 2026) sees no commercial slurry production before 2029-30. Supply is Entegris/CMC, Fujimi, Merck, Fujifilm, JX Advanced Metals, Honeywell and Tosoh. Unlisted entrants: Indinano Technologies (Jaipur, founded December 2025, laboratory scale). Gujarat Fluorochemicals has flagged a CMP-slurry entry but management calls it early-stage conceptualisation (Q2 FY27 earnings call, 3 November 2026); Fujifilm's Dholera plant adds slurries in phase 2 (Tokyo-listed, outside this universe).",
       "importDep": "Very high — effectively 100% imported",
       "concentration": "Oligopoly — Entegris/CMC, Fujimi, Merck (slurry); Merck, Air Liquide, Adeka (precursors); JX, Honeywell, Tosoh (targets)",
       "companies": []
@@ -404,7 +404,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Scanners and steppers that print each layer, plus overlay and defect inspection — the single most capital-intensive and most export-controlled node in the chain.",
+      "fn": "Scanners and steppers that print each layer, plus overlay and defect inspection — the single most capital-intensive and most export-controlled node in the chain. Coverage note (28 December 2026): no listed player in this universe. Lithography is ASML's monopoly in EUV (Euronext/Nasdaq) and an ASML-Nikon-Canon oligopoly in DUV; inspection is led by KLA (Nasdaq). No Indian firm makes a scanner, stepper, mask or inspection tool — ASML is supplying the Dholera 300mm tool set.",
       "importDep": "Total — ASML is supplying Dholera's 300mm tool set; no Indian capability at any node",
       "concentration": "Monopoly in EUV (ASML); oligopoly in DUV (ASML, Nikon, Canon); inspection led by KLA",
       "companies": []
@@ -415,7 +415,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Die bonders, wire bonders, moulding presses, dicing saws, ATE testers, probe cards and burn-in systems — every Indian OSAT's line is built from imported tools.",
+      "fn": "Die bonders, wire bonders, moulding presses, dicing saws, ATE testers, probe cards and burn-in systems — every Indian OSAT's line is built from imported tools. Coverage note (28 December 2026): no listed player in this universe builds die bonders, wire bonders, moulding presses, dicing saws or ATE testers. Every Indian OSAT line is built from imported tools — ASMPT (HKEX: 522), Besi, Kulicke & Soffa (Nasdaq: KLIC), Disco, Advantest (TSE) and Teradyne (Nasdaq: TER). The nearest listed Indian exposure is machine-tool makers (Jyoti CNC, mapped at the equip node), which are not back-end semiconductor tools.",
       "importDep": "Very high — imported; ECMS capital-goods approvals are only now seeding domestic machine building",
       "concentration": "Oligopoly — ASM Pacific, Besi, Kulicke & Soffa, Disco, Advantest, Teradyne",
       "companies": []
@@ -426,7 +426,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Copper leadframes, epoxy moulding compound, gold/copper bond wire, dicing blades, die-attach film and fluxes — the packaging bill of materials that decides domestic value add in an OSAT.",
+      "fn": "Copper leadframes, epoxy moulding compound, gold/copper bond wire, dicing blades, die-attach film and fluxes — the packaging bill of materials that decides domestic value add in an OSAT. Coverage note (28 December 2026): no listed player in this universe. India's leadframe capacity is small and unlisted (Raj Solar / Sahas Electronics), and the announced entrants are private — Suvarna Innovations (Surat, Rs 300 crore MoU with the Gujarat government, 5 December 2026) and Micronex (Sanand startup, MoU with Kaynes Semicon at Semicon India 2026). About 95% of leadframes are imported (Nitisagar Advisory); moulding compound, bond wire and dicing consumables come from Shinko, Ibiden, Mitsui High-tec, Resonac and Sumitomo.",
       "importDep": "High — imported; ECMS has begun approving copper foil, heat sinks and specialty ceramics",
       "concentration": "Fragmented to oligopoly depending on item; Japan, Korea, Taiwan and China dominant",
       "companies": []
@@ -463,7 +463,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Process integration, yield and device engineers, equipment and maintenance technicians, cleanroom operators and quality staff — the constraint that capital cannot buy quickly.",
+      "fn": "Process integration, yield and device engineers, equipment and maintenance technicians, cleanroom operators and quality staff — the constraint that capital cannot buy quickly. Coverage note (28 December 2026): no listed player in this universe. The supply is the public system (IITs, IISc, the ESSCI sector skill council) plus unlisted design and training firms (Tessolve, Kaynes' training arm); the practical bridge is licensed know-how from PSMC, Renesas and Clas-SiC.",
       "importDep": "Know-how imported — technology licensing (PSMC, Clas-SiC, Renesas) substitutes for absent domestic experience",
       "concentration": "Scarce — India has about 20% of the world's chip design engineers and no team that has run a volume fab",
       "companies": []
@@ -485,10 +485,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Spent acid and HF reclaim, copper-bearing sludge recovery, scrap wafer and packaging scrap recycling, tool refurbishment and chemical regeneration — a compliance cost that becomes a market as volumes scale.",
+      "fn": "Spent acid and HF reclaim, copper-bearing sludge recovery, scrap wafer and packaging scrap recycling, tool refurbishment and chemical regeneration — a compliance cost that becomes a market as volumes scale. Coverage note (28 December 2026): the recyclers themselves are unlisted — E-Parisaraa, Re Sustainability, Ramky Enviro and Veolia India; Eco Recycling (BSE: ECORECO) is an e-waste recycler, not a fab-effluent processor. The one listed exposure is a treatment-systems supplier (Ion Exchange, above).",
       "importDep": "Low — a domestic service opportunity",
       "concentration": "Fragmented and nascent; announced entrants are unlisted",
-      "companies": []
+      "companies": [
+        {
+          "name": "Ion Exchange (India) Ltd",
+          "ticker": "NSE/BSE: IONEXCHANGE",
+          "exposure": "supplier",
+          "metrics": "Supplies the segregated wastewater treatment, fluoride removal, metal recovery and rinse-water reclaim systems a fab needs (CMP slurry separation, HF-bearing streams, Cu/Ni recovery, ZLD); picked up a small semiconductor project with a partner (August 2026 call) — a systems supplier to the node, not the waste processor itself",
+          "evidence": "Ion Exchange (India) semiconductor segment pages (segregated CMP/fluoride/metal stream treatment, water reclaim and ZLD); Q1 FY27 earnings call transcript, 10 August 2026 (small semiconductor project with a partner); Q3 FY26 call, February 2026 (two semiconductor tenders declined on price). Accessed 28 December 2026."
+        }
+      ]
     }
   ],
   "matrix": {
@@ -1058,6 +1066,13 @@
     {
       "slug": "semiconductor-gases-chemicals-india",
       "label": "Semiconductor Gases & Wet Chemicals — INDIA"
+    }
+  ],
+  "updated": "2026-12-28",
+  "changes": [
+    {
+      "date": "2026-12-28",
+      "note": "Coverage work, 28 December 2026: 8 previously empty nodes worked — fab, advpkg, slurry, litho, backendeq, pkgmats, skills, eol. 1 mapped to a listed company: Ion Exchange (India) (NSE/BSE: IONEXCHANGE) as supplier on eol. 7 recorded as having no listed player in this universe, with the supply named in fn: fab (Tata Electronics, unlisted; PSMC), advpkg (Tata Electronics; Micron Sanand, Nasdaq-listed outside universe), slurry (Entegris, Fujimi, Merck, Fujifilm; unlisted Indinano), litho (ASML, Nikon, Canon, KLA), backendeq (ASMPT, Besi, Kulicke & Soffa, Disco, Advantest, Teradyne), pkgmats (unlisted Suvarna Innovations, Micronex; ~95% imported), skills (IITs, ESSCI, unlisted training firms). Sources: Nitisagar Advisory leadframe and CMP-slurry notes (August 2026); IndexBox India CMP slurries (April 2026); PTI/Moneycontrol on the Suvarna Innovations MoU (5 December 2026); Times of India on Micronex (28 September 2026); Ion Exchange semiconductor segment pages and 10 August 2026 earnings call transcript. No score, scoreBasis, valueCapture, metric or digest text changed."
     }
   ]
 }

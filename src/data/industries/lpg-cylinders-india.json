@@ -184,10 +184,39 @@
       "level": 0,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Welded low-carbon steel (and increasingly composite) pressure vessel for low-pressure liquefiable gas, sold to oil marketing companies and refilled through a distributor network.",
+      "fn": "Welded low-carbon steel (and increasingly composite) pressure vessel for low-pressure liquefiable gas, sold to oil marketing companies and refilled through a distributor network. Coverage note (28 December 2026): the listed makers are the four above (three steel-cylinder makers and one composite line); the buyers are IOCL, BPCL and HPCL, and 155 PESO-licensed makers in total, most of them unlisted.",
       "importDep": "Product largely domestic; the gas inside is 62% imported",
       "concentration": "Fragmented supply, three-buyer demand",
-      "companies": []
+      "companies": [
+        {
+          "name": "Confidence Petroleum India Ltd",
+          "ticker": "NSE/BSE: CONFIPET",
+          "exposure": "direct",
+          "metrics": "The largest listed cylinder maker — 15-16 LPG cylinder plants, ~5 million cylinders a year, ~24% India share; supplies IOCL, BPCL and HPCL",
+          "evidence": "BSE annual report states 38 lakh units installed capacity, 24% LPG cylinder market share and PSU customers. Company disclosures; see the steel-cyl node for the source detail. Accessed 28 December 2026."
+        },
+        {
+          "name": "Mauria Udyog Ltd",
+          "ticker": "BSE: MAUUDY",
+          "exposure": "direct",
+          "metrics": "LPG cylinders, self-closing valves and regulators; FY25 revenue Rs 408.7 crore, PAT Rs 18.2 crore",
+          "evidence": "Company annual report FY25 (revenue Rs 408.7 crore, PAT Rs 18.2 crore); see the steel-cyl and valve nodes. Accessed 28 December 2026."
+        },
+        {
+          "name": "Time Technoplast Ltd",
+          "ticker": "NSE/BSE: TIMETECHNO",
+          "exposure": "direct",
+          "metrics": "LiteSafe Type IV composite cylinder — 1.0-1.4 million cylinders a year capacity, PESO approval 2-22 kg; HPCL order for 1.4 lakh 10 kg cylinders at Rs 38.14 crore, July 2026",
+          "evidence": "Company disclosures and HPCL order, July 2026; see the comp-cyl node. Accessed 28 December 2026."
+        },
+        {
+          "name": "Supreme Industries Ltd",
+          "ticker": "NSE/BSE: SUPREMEIND",
+          "exposure": "conglomerate",
+          "metrics": "BPCL letter of acceptance for 2 lakh 10 kg composite cylinders, about Rs 54 crore, July 2025 — a small new line inside a plastics major",
+          "evidence": "BPCL letter of acceptance, July 2025; see the comp-cyl node. Accessed 28 December 2026."
+        }
+      ]
     },
     {
       "id": "steel-cyl",
@@ -412,10 +441,25 @@
       "level": 2,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Two-piece deep-drawn shell with circumferential weld, welded foot ring, protective collar and stamped stay plate carrying tare weight and test dates.",
+      "fn": "Two-piece deep-drawn shell with circumferential weld, welded foot ring, protective collar and stamped stay plate carrying tare weight and test dates. Coverage note (28 December 2026): no listed merchant shell maker exists — the work is in-house at each cylinder plant, so the listed exposure is the cylinder makers above.",
       "importDep": "None",
       "concentration": "In-house at each cylinder plant",
-      "companies": []
+      "companies": [
+        {
+          "name": "Confidence Petroleum India Ltd",
+          "ticker": "NSE/BSE: CONFIPET",
+          "exposure": "direct",
+          "metrics": "Shells, foot rings and collars are deep-drawn and welded in-house at its 15-16 cylinder plants — no merchant shell supplier exists in the listed universe",
+          "evidence": "Company disclosures on its cylinder plants; the node is in-house by design (no separate shell OEM in India). Accessed 28 December 2026."
+        },
+        {
+          "name": "Mauria Udyog Ltd",
+          "ticker": "BSE: MAUUDY",
+          "exposure": "direct",
+          "metrics": "In-house shell forming, foot ring and stay plate at its own cylinder plant; LPG cylinders, valves and regulators are its product lines",
+          "evidence": "Mauria Udyog FY25 annual report; company product disclosures. Accessed 28 December 2026."
+        }
+      ]
     },
     {
       "id": "weld",
@@ -423,10 +467,25 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Submerged-arc or MIG welding of shell halves and fittings, stress relief, shot blast, powder coat and screen printing of tare weight, branding and test dates.",
+      "fn": "Submerged-arc or MIG welding of shell halves and fittings, stress relief, shot blast, powder coat and screen printing of tare weight, branding and test dates. Coverage note (28 December 2026): no listed player does this as a service — welding, stress relief and coating sit inside each listed cylinder plant (above).",
       "importDep": "Low",
       "concentration": "In-house",
-      "companies": []
+      "companies": [
+        {
+          "name": "Confidence Petroleum India Ltd",
+          "ticker": "NSE/BSE: CONFIPET",
+          "exposure": "direct",
+          "metrics": "Submerged-arc/MIG welding, stress relief and coating are in-house at its cylinder plants; no listed job-work welder or coater serves the industry",
+          "evidence": "Company disclosures on its cylinder plants; the node is in-house by design. Accessed 28 December 2026."
+        },
+        {
+          "name": "Mauria Udyog Ltd",
+          "ticker": "BSE: MAUUDY",
+          "exposure": "direct",
+          "metrics": "In-house shell welding, stress relief and finishing at its own cylinder plant",
+          "evidence": "Mauria Udyog FY25 annual report; company product disclosures. Accessed 28 December 2026."
+        }
+      ]
     },
     {
       "id": "carousel",
@@ -434,7 +493,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": false,
-      "fn": "Electronic filling carousels of 6 to 36 heads at 400–2,400 cylinders an hour, 50 g check scales, valve and O-ring leak detectors, water-bath dip tests and telescopic loaders.",
+      "fn": "Electronic filling carousels of 6 to 36 heads at 400–2,400 cylinders an hour, 50 g check scales, valve and O-ring leak detectors, water-bath dip tests and telescopic loaders. Coverage note (28 December 2026): no listed player in this universe. Indian carousel, check-scale and leak-detector OEMs are private — HTPC / HT Process Controls (Faridabad, plant at Palwal), Megawork Design & Engineering (Greater Noida), Intelligent Micro System (Chennai) and MS Engineering — with global specialists also bidding. Equipment is not an import bottleneck, but none of the builders is listed.",
       "importDep": "Low — several Indian OEMs build these",
       "concentration": "A handful of Indian OEMs plus global specialists",
       "companies": []
@@ -445,7 +504,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Hydrostatic test at 10 years from manufacture and every 5 years after, with visual and internal inspection, then re-stamping; PESO-licensed testing stations.",
+      "fn": "Hydrostatic test at 10 years from manufacture and every 5 years after, with visual and internal inspection, then re-stamping; PESO-licensed testing stations. Coverage note (28 December 2026): no listed player in this universe. PESO's list of approved LPG cylinder testing stations is made up of small private firms (Shakti Cylinders, Hyderabad; Mec Elec, Khalapur; J.R. Fabricators, Halol; Aims Oxygen, Panelav) and the OMCs' own bottling plants testing in-house. Testing is a licensed micro-business, not a listed one.",
       "importDep": "None",
       "concentration": "PESO-licensed private stations",
       "companies": []
@@ -467,7 +526,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "BIS licence to IS 3196 Part 1 and testing to Part 3, PESO approval under the Gas Cylinder Rules 2016 with prototype type-testing, and OITC steel approval — the real entry barrier.",
+      "fn": "BIS licence to IS 3196 Part 1 and testing to Part 3, PESO approval under the Gas Cylinder Rules 2016 with prototype type-testing, and OITC steel approval — the real entry barrier. Coverage note (28 December 2026): no listed player in this universe — the gate is a regulator, not a firm: BIS (IS 3196 Part 1 licence, Part 3 test), PESO under the Gas Cylinder Rules 2016 (prototype type-testing and licence per design) and OITC steel approval. Test and certification support comes from BIS-recognised labs and the unlisted Indian arms of TUV SUD, Bureau Veritas and Intertek.",
       "importDep": "None — domestic regulatory",
       "concentration": "Single regulator (PESO, Nagpur) and BIS",
       "companies": []
@@ -478,10 +537,25 @@
       "level": 3,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Composite inputs for Type IV: blow-moulded HDPE liner, glass-fibre reinforcement with polyurethane or epoxy resin, and an HDPE outer jacket.",
+      "fn": "Composite inputs for Type IV: blow-moulded HDPE liner, glass-fibre reinforcement with polyurethane or epoxy resin, and an HDPE outer jacket. Coverage note (28 December 2026): glass fibre has no listed Indian maker — the two Indian producers, 3B Fibreglass (Goa) and Owens Corning India (Taloja), are both Praana Group companies, unlisted (Owens Corning's glass reinforcements business was sold to Praana on 1 May 2026); about 250 kt of India's ~372 kt glass-fibre demand is imported (CompositesWorld, July 2025). The listed exposure is the HDPE and polyol inputs above.",
       "importDep": "High — glass fibre and specialty resin largely imported",
       "concentration": "Global fibre and resin majors",
-      "companies": []
+      "companies": [
+        {
+          "name": "Reliance Industries Ltd",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "supplier",
+          "metrics": "India's largest HDPE producer (Relene PE, about 1.1 MMT/yr PE capacity) — the blow-moulded liner and outer jacket are made from this resin; the HDPE is domestic, the glass fibre and specialty resin are not",
+          "evidence": "Reliance Industries polymer disclosures (Relene HDPE, ~1.1 MMT/yr polyethylene capacity); RIL polymers page. Accessed 28 December 2026. No disclosure ties the resin specifically to cylinder liners — [INFERENCE] on the end use."
+        },
+        {
+          "name": "Manali Petrochemicals Ltd",
+          "ticker": "NSE/BSE: MANALIPETC",
+          "exposure": "supplier",
+          "metrics": "India's only integrated polyol manufacturer (about 65% of revenue from propylene glycol and polyols) — a polyurethane raw-material supplier to the resin system, not a cylinder-resin formulator",
+          "evidence": "Manali Petrochemicals investor presentation and CARE rating rationale, March 2026 (only integrated polyol manufacturer in India; ~65% of revenue from PG and polyols). Accessed 28 December 2026. End-use linkage to Type IV cylinder resin not disclosed — [INFERENCE]."
+        }
+      ]
     },
     {
       "id": "brass",
@@ -489,10 +563,18 @@
       "level": 3,
       "priority": "med",
       "bottleneck": true,
-      "fn": "High-tensile brass body and spindle stock to IS 8737, machined and assembled with nitrile or FKM seals and a Delrin safety cap.",
+      "fn": "High-tensile brass body and spindle stock to IS 8737, machined and assembled with nitrile or FKM seals and a Delrin safety cap. Coverage note (28 December 2026): brass rod and valve-body stock has only a small listed supplier (Sprayking, above); the larger brass processors are unlisted and part of the rod continues to be imported.",
       "importDep": "Moderate — copper concentrate and some brass rod imported",
       "concentration": "Domestic brass processors plus imports",
-      "companies": []
+      "companies": [
+        {
+          "name": "Sprayking Ltd",
+          "ticker": "BSE: 540079 (BSE SME)",
+          "exposure": "supplier",
+          "metrics": "Jamnagar brass house — extruded brass rods, forged and machined brass valve bodies, about 2,000 t/yr forging capacity; small-cap BSE SME listing, and no disclosure ties it to IS 8737 self-closing valve stock",
+          "evidence": "Sprayking company website and BSE filings (extruded brass rods, brass forgings, valve parts; BSE SME listing 540079; 2,000 t/yr forging capacity in a December 2024 filing). Accessed 28 December 2026. Supply to the SC-valve node is [INFERENCE] — the grade is not disclosed."
+        }
+      ]
     },
     {
       "id": "lpgas",
@@ -928,5 +1010,12 @@
   "footnote": "Scope: the Indian LPG cylinder ecosystem — steel and composite cylinder making, SC valves, regulators, bottling and filling equipment, distribution, periodic testing and condemnation. The LPG molecule itself (33.2 MMT consumed in FY26, 62% imported) is treated as a surrounding layer and excluded from the value pools, because its economics are a refining and import story that would swamp the cylinder industry. Universe: NSE/BSE listed, all exposures including minor conglomerate segments, with private and unlisted players named as context. Industry-level figures are taken from PPAC, PESO, BIS product manuals and Gas Cylinder Rules 2016 first, company filings only where a segment figure is explicitly disclosed. Cost waterfalls and market sizes are calculated from sourced inputs and labelled as such. Data labels: [REPORTED-T1] regulatory, exchange and official statistics; [REPORTED-T2] established media and research houses; [CALCULATED] arithmetic from sourced inputs; [DERIVED] logical derivation; [INFERENCE] analytical judgement. Analysis date 2026-12-16.",
   "derived_from": null,
   "drill_downs": [],
-  "related": []
+  "related": [],
+  "updated": "2026-12-28",
+  "changes": [
+    {
+      "date": "2026-12-28",
+      "note": "Coverage work, 28 December 2026: 8 previously empty nodes worked — ind, shell, weld, carousel, test, std, fibre, brass. 5 mapped to listed companies: ind, shell and weld to the listed cylinder makers (Confidence Petroleum NSE/BSE: CONFIPET, Mauria Udyog BSE: MAUUDY, Time Technoplast NSE/BSE: TIMETECHNO, Supreme Industries NSE/BSE: SUPREMEIND); fibre to Reliance Industries (NSE/BSE: RELIANCE, HDPE) and Manali Petrochemicals (NSE/BSE: MANALIPETC, polyols) as suppliers; brass to Sprayking (BSE: 540079, BSE SME) as supplier. 3 recorded as having no listed player in this universe, with the supply named in fn: carousel (unlisted HTPC, Megawork, Intelligent Micro System, MS Engineering), test (PESO-licensed private stations), std (BIS/PESO/OITC regulator; unlisted arms of TUV SUD, Bureau Veritas, Intertek). Also recorded: glass fibre has no listed Indian maker (3B Fibreglass and Owens Corning India are Praana Group, unlisted). Sources: PESO approved testing-station list and Gas Cylinder Rules 2016 SOP; HTPC/Megawork/Intelligent Micro System product pages; CompositesWorld (July 2025) and India Ratings (March 2026) on Indian glass fibre; Manali Petrochemicals CARE rating rationale, March 2026; Reliance polymers page; Sprayking website and BSE filings. No score, scoreBasis, valueCapture, metric or digest text changed."
+    }
+  ]
 }

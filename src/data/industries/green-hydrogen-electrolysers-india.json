@@ -337,10 +337,18 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Separates hydrogen and oxygen inside the cell. PFSA ionomer membranes in PEM, zirconia-on-polysulfone composites in alkaline, anion-exchange membranes in AEM. The single highest-barrier component in the stack.",
+      "fn": "Separates hydrogen and oxygen inside the cell. PFSA ionomer membranes in PEM, zirconia-on-polysulfone composites in alkaline, anion-exchange membranes in AEM. The single highest-barrier component in the stack. Coverage note (28 December 2026): no listed player in this universe makes the alkaline Zirfon-class diaphragm (zirconia on a polysulfone web) or an anion-exchange membrane — Agfa-Gevaert's ZIRFON is the reference product and both classes are imported; the PEM class is the one listed route (Gujarat Fluorochemicals, above), still pre-commercial.",
       "importDep": "Total - no Indian manufacturer of either class",
       "concentration": "Global oligopoly: a handful of fluoropolymer and specialty chemical firms",
-      "companies": []
+      "companies": [
+        {
+          "name": "Gujarat Fluorochemicals Ltd",
+          "ticker": "NSE/BSE: FLUOROCHEM",
+          "exposure": "direct",
+          "metrics": "GFCL Solar (100% subsidiary) lists PEM for electrolysers and fuel cells as a product; plant under construction and commercial operations not yet started (FY2024-25 subsidiary accounts) — this covers the PEM class only, not the alkaline zirconia-on-polysulfone diaphragm",
+          "evidence": "Gujarat Fluorochemicals FY2025-26 integrated annual report (GFCL Solar proton exchange membranes for electrolysers and fuel cells); GFCL Solar FY2024-25 statutory accounts (no commercial operations yet). Accessed 28 December 2026."
+        }
+      ]
     },
     {
       "id": "cat",
@@ -348,7 +356,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Catalytic coatings that split water at low voltage: nickel and nickel-iron in alkaline, iridium oxide at the anode and platinum on carbon at the cathode in PEM. Loading determines both cost and performance.",
+      "fn": "Catalytic coatings that split water at low voltage: nickel and nickel-iron in alkaline, iridium oxide at the anode and platinum on carbon at the cathode in PEM. Loading determines both cost and performance. Coverage note (28 December 2026): no listed player in this universe supplies electrolyser electrodes or PGM electrocatalysts. The coated-electrode capability in India is De Nora India's Kundaim (Goa) plant, which coats anodes and cathodes for the chlor-alkali industry and states in its FY2025-26 annual report that it is not in the business of manufacturing membrane-cell elements; the group's alkaline-water-electrolysis electrodes are the Italian parent's product. PEM catalyst powders come from Johnson Matthey, Heraeus and Umicore; Indian electrocatalyst suppliers (Sainergy Fuel Cell India, H2Next, Electroacrylmech, HydroMatx) are unlisted.",
       "importDep": "Total for PEM catalysts; alkaline electrodes are coated abroad or from imported substrate",
       "concentration": "Iridium and platinum refining concentrated in South Africa and Russia",
       "companies": []
@@ -359,7 +367,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Sintered titanium (PEM) or nickel foam (alkaline) that carries water to the electrode, removes gas and conducts current. Titanium powder cost dominates, and the sintering and coating steps can be done in India.",
+      "fn": "Sintered titanium (PEM) or nickel foam (alkaline) that carries water to the electrode, removes gas and conducts current. Titanium powder cost dominates, and the sintering and coating steps can be done in India. Coverage note (28 December 2026): no listed player in this universe. The Indian PTL suppliers are unlisted startups — H2Next (Karaikudi; sintered titanium porous plates and Ti felt for PEM anodes), BVK Hydrotech (Jaipur; woven electrodes and PTL), HydroMatx (Jaipur; resells ex-Korea sintered PTL), ElectroXcel — and the titanium powder and sintered sheet behind them are imported. Upstream titanium sponge is KMML, a Kerala government company (see the titanium node).",
       "importDep": "High - titanium powder imported, sintering capability nascent",
       "concentration": "Titanium sponge and powder concentrated in Japan, Kazakhstan and China",
       "companies": []
@@ -787,10 +795,18 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The backbone metal of alkaline electrolysers: sheet, foam, mesh and coatings, plus the nickel in stainless bipolar plates. India refines almost none of it.",
+      "fn": "The backbone metal of alkaline electrolysers: sheet, foam, mesh and coatings, plus the nickel in stainless bipolar plates. India refines almost none of it. Coverage note (28 December 2026): nickel foam — the actual electrode substrate — has no listed Indian maker; CEEW (September 2024) expects it to stay imported, and the listed exposure is upstream nickel metal (Vedanta, above).",
       "importDep": "Near-total - no electrolyser-grade nickel refining in India",
       "concentration": "Indonesia, China and Japan dominate refining",
-      "companies": []
+      "companies": [
+        {
+          "name": "Vedanta Ltd",
+          "ticker": "NSE/BSE: VEDL",
+          "exposure": "supplier",
+          "metrics": "Vedanta Nico (Sterlite Copper business, Cuncolim, Goa) is India's only primary nickel producer — 7 KTPA installed capacity, 1,397 t of nickel produced in FY2025-26, about 5% of the domestic nickel cathode market and about 50% of the nickel sulphate market; nickel metal and sulphate, not the nickel foam or coated electrodes the electrolyser needs",
+          "evidence": "Vedanta Ltd FY2025-26 annual report, Nicomet review (production 1,397 MT, ~50% nickel sulphate share, ~5% nickel cathode share); vedantanico.in (7 KTPA, Cuncolim). Accessed 28 December 2026. Nickel foam import dependence: CEEW, 'How can India indigenise and boost domestic hydrogen electrolyser manufacturing', September 2024."
+        }
+      ]
     },
     {
       "id": "titanium",
@@ -798,7 +814,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Feedstock for PEM porous transport layers and plates. CEEW estimates India needs 8-10 tonnes of titanium for 20 GW of PEM capacity and imports essentially all of it.",
+      "fn": "Feedstock for PEM porous transport layers and plates. CEEW estimates India needs 8-10 tonnes of titanium for 20 GW of PEM capacity and imports essentially all of it. Coverage note (28 December 2026): no listed player in this universe. India's only titanium sponge plant is at KMML, Chavara — a Kerala government company, unlisted (500 tpa Kroll plant; 154 t of sponge produced in FY2021-22 per KMML's annual report); electrolyser-grade sponge and titanium powder are imported from Japan, Kazakhstan and China.",
       "importDep": "Total for electrolyser grade",
       "concentration": "Japan, Kazakhstan and China",
       "companies": []
@@ -809,7 +825,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The PEM catalysts. Iridium is one of the scarcest elements on earth; loading per GW decides whether a PEM pathway can scale at all.",
+      "fn": "The PEM catalysts. Iridium is one of the scarcest elements on earth; loading per GW decides whether a PEM pathway can scale at all. Coverage note (28 December 2026): no listed player in this universe refines or trades iridium or platinum. India's PGM refiner is Hindustan Platinum (Navi Mumbai; Choksi family, private; LPPM Good Delivery refiner — CRISIL rating rationale, 19 September 2025), which recovers PGM from spent catalysts; the catalyst powders are imported from Johnson Matthey, Heraeus and Umicore, and refining sits in South Africa and Russia.",
       "importDep": "Total - India produces zero of either",
       "concentration": "South African and Russian refining",
       "companies": []
@@ -820,10 +836,18 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The alkaline diaphragm: zirconium dioxide on a polysulfone web. Cheaper than PFSA and equally unavailable domestically, with the added problem of roll-to-roll casting equipment.",
+      "fn": "The alkaline diaphragm: zirconium dioxide on a polysulfone web. Cheaper than PFSA and equally unavailable domestically, with the added problem of roll-to-roll casting equipment. Coverage note (28 December 2026): the Zirfon-class diaphragm (zirconia on a polysulfone web) is imported — Agfa-Gevaert's ZIRFON is the reference product — and polysulfone resin has no listed Indian maker; the listed exposure is zirconia powder upstream (Carborundum Universal, above), at refractory grade.",
       "importDep": "Total",
       "concentration": "One or two global suppliers of Zirfon-class material",
-      "companies": []
+      "companies": [
+        {
+          "name": "Carborundum Universal Ltd",
+          "ticker": "NSE/BSE: CUMI",
+          "exposure": "supplier",
+          "metrics": "Third-largest zirconia producer globally (CRISIL, March 2026) — fused monoclinic and calcia-stabilised zirconia from its Indian plants and Foskor Zirconia, South Africa; refractory and abrasive grades. No evidence it supplies diaphragm-grade zirconia or a zirconia-polysulfone composite, so the Zirfon-class diaphragm itself remains imported",
+          "evidence": "CUMI Electro Minerals division product pages (fused zirconia, monoclinic and stabilised zirconia); CRISIL rating rationale, 25 March 2026 ('third-largest producer of zirconia globally'). Grade qualification for alkaline electrolyser diaphragms not evidenced — [INFERENCE]. Accessed 28 December 2026."
+        }
+      ]
     },
     {
       "id": "pfsa",
@@ -831,10 +855,18 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The PEM membrane polymer. About 6% of system cost, 60% of stack cost together with the carbon cloth, and effectively unobtainable without a licence.",
+      "fn": "The PEM membrane polymer. About 6% of system cost, 60% of stack cost together with the carbon cloth, and effectively unobtainable without a licence. Coverage note (28 December 2026): no listed player in this universe makes PFSA polymer at commercial scale today — the one listed route is Gujarat Fluorochemicals' pre-commercial GFCL Solar line above; the incumbent supply is imported (Chemours' Nafion, Solvay, Asahi Kasei, Gore), and Indian membrane work is pilot-scale (CSMCRI, IIT Bombay, IIT Delhi — IndexBox India ionomer membrane study, 2026).",
       "importDep": "Total",
       "concentration": "A single dominant supplier plus two challengers",
-      "companies": []
+      "companies": [
+        {
+          "name": "Gujarat Fluorochemicals Ltd",
+          "ticker": "NSE/BSE: FLUOROCHEM",
+          "exposure": "direct",
+          "metrics": "Wholly owned subsidiary GFCL Solar and Green Hydrogen Products Ltd lists proton exchange membranes for electrolysers and fuel cells as a product line; holds CSMCRI's PFSA membrane technology (transferred February 2023) and has filed an IEM for a 1,500 kg/yr PFSA polymer plant at Bharuch (November 2024). Pre-commercial: the subsidiary's FY2024-25 accounts say it is yet to commence commercial operations",
+          "evidence": "Gujarat Fluorochemicals FY2025-26 integrated annual report (GFCL Solar, 100% subsidiary: 'Proton Exchange Membranes (PEM) for Fuel Cells and Electrolysers', PFSA polymers); GFCL Solar statutory accounts FY2024-25, auditor's note (no commercial operations yet); CSMCRI technology transfer reported 24 February 2023 (Times of India); IEM filing reported 19 November 2024 (India Projects News). Accessed 28 December 2026."
+        }
+      ]
     },
     {
       "id": "koh",
@@ -1585,11 +1617,15 @@
       "label": "Hydrogen Fuel Cells — India (shares the membrane, PGM catalyst, bipolar plate and stack-assembly nodes)"
     }
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-28",
   "changes": [
     {
       "date": "2026-12-19",
       "note": "Added a symmetric related link to the new hydrogen-fuel-cell-india entry: the two industries share the PFSA membrane, PGM catalyst, bipolar plate and stack-assembly nodes, and hydrogen supply connects them. No analysis figure changed."
+    },
+    {
+      "date": "2026-12-28",
+      "note": "Coverage work, 28 December 2026: 8 previously empty nodes worked — pfsa, memb, cat, ptl, pgm, nickel, titanium, zro2. 4 mapped to listed companies: Gujarat Fluorochemicals (NSE/BSE: FLUOROCHEM) on pfsa and memb (GFCL Solar PEM/PFSA, pre-commercial), Vedanta (NSE/BSE: VEDL) as supplier on nickel (Vedanta Nico, India's only nickel producer), Carborundum Universal (NSE/BSE: CUMI) as supplier on zro2 (zirconia, refractory grade). 4 recorded as having no listed player in this universe, with the supply named in fn: cat (De Nora India coats chlor-alkali electrodes only; PGM catalyst powders from Johnson Matthey, Heraeus, Umicore), ptl (unlisted H2Next, BVK Hydrotech, HydroMatx), pgm (Hindustan Platinum, private refiner), titanium (KMML, Kerala government company). Sources: GFL FY2025-26 integrated annual report and GFCL Solar FY2024-25 accounts; De Nora India FY2025-26 annual report; Vedanta FY2025-26 annual report and vedantanico.in; KMML annual report and DRDO; CRISIL rating rationale 25 March 2026; CEEW electrolyser indigenisation report, September 2024. No score, scoreBasis, valueCapture, metric or digest text changed."
     }
   ]
 }
