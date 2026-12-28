@@ -7,7 +7,7 @@
   "depth": "Breadth-first",
   "sector": "Power & energy infrastructure",
   "analysis_date": "2026-12-19",
-  "updated": null,
+  "updated": "2026-12-29",
   "summary": "India's hydrogen fuel cell industry is a pilot-funded assembly business sitting on an almost entirely imported stack. The National Green Hydrogen Mission has awarded 12 transport pilots covering 70 vehicles and 16 refuelling stations for ₹410.77 crore, and the best Indian stack - built at ARCI-Chennai - costs ₹2.31 lakh/kW against USD 105-211/kW for a US stack at volume. Value sits in balance of plant, plates and integration; the membrane, catalyst, gas diffusion layer and platinum are imported, and the market is small enough (USD 139 million in 2026) that scale, not engineering, is the binding constraint.",
   "metrics": [
     {
@@ -256,7 +256,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The catalyst-coated membrane plus gas diffusion layers pressed into one unit - the electrochemically active heart of the cell and the single largest cost element at low volume.",
+      "fn": "The catalyst-coated membrane plus gas diffusion layers pressed into one unit - the electrochemically active heart of the cell and the single largest cost element at low volume. Coverage (29 December 2026): no listed player in this universe makes MEA or CCM — the units are imported (Gore, Johnson Matthey, Umicore) and Indian capability is at ARCI-CFCT (autonomous) and Sainergy Fuel Cell India (private).",
       "importDep": "Imported; Indian capability demonstrated only at pilot scale (ARCI-CFCT ~300 MEA/CCM units, Sainergy private)",
       "concentration": "Three global suppliers dominate; India has no commercial MEA line",
       "companies": []
@@ -270,7 +270,15 @@
       "fn": "The proton-conducting polymer film. Thickness and reinforcement set resistance, crossover and life; the ionomer is also the binder in the catalyst layer.",
       "importDep": "100% imported - Nafion (Chemours), Aquivion (Solvay), Gore; India has no commercial PFSA line",
       "concentration": "Monopoly-like: three suppliers, one dominant",
-      "companies": []
+      "companies": [
+        {
+          "name": "Gujarat Fluorochemicals",
+          "ticker": "NSE/BSE: FLUOROCHEM",
+          "exposure": "supplier",
+          "metrics": "100% subsidiary GFCL Solar & Green Hydrogen Products is developing PFSA polymer and proton-exchange membranes for electrolysers and fuel cells; an industrial entrepreneurs memorandum for a 1,500 kg PFSA polymer unit at Bharuch was filed in November 2024; no commercial membrane volume disclosed",
+          "evidence": "Gujarat Fluorochemicals Annual Report 2025-26 (GFCL Solar 'in the process of setting up' the hydrogen fluoropolymer plant); GFL investor presentation, 5 August 2025; India Projects News, 19 November 2024 (IEM); Indian Chemical News interview, 9 August 2026. Revenue contribution not disclosed [INFERENCE]."
+        }
+      ]
     },
     {
       "id": "cat",
@@ -278,7 +286,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Platinum on carbon drives the cathode oxygen reduction reaction; the anode uses platinum or a platinum-ruthenium alloy where reformate is the fuel. Loading per cm2 sets both cost and performance.",
+      "fn": "Platinum on carbon drives the cathode oxygen reduction reaction; the anode uses platinum or a platinum-ruthenium alloy where reformate is the fuel. Loading per cm2 sets both cost and performance. Coverage (29 December 2026): no listed player in this universe — Pt/C catalysts are imported from Johnson Matthey, Tanaka, Umicore and Heraeus, and the Indian Pt/C makers Anabond, Sainergy and Neocat are private.",
       "importDep": "Imported; India refines almost no PGM and mines none",
       "concentration": "Global catalyst houses (Tanaka, Johnson Matthey, Umicore, Heraeus); India at lab scale only",
       "companies": []
@@ -292,7 +300,15 @@
       "fn": "Carbon-fibre paper with a microporous layer that spreads gas across the electrode and carries product water out. Made by wet-laid papermaking, resin impregnation, graphitisation and coating.",
       "importDep": "Imported - SGL, Toray, Freudenberg; domestic development at Sainergy and ARCI",
       "concentration": "Three suppliers globally",
-      "companies": []
+      "companies": [
+        {
+          "name": "HEG Ltd",
+          "ticker": "NSE/BSE: HEG",
+          "exposure": "supplier",
+          "metrics": "Porous conducting carbon paper (PCCP) gas diffusion layer developed with the National Physical Laboratory and made at a commercial unit at Mandideep, disclosed in the FY2015-16 annual report; FY2025-26 disclosures centre on graphite electrodes and battery anode materials and report no GDL revenue, so the line is legacy and immaterial today [INFERENCE]",
+          "evidence": "HEG Annual Report 2015-16 (PCCP fabricated and supplied to GDL specifications); HEG product listings, accessed 29 December 2026; HEG Annual Report 2025-26 and 54th AGM transcript, 29 July 2026."
+        }
+      ]
     },
     {
       "id": "bpp",
@@ -303,7 +319,15 @@
       "fn": "Separates cells, distributes gas and carries current; graphite composite or stamped coated stainless steel, with a corrosion-resistant coating on the metallic route.",
       "importDep": "Partially domestic - stainless stamping and gold coating demonstrated; graphite plate and PVD coating capacity thin",
       "concentration": "Fragmented stampers; coating lines concentrated in Germany and Japan",
-      "companies": []
+      "companies": [
+        {
+          "name": "MTAR Technologies",
+          "ticker": "NSE: MTARTECH / BSE: 543270",
+          "exposure": "supplier",
+          "metrics": "Qualified and supplies ASP (anode splitter plate) assemblies for Bloom Energy's solid-oxide stacks — the plate that separates cells in an SOFC stack — with ₹7.5 crore of orders first booked in Q4FY23; no PEM metallic bipolar plate line is disclosed; clean energy is about 60% of revenue",
+          "evidence": "MTAR Technologies Annual Report 2025-26 (ASP assemblies, power units and enclosures for Bloom Energy SOFC); Motilal Oswal initiating coverage, May 2024 (ASP qualification, ₹75 mn orders)."
+        }
+      ]
     },
     {
       "id": "hw",
@@ -314,7 +338,15 @@
       "fn": "Clamps the stack, seals every cell and insulates the assembly; low technology, high consequence - a failed seal is a hydrogen leak.",
       "importDep": "Largely domestic - stainless end plates and EPDM/silicone seals are available from Indian fabricators",
       "concentration": "Fragmented and local",
-      "companies": []
+      "companies": [
+        {
+          "name": "Banco Products (India)",
+          "ticker": "NSE: BANCOINDIA / BSE: 500039",
+          "exposure": "indirect",
+          "metrics": "Wholly owned subsidiary Banco Gaskets (India) lists fuel cell gaskets — stack gasket and accessory gaskets — beside its automotive sealing lines; the gasket and heat-shield division is the parent's largest segment at 52% of Q1FY27 revenue",
+          "evidence": "Banco Gaskets 'Emerging Technology' product page, accessed 29 December 2026; Banco Products Q1 FY27 earnings call transcript (gasket and heat shield 52% of revenue). Fuel-cell gasket volume not disclosed [INFERENCE]."
+        }
+      ]
     },
     {
       "id": "bop",
@@ -462,7 +494,15 @@
       "fn": "Coating, hot pressing, cutting, stacking, compression, leak test and break-in conditioning. The conditioning step alone is a measurable share of cost at low volume.",
       "importDep": "Pilot lines only - ARCI-CFCT 100 kW/yr automated line; no commercial line",
       "concentration": "One public pilot line; private capacity negligible",
-      "companies": []
+      "companies": [
+        {
+          "name": "Advait Energy Transitions",
+          "ticker": "NSE/BSE: ADVAIT",
+          "exposure": "direct",
+          "metrics": "Licensed PEM stack manufacture from TECO Fuel Cell (Norway) with AVL List — 400 kW module and 100 kW stack, stationary line targeted Q1 2027 and mobility Q1 2028; the only listed Indian stack line, with a 70 kW PEM unit commissioned at THDCIL Rishikesh",
+          "evidence": "Advait Energy Transitions annual report FY2025-26; ETManufacturing, 19 May 2026."
+        }
+      ]
     },
     {
       "id": "test",
@@ -470,7 +510,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Performance, durability and safety testing: polarisation curves, EIS, leak and burst, vibration, cold start, EMC. Certification gates sale of both the stack and the vehicle.",
+      "fn": "Performance, durability and safety testing: polarisation curves, EIS, leak and burst, vibration, cold start, EMC. Certification gates sale of both the stack and the vehicle. Coverage (29 December 2026): no listed player in this universe — the credible Indian facilities are ARAI, ICAT and ARCI-CFCT, all autonomous or government bodies, and the test benches, EIS and gas-analysis equipment are imported.",
       "importDep": "Test benches, EIS and gas-analysis equipment imported; five NGHM-funded testing facilities sanctioned",
       "concentration": "Thin - ARAI, ICAT and ARCI are the only credible Indian facilities",
       "companies": []
@@ -892,6 +932,66 @@
           "mfg": "-",
           "om": "-"
         }
+      },
+      {
+        "name": "Gujarat Fluorochemicals",
+        "cells": {
+          "stack": "-",
+          "mea": "S",
+          "bpp": "-",
+          "bop": "-",
+          "power": "-",
+          "tanks": "-",
+          "hrs": "-",
+          "apps": "-",
+          "mfg": "-",
+          "om": "-"
+        }
+      },
+      {
+        "name": "HEG",
+        "cells": {
+          "stack": "-",
+          "mea": "S",
+          "bpp": "-",
+          "bop": "-",
+          "power": "-",
+          "tanks": "-",
+          "hrs": "-",
+          "apps": "-",
+          "mfg": "-",
+          "om": "-"
+        }
+      },
+      {
+        "name": "MTAR Technologies",
+        "cells": {
+          "stack": "-",
+          "mea": "-",
+          "bpp": "S",
+          "bop": "-",
+          "power": "-",
+          "tanks": "-",
+          "hrs": "-",
+          "apps": "-",
+          "mfg": "-",
+          "om": "-"
+        }
+      },
+      {
+        "name": "Banco Products (India)",
+        "cells": {
+          "stack": "S",
+          "mea": "-",
+          "bpp": "-",
+          "bop": "-",
+          "power": "-",
+          "tanks": "-",
+          "hrs": "-",
+          "apps": "-",
+          "mfg": "-",
+          "om": "-"
+        }
       }
     ]
   },
@@ -1152,6 +1252,12 @@
     {
       "slug": "industrial-gases-india",
       "label": "Industrial Gases — India (the hydrogen supply node)"
+    }
+  ],
+  "changes": [
+    {
+      "date": "2026-12-29",
+      "note": "Coverage pass: worked 8 of the 9 unmapped nodes. 5 mapped — mem to Gujarat Fluorochemicals (NSE/BSE: FLUOROCHEM; subsidiary GFCL Solar & Green Hydrogen Products developing PFSA polymer and PEM membranes, IEM filed November 2024; FY2025-26 annual report), gdl to HEG Ltd (NSE/BSE: HEG; porous conducting carbon paper GDL developed with NPL, disclosed in the FY2015-16 annual report, no current GDL revenue disclosed), bpp to MTAR Technologies (NSE: MTARTECH / BSE: 543270; ASP anode splitter plate assemblies for Bloom Energy SOFC), hw to Banco Products (NSE: BANCOINDIA / BSE: 500039; fuel cell stack and accessory gaskets via wholly owned Banco Gaskets), and mfg to Advait Energy Transitions (NSE/BSE: ADVAIT; licensed PEM stack line). 3 recorded as having no listed player in this universe — mea, cat and test (MEA/CCM and Pt/C catalysts imported, ARCI-CFCT and Sainergy private; testing at ARAI, ICAT and ARCI). Added 4 matrix rows (Gujarat Fluorochemicals, HEG, MTAR Technologies, Banco Products). Sources: GFL Annual Report 2025-26 and investor presentation 5 August 2025; India Projects News 19 November 2024; Indian Chemical News 9 August 2026; HEG Annual Report 2015-16 and 2025-26 and 54th AGM transcript 29 July 2026; MTAR Annual Report 2025-26 and Motilal Oswal May 2024; Banco Gaskets product page and Banco Products Q1 FY27 call; Advait annual report FY2025-26 and ETManufacturing 19 May 2026. Scores, scoreBasis, valueCapture, metrics and digest untouched. om left for the next pass."
     }
   ]
 }

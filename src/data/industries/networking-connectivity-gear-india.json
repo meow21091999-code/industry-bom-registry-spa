@@ -344,7 +344,15 @@
    "fn": "The silicon and indium-phosphide content inside a transceiver: DSP for coherent modulation, EML/DFB lasers, photodiodes, and increasingly silicon-photonic engines.",
    "importDep": "Very high: no domestic supply; DSP supply is concentrated and access is not purely commercial",
    "concentration": "Marvell, Acacia/Cisco, Broadcom, NEL, Lumentum, Coherent; silicon photonics with Intel, Broadcom, Ayar",
-   "companies": []
+   "companies": [
+    {
+     "name": "izmo Ltd (izmo Microsystems)",
+     "ticker": "NSE: IZMO / BSE: 532341",
+     "exposure": "indirect",
+     "metrics": "Subsidiary izmo Microsystems runs a Class 1000 silicon-photonics packaging line in Bengaluru — 32-channel fibre attach, co-packaged optics and thin-film lithium niobate modulator packaging — and plans a commercial optical-transceiver launch in 2027; photonic chip design via MoUs with CCRAFT and Alcyon, no chip fab",
+     "evidence": "izmo NSE/BSE filings 16 March 2026 (CCRAFT and Alcyon Photonics MoU), 15 September 2026 (SEMICON India silicon-photonics modules), 7 October 2026 (MeitY CPPICS Phase II, ₹99.94 crore). Photonics revenue not yet reported [INFERENCE]."
+    }
+   ]
   },
   {
    "id": "routing",
@@ -385,7 +393,7 @@
    "level": 3,
    "priority": "high",
    "bottleneck": true,
-   "fn": "The packet-processing chip that sets port count, throughput and power for every switch; 51.2T and 102.4T parts now define AI fabric design.",
+   "fn": "The packet-processing chip that sets port count, throughput and power for every switch; 51.2T and 102.4T parts now define AI fabric design. Coverage (29 December 2026): no listed player in this universe — switch and router ASICs come from Broadcom, Marvell and Cisco's Silicon One, and India has no fabless switch-ASIC vendor.",
    "importDep": "Total: no Indian design or fab capability; every domestic switch is built around imported silicon",
    "concentration": "Broadcom ~70-80% of merchant switch ASICs (Dell'Oro), Marvell ~13-20%; Nvidia 20.4% of data-centre ethernet switch revenue as a branded system vendor",
    "companies": []
@@ -399,7 +407,22 @@
    "fn": "High-radix, low-latency switching inside and between data centres; the fastest-growing demand pool as India's capacity moves from 1.79 GW to 5.6-7.5 GW.",
    "importDep": "High: systems imported or locally box-built around imported silicon",
    "concentration": "Nvidia leads branded DC ethernet revenue (20.4%), with Cisco, Arista, HPE/Juniper and white-box ODM builds",
-   "companies": []
+   "companies": [
+    {
+     "name": "MRO-TEK Networks",
+     "ticker": "NSE: MROTEK / BSE: 532376",
+     "exposure": "direct",
+     "metrics": "Allium 25G/100G/400G data-centre switching platforms and leaf-spine fabric for AI and HPC data centres; FY26 standalone revenue ₹54.2 crore; the listed entity was renamed from Umiya Buildcon (formerly MRO-TEK Realty) in the September 2026 quarter",
+     "evidence": "ETDatacenters interview with the CEO, 5 December 2026; MRO-TEK Networks September 2026 quarter filings; BSE order disclosure, 14 November 2026 (supply of network routers and switches)."
+    },
+    {
+     "name": "Netweb Technologies",
+     "ticker": "NSE: NETWEB / BSE: 543945",
+     "exposure": "indirect",
+     "metrics": "Launched enterprise-grade network switches and 5G O-RAN appliances in 2023-24 from its Faridabad server, storage and switch plant; switches are a new line beside its high-end computing systems",
+     "evidence": "Netweb Technologies Annual Report 2023-24 (network switch and 5G O-RAN product lines); earnings presentation, January 2025."
+    }
+   ]
   },
   {
    "id": "access",
@@ -450,7 +473,22 @@
    "fn": "Splits a single fibre into 32-128 subscriber drops and terminates it at the home; the hardware behind BharatNet's FTTH push.",
    "importDep": "Low: near self-reliant per PIB, with chipsets still imported",
    "concentration": "Fragmented domestic assembly; access chipsets from Broadcom, Realtek, Cortina",
-   "companies": []
+   "companies": [
+    {
+     "name": "HFCL Ltd",
+     "ticker": "NSE/BSE: HFCL",
+     "exposure": "direct",
+     "metrics": "io by HFCL GPON ONT (OHG-5110 series), OLT and mini OLT; the ONTs are interop-tested with ZTE, BDCOM, Syrotech and other OLTs",
+     "evidence": "HFCL io product catalogue and ONT datasheets, accessed 29 December 2026."
+    },
+    {
+     "name": "Tejas Networks",
+     "ticker": "NSE: TEJASNET / BSE: 540595",
+     "exposure": "direct",
+     "metrics": "GPON and XGS-PON broadband access (OLT and ONT) in the wireline portfolio beside optical transport and routing",
+     "evidence": "Tejas Networks investor presentation, 18 November 2025 (broadband access xPON); Tejas product brochure, June 2026."
+    }
+   ]
   },
   {
    "id": "wifi",
@@ -461,7 +499,15 @@
    "fn": "Campus and home wireless, and the fixed-wireless units that carried 19.7 mn connections by September 2026.",
    "importDep": "Low for assembly, high for Wi-Fi chipsets",
    "concentration": "Cisco ~30% of India enterprise WLAN, HPE Aruba ~20%, TP-Link and D-Link ~25% combined; domestic assembly rising",
-   "companies": []
+   "companies": [
+    {
+     "name": "HFCL Ltd",
+     "ticker": "NSE/BSE: HFCL",
+     "exposure": "direct",
+     "metrics": "io by HFCL Wi-Fi 5, Wi-Fi 6 and Wi-Fi 7 access points (ion series, up to 8x8 MIMO) and unlicensed-band radios, designed and made in India",
+     "evidence": "HFCL io Wi-Fi access point catalogue and product documentation, accessed 29 December 2026."
+    }
+   ]
   },
   {
    "id": "cabling",
@@ -491,7 +537,22 @@
    "fn": "Short-reach copper ethernet for enterprise, campus and in-rack links; still ~38% of Indian structured cabling by product in 2025.",
    "importDep": "Low: domestic drawing and jacketing at scale",
    "concentration": "Fragmented; Polycab, Finolex, KEI, Paramount, Birla Cable and regional players",
-   "companies": []
+   "companies": [
+    {
+     "name": "Polycab India",
+     "ticker": "NSE/BSE: POLYCAB",
+     "exposure": "direct",
+     "metrics": "Cat 5e, Cat 6 and Cat 6A LAN cable in UTP, FTP, STP and SFTP, and copper structured-cabling systems through Polycab Telecom",
+     "evidence": "Polycab IT-industry cable page and Polycab Telecom copper-system page, accessed 29 December 2026."
+    },
+    {
+     "name": "Finolex Cables",
+     "ticker": "NSE/BSE: FINOLEXCAB",
+     "exposure": "direct",
+     "metrics": "First Indian maker of UL-verified LAN cables; CAT6 and CAT6A LAN cable sit in its Communication Cables segment",
+     "evidence": "Finolex Cables Annual Report 2025-26 (Communication Cables segment; UL-verified LAN cable)."
+    }
+   ]
   },
   {
    "id": "connectors",
@@ -502,7 +563,22 @@
    "fn": "RJ45 and optical connectors, ferrules, adaptors, crystals, inductors, transformers and protection devices that sit on every port.",
    "importDep": "High: precision connectors and optical ferrules imported; high-speed connectors only now approved under ECMS",
    "concentration": "Amphenol, TE, Molex, Murata, Yageo, Rakon; Amphenol High Speed Technology approved under ECMS for India",
-   "companies": []
+   "companies": [
+    {
+     "name": "ADC India Communications",
+     "ticker": "BSE: 523411",
+     "exposure": "direct",
+     "metrics": "Copper and fibre physical connectivity — Krone-type telephone connectors, keystones, patch panels and structured-cabling components; became an indirect Amphenol Corporation subsidiary after the January 2026 acquisition of CommScope's connectivity business (72.02% held; the 26% open offer closed in April 2026)",
+     "evidence": "ADC India Communications detailed public statement on the Amphenol open offer, 15 January 2026; BSE SAST disclosure, 23 April 2026; company website, accessed 29 December 2026."
+    },
+    {
+     "name": "Smartlink Holdings",
+     "ticker": "NSE: SMARTLINK / BSE: 532419",
+     "exposure": "direct",
+     "metrics": "Digisol and Telesmart make RJ45 connectors, keystones, patch panels, fibre connectors and FTTH splitters at its Goa plants; the structured-cabling range is set out in the FY2025-26 annual report",
+     "evidence": "Smartlink Holdings Annual Report 2025-26 (structured cabling, RJ45 and fibre connectors); Digisol passive-networking catalogue, accessed 29 December 2026."
+    }
+   ]
   },
   {
    "id": "ems",
@@ -584,7 +660,7 @@
    "level": 1,
    "priority": "med",
    "bottleneck": true,
-   "fn": "MTCTE certification under TEC Essential Requirements, ITSAR security testing, EMC, safety and field metrology — the legal gate to sell any notified product in India.",
+   "fn": "MTCTE certification under TEC Essential Requirements, ITSAR security testing, EMC, safety and field metrology — the legal gate to sell any notified product in India. Coverage (29 December 2026): no listed player in this universe — conformance and type testing is done by the government's Telecom Engineering Centre and by the Indian units of TUV, UL and Intertek, none of them listed here.",
    "importDep": "Partial: TEC-designated labs in India, instruments (VNA, BERT, spectrum analysers) imported",
    "concentration": "TEC-designated CABs plus private labs; instruments from Keysight, Anritsu, Spirent, Rohde & Schwarz",
    "companies": []
@@ -894,6 +970,58 @@
      "epc": "-",
      "test": "-"
     }
+   },
+   {
+    "name": "izmo Ltd (izmo Microsystems)",
+    "cells": {
+     "ofc": "-",
+     "opticmod": "I",
+     "routing": "-",
+     "access": "-",
+     "cabling": "-",
+     "ems": "-",
+     "epc": "-",
+     "test": "-"
+    }
+   },
+   {
+    "name": "MRO-TEK Networks",
+    "cells": {
+     "ofc": "-",
+     "opticmod": "-",
+     "routing": "D",
+     "access": "-",
+     "cabling": "-",
+     "ems": "-",
+     "epc": "-",
+     "test": "-"
+    }
+   },
+   {
+    "name": "ADC India Communications",
+    "cells": {
+     "ofc": "-",
+     "opticmod": "-",
+     "routing": "-",
+     "access": "-",
+     "cabling": "D",
+     "ems": "-",
+     "epc": "-",
+     "test": "-"
+    }
+   },
+   {
+    "name": "Smartlink Holdings",
+    "cells": {
+     "ofc": "-",
+     "opticmod": "-",
+     "routing": "-",
+     "access": "-",
+     "cabling": "D",
+     "ems": "-",
+     "epc": "-",
+     "test": "-"
+    }
    }
   ]
  },
@@ -1123,6 +1251,13 @@
   {
    "slug": "pcb-ccl-india",
    "label": "PCB & Copper-Clad Laminate — India (board and laminate supply to networking gear)"
+  }
+ ],
+ "updated": "2026-12-29",
+ "changes": [
+  {
+   "date": "2026-12-29",
+   "note": "Coverage pass: worked 8 of the 13 unmapped nodes. 6 mapped — photonics to izmo Ltd (NSE: IZMO / BSE: 532341; silicon-photonics packaging and a 2027 optical-transceiver launch), dcswitch to MRO-TEK Networks (NSE: MROTEK / BSE: 532376; Allium 25G/100G/400G data-centre switches) and Netweb Technologies (NSE: NETWEB), connectors to ADC India Communications (BSE: 523411; now an Amphenol subsidiary) and Smartlink Holdings (NSE: SMARTLINK; Digisol RJ45 and fibre connectors), ont to HFCL and Tejas Networks, wifi to HFCL, copper to Polycab India and Finolex Cables. 2 recorded as having no listed player in this universe — switchsilicon (Broadcom, Marvell and Cisco Silicon One ASICs; no Indian fabless switch-ASIC vendor) and test (Telecom Engineering Centre and the Indian units of TUV, UL and Intertek). Added 4 matrix rows (izmo, MRO-TEK Networks, ADC India Communications, Smartlink Holdings). Sources: izmo NSE/BSE filings 16 March 2026, 15 September 2026 and 7 October 2026; ETDatacenters 5 December 2026; BSE order disclosure 14 November 2026; Netweb Annual Report 2023-24; ADC India public statement 15 January 2026 and BSE SAST disclosure 23 April 2026; Smartlink Holdings Annual Report 2025-26; HFCL io catalogue; Tejas investor presentation 18 November 2025; Polycab and Finolex Cables product pages and FY2025-26 annual report. Scores, scoreBasis, valueCapture, metrics and digest untouched. gear, sheetmetal, smps, skills and eol left for the next pass."
   }
  ]
 }

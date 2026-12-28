@@ -333,7 +333,15 @@
       "fn": "Rolling-element linear guides or hardened-and-ground box ways carry the table and saddle; they set straightness, load capacity and the machine's ability to hold tolerance hot.",
       "importDep": "Imported — THK, Hiwin, PMI, Bosch Rexroth dominate; domestic makers are traders and small fabricators",
       "concentration": "Effectively three global suppliers of rolling guides; Macpower's management puts their combined share at 99% of the world market",
-      "companies": []
+      "companies": [
+        {
+          "name": "Schaeffler India",
+          "ticker": "NSE/BSE: SCHAEFFLER",
+          "exposure": "supplier",
+          "metrics": "INA monorail guidance systems sold in India through the listed entity — linear recirculating ball and roller guideways and carriages, with a Quick Center in India for custom linear guides; the high-precision product is engineered by the parent and the domestic base below it is traders and small fabricators",
+          "evidence": "Schaeffler India linear guidance technology and machine-tool pages, accessed 29 December 2026; the node's own import note (THK, Hiwin, PMI, Bosch Rexroth lead the Indian market) still stands."
+        }
+      ]
     },
     {
       "id": "servomotor",
@@ -374,7 +382,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Glass scales and rotary encoders close the position loop; resolution and thermal stability cap achievable accuracy regardless of screw quality.",
+      "fn": "Glass scales and rotary encoders close the position loop; resolution and thermal stability cap achievable accuracy regardless of screw quality. Coverage (29 December 2026): no listed player in this universe — the Indian encoder makers Electronica Mechatronic Systems (EMS), Encoders India, Jayashree Encoders and Orbital Mekatronik are private; high-end linear scales and absolute encoders are imported from Heidenhain, Renishaw, Fagor and Givi Misure.",
       "importDep": "Imported — Heidenhain, Renishaw, Fanuc and Mitsubishi supply essentially all of it",
       "concentration": "Two-supplier concentration at the high end (Heidenhain, Renishaw)",
       "companies": []
@@ -396,10 +404,18 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Bearing pack, shaft, housing and drive integrated to sub-micron runout; motorised spindles add the built-in motor and cooling that high-speed machining needs.",
+      "fn": "Bearing pack, shaft, housing and drive integrated to sub-micron runout; motorised spindles add the built-in motor and cooling that high-speed machining needs. Coverage (29 December 2026): the merchant spindle makers — Setco Spindles India (Pune), Assospin and Capital Spindles — are private, so no listed player in this universe sells spindles as a product; the listed exposure is in-house spindle capability at Jyoti CNC.",
       "importDep": "Imported at the high-speed end (GMN, Step-Tec, IBAG); domestic capability is small and private",
       "concentration": "European specialists at the top; a thin private Indian layer below",
-      "companies": []
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "indirect",
+          "metrics": "Manufactures spindles, tool changers, pallet changers and rotary tables in-house for its own CNC machines",
+          "evidence": "Jyoti CNC Automation annual report (in-house spindle, tool changer and rotary table manufacture)."
+        }
+      ]
     },
     {
       "id": "bearings",
@@ -469,7 +485,15 @@
       "fn": "The CNC, drives, panel and wiring are the machine's brain and nervous system — and the single most concentrated import in the BOM.",
       "importDep": "Very high — CNC controllers and matched drives are imported",
       "concentration": "Fanuc, Siemens and Mitsubishi dominate globally; Fanuc alone is the reference controller for most Indian builders",
-      "companies": []
+      "companies": [
+        {
+          "name": "Siemens Ltd (India)",
+          "ticker": "NSE/BSE: SIEMENS",
+          "exposure": "supplier",
+          "metrics": "Sinumerik CNC systems, drives and control electronics for machine tools through the listed Indian entity; the controller itself is engineered by the parent",
+          "evidence": "Siemens India machine-tool and Sinumerik pages, accessed 29 December 2026; the cnc node carries the same company."
+        }
+      ]
     },
     {
       "id": "cnc",
@@ -552,10 +576,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The second half of the industry: mechanical and hydraulic presses, press brakes, shears and punching machines. Presses are the single largest imported machine category.",
+      "fn": "The second half of the industry: mechanical and hydraulic presses, press brakes, shears and punching machines. Presses are the single largest imported machine category. Coverage (29 December 2026): the listed Indian press builder is ISGEC Heavy Engineering (NSE: ISGEC) — mechanical, hydraulic and servo presses to 15,000T and press brakes; the rest of the domestic press base is unlisted.",
       "importDep": "Very high — presses were 16% of FY26 machine tool imports (₹3,400 cr class)",
       "concentration": "Imports from China, Japan and Germany; domestic press building is thin and largely unlisted",
-      "companies": []
+      "companies": [
+        {
+          "name": "ISGEC Heavy Engineering",
+          "ticker": "NSE: ISGEC / BSE: 533033",
+          "exposure": "direct",
+          "metrics": "Sheet-metal forming presses, CNC hydraulic press brakes (50T-800T) and tandem press lines — the listed pure exposure to press building in India",
+          "evidence": "ISGEC press product pages and Annual Report 2025-26."
+        }
+      ]
     },
     {
       "id": "press",
@@ -566,7 +598,15 @@
       "fn": "Frames, rams, clutches, flywheels, hydraulic power units and die cushions; tonnage, stiffness and repeatability set part quality and die life.",
       "importDep": "Imported at the high end; some domestic capability in small and medium presses",
       "concentration": "Fragmented and import-led; no listed Indian press pure-play",
-      "companies": []
+      "companies": [
+        {
+          "name": "ISGEC Heavy Engineering",
+          "ticker": "NSE: ISGEC / BSE: 533033",
+          "exposure": "direct",
+          "metrics": "Mechanical, hydraulic and servo presses from 63T to 15,000T, press brakes and press lines — 6,000+ presses and 100+ press lines shipped to 26 countries",
+          "evidence": "ISGEC press product pages and Annual Report 2025-26 (presses and press brakes)."
+        }
+      ]
     },
     {
       "id": "dies",
@@ -604,7 +644,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": true,
-      "fn": "CMMs, ballbars, laser interferometers, autocollimators and roundness testers prove a machine's geometry. Without them a builder cannot certify accuracy or defend it to an aerospace or defence customer.",
+      "fn": "CMMs, ballbars, laser interferometers, autocollimators and roundness testers prove a machine's geometry. Without them a builder cannot certify accuracy or defend it to an aerospace or defence customer. Coverage (29 December 2026): no listed player in this universe — CMMs, ballbars and laser interferometers come from Hexagon, Zeiss, Renishaw and Taylor Hobson, and the Indian metrology firms are unlisted.",
       "importDep": "Instruments imported (Zeiss, Hexagon, Renishaw); calibration and certification capacity domestic but thin",
       "concentration": "Two-supplier concentration in CMMs; domestic certification capacity concentrated in CMTI and IMTT",
       "companies": []
@@ -648,7 +688,22 @@
       "fn": "Hand-scraping, geometric alignment, spindle fitting, laser calibration and try-outs on the customer's part. This is where a kit of imported aggregates becomes an accurate machine — and where the skill bottleneck bites.",
       "importDep": "Domestic — labour and application engineering are local",
       "concentration": "Skill-constrained rather than capital-constrained",
-      "companies": []
+      "companies": [
+        {
+          "name": "Jyoti CNC Automation",
+          "ticker": "NSE/BSE: JYOTICNC",
+          "exposure": "direct",
+          "metrics": "Machine assembly, commissioning and application engineering for its own CNC machines, with in-house component manufacture",
+          "evidence": "Jyoti CNC Automation annual report and investor disclosures, accessed 29 December 2026."
+        },
+        {
+          "name": "Macpower CNC Machines",
+          "ticker": "NSE: MACPOWER",
+          "exposure": "direct",
+          "metrics": "CNC machine builder that assembles, commissions and supports its own machines",
+          "evidence": "Macpower CNC Machines company disclosures, accessed 29 December 2026."
+        }
+      ]
     },
     {
       "id": "aftermarket",
@@ -1181,6 +1236,54 @@
           "abrasives": "-",
           "hydraulics": "-"
         }
+      },
+      {
+        "name": "ISGEC Heavy Engineering",
+        "cells": {
+          "mt": "D",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "name": "Schaeffler India",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "S",
+          "bearings": "-",
+          "spindleunit": "-",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
+      },
+      {
+        "name": "Jyoti CNC Automation",
+        "cells": {
+          "mt": "-",
+          "cnc": "-",
+          "servomotor": "-",
+          "ballscrew": "-",
+          "guideways": "-",
+          "bearings": "-",
+          "spindleunit": "I",
+          "castings": "-",
+          "cuttingtools": "-",
+          "abrasives": "-",
+          "hydraulics": "-"
+        }
       }
     ]
   },
@@ -1480,11 +1583,15 @@
       "label": "Robotics — INDIA"
     }
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-29",
   "changes": [
     {
       "date": "2026-12-18",
       "note": "Added the symmetric related link to the new robotics-india entry: robots are a demand source for this chain and share named suppliers with it. No analytical figure, score or node in this entry was changed."
+    },
+    {
+      "date": "2026-12-29",
+      "note": "Coverage pass: worked 8 of the 16 unmapped nodes. 6 mapped — guideways to Schaeffler India (NSE/BSE: SCHAEFFLER; INA monorail linear guideways), spindleunit to Jyoti CNC Automation (NSE/BSE: JYOTICNC; in-house spindles), press and forming to ISGEC Heavy Engineering (NSE: ISGEC / BSE: 533033; mechanical, hydraulic and servo presses to 15,000T), control to Siemens Ltd (NSE/BSE: SIEMENS; Sinumerik CNC systems), and assembly to Jyoti CNC and Macpower CNC (NSE: MACPOWER). 2 recorded as having no listed player in this universe — encoder (EMS, Encoders India, Jayashree Encoders and Orbital Mekatronik are private; high-end scales imported from Heidenhain, Renishaw, Fagor, Givi Misure) and metrology (Hexagon, Zeiss, Renishaw, Taylor Hobson). Also recorded that merchant spindle supply is unlisted (Setco Spindles India, Assospin, Capital Spindles). Updated 3 matrix rows (ISGEC added; Schaeffler guideways S; Jyoti CNC spindleunit I). Sources: Schaeffler India linear guidance pages; Jyoti CNC annual report; ISGEC press pages and Annual Report 2025-26; Siemens India machine-tool pages; Macpower CNC disclosures; company pages accessed 29 December 2026. Scores, scoreBasis, valueCapture, metrics and digest untouched. structure, fabrication, coolant, dies, consumables and testing left for the next pass."
     }
   ]
 }
