@@ -231,7 +231,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Sputtered NiCr or TaN films on silicon or ceramic, photolithographically patterned and etched: 0.01-0.1% tolerance and 5-25 ppm/°C for instrumentation, medical, aerospace and precision current sensing. Bulk metal foil serves the highest-stability end.",
+      "fn": "Sputtered NiCr or TaN films on silicon or ceramic, photolithographically patterned and etched: 0.01-0.1% tolerance and 5-25 ppm/°C for instrumentation, medical, aerospace and precision current sensing. Bulk metal foil serves the highest-stability end. No listed player in this universe — the node is 100% imported and every supplier is foreign-listed or private: Vishay Precision Group (NYSE: VPG), Susumu, KOA and Panasonic (Tokyo-listed), TE Connectivity (NYSE: TEL) and Isabellenhuette (private).",
       "importDep": "100% imported — India has no thin-film deposition, patterning and trim capability at this node",
       "concentration": "Vishay Precision Group (foil), Susumu, KOA, Panasonic, TE Connectivity, Isabellenhütte — highly concentrated",
       "companies": []
@@ -261,7 +261,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Cement and vitreous-enamel wirewound power resistors, metal-oxide and carbon film, high-voltage thick film on ceramic for capacitor discharge, and fusible and surge types — mostly leaded and axial formats.",
+      "fn": "Cement and vitreous-enamel wirewound power resistors, metal-oxide and carbon film, high-voltage thick film on ceramic for capacitor discharge, and fusible and surge types — mostly leaded and axial formats. No listed player in this universe — Vishay's Pune leaded-resistor plant belongs to Vishay Intertechnology (NYSE: VSH), and the Indian wirewound and high-voltage makers (Cermet Resistronics, Watts) are unlisted.",
       "importDep": "Partly domestic: Vishay's Pune plant is its largest leaded fixed-film resistor factory worldwide; Cermet and Watts supply high-voltage, wirewound and film types",
       "concentration": "Fragmented; Indian producers are small and unlisted",
       "companies": []
@@ -294,7 +294,15 @@
       "fn": "Substrate and paste supply, screen printing and firing, laser trimming, dicing, termination plating, EBW welding, taping and reeling, and the metrology and qualification that gate shipment.",
       "importDep": "Capital equipment almost entirely imported; both key consumables imported",
       "concentration": "Equipment concentrated in Japan, Germany and China",
-      "companies": []
+      "companies": [
+        {
+          "name": "Shivalik Bimetal Controls Ltd",
+          "ticker": "NSE: SBCL · BSE: 513097",
+          "exposure": "indirect",
+          "metrics": "Builds its own electron-beam welding lines in-house and runs in-house stamping, tooling and reliability testing — the one listed Indian operator of a step in this layer; it sells no equipment or paste.",
+          "evidence": "Shivalik Bimetal Controls FY2025-26 annual report ('welding equipment built and maintained in house') and NSE/BSE investor presentation, 6 Feb 2026."
+        }
+      ]
     },
     {
       "id": "subs",
@@ -361,7 +369,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The resistive phase in essentially every thick-film chip resistor and network made worldwide. Mined almost exclusively as a by-product of South African platinum-group metal operations, then milled to sub-micron RuO2.",
+      "fn": "The resistive phase in essentially every thick-film chip resistor and network made worldwide. Mined almost exclusively as a by-product of South African platinum-group metal operations, then milled to sub-micron RuO2. No listed player in this universe — India has no ruthenium source; the metal comes from South African PGM producers (Anglo American Platinum, Sibanye-Stillwater, Impala — all Johannesburg-listed) and the powder and paste from Sumitomo Metal Mining and Tanaka (Tokyo-listed) and Heraeus (private).",
       "importDep": "No Indian source whatsoever — 100% imported",
       "concentration": "South African PGM producers (Anglo American Platinum, Sibanye-Stillwater, Impala) supply the metal; Sumitomo Metal Mining, Tanaka, Heraeus and DuPont convert it to powder and paste",
       "companies": []
@@ -394,7 +402,15 @@
       "fn": "Silver and palladium powders and flakes for conductor, termination and inner-electrode pastes — the conductive phase that carries current into and out of the resistive layer.",
       "importDep": "India produces silver as a zinc by-product but imports most electronics-grade silver powder",
       "concentration": "Hindustan Zinc is India's largest producer, as a by-product; paste-grade powders come from Japan, Germany and the US",
-      "companies": []
+      "companies": [
+        {
+          "name": "Hindustan Zinc Ltd",
+          "ticker": "NSE: HINDZINC · BSE: 500188",
+          "exposure": "supplier",
+          "metrics": "India's only primary silver producer and among the top 10 globally: 627 t of silver in FY2026 (687 t in FY2025), about 45% of HZL's profitability. Silver is a zinc-lead by-product, not an electronics-grade powder.",
+          "evidence": "Hindustan Zinc Integrated Annual Report FY2025-26 (Silver: 627 MT FY2026, ~45% of profitability; almost 100% sold domestically) and Q4/FY2026 production release, 2 Apr 2026."
+        }
+      ]
     },
     {
       "id": "term",
@@ -428,7 +444,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Screen printers, belt and box furnaces firing at about 850 °C, laser trimmers with in-line measurement, dicing and scribing lasers, plating lines, electron-beam welders, sputtering systems for thin film, photolithography and wet benches, taping and reel machines, AOI.",
+      "fn": "Screen printers, belt and box furnaces firing at about 850 °C, laser trimmers with in-line measurement, dicing and scribing lasers, plating lines, electron-beam welders, sputtering systems for thin film, photolithography and wet benches, taping and reel machines, AOI. No listed player in this universe — the equipment is imported and the Indian presence is distribution and service only (Sumitron, Essemtronics — both unlisted).",
       "importDep": "Almost wholly imported; no Indian maker of resistor process equipment was identified",
       "concentration": "Printers and mounters from ASM, Besi, Hanwha and Yamaha; furnaces from Despatch and Japanese and German lines; laser trim from ESI and Electro Scientific. GAP: plant-level vendor mapping in India is not verifiable from public sources — routes tried were equipment-OEM press releases, ECMS capital-goods approvals and plant-commissioning coverage.",
       "companies": []
@@ -439,7 +455,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Resistance and TCR measurement, load-life and moisture-resistance testing, thermal shock, surge and pulse, solderability, the AEC-Q200 qualification suite, X-ray and AOI. Meter shunts additionally need discom approval and reference-meter calibration.",
+      "fn": "Resistance and TCR measurement, load-life and moisture-resistance testing, thermal shock, surge and pulse, solderability, the AEC-Q200 qualification suite, X-ray and AOI. Meter shunts additionally need discom approval and reference-meter calibration. No listed player in this universe — the instruments are imported (Keysight, NYSE: KEYS; Fluke and Keithley, Fortive, NYSE: FTV) and the BIS-recognised test labs are unlisted Indian entities or Indian arms of foreign-listed groups.",
       "importDep": "Test equipment imported; Indian accredited lab capacity is limited",
       "concentration": "Keysight, Fluke, Keithley, Espec and Thermotron for instruments; BIS-recognised Indian labs for CRS testing",
       "companies": []
@@ -524,10 +540,18 @@
       "level": 1,
       "priority": "low",
       "bottleneck": false,
-      "fn": "Franchised distribution and design-in support, board-level repair and spares, meter refurbishment, and end-of-life recovery — resistors are not repaired, but scrapped boards and meters carry recoverable silver, palladium and ruthenium.",
+      "fn": "Franchised distribution and design-in support, board-level repair and spares, meter refurbishment, and end-of-life recovery — resistors are not repaired, but scrapped boards and meters carry recoverable silver, palladium and ruthenium. Distribution and board-level repair have no listed player in this universe — franchised distribution is fragmented and unlisted — while end-of-life recovery has one listed player (Eco Recycling, above).",
       "importDep": "Not applicable",
       "concentration": "Fragmented distribution; the informal e-waste sector dominates recovery",
-      "companies": []
+      "companies": [
+        {
+          "name": "Eco Recycling Ltd",
+          "ticker": "BSE: ECORECO",
+          "exposure": "direct",
+          "metrics": "India's listed e-waste recycler: 25,200 MTPA e-waste capacity and a precious-metal recovery facility extracting gold, silver and palladium from PCBs. Resistor-specific recovery is not disclosed [INFERENCE].",
+          "evidence": "Eco Recycling Annual Report 2025-26; Q4 FY2026 investor presentation; MPCB consent for 6,000 MTPA e-waste recycling with precious metal recovery (Jan 2025)."
+        }
+      ]
     }
   ],
   "matrix": {
@@ -984,6 +1008,13 @@
     {
       "slug": "capacitor-india",
       "label": "Capacitors — India (sister passive; shares buyers and the same import deficit)"
+    }
+  ],
+  "updated": "2026-12-30",
+  "changes": [
+    {
+      "date": "2026-12-30",
+      "note": "Coverage pass, 30 Dec 2026: 8 previously empty nodes worked. 3 mapped to a listed company — silver to Hindustan Zinc (NSE: HINDZINC; 627 t silver FY2026), mfg to Shivalik Bimetal Controls (NSE: SBCL; in-house EBW lines) and aft to Eco Recycling (BSE: ECORECO; PCB precious-metal recovery). 5 recorded as having no listed player in this universe — thinfilm (Vishay Precision Group, Susumu, KOA, Panasonic, TE, Isabellenhuette), rut (South African PGM producers; Sumitomo, Tanaka, Heraeus), equip (imported; Sumitron and Essemtronics are unlisted), wire (Vishay Intertechnology's Pune plant) and testqc (Keysight, Fortive). Sources: Hindustan Zinc Integrated Annual Report FY2025-26 and 2 Apr 2026 production release, Shivalik Bimetal Controls FY2025-26 annual report and 6 Feb 2026 NSE/BSE presentation, Eco Recycling Annual Report 2025-26 and Q4 FY2026 investor presentation."
     }
   ]
 }

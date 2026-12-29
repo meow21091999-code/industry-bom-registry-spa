@@ -4,11 +4,15 @@
   "sector": "Nuclear power",
   "scope": "INDIA",
   "analysis_date": "2026-12-02",
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "changes": [
     {
       "date": "2026-12-23",
       "note": "Valuation scored 2 (was null). Basis: the six mapped suppliers on 22 Dec 2026 — Walchandnagar 117.5x, MTAR 118.8-168.2x, MIDHANI 47.7-52.2x, BHEL 92.4x, L&T 33.0x (57th percentile of its own range), Kirloskar Brothers 34.3x. BHAVINI itself is unlisted and has no operating revenue, so the read is on the supplier set. Sources: BSE Industrials list, ETMoney, livemint, Upstox, valueinvesting.io, GuruFocus, 18-22 Dec 2026."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Coverage pass, 30 Dec 2026: 8 previously empty nodes worked. 3 mapped to a listed company — clad and forg to Mishra Dhatu Nigam (NSE: MIDHANI; D9 clad/wrapper feedstock and modified 9Cr-1Mo PFBR heavy forgings) and ar to Linde India (NSE: LINDEINDIA; nitrogen and argon, no PFBR supply disclosed). 5 recorded as having no listed player in this universe — fsa and mox (NFC and AFFF, both DAE), b4c and na (Heavy Water Board; Bhukhanvala private for B4C), rp (Godrej & Boyce, unlisted). Sources: IGCAR Newsletter Vol 58 (Oct 2003), Energy Procedia 2011 MIDHANI paper, MIDHANI Atma Nirbhar booklet 2020, Linde India FY2025-26 annual report, BHAVINI PFBR presentation CFBR-3456-R1, Godrej Enterprises press release 13 Apr 2026, HWB boron page (updated 25 Feb 2026), NFC nuclear-fuel page, nfc.gov.in."
     }
   ],
   "universe": "NSE / BSE",
@@ -367,7 +371,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "217 helium-bonded MOX pins in a hexagonal D9 wrapper, 4.5 m long, 1,541 components of more than 35 types; assembled by robotic welding at NFC's Kalpakkam fuel assembly shop.",
+      "fn": "217 helium-bonded MOX pins in a hexagonal D9 wrapper, 4.5 m long, 1,541 components of more than 35 types; assembled by robotic welding at NFC's Kalpakkam fuel assembly shop. No listed player in this universe — the Nuclear Fuel Complex (Department of Atomic Energy) fabricates every PFBR fuel subassembly, and no listed Indian company makes fuel pins or subassemblies; the 2.5 lakh precision pin components are outsourced to unlisted vendors under NFC quality surveillance (NFC, 'Nuclear Fuel', nfc.gov.in).",
       "importDep": "None - fabricated in India",
       "concentration": "Single source: NFC Hyderabad and Kalpakkam",
       "companies": []
@@ -378,7 +382,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Annular (U,Pu)O2 pellets at 21% and 28% PuO2, 5.55 mm outside diameter, 94% theoretical density, made in alpha-tight glove boxes; 5.7 million pellets for the first core.",
+      "fn": "Annular (U,Pu)O2 pellets at 21% and 28% PuO2, 5.55 mm outside diameter, 94% theoretical density, made in alpha-tight glove boxes; 5.7 million pellets for the first core. No listed player in this universe — MOX pellet fabrication sits wholly with AFFF, BARC Tarapur (state); no private or listed Indian company is qualified for plutonium-bearing pellet fabrication.",
       "importDep": "None - fabricated in India",
       "concentration": "Single source: AFFF, BARC Tarapur",
       "companies": []
@@ -392,7 +396,15 @@
       "fn": "6.6 mm D9 austenitic stainless clad at 0.45 mm wall, and seamless hexagonal wrappers; D9 is a titanium-modified 316 grade developed for Indian fast reactors.",
       "importDep": "None - melted and drawn in India",
       "concentration": "Single source: NFC",
-      "companies": []
+      "companies": [
+        {
+          "name": "Mishra Dhatu Nigam Ltd",
+          "ticker": "NSE: MIDHANI / BSE: 540750",
+          "exposure": "supplier",
+          "metrics": "Melts the D9 (MDN316Ti) clad and wrapper material that NFC draws into the tubes; nuclear is a small slice of MIDHANI revenue [INFERENCE].",
+          "evidence": "IGCAR Newsletter Vol 58, Oct 2003: PFBR clad and hexagonal tubes fabricated at NFC 'with the raw material procured from MIDHANI'; Energy Procedia 2011 (MIDHANI, Materials Development for Indian Nuclear Power Programme): D9 for clad and wrapper tubes, VIM+VAR melted."
+        }
+      ]
     },
     {
       "id": "blanket",
@@ -411,7 +423,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Natural B4C pellets for the 542 shielding subassemblies and enriched boron for the control and safety rods; the absorber is what makes the reactor controllable.",
+      "fn": "Natural B4C pellets for the 542 shielding subassemblies and enriched boron for the control and safety rods; the absorber is what makes the reactor controllable. No listed player in this universe — enriched boron and B4C pellets come from the Heavy Water Board (state, Talcher and Manuguru); the private nuclear-grade B4C maker is Bhukhanvala Industries (Navsari, unlisted, BARC technology transfer).",
       "importDep": "Low - HWB produces enriched boron and B4C pellets; some boron-10 enrichment capacity was historically imported",
       "concentration": "Heavy Water Board, Baroda",
       "companies": []
@@ -517,7 +529,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "About 1,150 t in the main vessel plus the secondary inventory; high-purity sodium with oxygen and hydrogen limits measured in parts per million.",
+      "fn": "About 1,150 t in the main vessel plus the secondary inventory; high-purity sodium with oxygen and hydrogen limits measured in parts per million. No listed player in this universe — HWB Baroda (state) is the sole domestic producer; no listed Indian company produces nuclear-grade sodium.",
       "importDep": "Was imported until HWB Baroda commissioned domestic production; the 600 t/yr facility is now the domestic source",
       "concentration": "Heavy Water Board, Baroda (state); no listed domestic producer",
       "companies": []
@@ -705,7 +717,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Up to 8 m in diameter and about 120 t combined, rotating 360 degrees and aligning to insert fuel into any subassembly position, with special bearing systems and friction-control surface treatment.",
+      "fn": "Up to 8 m in diameter and about 120 t combined, rotating 360 degrees and aligning to insert fuel into any subassembly position, with special bearing systems and friction-control surface treatment. No listed player in this universe — the large and small rotating plugs were manufactured by Godrej & Boyce (Godrej Enterprises Group), which is unlisted; the listed Godrej companies (Godrej Industries, Godrej Consumer Products, Godrej Properties) are a different business.",
       "importDep": "None - fabricated in India",
       "concentration": "Single source: Godrej and Boyce, Mumbai (unlisted)",
       "companies": []
@@ -883,7 +895,15 @@
       "fn": "Large forged and rolled rings, tubesheets, cones and dished ends with full traceability and nuclear QA - the classic import gap in Indian nuclear manufacturing.",
       "importDep": "Partly - PFBR forgings were largely Indian, but capacity is thin and turbine rotors remain imported",
       "concentration": "Two to three shops: L&T Heavy Engineering, Walchandnagar, MIDHANI",
-      "companies": []
+      "companies": [
+        {
+          "name": "Mishra Dhatu Nigam Ltd",
+          "ticker": "NSE: MIDHANI / BSE: 540750",
+          "exposure": "direct",
+          "metrics": "Made the heavy modified 9Cr-1Mo forgings for PFBR steam generators — the listed Indian heavy-forging source for nuclear-grade modified 9Cr-1Mo.",
+          "evidence": "Energy Procedia 2011 (MIDHANI): 'MIDHANI has manufactured a number of heavy forgings of modified 9Cr-1Mo steel for PFBR applications'; MIDHANI Atma Nirbhar Bharat booklet 2020."
+        }
+      ]
     },
     {
       "id": "ar",
@@ -894,7 +914,15 @@
       "fn": "Argon blankets the sodium to exclude air and moisture and is used for loop purging; nitrogen preheats loops to 150 C before sodium filling. Entrapped argon caused the loop-2 electromagnetic pump failure.",
       "importDep": "Low - industrial gases are produced in India, but no PFBR supply is disclosed",
       "concentration": "Linde India and INOX Air Products domestically; no verified programme supplier",
-      "companies": []
+      "companies": [
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE: LINDEINDIA / BSE: 523457",
+          "exposure": "supplier",
+          "metrics": "India's largest industrial gas producer — oxygen, nitrogen and argon from air separation units, FY2025-26 revenue Rs 2,530.6 crore. No PFBR cover-gas supply is disclosed [INFERENCE].",
+          "evidence": "Linde India FY2025-26 annual report (Gases: oxygen, nitrogen, argon; liquid nitrogen growth from electronics and semiconductor packaging; Project Engineering nitrogen plants for IOCL, BPCL and Petronet LNG)."
+        }
+      ]
     },
     {
       "id": "mfg",

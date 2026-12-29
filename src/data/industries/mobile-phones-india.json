@@ -329,10 +329,18 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Holds the working memory and the storage. Now the single largest cost swing in a phone and the component with zero Indian localisation.",
+      "fn": "Holds the working memory and the storage. Now the single largest cost swing in a phone and the component with zero Indian localisation. No listed player in this universe makes the dies — mobile DRAM and NAND come from Samsung, SK Hynix and Micron, and Micron's Sanand assembly-and-test plant belongs to US-listed Micron Technology; the only listed Indian adjacency is module assembly (Sahasra, above).",
       "importDep": "Total — 0% localised per ICEA data. Samsung, SK Hynix and Micron supply the world; no Indian plant makes mobile DRAM or NAND.",
       "concentration": "A three-player global oligopoly (Samsung, SK Hynix, Micron) that has reallocated capacity to AI and high-bandwidth memory, which is precisely why mobile memory is short.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Sahasra Electronic Solutions Ltd",
+          "ticker": "NSE Emerge (SME): SAHASRA",
+          "exposure": "indirect",
+          "metrics": "Assembles DRAM modules, SSDs and microSD cards from imported dies — Memory Solutions Rs 26.3 crore in FY2026, 18.9% of consolidated revenue, up 110% y/y. It does not make mobile DRAM or NAND dies.",
+          "evidence": "Sahasra Electronic Solutions FY2025-26 annual report and investor presentation (NSE Emerge filings, 2026); FY2026 revenue mix by vertical."
+        }
+      ]
     },
     {
       "id": "soc",
@@ -456,7 +464,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Pick-and-place, reflow, AOI, X-ray, dispensing, injection-moulding machines, CNC, anodising lines, RF shielded rooms, ATE and calibration rigs. Every line in an Indian phone factory is imported and no Indian company builds one.",
+      "fn": "Pick-and-place, reflow, AOI, X-ray, dispensing, injection-moulding machines, CNC, anodising lines, RF shielded rooms, ATE and calibration rigs. Every line in an Indian phone factory is imported and no Indian company builds one. No listed player in this universe builds this equipment — the Indian SMT equipment makers that do exist (Prosem Technology, Tejwani Industries' PlaceStation, Sumilax SMT) are private and sell entry-level machines; high-volume lines come from Fuji, Yamaha, Panasonic, Hanwha, ASM and Koh Young.",
       "importDep": "Total — SMT and test equipment comes from Japan, Korea, China, Taiwan, Germany and the US. ECMS now covers capital goods for electronics manufacturing, but no domestic SMT equipment maker exists.",
       "concentration": "Fragmented globally but closed to India: Fuji, Yamaha, Panasonic, Hanwha, ASM and Kulicke & Soffa in placement; Koh Young and Omron in inspection.",
       "companies": []
@@ -467,10 +475,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Solder paste, flux, underfill, thermal interface material, structural and die-cut adhesives, cleaning solvents, and nitrogen for reflow and inert storage. Consumed, never shipped, and entirely imported.",
+      "fn": "Solder paste, flux, underfill, thermal interface material, structural and die-cut adhesives, cleaning solvents, and nitrogen for reflow and inert storage. Consumed, never shipped, and entirely imported. No listed player in this universe makes the solder paste, flux or TIM — the Indian formulators are unlisted (PAI-AIM Solder, 51% AIM Solder, Vadodara, clientele including Dixon per CRISIL July 2025; Ansol Premier Industries; Hiflo Solders; NP Solders) and the premium grades are imported (Senju, Indium, MacDermid Alpha, Henkel).",
       "importDep": "Total — specialty solder, flux and TIM are dominated by Japanese, American and Korean formulators.",
       "concentration": "Oligopoly in solder paste and TIM (Senju, Indium Corporation, MacDermid Alpha, Henkel); nitrogen is supplied locally by industrial gas majors.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Linde India Ltd",
+          "ticker": "NSE/BSE: LINDEINDIA",
+          "exposure": "supplier",
+          "metrics": "India's largest industrial gas producer: oxygen, nitrogen and argon from air separation units, FY2025-26 revenue Rs 2,530.6 crore; liquid-nitrogen growth is coming from electronics. No phone-OEM contract is disclosed [INFERENCE].",
+          "evidence": "Linde India FY2025-26 annual report (Gases: oxygen, nitrogen, argon; electronics-driven liquid nitrogen demand; nitrogen projects for Tata OSAT and Tata Dholera)."
+        }
+      ]
     },
     {
       "id": "software",
@@ -489,7 +505,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "BIS compulsory registration for handsets, WPC equipment type approval for radio, SAR limits, battery safety, USB-IF and charging standards, and e-waste EPR obligations. Certification lead time is a real barrier to a new model or a new factory.",
+      "fn": "BIS compulsory registration for handsets, WPC equipment type approval for radio, SAR limits, battery safety, USB-IF and charging standards, and e-waste EPR obligations. Certification lead time is a real barrier to a new model or a new factory. No listed player in this universe — the gatekeepers are BIS, WPC/DoT and CPCB (regulators, not companies) and the accredited test labs are unlisted Indian entities or Indian arms of foreign-listed groups (SGS, Bureau Veritas, Intertek, TUV SUD).",
       "importDep": "Domestic regime, foreign test standards — most test methods are IEC and 3GPP derived.",
       "concentration": "Regulated by BIS, WPC/DoT and CPCB; test capacity is concentrated in a few accredited labs.",
       "companies": []
@@ -511,7 +527,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Display and battery replacement, board-level repair, refurbishment and trade-in, and the spare-parts supply chain. India's repair market is large, price-sensitive and largely informal, and the refurbished market is one reason new-unit demand is flat.",
+      "fn": "Display and battery replacement, board-level repair, refurbishment and trade-in, and the spare-parts supply chain. India's repair market is large, price-sensitive and largely informal, and the refurbished market is one reason new-unit demand is flat. No listed player in this universe — authorised service is brand-owned and the repair and refurbishment trade (Cashify and the informal sector) is unlisted; e-waste recovery is mapped separately on the eol node (Eco Recycling).",
       "importDep": "Partial — spare displays and batteries are imported; labour and service networks are domestic.",
       "concentration": "Fragmented and informal; authorised service networks are tied to brands.",
       "companies": []
@@ -541,7 +557,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Power with backup, water and effluent treatment, compressed air, clean and ESD-controlled assembly halls, warehousing, and air freight — the last being decisive for a business where a finished phone flies to the US.",
+      "fn": "Power with backup, water and effluent treatment, compressed air, clean and ESD-controlled assembly halls, warehousing, and air freight — the last being decisive for a business where a finished phone flies to the US. No listed player in this universe operates this node — power comes from the state discoms (UPPCL, TANGEDCO/TNPDCL), airports from AAI and the industrial parks from state agencies (UPSIDA, SIPCOT) and unlisted private parks such as Sri City; listed 3PLs offer general warehousing but no phone-specific facility is disclosed.",
       "importDep": "Domestic, but constrained: power reliability drives captive generation, and export competitiveness depends on airport and port throughput.",
       "concentration": "Concentrated in clusters: Noida and Greater Noida, Chennai–Sriperumbudur, Hosur, Bengaluru, Pune.",
       "companies": []
@@ -552,7 +568,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Line operators are trainable in weeks; the scarce people are SMT process engineers, RF and calibration engineers, module-bonding yield engineers and quality engineers who can hold an Apple or Samsung audit. PLI generated about 1.85 lakh jobs against a 2 lakh target, 8% short.",
+      "fn": "Line operators are trainable in weeks; the scarce people are SMT process engineers, RF and calibration engineers, module-bonding yield engineers and quality engineers who can hold an Apple or Samsung audit. PLI generated about 1.85 lakh jobs against a 2 lakh target, 8% short. No listed player in this universe operates this node — training is in-house at the EMS plants and through NSDC and the Electronics Sector Skills Council (both unlisted); the scarce SMT, RF and calibration engineers are hired, not bought from a listed supplier.",
       "importDep": "Domestic supply with imported senior expertise — Taiwanese and Chinese process engineers remain embedded in Indian plants.",
       "concentration": "Thin and concentrated around a few clusters; the constraint binds hardest when several new lines ramp in the same year.",
       "companies": []
@@ -563,7 +579,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The incentive architecture that decides which node gets built: PLI-LSEM (closed 31 March 2026), the Mobile Phone Manufacturing Scheme (₹62,500 crore, FY27–FY31), the Electronics Component Manufacturing Scheme (₹40,000 crore, 106 projects), SPECS for capital goods, and the customs tariff structure on inputs versus finished goods.",
+      "fn": "The incentive architecture that decides which node gets built: PLI-LSEM (closed 31 March 2026), the Mobile Phone Manufacturing Scheme (₹62,500 crore, FY27–FY31), the Electronics Component Manufacturing Scheme (₹40,000 crore, 106 projects), SPECS for capital goods, and the customs tariff structure on inputs versus finished goods. No listed player in this universe operates this node — the schemes are administered by MeitY and the Empowered Committee; the listed beneficiaries (Dixon, Amber, Kaynes, Syrma) are already mapped on the manufacturing nodes.",
       "importDep": "Not applicable — this is the domestic policy layer. Its exposure is to fiscal capacity and to scheme design changing mid-build.",
       "concentration": "Single decision-maker: MeitY, with the Empowered Committee approving individual projects.",
       "companies": []
@@ -841,6 +857,23 @@
           "equip": "-",
           "after": "D"
         }
+      },
+      {
+        "company": "Sahasra Electronic Solutions",
+        "cells": {
+          "fatp": "-",
+          "pcba": "-",
+          "display": "-",
+          "camera": "-",
+          "memory": "I",
+          "soc": "-",
+          "battery": "-",
+          "enclosure": "-",
+          "passives": "-",
+          "pcb": "-",
+          "equip": "-",
+          "after": "-"
+        }
       }
     ]
   },
@@ -1091,11 +1124,15 @@
       "basis": "Packs, chargers and cables are localised at 95%, so this pool is partly Indian — but the cell is not, and the cell is where the margin sits, which caps pricing power and ROIC at 2 on inference. Barriers are 2 for the same reason: pack assembly is a reachable rung, cell manufacturing is not. Bottleneck 3 because cell supply is a genuine constraint on the localised layer even though the node as a whole is not strategic. Pool growth 3: MPMS pays 0.20% of eligible sales each for batteries and USB cables, so the pool grows with policy rather than with price."
     }
   ],
-  "updated": "2026-12-23",
+  "updated": "2026-12-30",
   "changes": [
     {
       "date": "2026-12-23",
       "note": "Added a symmetric related link to the new ems-india entry (Electronics Manufacturing Services — INDIA, published 2026-12-23). No figure changed."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Coverage pass, 30 Dec 2026: 8 previously empty nodes worked. 2 mapped to a listed company — memory to Sahasra Electronic Solutions (NSE Emerge: SAHASRA; DRAM module, SSD and microSD assembly, Memory Solutions Rs 26.3 crore = 18.9% of FY2026 revenue) and consum to Linde India (NSE/BSE: LINDEINDIA; nitrogen for reflow and inerting); a Sahasra row was added to the company x node matrix with memory = I. 6 recorded as having no listed player in this universe — equip (private Indian SMT makers Prosem, Tejwani, Sumilax; imported lines), skills, capital, standards, infra and after. Sources: Sahasra FY2025-26 annual report and investor presentation (NSE Emerge), Linde India FY2025-26 annual report, CRISIL rating rationale on PAI-AIM Solder (23 Jul 2025), Prosem and PlaceStation company disclosures, NSE filings."
     }
   ]
 }
