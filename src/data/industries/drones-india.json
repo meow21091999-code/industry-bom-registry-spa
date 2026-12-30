@@ -252,10 +252,18 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The permanent magnet inside every brushless motor — 5-15 grams per small motor, scaling to tonnes across a fleet. It is the single highest-value localisation node and the deepest chokepoint in the chain.",
+      "fn": "The permanent magnet inside every brushless motor — 5-15 grams per small motor, scaling to tonnes across a fleet. It is the single highest-value localisation node and the deepest chokepoint in the chain. Midwest Energy (BSE: 526570) is the only listed Indian magnet maker, and its line is still ramping; the magnet supply for drone motors is otherwise Chinese, with IREL (unlisted CPSE) the only Indian oxide source.",
       "importDep": "Very high — China makes about 94% of world permanent magnets and supplies roughly 78% of India's magnet imports; none of the 208 Indian suppliers listed on the Bharat Drone Stack platform offers rare-earth magnets",
       "concentration": "Near-monopoly: Chinese integrated mine-to-magnet chains, with Japan and Vietnam as marginal alternatives",
-      "companies": []
+      "companies": [
+        {
+          "name": "Midwest Energy",
+          "ticker": "BSE: 526570",
+          "exposure": "supplier",
+          "metrics": "India's first commercial NdFeB magnet line — 500 t/yr at Bollaram inaugurated 14 December 2026, a 1,200 MTPA letter of intent and a plan for 5,500 t/yr by 2029; offtake validation so far is automotive and traction motors (Dana, Uno Minda, Mahle, Medha Traction), not drone motors — [INFERENCE] no drone-qualified supply yet.",
+          "evidence": "BSE filings 19 November 2026 and 10 December 2026; Indian Express, 29 December 2026 (first commercial sales February-March 2027, 20 validated OEMs)"
+        }
+      ]
     },
     {
       "id": "power-batteries",
@@ -282,7 +290,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The electrochemical core of the pack: high discharge-rate pouch and cylindrical cells where energy density, cycle life and safety all bind at once. Only four of 208 Indian suppliers on the Bharat Drone Stack platform list battery cells at all.",
+      "fn": "The electrochemical core of the pack: high discharge-rate pouch and cylindrical cells where energy density, cycle life and safety all bind at once. Only four of 208 Indian suppliers on the Bharat Drone Stack platform list battery cells at all. No listed player in this universe makes drone-grade cells: India's ACC-PLI cell capacity (Ola Electric, Reliance, Amara Raja, Exide) is EV-format, not the high-C-rate pouch and cylindrical cells drones use, and the cells are imported — China supplies about 91% of India's lithium-ion cell imports.",
       "importDep": "Very high — China about 91% of India's lithium-ion cell imports (UN Comtrade 2024); India's total lithium-ion accumulator imports were USD 3.0 billion in FY25",
       "concentration": "Chinese cell majors dominate; Indian ACC PLI capacity is aimed at EV cells, not drone-grade high-C-rate formats",
       "companies": []
@@ -319,7 +327,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Microcontrollers and SoCs, MEMS IMUs, GNSS receiver chips, barometers and magnetometers — the devices under the flight controller board. India assembles boards around them; it does not make the devices.",
+      "fn": "Microcontrollers and SoCs, MEMS IMUs, GNSS receiver chips, barometers and magnetometers — the devices under the flight controller board. India assembles boards around them; it does not make the devices. No listed player in this universe makes flight-controller silicon: microcontrollers, MEMS IMUs, GNSS receivers and magnetometers come from the global oligopoly — ST, TI, Bosch Sensortec, TDK InvenSense, u-blox and Qualcomm. Indian listed firms (ideaForge, Apollo Micro Systems, Data Patterns) design boards around these imported devices.",
       "importDep": "Very high — India's flight-controller IC imports were USD 15.1 billion in FY25 across all uses; no domestic drone-grade MEMS or GNSS chip source exists",
       "concentration": "Global oligopoly: ST, TI, Bosch Sensortec, TDK InvenSense, u-blox, Qualcomm; India's semiconductor mission is aimed at fabs and OSAT, not these specific parts",
       "companies": []
@@ -349,10 +357,25 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Detector arrays, cooled and uncooled infrared cores, lens assemblies, stabilised gimbals and image processing — the difference between a survey drone and an ISR asset.",
+      "fn": "Detector arrays, cooled and uncooled infrared cores, lens assemblies, stabilised gimbals and image processing — the difference between a survey drone and an ISR asset. Tonbo and Paras are the listed Indian presence on the optics and core-assembly side; the detector arrays underneath them are imported, with no listed Indian focal-plane-array fab.",
       "importDep": "High for civil and dual-use cores (China, Israel, US); partially domestic for defence EO/IR through Paras and BEL",
       "concentration": "Global oligopoly in infrared detectors (Teledyne FLIR, Lynred, Guide Sensmart); Indian capability is optics fabrication and system integration",
-      "companies": []
+      "companies": [
+        {
+          "name": "Tonbo Imaging India",
+          "ticker": "NSE/BSE: TONBO",
+          "exposure": "direct",
+          "metrics": "Designs EO/IR camera cores, stabilised gimbals and targeting systems, and lists drone cameras; FY26 revenue Rs 362.6 crore, EBITDA 28.9%; listed 23 October 2026 — under 18 months of listed history. Its own prospectus says the focal-plane arrays and optics inside are imported.",
+          "evidence": "Tonbo Imaging red herring prospectus, 10 October 2026; BSE listing notice 22 October 2026; FY26 financials from the prospectus"
+        },
+        {
+          "name": "Paras Defence and Space Technologies",
+          "ticker": "NSE/BSE: PARAS",
+          "exposure": "supplier",
+          "metrics": "Makes infrared lenses and drone cameras — both are named products in its Optics and Optronic Systems vertical (42% of FY26 consolidated revenue).",
+          "evidence": "Paras Defence annual report FY25-26 (IR Lenses and Drone Cameras listed under the Optics and Optronic Systems vertical)"
+        }
+      ]
     },
     {
       "id": "comms-datalink",
@@ -459,10 +482,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Warhead casings and fillings, fuzes, semi-active or imaging seekers, and the safety-and-arming units that make a loitering munition a weapon rather than an aircraft.",
+      "fn": "Warhead casings and fillings, fuzes, semi-active or imaging seekers, and the safety-and-arming units that make a loitering munition a weapon rather than an aircraft. The seeker half of the node has no listed Indian maker — seekers are imported or licence-derived; the listed presence is on the warhead and energetics side.",
       "importDep": "Partial — energetics and warhead filling are domestic (Solar, munitions PSUs); precision seekers and some fuzes are imported or licence-derived",
       "concentration": "Very concentrated — licensed explosive facilities and a few qualified vendors; heavily regulated by the Explosives Act and defence licensing",
-      "companies": []
+      "companies": [
+        {
+          "name": "Premier Explosives",
+          "ticker": "NSE/BSE: PREMEXPLN",
+          "exposure": "direct",
+          "metrics": "Makes explosive payloads and warheads for drones and loitering munitions — HMX/RDX and CL-20 compositions at its Katepally plant; FY26 revenue Rs 388.3 crore with defence and space at 81%, order book Rs 1,569 crore at May 2026; warheads for UAVs and loitering munitions named among its FY27 new areas.",
+          "evidence": "Premier Explosives annual report FY25-26; investor presentation 29 May 2026; Q4 FY26 earnings call transcript 30 May 2026"
+        }
+      ]
     },
     {
       "id": "counter-drone",
@@ -503,10 +534,25 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Short-range radars, RF direction-finding sensors, passive detection arrays and the classification algorithms that separate a bird from a quadcopter at two kilometres.",
+      "fn": "Short-range radars, RF direction-finding sensors, passive detection arrays and the classification algorithms that separate a bird from a quadcopter at two kilometres. Astra Microwave and Data Patterns are the listed Indian radar and RF-sensing presence here, alongside BEL on the parent counter-drone node; the specialised RF and phased-array components they build with are imported.",
       "importDep": "Partial — Indian radar design exists (DRDO ecosystem, BEL, Paras); specialised RF and phased-array components are imported",
       "concentration": "Indian defence-electronics oligopoly plus DRDO laboratories",
-      "companies": []
+      "companies": [
+        {
+          "name": "Astra Microwave Products",
+          "ticker": "NSE/BSE: ASTRAMICRO",
+          "exposure": "supplier",
+          "metrics": "Its Drishti counter-drone radar family (short and medium range) is a named product line in the FY25-26 annual report; standalone order book Rs 2,141 crore at 31 March 2026 and Rs 3,937 crore at 30 September 2026.",
+          "evidence": "Astra Microwave annual report FY25-26 (Drishti counter-drone radar family); Q2 FY27 investor presentation"
+        },
+        {
+          "name": "Data Patterns (India)",
+          "ticker": "NSE/BSE: DATAPATTNS",
+          "exposure": "indirect",
+          "metrics": "Radar and ESM product lines repositioned for drone detection, spoofing and jamming, described by management as at an advanced stage of development with no revenue timeline given; FY26 revenue Rs 925 crore, EBITDA 40.1%, order book Rs 2,062 crore.",
+          "evidence": "Q4 FY26 earnings call and investor presentation, May 2026"
+        }
+      ]
     },
     {
       "id": "services-daas",
@@ -566,10 +612,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Carbon-fibre tow and prepreg, epoxy systems, honeycomb and foam cores, and the layup and cure processes that make stiff, light airframes.",
+      "fn": "Carbon-fibre tow and prepreg, epoxy systems, honeycomb and foam cores, and the layup and cure processes that make stiff, light airframes. Aerospace-grade carbon fibre itself is still imported — Toray, Toho Tenax, Hexcel and Mitsubishi hold the fibre; Indian capacity (Reliance's Hazira project, the NAL process) is at build-out.",
       "importDep": "High — aerospace-grade carbon fibre is imported from Japanese and European producers; Indian convertors do prepreg and layup",
       "concentration": "Global oligopoly in fibre (Toray, Toho Tenax, Hexcel, Mitsubishi); Indian capability is conversion, not fibre",
-      "companies": []
+      "companies": [
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "conglomerate",
+          "metrics": "Acquired Kemrock Industries' carbon fibre and composites assets in 2017 and is building a carbon fibre project at Hazira — Ganesh Benzoplast won a Rs 51.33 crore mechanical and erection package for it in February 2026. Carbon fibre is a new-materials line inside O2C — [INFERENCE] well under 1% of revenue today.",
+          "evidence": "RIL press release, 6 September 2017 (Kemrock asset acquisition, composites and carbon fibre entry); Ganesh Benzoplast disclosure, 6 February 2026 (Rs 51.33 crore order for the Carbon Fiber Project at Hazira)"
+        }
+      ]
     },
     {
       "id": "propellers-escs",
@@ -577,10 +631,18 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Moulded propellers, folding and variable-pitch designs, and the ESCs that drive the motors — 30% and 20% respectively of the propulsion indigenisation weight.",
+      "fn": "Moulded propellers, folding and variable-pitch designs, and the ESCs that drive the motors — 30% and 20% respectively of the propulsion indigenisation weight. Vector Technics and Reflex Drive are the Indian propeller and ESC makers; the listed exposure is indirect, through Zen's 51% stake in Vector.",
       "importDep": "Partial — Indian moulding and machining of propellers is viable and growing; high-quality ESCs and firmware are largely imported",
       "concentration": "Fragmented on propellers; Chinese and European vendors on ESCs",
-      "companies": []
+      "companies": [
+        {
+          "name": "Zen Technologies",
+          "ticker": "NSE/BSE: ZENTEC",
+          "exposure": "indirect",
+          "metrics": "Holds 51% of Vector Technics (acquired February 2025 for Rs 25 crore), which makes BLDC motors, ESCs, propellers and starter-generators; Vector's Shamshabad facility claims capacity of 300,000 propulsion units a year. Drone propulsion is a small slice of Zen — [INFERENCE] minor segment.",
+          "evidence": "Zen Technologies NSE disclosures, 14 and 25 February 2025 (51% of Vector Technics, Rs 25 crore); Vector Technics capacity announcement, 6 July 2026"
+        }
+      ]
     },
     {
       "id": "training-pilots",
@@ -1125,11 +1187,15 @@
       "label": "Sintered NdFeB Magnets — INDIA"
     }
   ],
-  "updated": "2026-12-19",
+  "updated": "2026-12-31",
   "changes": [
     {
       "date": "2026-12-19",
       "note": "Promoted the «Counter-drone systems» node (level 1) into its own entry, counter-uas-systems-india, and recorded the child in drill_downs. The node's counter-drone companies (Zen, Paras, BEL) now carry fuller, separately sourced exposures in the new entry; no figure in this entry changed."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Coverage pass, 31 Dec 2026: worked 8 of the 9 unmapped nodes. Mapped 6 — rare-earth-magnets to Midwest Energy (BSE: 526570, supplier; BSE filings 19 Nov and 10 Dec 2026, Indian Express 29 Dec 2026), eo-ir-optics to Tonbo Imaging (NSE/BSE: TONBO, direct; RHP 10 Oct 2026) and Paras Defence (NSE/BSE: PARAS, supplier; annual report FY25-26), warheads-seekers to Premier Explosives (NSE/BSE: PREMEXPLN, direct; annual report FY25-26 and 29 May 2026 investor presentation), cuas-radar-rf to Astra Microwave (NSE/BSE: ASTRAMICRO, supplier; FY25-26 annual report, Drishti radar) and Data Patterns (NSE/BSE: DATAPATTNS, indirect; Q4 FY26 call), composites-carbon-fibre to Reliance Industries (NSE/BSE: RELIANCE, conglomerate; 6 Sep 2017 Kemrock release and Ganesh Benzoplast 6 Feb 2026 Hazira order), propellers-escs to Zen Technologies (NSE/BSE: ZENTEC, indirect via 51%-owned Vector Technics; NSE disclosures 14 and 25 Feb 2025). Recorded 2 nodes as having no listed player in this universe: lithium-cells (ACC-PLI capacity is EV-format; cells imported) and fc-silicon (ST, TI, Bosch, TDK, u-blox, Qualcomm). training-pilots left for a later pass."
     }
   ]
 }

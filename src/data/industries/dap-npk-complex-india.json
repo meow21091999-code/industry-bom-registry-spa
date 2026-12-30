@@ -423,7 +423,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The ore. Grinding to a fine powder is the first step of the acid plant; grade (32% P2O5 and the carbonate, chloride and iron content) decides which process route works and how much acid is consumed.",
+      "fn": "The ore. Grinding to a fine powder is the first step of the acid plant; grade (32% P2O5 and the carbonate, chloride and iron content) decides which process route works and how much acid is consumed. No listed player in this universe mines rock phosphate: the domestic miner is Rajasthan State Mines & Minerals (unlisted Rajasthan state PSU), which contributes about 90% of India's small indigenous output from Jhamarkotra, with Pyrites, Phosphates & Chemicals (unlisted CPSE) the other domestic source. The remaining 89% of the FY26 requirement was imported from Jordan, Morocco, Egypt, Togo and Algeria.",
       "importDep": "Very high — 89% imported in FY26 (about 11.95 Mt imported against 1.37 Mt mined). Indigenous rock supplies only 7% of India's phosphorus",
       "concentration": "Jordan 46%, Morocco 16%, Egypt 14%, Togo 10%, Algeria 4% — five countries, 90% of supply. Domestic mining is Rajasthan State Mines & Minerals (unlisted) plus small private leases",
       "companies": []
@@ -434,10 +434,39 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Burned to make sulphuric acid. Recovered as a by-product of oil and gas desulphurisation, so supply tracks refining and gas processing, not fertiliser demand.",
+      "fn": "Burned to make sulphuric acid. Recovered as a by-product of oil and gas desulphurisation, so supply tracks refining and gas processing, not fertiliser demand. The producers are the refiners themselves — IOCL, BPCL, HPCL and RIL — plus Nayara (formerly Essar Oil, unlisted, Vadinar) and Numaligarh Refinery (unlisted); the rest of demand is imported from the Gulf.",
       "importDep": "High — 51% imported in FY26, mainly UAE, Qatar and Oman; the rest is refinery recovery",
       "concentration": "Middle East dominated, and the input that failed first in 2026: when sulphuric acid could not move, Morocco's output to India halved",
-      "companies": []
+      "companies": [
+        {
+          "name": "Indian Oil Corporation",
+          "ticker": "NSE/BSE: IOC",
+          "exposure": "indirect",
+          "metrics": "Recovers by-product sulphur at its Panipat, Mathura, Haldia, Koyali, Barauni and Guwahati refineries and reported 68.19% of India's public-sector by-product sulphur output in 2019-20 (the last year of the Indian Bureau of Mines series).",
+          "evidence": "Indian Bureau of Mines, Indian Minerals Yearbook 2020 (Sulphur and Pyrites) — refinery-wise sulphur recovery capacity and IOCL's share of production"
+        },
+        {
+          "name": "Bharat Petroleum Corporation",
+          "ticker": "NSE/BSE: BPCL",
+          "exposure": "indirect",
+          "metrics": "Recovers by-product sulphur at its Mumbai and Kochi refineries; named among the principal producers of by-product sulphur in the Indian Bureau of Mines series.",
+          "evidence": "Indian Bureau of Mines, Indian Minerals Yearbook 2020, Table 3 (principal producers of by-product sulphur)"
+        },
+        {
+          "name": "Hindustan Petroleum Corporation",
+          "ticker": "NSE/BSE: HPCL",
+          "exposure": "indirect",
+          "metrics": "Recovers by-product sulphur at its refineries; named alongside IOCL and RIL in the Indian Bureau of Mines' by-product sulphur review.",
+          "evidence": "Indian Bureau of Mines, Indian Minerals Yearbook 2020 (sulphur and pyrites review)"
+        },
+        {
+          "name": "Reliance Industries",
+          "ticker": "NSE/BSE: RELIANCE",
+          "exposure": "indirect",
+          "metrics": "Jamnagar recovers elemental sulphur as a refinery by-product — 0.85 Mt in FY2010, sold mainly in the domestic market — and RIL sells a sulphur-based fertiliser (RelFarmS). The volume figure is dated; no current figure was found.",
+          "evidence": "RIL annual report 2009-10 (Jamnagar sulphur production 0.85 Mt); Indian Bureau of Mines, Indian Minerals Yearbook 2020 (RIL among the refineries reporting by-product sulphur recovery)"
+        }
+      ]
     },
     {
       "id": "mop",
@@ -445,7 +474,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The K in NPK, 60% K2O. Never chemically reacted — blended into the granule as fine powder, which is why potash availability shows up as a grade-mix decision rather than a plant shutdown.",
+      "fn": "The K in NPK, 60% K2O. Never chemically reacted — blended into the granule as fine powder, which is why potash availability shows up as a grade-mix decision rather than a plant shutdown. No listed player in this universe supplies MOP: India mines no potash and every tonne is imported. Indian Potash Limited — an unlisted co-operative with about 70% of MOP sales in FY25 (CARE Ratings, July 2026) — is the canalising importer, contracting on annual terms (US$383/t CFR with Belarusian Potash Company for 2026) from Canada, Russia, Belarus and Germany. The listed phosphatic companies in this entry (Coromandel, Paradeep, Chambal — marked I in the matrix) buy and blend MOP; they do not supply it.",
       "importDep": "Total — 100% imported, 29.00 LMT in FY26. India mines no potash",
       "concentration": "Canada, Russia, Belarus and Germany. Long-term contracts for 4.80 LMT from Russia, Germany and Turkmenistan; Rajasthan evaporite deposits remain sub-scale",
       "companies": []
@@ -494,7 +523,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The revenue mechanism, not a supporting service. Under NBS the farmer's price is fixed in practice (DAP ₹1,350 per 50 kg) and the company is paid a notified per-tonne subsidy on point-of-sale sale, plus a ₹3,500/t special package on DAP. Between notification and disbursal sits the industry's largest balance-sheet item.",
+      "fn": "The revenue mechanism, not a supporting service. Under NBS the farmer's price is fixed in practice (DAP ₹1,350 per 50 kg) and the company is paid a notified per-tonne subsidy on point-of-sale sale, plus a ₹3,500/t special package on DAP. Between notification and disbursal sits the industry's largest balance-sheet item. No listed player in this universe operates this node: the single payer is the Department of Fertilizers, and the notification and disbursal cycle is a government function. The listed fertiliser companies are recipients, not operators.",
       "importDep": "Not applicable — this is a policy node",
       "concentration": "Single payer: the Department of Fertilizers. Every margin in the chain is set by one notification",
       "companies": []
@@ -531,10 +560,18 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Phosphate complexes were deliberately built on the coast because rock, acid and ammonia all arrive by sea. Add dedicated berths, acid tank farms, bagging lines, rake loading and 6-8 weeks of seasonal inventory.",
+      "fn": "Phosphate complexes were deliberately built on the coast because rock, acid and ammonia all arrive by sea. Add dedicated berths, acid tank farms, bagging lines, rake loading and 6-8 weeks of seasonal inventory. The Kakinada Deep Water Port concessionaire is Kakinada Seaports (unlisted) and the Paradip fertiliser berths are held by their users — PPL and IFFCO (unlisted co-operative); no listed third-party port operator runs the phosphatic berths.",
       "importDep": "Not applicable — but the logistics layer is where a Hormuz or Red Sea event becomes a price",
       "concentration": "Coastal clusters: Kakinada, Paradeep, Visakhapatnam, Kribhco Surat, Trombay, Vadodara/Sikka, Mangalore, Cochin, Haldia",
-      "companies": []
+      "companies": [
+        {
+          "name": "Paradeep Phosphates",
+          "ticker": "NSE/BSE: PARADEEP",
+          "exposure": "direct",
+          "metrics": "Owns and operates an all-weather captive berth at Paradip port (Fertilizer Berth-1, 4.2 Mtpa, operated by PPL per Paradip Port Authority), a 3.4 km covered conveyor, a 3.1 km pipeline and a railway siding; stores 120,000 t rock phosphate, 65,000 t phosphoric acid, 55,000 t sulphur and 35,000 t MOP.",
+          "evidence": "Paradeep Phosphates manufacturing-facilities page; Paradip Port Authority captive-berths page (updated 20 August 2026); PPL red herring prospectus, 2021"
+        }
+      ]
     },
     {
       "id": "licensors",
@@ -561,10 +598,18 @@
       "level": 1,
       "priority": "low",
       "bottleneck": false,
-      "fn": "DCS and APC on the acid and granulation trains (recycle ratio and moisture control are the profit levers), plus soil-testing, dealer apps and DBT analytics downstream.",
+      "fn": "DCS and APC on the acid and granulation trains (recycle ratio and moisture control are the profit levers), plus soil-testing, dealer apps and DBT analytics downstream. The listed Indian entities in this layer are Honeywell Automation India, ABB India and Siemens Ltd; Emerson and Yokogawa serve India through unlisted subsidiaries.",
       "importDep": "High — DCS, APC software and analysers are all imported",
       "concentration": "Honeywell, Emerson, ABB, Yokogawa, Siemens",
-      "companies": []
+      "companies": [
+        {
+          "name": "Honeywell Automation India",
+          "ticker": "NSE/BSE: HONAUT",
+          "exposure": "supplier",
+          "metrics": "Sells process control and automation into chemicals and petrochemicals — 57% of FY25-26 turnover is manufacture of industrial process control and automation systems — and was the L1 bidder for a Honeywell EPKS DCS upgrade at Rashtriya Chemicals & Fertilizers' Trombay plant in April 2026 (Rs 1.89 crore).",
+          "evidence": "Honeywell Automation India annual report FY25-26 (Process Solutions vertical; business-activity disclosure); GeM bid GEM/2026/B/7431183 result, 28 April 2026 (RCF Trombay, Honeywell DCS upgrade)"
+        }
+      ]
     },
     {
       "id": "circularity",
@@ -575,7 +620,36 @@
       "fn": "Every tonne of P2O5 leaves 4.5-5 t of phosphogypsum, plus fluorosilicic acid, and spent sulphuric acid from alkylation plants. Gypsum goes to cement and gypsum board, or to ammonium sulphate conversion; the rest is stacked.",
       "importDep": "Not applicable — this is a domestic waste-to-value stream",
       "concentration": "Fragmented; the cement industry is the main customer",
-      "companies": []
+      "companies": [
+        {
+          "name": "Gujarat State Fertilizers & Chemicals",
+          "ticker": "NSE/BSE: GSFC",
+          "exposure": "direct",
+          "metrics": "Runs the country's first phospho-gypsum route to ammonium sulphate, converting the gypsum by-product of its own phosphoric acid plant; also sells phospho-gypsum as an agricultural soil amendment.",
+          "evidence": "GSFC product page, Gypsum (phospho-gypsum from the phosphoric acid plant, used in ammonium sulphate production and sold for agriculture)"
+        },
+        {
+          "name": "Coromandel International",
+          "ticker": "NSE/BSE: COROMANDEL",
+          "exposure": "indirect",
+          "metrics": "Coromandel Chemicals, its wholly-owned subsidiary, entered a joint venture with Sakarni Plaster in May 2025 to make phospho-gypsum building materials at Visakhapatnam, next to its fertiliser plant.",
+          "evidence": "Business Standard, 14 May 2025 (Coromandel Chemicals and Sakarni Plaster green-gypsum JV at Vizag)"
+        },
+        {
+          "name": "UltraTech Cement",
+          "ticker": "NSE/BSE: ULTRACEMCO",
+          "exposure": "indirect",
+          "metrics": "Bought 57,000 t of phosphogypsum from IFFCO and Paradeep Phosphates, shipped by coastal waterway from Paradeep to its Gujarat Cement Works in April 2023 — the cement industry's route for consuming the 8-9 Mt/yr phosphogypsum stream.",
+          "evidence": "UltraTech Cement press release, 26 April 2023 (phosphogypsum coastal-waterway consignment from Paradeep)"
+        },
+        {
+          "name": "Southern Petrochemical Industries Corporation",
+          "ticker": "NSE/BSE: SPIC",
+          "exposure": "indirect",
+          "metrics": "Sells phospho-gypsum from its phosphoric acid plant as an agricultural soil amendment and as a cement and gypsum-board input.",
+          "evidence": "SPIC product page, SPIC Gypsum (agricultural grade) — by-product of its phosphoric acid plant"
+        }
+      ]
     },
     {
       "id": "greenamm",
@@ -583,10 +657,25 @@
       "level": 1,
       "priority": "low",
       "bottleneck": false,
-      "fn": "The policy answer to 72% ammonia import dependence: SIGHT Mode-2A reserves about 7 LMT/yr of green ammonia for fertiliser makers for ten years, with GAPA and GASA signed on 30 March 2026.",
+      "fn": "The policy answer to 72% ammonia import dependence: SIGHT Mode-2A reserves about 7 LMT/yr of green ammonia for fertiliser makers for ten years, with GAPA and GASA signed on 30 March 2026. The offtakers are the listed fertiliser companies — Coromandel (85,000 + 50,000 t/yr), Paradeep Phosphates (75,000 + 25,000), GNFC (50,000), Mangalore Chemicals (15,000) and Madras Fertilizers (4,000) — with IFFCO (unlisted co-operative), Madhya Bharat Agro Products and Krishana Phoschem taking the rest across the 13 fertiliser units. The other winning developers — ACME Cleantech, SCC Infrastructure, Jakson Green and Onix Renewable — are unlisted.",
       "importDep": "Designed to reduce it",
       "concentration": "First tranche of 0.67 Mt expected from early 2029 — a 2029 story, not a 2027 one",
-      "companies": []
+      "companies": [
+        {
+          "name": "Oriana Power",
+          "ticker": "NSE: ORIANA",
+          "exposure": "direct",
+          "metrics": "Won the SECI SIGHT Mode-2A auction for 60,000 t/yr of green ammonia to Madhya Bharat Agro Products, Sagar at Rs 52.25/kg; signed the GAPA on 30 March 2026 — about Rs 3,135 crore over ten years — with commissioning scheduled 29 April 2029.",
+          "evidence": "Oriana Power NSE disclosure, 21 August 2025 (letter of award) and 1 April 2026 (GAPA signed); PIB, 30 March 2026 (SECI green ammonia supply agreements)"
+        },
+        {
+          "name": "NTPC Green Energy",
+          "ticker": "NSE/BSE: NTPCGREEN",
+          "exposure": "indirect",
+          "metrics": "Its wholly-owned subsidiary NTPC Renewable Energy won 70,000 t/yr of green ammonia to Krishana Phoschem at Rs 51.80/kg in the same auction; scheduled commissioning 29 April 2029.",
+          "evidence": "NTPC Green Energy NSE disclosure, 4 August 2025 (NTPC REL successful bidder, 70,000 t/yr); Lok Sabha unstarred question 2849, 5 August 2026 (Mode-2A award list)"
+        }
+      ]
     }
   ],
   "matrix": {
@@ -820,6 +909,78 @@
           "distribution": "-",
           "licensors": "I"
         }
+      },
+      {
+        "company": "Indian Oil Corporation",
+        "ticker": "IOC",
+        "cells": {
+          "dap": "-",
+          "npk": "-",
+          "phosacid": "-",
+          "sulphacid": "-",
+          "ammonia": "-",
+          "rockphos": "-",
+          "sulphur": "I",
+          "mop": "-",
+          "granulation": "-",
+          "subsidy": "-",
+          "distribution": "-",
+          "licensors": "-"
+        }
+      },
+      {
+        "company": "Bharat Petroleum Corporation",
+        "ticker": "BPCL",
+        "cells": {
+          "dap": "-",
+          "npk": "-",
+          "phosacid": "-",
+          "sulphacid": "-",
+          "ammonia": "-",
+          "rockphos": "-",
+          "sulphur": "I",
+          "mop": "-",
+          "granulation": "-",
+          "subsidy": "-",
+          "distribution": "-",
+          "licensors": "-"
+        }
+      },
+      {
+        "company": "Hindustan Petroleum Corporation",
+        "ticker": "HPCL",
+        "cells": {
+          "dap": "-",
+          "npk": "-",
+          "phosacid": "-",
+          "sulphacid": "-",
+          "ammonia": "-",
+          "rockphos": "-",
+          "sulphur": "I",
+          "mop": "-",
+          "granulation": "-",
+          "subsidy": "-",
+          "distribution": "-",
+          "licensors": "-"
+        }
+      },
+      {
+        "company": "Reliance Industries",
+        "ticker": "RELIANCE",
+        "cells": {
+          "dap": "-",
+          "npk": "-",
+          "phosacid": "-",
+          "sulphacid": "-",
+          "ammonia": "-",
+          "rockphos": "-",
+          "sulphur": "I",
+          "mop": "-",
+          "granulation": "-",
+          "subsidy": "-",
+          "distribution": "-",
+          "licensors": "-"
+        }
       }
     ]
   },
@@ -1047,11 +1208,15 @@
       "basis": "2% of profit: 4.5-5 t of gypsum per tonne of P2O5, today a stack and a liability, with cement and gypsum-board makers as buyers and no disclosed long-term contract structure — hence weak pricing power. It is the only pool that grows as environmental rules tighten, and Paradeep's expansion is still waiting on clearance after its public hearing. No ROIC or working-capital data exists for the by-product stream, so both are null."
     }
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-31",
   "changes": [
     {
       "date": "2026-12-17",
       "note": "Added valueCapture (absent before): 7 segments scored — dap, phosacid, distribution, sulphacid, mop, ammonia, circularity — and a node id attached to 7 of the 8 existing valuePools (shares unchanged, total 100). The imported-DAP trading pool stays unscored because no node represents it. scores and scoreBasis untouched. Evidence is the entry's own FY26 figures: Rs 6,000-6,500/t EBITDA on Rs 60,000-62,000/t realised, DAP contribution negative at Rs 47,368/t in H2 FY27, and the Coromandel and Paradeep acid programmes."
+    },
+    {
+      "date": "2026-12-31",
+      "note": "Coverage pass, 31 Dec 2026: worked 8 of the 16 unmapped nodes. Mapped 5 — sulphur to Indian Oil (NSE/BSE: IOC), BPCL, HPCL and Reliance Industries (NSE/BSE: RELIANCE), all indirect refinery by-product producers (Indian Bureau of Mines, Indian Minerals Yearbook 2020); logistics to Paradeep Phosphates (NSE/BSE: PARADEEP, direct; captive Paradip berth per Paradip Port Authority, 20 August 2026); digital to Honeywell Automation India (NSE/BSE: HONAUT, supplier; FY25-26 annual report and the April 2026 RCF Trombay DCS bid result); circularity to GSFC (direct, phospho-gypsum to ammonium sulphate), Coromandel (indirect, Vizag green-gypsum JV, May 2025), UltraTech Cement (indirect, 26 April 2023 phosphogypsum consignment) and SPIC (indirect, gypsum sales); greenamm to Oriana Power (NSE: ORIANA, direct, 60,000 t/yr GAPA 30 March 2026) and NTPC Green Energy (NSE/BSE: NTPCGREEN, indirect, 70,000 t/yr via NTPC REL). Four new matrix rows added for the sulphur producers. Recorded 3 nodes as having no listed player in this universe: rockphos (RSMML and PPCL are unlisted), mop (Indian Potash Ltd, unlisted, ~70% of MOP sales) and subsidy (Department of Fertilizers)."
     }
   ]
 }

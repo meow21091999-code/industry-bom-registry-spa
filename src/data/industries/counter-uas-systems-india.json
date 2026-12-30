@@ -313,10 +313,18 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Gallium nitride monolithic microwave integrated circuits set jammer output power, radar range and thermal headroom. Without a domestic GaN die supply, every Indian C-UAS performance claim rests on an imported chip.",
+      "fn": "Gallium nitride monolithic microwave integrated circuits set jammer output power, radar range and thermal headroom. Without a domestic GaN die supply, every Indian C-UAS performance claim rests on an imported chip. The only listed Indian company disclosing GaN/GaAs MMIC capability is Astra Microwave (matrix cell moved from I to D on this pass). AGNIT Semiconductors (unlisted, Bengaluru) is the GaN device startup at pilot volume — 5,000-10,000 chips targeted over the next six to nine months (Business Today, 25 June 2026) — and dies are otherwise imported from US, Taiwanese and French foundries.",
       "importDep": "High — no commercial-scale Indian RF GaN foundry; dies sourced from US, Taiwanese and French foundries",
       "concentration": "Global oligopoly of GaN foundries; DRDO pilot lines only in India",
-      "companies": []
+      "companies": [
+        {
+          "name": "Astra Microwave Products",
+          "ticker": "NSE/BSE: ASTRAMICRO",
+          "exposure": "direct",
+          "metrics": "One of the few private Indian players with the capability to develop and supply GaN and GaAs MMIC products up to 40 GHz, through its wholly-owned MMIC arm Aelius Semiconductors; FY26 R&D spend Rs 58 crore. No separate MMIC revenue is disclosed — [INFERENCE] a small share of the company's revenue.",
+          "evidence": "Astra Microwave investor presentation, May and August 2026 (GaN and GaAs MMIC capability up to 40 GHz); Astra annual report FY25-26 (radar and counter-drone product lines); Aelius Semiconductors described as a 100% subsidiary of Astra Microwave (Microwaves101 MMIC supplier listing)"
+        }
+      ]
     },
     {
       "id": "gan-wafers",
@@ -324,7 +332,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The upstream of the upstream: semi-insulating SiC substrates, GaN epitaxy, and the ultra-high-purity precursor gases and MOCVD reactors needed to grow it. DRDO SSPL with GAETEC has limited GaN-on-SiC HEMT production to 150 W and X-band MMICs.",
+      "fn": "The upstream of the upstream: semi-insulating SiC substrates, GaN epitaxy, and the ultra-high-purity precursor gases and MOCVD reactors needed to grow it. DRDO SSPL with GAETEC has limited GaN-on-SiC HEMT production to 150 W and X-band MMICs. No listed player in this universe grows GaN epiwafers or makes semi-insulating SiC substrates: the Indian GaN epi and device source is AGNIT Semiconductors (unlisted, Bengaluru — GaN epiwafers on silicon and silicon carbide, pilot production at the IISc facility; Business Today, 25 June 2026), with DRDO's SSPL and GAETEC at pilot scale. SiC substrates, MOCVD reactors and the 99.99999% precursor gases are imported — [INFERENCE], no Indian supplier of any of the three was identified in this pass.",
       "importDep": "High — substrates, MOCVD reactors and 99.99999% precursor gases are imported",
       "concentration": "Global oligopoly; India at pilot scale",
       "companies": []
@@ -335,7 +343,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The sensing die inside every thermal sight and EO/IR payload: InSb or MCT for cooled mid-wave arrays, VOx or amorphous silicon microbolometers for uncooled. India assembles and integrates but does not fabricate.",
+      "fn": "The sensing die inside every thermal sight and EO/IR payload: InSb or MCT for cooled mid-wave arrays, VOx or amorphous silicon microbolometers for uncooled. India assembles and integrates but does not fabricate. No listed player in this universe fabricates infrared focal-plane arrays. The capability sits in DRDO laboratories (SSPL, GAETEC, STARC pilot lines) and IISc demonstrator work, with no volume domestic array production found (Techadyant Labs, India EO/IR thermal-imaging supply chain, 17 December 2026). Tonbo Imaging's own October 2026 prospectus names infrared focal-plane arrays as a narrow-supplier critical component, 54.67% of FY26 cost of goods sold being imported critical components. Unlisted Indian detector firms (Pyrosens, Digital Core Technologies, Supash Infraphotronic) build cores around imported arrays.",
       "importDep": "High — cooled arrays from France and Israel; no Indian commercial fab",
       "concentration": "European and Israeli suppliers, few qualified sources",
       "companies": []
@@ -346,7 +354,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Real-time radar pulse compression, RF channelisation, EO/IR video analytics and sensor fusion all run on FPGAs and edge SoCs. Export-control exposure here is a single point of failure for an entire system.",
+      "fn": "Real-time radar pulse compression, RF channelisation, EO/IR video analytics and sensor fusion all run on FPGAs and edge SoCs. Export-control exposure here is a single point of failure for an entire system. No listed player in this universe makes FPGAs or edge processors: the supply is the global oligopoly — AMD (Xilinx), Intel (Altera), Microchip (Microsemi) and Lattice — carrying the export-control exposure. Indian listed firms such as Data Patterns and Astra Microwave design FPGA-based boards around imported devices, which is board design, not silicon.",
       "importDep": "High — US suppliers dominate; no Indian FPGA fab",
       "concentration": "Two-to-three supplier global oligopoly",
       "companies": []
@@ -357,10 +365,18 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Lenses, domes and windows that pass mid- and long-wave infrared and survive a laser's power density; germanium is the workhorse material and China controls most of its supply.",
+      "fn": "Lenses, domes and windows that pass mid- and long-wave infrared and survive a laser's power density; germanium is the workhorse material and China controls most of its supply. Paras Defence is the listed Indian maker of the finished IR lens; the optical-grade germanium itself is not made in India — Hindustan Zinc has said a planned Rampura Agucha tailings plant could recover germanium (Vedanta statement, 13 December 2026, no volumes or dates given), and germanium is otherwise imported, largely from China.",
       "importDep": "High — optical-grade germanium and ZnSe largely imported; Indian grinding, polishing and coating capability exists",
       "concentration": "China ~68.6% of germanium supply; prices ran 9-10x 2023 levels by September 2026",
-      "companies": []
+      "companies": [
+        {
+          "name": "Paras Defence and Space Technologies",
+          "ticker": "NSE/BSE: PARAS",
+          "exposure": "direct",
+          "metrics": "Makes infrared lenses in-house — the IR lens range is a named product line of its Optics and Optronic Systems vertical (42% of FY26 consolidated revenue), with diamond-turning, polishing and coating on site. The optical-grade germanium it grinds is imported.",
+          "evidence": "Paras Defence annual report FY25-26 — 'IR Lenses' listed among the Defence and Space Optics products and inside the Optics & Optronic Systems segment reporting note"
+        }
+      ]
     },
     {
       "id": "c2-fusion",
@@ -535,10 +551,18 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Doped fibre, diode pump stacks, combiners, fast-steering mirrors and the beam director that holds a spot on a moving target at 1-5 km. DRDO's Mk-1 is about 10 kW at ~1 km and the Mk-2A about 30 kW at ~5 km.",
+      "fn": "Doped fibre, diode pump stacks, combiners, fast-steering mirrors and the beam director that holds a spot on a moving target at 1-5 km. DRDO's Mk-1 is about 10 kW at ~1 km and the Mk-2A about 30 kW at ~5 km. No listed Indian company makes the fibre-laser gain modules themselves — gain fibre, pump diodes and combiners are imported (IPG Photonics, nLIGHT and Raycus-class suppliers); the listed Indian presence on this node is BEL on the beam director.",
       "importDep": "High — gain fibre, pump diodes and precision optics imported",
       "concentration": "Very few global suppliers; DRDO LASTEC and CHESS are the Indian capability",
-      "companies": []
+      "companies": [
+        {
+          "name": "Bharat Electronics",
+          "ticker": "NSE/BSE: BEL",
+          "exposure": "indirect",
+          "metrics": "Signed a licence and transfer-of-technology agreement with DRDO's CHESS in November 2022 to manufacture the multi-kW Beam Directing Optical Channel — the lens-and-mirror beam director that is the core of a laser DEW — at its Pune facility; also a production partner on the 2 kW and 10 kW DRDO laser systems. Laser revenue is not disclosed.",
+          "evidence": "BEL press release, 18 November 2022 (LAToT with CHESS for the multi-kW Beam Directing Optical Channel); Times of India, 24 September 2026 (BEL, Adani and Astra Microwave as 2 kW DEW production partners; BEL and L&T as 10 kW development-cum-production partners)"
+        }
+      ]
     },
     {
       "id": "rare-earth-laser",
@@ -546,7 +570,7 @@
       "level": 3,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Ytterbium and neodymium doping, Nd:YAG crystals for rangefinders and designators, and the high-purity rare-earth oxides behind them — a materials dependency that sits under every laser and every EO/IR rangefinder.",
+      "fn": "Ytterbium and neodymium doping, Nd:YAG crystals for rangefinders and designators, and the high-purity rare-earth oxides behind them — a materials dependency that sits under every laser and every EO/IR rangefinder. No listed player in this universe grows laser crystals: Raana Semiconductors (unlisted, Hosur) is the Indian Nd:YAG and laser-crystal grower — an iDEX award winner supplying BARC, DRDO, RRCAT and IGCAR (SEMICON India 2025 exhibitor profile) — and RRCAT, BARC and DRDO's SSPL grow crystals at laboratory scale. The high-purity rare-earth oxides come from IREL (unlisted CPSE), and separation is dominated by China.",
       "importDep": "High — China dominates rare-earth separation and dopant supply",
       "concentration": "Chinese dominance in separation; Indian separation capacity being built",
       "companies": []
@@ -602,7 +626,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The real barrier to entry: ARDTC evaluation under MHA for non-defence systems, user trials for the services, JSS 55555 environmental qualification, EMI/EMC, RCS range measurement, and jammer licensing under the 2025 Jammer Guidelines. A working prototype is a fraction of the journey.",
+      "fn": "The real barrier to entry: ARDTC evaluation under MHA for non-defence systems, user trials for the services, JSS 55555 environmental qualification, EMI/EMC, RCS range measurement, and jammer licensing under the 2025 Jammer Guidelines. A working prototype is a fraction of the journey. No listed player in this universe runs these gates: evaluation and certification are government functions — ARDTC under the Ministry of Home Affairs, DGQA and the services' user trials, ERTL and NABL-accredited laboratories — and the Indian arms of SGS, Bureau Veritas and Intertek are subsidiaries of foreign-listed parents, outside this universe.",
       "importDep": "Low — Indian ranges and agencies; some calibration equipment imported",
       "concentration": "Government-monopoly gatekeepers",
       "companies": []
@@ -751,7 +775,7 @@
           "rf-detect": "S",
           "eoir": "-",
           "tr-modules": "D",
-          "gan-mmic": "I",
+          "gan-mmic": "D",
           "fpa": "-",
           "fpga": "-",
           "softkill": "S",
@@ -1083,5 +1107,12 @@
       "label": "Radar Systems — INDIA"
     }
   ],
-  "drill_downs": []
+  "drill_downs": [],
+  "changes": [
+    {
+      "date": "2026-12-31",
+      "note": "Coverage pass, 31 Dec 2026: worked 8 of the 12 unmapped nodes. Mapped 3 — gan-mmic to Astra Microwave (NSE/BSE: ASTRAMICRO, direct; GaN and GaAs MMIC products up to 40 GHz per its May and August 2026 investor presentation), optics to Paras Defence (NSE/BSE: PARAS, direct; IR lenses in the FY25-26 annual report), laser-modules to Bharat Electronics (NSE/BSE: BEL, indirect; multi-kW Beam Directing Optical Channel under the 18 November 2022 CHESS LAToT). Astra Microwave's gan-mmic matrix cell moved from I to D to match. Recorded 5 nodes as having no listed player in this universe: gan-wafers (AGNIT Semiconductors, unlisted, is the GaN epi source), fpa (DRDO SSPL/GAETEC pilot lines only; Tonbo's RHP says FPAs are imported), fpga (AMD, Intel, Microchip, Lattice), rare-earth-laser (Raana Semiconductors, unlisted; IREL) and test-cert (ARDTC, DGQA and NABL-accredited labs are government or foreign-owned). Sources: Astra investor presentation and annual report FY25-26; BEL press release 18 Nov 2022; Times of India 24 Sep 2026; Paras annual report FY25-26; Techadyant Labs 17 Dec 2026; Business Today 25 Jun 2026; Tonbo RHP Oct 2026; Vedanta statement 13 Dec 2026."
+    }
+  ],
+  "updated": "2026-12-31"
 }
