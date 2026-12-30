@@ -3,11 +3,11 @@
   "title": "Sintered NdFeB Magnets",
   "sector": "Critical minerals & advanced materials",
   "scope": "INDIA",
-  "analysis_date": "2026-12-11",
+  "analysis_date": "2026-12-30",
   "universe": "INDIA - NSE / BSE listed",
   "interest": "Investment research",
   "depth": "Breadth-first Phase 1, then drill-down",
-  "summary": "India has now awarded the whole 6,000 MTPA sintered NdFeB programme - four LoIs on 19 November 2026 and a fifth to the BaRupOn-IRP consortium on 3 December - and inaugurates its first plant at Bollaram on 14 December, with commercial sales from January 2027. The chain around the magnet is still missing: IREL has allocated 500 tonnes a year of oxide to three bidders against a capacity of about 400, so roughly three-quarters of the scheme must run on imported Chinese oxide, and every gram of dysprosium and terbium arrives under a licensing regime that has never been suspended. The magnet is 30% rare earth by weight and 50-70% by cost, so an Indian magnet maker is a conversion business earning a fee on an input it does not control.",
+  "summary": "India has now awarded the whole 6,000 MTPA sintered NdFeB programme - four LoIs on 19 November 2026 and a fifth to the BaRupOn-IRP consortium on 3 December - and inaugurates its first plant at Bollaram on 14 December, with first sales now guided to February-March 2027. The chain around the magnet is still missing: IREL has allocated 500 tonnes a year of oxide to three bidders against a capacity of about 400, so roughly three-quarters of the scheme must run on imported Chinese oxide, and every gram of dysprosium and terbium arrives under a licensing regime that has never been suspended. The magnet is 30% rare earth by weight and 50-70% by cost, so an Indian magnet maker is a conversion business earning a fee on an input it does not control.",
   "metrics": [
     {
       "val": "6,000 MTPA",
@@ -17,18 +17,18 @@
       "bullets": [
         "Four LoIs on 19 November 2026 - Coal India, Prozeal Green Energy, ReNew and Midwest Energy - and a fifth on 3 December to the consortium of US-based BaRupOn LLC and Hyderabad's IRP Infra Tech, each up to 1,200 MTPA, complete the 6,000 MTPA target. The fifth slot had been held up on a technical issue since 19 November. [REPORTED-T2] Mint 4 Dec 2026; Economic Times 5 Dec 2026; Financial Express 21 Nov 2026.",
         "Coal India and BaRupOn-IRP both bid zero sales-linked incentive, so the ranking for assured feedstock was settled by a draw of lots: BaRupOn-IRP takes 200 t/yr of IREL rare-earth oxide, Coal India 167 t/yr and Prozeal 133 t/yr. ReNew (Rs 449/kg) and Midwest (Rs 505.05/kg), the two highest bidders, get no assured oxide at all. [REPORTED-T2] Mint 9 Dec 2026.",
-        "Award is not capacity. 500 t/yr is physically built - Midwest's Bollaram plant, inaugurated on 14 December 2026, commercial sales from January 2027 - and Prozeal's 600 t/yr Surat plant is targeted for end-2028. The other three have announced nothing beyond an SPV. [REPORTED-T1] Midwest Energy BSE filing 10 Dec 2026; [REPORTED-T2] PTI 27 Nov 2026, Business Standard 29 Nov 2026."
+        "Award is not capacity. 500 t/yr is physically built - Midwest's Bollaram plant, inaugurated on 14 December 2026 - and first sales have slipped from the ministry's January 2027 date to February-March 2027: the CEO said on 29 December that all lines are in trial, orders open in January and deliveries follow in February or March at the latest, with two lines (about 200 t/yr) running and the full 500 t reached around Q1 2028. About 20 OEMs have validated samples, with Dana, Uno Minda, Mahle and Medha Traction Systems named as clients, and the company is targeting 5,000 t by 2029-30 (2,000 t at Bhootpur, 3,000 t at Nagpur) and heavy-rare-earth grades after December 2027. Prozeal's 600 t/yr Surat plant is targeted for end-2028. The other three have announced nothing beyond an SPV. [REPORTED-T1] Midwest Energy BSE filing 10 Dec 2026; [REPORTED-T2] Indian Express 29 Dec 2026, Times of India 14 Dec 2026, The Hindu 14 Dec 2026, PTI 27 Nov 2026, Business Standard 29 Nov 2026."
       ]
     },
     {
-      "val": "1.6x",
-      "label": "OFFSHORE Dy PREMIUM — NOT 8-17x",
-      "sub": "Dy oxide $194.59/kg China vs $309/kg FOB · Tb oxide $866.68/kg vs $1,184-1,260/kg · 9-10 Dec 2026",
+      "val": "1.6x FOB",
+      "label": "OFFSHORE Dy PREMIUM — TWO SCOPES, NOT ONE",
+      "sub": "China domestic to FOB China 1.4-1.6x · Rotterdam customs-warehouse 12.8x Dy and 6.6x Tb on 23 Dec 2026",
       "tone": "default",
       "bullets": [
-        "Correction from the 3 December run, which carried Dy oxide at $3,400-4,200/kg and Tb oxide at $7,520-8,350/kg on a Rotterdam basis. SMM's 9-10 December 2026 assessments put Dy oxide at $194.59/kg and Tb oxide at $866.68/kg on the Chinese domestic basis, with FOB China at $309/kg for Dy and $1,184-1,260/kg for Tb. The offshore penalty is 1.4-1.6x, not 8-17x. [REPORTED-T2] SMM daily and weekly reviews, 10 Dec 2026.",
-        "What that does to the product: at $309/kg Dy, 1% dysprosium adds about $3/kg of alloy rather than the $3.80/kg the earlier run carried. The heavy-rare-earth cost penalty has compressed through 2026; the export-licensing barrier has not moved at all. [CALCULATED] from SMM assessments and the 1% Dy addition rule.",
-        "Rare earth is still 50-70% of a magnet's cost and NdPr is the bulk of it: NdPr oxide $98.42/kg (Pr-Nd oxide CNY 740,000-742,000/t), Nd oxide FOB China $146-158/kg, Pr-Nd oxide FOB $113-130/kg. [REPORTED-T2] SMM 10 Dec 2026; meltvalue oxide series 10 Dec 2026."
+        "The 1.4-1.6x is the gap between the Chinese domestic price and FOB China, not the landed offshore price: on 9-10 December 2026 SMM put Dy oxide at $194.59/kg and Tb oxide at $866.68/kg in China against $309/kg and $1,184-1,260/kg FOB. The 8-17x carried on 3 December was a Rotterdam bonded comparison - a different scope, not a contradiction, so neither number should be quoted alone. [REPORTED-T2] SMM 10 Dec 2026; SMM assessments via REDIMIN 28 Dec 2026.",
+        "The bonded market has not converged. On 23 December 2026 SMM put Rotterdam customs-warehouse Dy oxide at $3,860/kg and Tb oxide at $7,995/kg against a China FOB reference of about $300/kg and $1,210/kg - 12.8x and 6.6x, up from about 9x and 5x on 9 September, with the Dy multiple widening in the final week even as the Rotterdam price moved $10/kg. That is the price of material already outside China and clear of the licensing queue, and it is what an Indian buyer without an IREL allocation faces. [REPORTED-T2] SMM via REDIMIN, 28 Dec 2026.",
+        "What that does to the product: at the $309/kg FOB price 1% dysprosium adds about $3/kg of alloy; at the $3,860/kg bonded price it adds about $39/kg, so the cost of a magnet depends on whether the heavy rare earth is bought in China or outside it. NdPr is unaffected by the divergence (Rotterdam CIF $118/kg against China $120.5/kg on 23 December) and was $97.24/kg in China on 29-30 December, with Tb oxide $857.69/kg and Dy oxide $186.40-208.42/kg. [CALCULATED] from SMM assessments and the 1% Dy addition rule; [REPORTED-T2] meltvalue and SMM, 29-30 Dec 2026."
       ]
     },
     {
@@ -57,7 +57,7 @@
   "digest": [
     {
       "h": "Snapshot",
-      "text": "India's sintered NdFeB programme is fully allocated - five awardees, 6,000 MTPA, two of them bidding away the entire sales incentive to win feedstock - and its first plant opens at Bollaram on 14 December 2026, with commercial sales from January 2027. What is built is 500 tonnes. What is missing is everything around it: IREL has promised 500 t/yr of oxide against roughly 400 t/yr of capacity, the heavy rare earths are wholly imported, and the jet mill, aligning press and diffusion line are bought abroad. The magnet is 30% rare earth by weight, 50-70% by cost, so the Indian position is a conversion fee on a pass-through input."
+      "text": "India's sintered NdFeB programme is fully allocated - five awardees, 6,000 MTPA, two of them bidding away the entire sales incentive to win feedstock - and its first plant opens at Bollaram on 14 December 2026, with first sales now guided to February-March 2027. What is built is 500 tonnes. What is missing is everything around it: IREL has promised 500 t/yr of oxide against roughly 400 t/yr of capacity, the heavy rare earths are wholly imported, and the jet mill, aligning press and diffusion line are bought abroad. The magnet is 30% rare earth by weight, 50-70% by cost, so the Indian position is a conversion fee on a pass-through input."
     },
     {
       "h": "Bottlenecks",
@@ -73,7 +73,7 @@
       "h": "Value pools",
       "bullets": [
         "Magnet conversion is the pool India is building and the thinnest one: 20-30% of a magnet's cost, competed on yield (68% alloy-to-finished) and furnace hours, with five awardees chasing the same 8,220 t.",
-        "The rare-earth pass-through is the largest line in the product and leaks entirely - NdPr at $98.42/kg and Dy/Tb under licence. The offshore Dy/Tb premium has compressed to 1.4-1.6x, so the cost penalty fell but the licence barrier did not.",
+        "The rare-earth pass-through is the largest line in the product and leaks entirely - NdPr at $97.24/kg on 29-30 December and Dy/Tb under licence. The 1.4-1.6x is China-domestic to FOB China; bonded material in Rotterdam is 12.8x Dy and 6.6x Tb FOB, so the licence barrier is a price barrier too.",
         "Incentive capture is the real cash for five years: Rs 243-505/kg of sales, up to Rs 150 crore of capex support each - and the two zero-bid awardees traded all of it for assured IREL oxide, which prices feedstock above subsidy.",
         "Machining, coating and magnetisation is the domestic add-on pool at $3-8/kg, largely outsourced to job shops, and the one place an Indian supplier can win work without an oxide allocation.",
         "Swarf and end-of-life recovery is India's only non-mined Dy/Tb and remains pre-revenue; the Rs 1,500 crore recycling scheme is the funding route and no listed player has a plant."
@@ -94,7 +94,7 @@
   "ladder": [
     {
       "tier": "Raw material",
-      "body": "**NdPr oxide, dysprosium oxide, terbium oxide, electrolytic iron, ferroboron.** India separates about 400 t/yr of rare-earth oxide and no Dy or Tb; iron and boron are commodity inputs. On 9-10 December 2026 NdPr oxide was $98.42/kg and Tb oxide $866.68/kg on the Chinese domestic basis, with Dy oxide $194.59/kg, against FOB China at $309/kg Dy and $1,184-1,260/kg Tb - a 1.4-1.6x offshore premium, corrected down from the 8-17x carried on 3 December.",
+      "body": "**NdPr oxide, dysprosium oxide, terbium oxide, electrolytic iron, ferroboron.** India separates about 400 t/yr of rare-earth oxide and no Dy or Tb; iron and boron are commodity inputs. On 29-30 December 2026 NdPr oxide was $97.24/kg and Tb oxide $857.69/kg on the Chinese domestic basis, with Dy oxide $186-208/kg; FOB China ran at $309/kg Dy and $1,184-1,260/kg Tb (1.4-1.6x the domestic price), and Rotterdam customs-warehouse material at $3,860/kg Dy and $7,995/kg Tb (12.8x and 6.6x FOB) on 23 December.",
       "suppliers": "IREL (unlisted, 400 t/yr); imported Dy/Tb; commodity iron and boron"
     },
     {
@@ -266,7 +266,7 @@
       "bottleneck": true,
       "fn": "0.5-5% of magnet weight and 10-30% of cost, and unavailable domestically. China licenses seven medium and heavy rare earths to every destination under Announcement 18 of 2025 - never suspended - while the October 2025 package that would extend licensing to foreign-made magnets with 0.1% Chinese content is suspended only to 10 January 2027. No listed player in this universe supplies Dy or Tb: IREL (unlisted) commissioned a plant-scale dysprosium oxide facility in FY26 and runs a terbium oxide pilot, but India has no commercial heavy-rare-earth separation. Supply is Chinese and Myanmar-origin oxide and metal, and IREL's February 2026 EOI was itself seeking 300 t of Dy2O3 and 200 t of Tb2O3 from external suppliers.",
       "importDep": "Total",
-      "concentration": "China and Myanmar; offshore premium 1.4-1.6x Chinese domestic on 9-10 Dec 2026",
+      "concentration": "China and Myanmar; FOB China 1.4-1.6x the Chinese domestic price, Rotterdam bonded 12.8x Dy and 6.6x Tb FOB on 23 Dec 2026",
       "companies": []
     },
     {
@@ -430,14 +430,14 @@
   },
   "bottlenecks": [
     {
-      "title": "Dysprosium and terbium - a licensing chokepoint, no longer a price one",
-      "risk": "A magnet without Dy or Tb serves a room-temperature application; an EV traction motor, a wind generator and a defence actuator need coercivity at 150-200 degrees C. India has no commercial heavy-rare-earth separation and imports both. The price argument has weakened: on 9-10 December 2026 Dy oxide was $194.59/kg and Tb oxide $866.68/kg in China against $309/kg and $1,184-1,260/kg FOB - a 1.4-1.6x offshore premium, correcting the 8-17x carried in the 3 December run. The licence argument has not weakened: China's April 2025 licensing of seven medium and heavy rare earths, which explicitly covers Dy/Tb-bearing NdFeB and SmCo magnets, has never been suspended. Resilience: STRUCTURAL without imports, YEARS even with a recycling route.",
+      "title": "Dysprosium and terbium - a licensing chokepoint, and a price chokepoint outside China",
+      "risk": "A magnet without Dy or Tb serves a room-temperature application; an EV traction motor, a wind generator and a defence actuator need coercivity at 150-200 degrees C. India has no commercial heavy-rare-earth separation and imports both. The price depends on where it is bought: on 9-10 December 2026 FOB China was $309/kg Dy and $1,184-1,260/kg Tb, only 1.4-1.6x the Chinese domestic price, but on 23 December Rotterdam customs-warehouse material was $3,860/kg Dy and $7,995/kg Tb - 12.8x and 6.6x the China FOB reference, and widening (about 9x and 5x on 9 September). An Indian buyer without an IREL allocation pays the bonded price or holds a Chinese licence. The licence argument has not weakened: China's April 2025 licensing of seven medium and heavy rare earths, which explicitly covers Dy/Tb-bearing NdFeB and SmCo magnets, has never been suspended. Resilience: STRUCTURAL without imports, YEARS even with a recycling route.",
       "oppTitle": "Grain-boundary diffusion plus recycling is a defensible niche that needs no mine",
       "opp": "Two technologies remove most of the heavy-rare-earth requirement: grain-boundary diffusion, which cuts Dy/Tb use by 50-70% at the same coercivity, and magnet-to-magnet recycling, which recovers Dy and Tb from swarf and end-of-life magnets. Both are cheaper than a separation train, both are eligible under the Rs 1,500 crore recycling scheme, and a supplier that can offer a diffused or recycled-heavy-RE magnet to an Indian EV or wind OEM is selling the one input no competitor can source."
     },
     {
       "title": "NdPr oxide - 500 tonnes promised against 400 tonnes of capacity",
-      "risk": "The draw of lots on 8-9 December settled who gets IREL's oxide, and the answer over-subscribes it: 200 t/yr to BaRupOn-IRP, 167 t/yr to Coal India and 133 t/yr to Prozeal is 500 t/yr against about 400 t/yr of IREL capacity, which supports roughly 1,200 t of magnets. The scheme's RFP calls IREL supply indicative and non-binding, and IREL's February 2026 EOI sought 1,000 t of NdPr oxide, 300 t Dy, 200 t Tb and 5,000 t of monazite from outside suppliers. So 75-80% of the 6,000 t programme is designed to run on imported oxide - which is exactly what China's suspended 0.1% content rule is built to reach. Resilience: YEARS.",
+      "risk": "The draw of lots on 8-9 December settled who gets IREL's oxide, and the answer over-subscribes it: 200 t/yr to BaRupOn-IRP, 167 t/yr to Coal India and 133 t/yr to Prozeal is 500 t/yr against about 400 t/yr of IREL capacity, which supports roughly 1,200 t of magnets. The scheme's RFP calls IREL supply indicative and non-binding, and IREL's February 2026 EOI sought 1,000 t of NdPr oxide, 300 t Dy, 200 t Tb and 5,000 t of monazite from outside suppliers. IREL also holds about 500 t of NdPr oxide stock, which with 400 t/yr of capacity supports roughly 1,500 t of magnets on a one-time basis - a buffer, not a run-rate. So 75-80% of the 6,000 t programme is designed to run on imported oxide - which is exactly what China's suspended 0.1% content rule is built to reach. Resilience: YEARS.",
       "oppTitle": "A 2,000 t/yr separation train is the highest-return project in the chain",
       "opp": "Six thousand tonnes of magnet capacity has been awarded and the oxide to feed it has not been built. A 2,000 t/yr NdPr train sells into a captive, policy-protected buyer at an offshore price, and the Rs 2,814 crore processing capex scheme and the NCMM's four processing parks are the funding routes. It is smaller in capital than a magnet line and it is the only node where India can set a price rather than take one."
     },
@@ -460,8 +460,8 @@
       "opp": "Midwest's decision to run a 500 t commercial plant as a sampling facility - rather than waiting for the 1,200 t line - is the template: it starts the qualification clock two years before the capacity arrives. Any Indian magnet maker that begins A-B-C-D sampling in 2026 is the only qualified domestic source when the EV programmes lock their bills of material."
     },
     {
-      "title": "Price - the first Indian magnet costs 20-25% more",
-      "risk": "Chinese magnets are cheaper at every grade, and Midwest has said its first output will cost 20-25% more. Without the sales-linked incentive or a domestic-content rule, an Indian magnet is a resilience purchase, not a cost purchase. Resilience: STRUCTURAL until scale.",
+      "title": "Price - the first Indian magnet costs 20-30% more",
+      "risk": "Chinese magnets are cheaper at every grade, and Midwest's first output will cost 20-25% more (the CEO put the gap at 25-30% on 14 December and 20-25% on 29 December, [CONFLICTING DATA] across two interviews a fortnight apart). Without the sales-linked incentive or a domestic-content rule, an Indian magnet is a resilience purchase, not a cost purchase. Resilience: STRUCTURAL until scale.",
       "oppTitle": "The incentive, not the market, pays for the first five years",
       "opp": "Rs 6,450 crore of sales-linked incentive at Rs 243-505/kg converts a 20-25% cost gap into a viable business for exactly the five years the scheme runs - and for a buyer in the US or Europe facing Chinese licensing, a qualified non-Chinese magnet carries a premium of its own. The export opportunity may arrive before the domestic one."
     }
@@ -485,7 +485,7 @@
       "name": "Dy / Tb heavy rare earths",
       "node": "dytb",
       "share": 10,
-      "note": "10-30% of magnet cost and wholly imported under a licensing regime that has never been suspended. The offshore premium has compressed to 1.4-1.6x, so this pool is now a supply-security pool more than a price pool.",
+      "note": "10-30% of magnet cost and wholly imported under a licensing regime that has never been suspended. The FOB-China premium is 1.4-1.6x but bonded Rotterdam material is 12.8x Dy and 6.6x Tb FOB, so this is a supply-security pool and a price pool at once.",
       "leaks": true
     },
     {
@@ -535,12 +535,12 @@
     "value_chain": "The magnet is the middle of a chain whose two ends are both imported: IREL's 400 t/yr of oxide is over-subscribed at 500 t/yr of commitments, and Dy/Tb are absent entirely. 2, not 3: an Indian magnet plant is a value-add on imported inputs, not an integrated position.",
     "capital": "Rs 250 crore for 500 t/yr at Bollaram, Rs 1,100 crore for the 1,500 t Boothpur phase, and roughly Rs 2,000-2,500 crore for a 1,200 t integrated line, with a two-year revenue gap while qualification runs. 3, not 2: high per-tonne intensity but the absolute ticket is within reach of a mid-cap.",
     "technology": "The process is licensed, not owned - ULVAC or Chinese turnkey lines with recipes in the package - with NFTDC's metallisation route the one indigenous piece. 2, not 3: grain-boundary diffusion, the step that decides whether a magnet serves an EV, is not localised at all.",
-    "cycle": "The award cycle has just closed - fifth LoI on 3 December, feedstock drawn on 9 December, first plant inaugurated 14 December - and the next dated events are LoA conversion, January 2027 first sales and the 10 January 2027 expiry of China's suspension. 4, not 5: the policy catalyst has already been paid for in prices, and the remaining catalysts are commissioning events, not re-ratings of the theme.",
+    "cycle": "The award cycle has just closed - fifth LoI on 3 December, feedstock drawn on 9 December, first plant inaugurated 14 December - and the next dated events are LoA conversion, first sales guided to February-March 2027 and the 10 January 2027 expiry of China's suspension. 4, not 5: the policy catalyst has already been paid for in prices, and the remaining catalysts are commissioning events, not re-ratings of the theme.",
     "valuation": "The pure exposure is a Rs 3,530 crore market cap on Rs 27 crore of trailing revenue with a net loss, and the adjacent listed exposure trades near 82x earnings. 1, not 2: theme pricing now assumes the 5,500 t plan arrives, leaving no room for a commissioning slip. Data point only, not a recommendation.",
-    "risk": "Feedstock over-subscribed and capped by a state monopoly, heavy rare earths imported under a live licence, equipment lead times longer than the subsidy window, a 1.5-2 year qualification clock, a 20-25% cost gap and a 10 January 2027 rule that reaches imported-oxide magnets. 2, not 1: the ore exists, the scheme is funded and one plant is physically built."
+    "risk": "Feedstock over-subscribed and capped by a state monopoly, heavy rare earths imported under a live licence, equipment lead times longer than the subsidy window, a 1.5-2 year qualification clock, a 20-30% cost gap and a 10 January 2027 rule that reaches imported-oxide magnets. 2, not 1: the ore exists, the scheme is funded and one plant is physically built."
   },
   "scoreAsOf": "2026-12-11",
-  "footnote": "Phase 1 breadth-first re-analysis of the 'Rare-earth permanent magnets' system, scope INDIA, NSE/BSE universe, investment research, all exposures with an outside-universe context tier. Delta pass from the 3 December 2026 run refreshed five live facts: the fifth awardee (BaRupOn-IRP, LoI 3 December), the IREL oxide allocation by draw of lots (200 / 167 / 133 t/yr, 8-9 December), the 14 December inauguration of the first plant, the extension of China's export-control suspension to 10 January 2027, and rare-earth prices as of 9-10 December. Two corrections to the prior run are carried: Midwest's ticker is BSE 526570 (formerly Midwest Gold Ltd), not 544587, which is Midwest Limited; and the offshore Dy/Tb premium is 1.4-1.6x Chinese domestic, not 8-17x. Prices are SMM assessments and move daily; the magnet cost structure is [REPORTED-T3] from costing guides and is indicative, not a filed cost sheet. Magnet import volumes quoted elsewhere are HS-8505 totals and include ferrite - they are not NdFeB numbers. Data labels: [REPORTED-T1] regulatory and exchange filings, [REPORTED-T2] established media and research houses, [REPORTED-T3] trade and costing sources, [CALCULATED] arithmetic on reported figures, [DERIVED] logical derivation, [INFERENCE] analytical judgement, [CONFLICTING DATA] sources disagree.",
+  "footnote": "Phase 1 breadth-first re-analysis of the 'Rare-earth permanent magnets' system, scope INDIA, NSE/BSE universe, investment research, all exposures with an outside-universe context tier. Delta pass from the 3 December 2026 run refreshed five live facts: the fifth awardee (BaRupOn-IRP, LoI 3 December), the IREL oxide allocation by draw of lots (200 / 167 / 133 t/yr, 8-9 December), the 14 December inauguration of the first plant, the extension of China's export-control suspension to 10 January 2027, and rare-earth prices as of 9-10 December. Two corrections to the prior run are carried: Midwest's ticker is BSE 526570 (formerly Midwest Gold Ltd), not 544587, which is Midwest Limited; and the offshore Dy/Tb premium is 1.4-1.6x Chinese domestic, not 8-17x. Prices are SMM assessments and move daily; the magnet cost structure is [REPORTED-T3] from costing guides and is indicative, not a filed cost sheet. Magnet import volumes quoted elsewhere are HS-8505 totals and include ferrite - they are not NdFeB numbers. Data labels: [REPORTED-T1] regulatory and exchange filings, [REPORTED-T2] established media and research houses, [REPORTED-T3] trade and costing sources, [CALCULATED] arithmetic on reported figures, [DERIVED] logical derivation, [INFERENCE] analytical judgement, [CONFLICTING DATA] sources disagree. Delta pass 30 December 2026: first sales slipped from January to February-March 2027 and the ramp now runs to about Q1 2028 (Midwest CEO, Indian Express 29 Dec 2026; Times of India 14 Dec 2026); the 5,000 t by 2029-30 plan (2,000 t Bhootpur, 3,000 t Nagpur), 20 validated OEMs and named clients were added; the cost gap is carried as 20-30% [CONFLICTING DATA]; and the Dy/Tb premium was re-scoped - 1.4-1.6x is China-domestic to FOB China, while Rotterdam customs-warehouse material was 12.8x Dy and 6.6x Tb FOB on 23 December 2026, so the 8-17x of 3 December was the bonded scope and the 1.4-1.6x correction was itself a scope mismatch. Prices refreshed to 29-30 December: NdPr oxide $97.24/kg, Tb oxide $857.69/kg, Dy oxide $186.40-208.42/kg. No scores changed; scoreAsOf remains 11 December 2026.",
   "derived_from": {
     "slug": "advanced-materials-critical-minerals-india",
     "label": "Advanced Materials & Critical Minerals - India (parent, full breadth)"
@@ -608,7 +608,7 @@
         "cash_conversion": 4,
         "switching": 5
       },
-      "basis": "The scarcest input and the only one under a licensing regime that never paused, but no Indian participant exists and the offshore premium has compressed to 1.4-1.6x, so pricing power is structural rather than cyclical. Scored for the segment's economics, not for present investability in India."
+      "basis": "The scarcest input and the only one under a licensing regime that never paused, but no Indian participant exists and the FOB premium is 1.4-1.6x but bonded Rotterdam material is 12.8x Dy and 6.6x Tb FOB on 23 December 2026, so pricing power is structural rather than cyclical. Scored for the segment's economics, not for present investability in India."
     },
     {
       "node": "finish",
@@ -653,11 +653,15 @@
       "basis": "Turnkey magnet lines are a handful of suppliers worldwide with over-24-month lead times and process recipes bundled in; ULVAC's delivery queue is itself the proof of pricing power. Almost all of it is imported, so the pool exists in India only as a purchase order."
     }
   ],
-  "updated": "2026-12-24",
+  "updated": "2026-12-30",
   "changes": [
     {
       "date": "2026-12-24",
       "note": "Coverage pass: 8 of 14 nodes worked — gbd, ndpr, dytb, jetmill, press, sinter, line, finish. No listed company in this universe operates any of them, so all eight are recorded as having no listed player in this universe with the actual supplier named (IREL, unlisted CPSE, for Dy/Tb and NdPr; Hosokawa Micron and ULVAC, Tokyo-listed and outside this universe, for the jet mill and the turnkey line; Lakshmi Vacuum Technologies, unlisted, for vacuum sintering furnaces; Chinese and Japanese furnace and press makers). Sources: IREL Annual Report 2025-26 and EOI 23 Feb 2026; Mint 22 Dec 2026; ORF 18 Dec 2026; Lakshmi Vacuum Technologies disclosures and CARE/ICRA rating notes Oct-Dec 2025; Business Standard 13 Dec 2026 (HZL rare-earth block); NALCO pilot plant 19 Aug 2026. No scores, scoreBasis, valueCapture, metrics or digest changed."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Delta pass: first commercial sales moved from January 2027 to February-March 2027, with two lines (~200 t/yr) running and full 500 t around Q1 2028, plus 20 validated OEMs, named clients (Dana, Uno Minda, Mahle, Medha Traction) and a 5,000 t by 2029-30 plan (2,000 t Bhootpur, 3,000 t Nagpur) - source: Midwest Energy CEO, Indian Express 29 Dec 2026 and Times of India 14 Dec 2026. Dy/Tb offshore premium re-scoped: the 1.4-1.6x is China-domestic to FOB China, while SMM's Rotterdam customs-warehouse quotes on 23 Dec 2026 were $3,860/kg Dy and $7,995/kg Tb, 12.8x and 6.6x the China FOB reference (SMM via REDIMIN, 28 Dec 2026) - the 8-17x of 3 December was that bonded scope. Cost gap carried as 20-30% [CONFLICTING DATA] across the 14 Dec and 29 Dec interviews. Prices refreshed to 29-30 Dec: NdPr oxide $97.24/kg, Tb oxide $857.69/kg, Dy oxide $186.40-208.42/kg (meltvalue, SMM). IREL's ~500 t NdPr stock added as a one-time buffer (Indian Express 15 Dec 2026). No scores changed."
     }
   ]
 }
