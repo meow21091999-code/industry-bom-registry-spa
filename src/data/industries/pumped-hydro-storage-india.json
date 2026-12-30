@@ -7,7 +7,7 @@
   "universe": "INDIA — NSE / BSE listed",
   "interest": "Investment research",
   "depth": "Breadth-first Phase 1",
-  "scoreAsOf": "2026-12-04",
+  "scoreAsOf": "2026-12-30",
   "summary": "India's pumped storage industry is the cheapest long-duration storage it can build and the one piece of its energy transition it can almost entirely construct itself — except the part that matters most. Operational capacity is 7.43 GW across 10 stations against 347.1 GW of assessed potential, with 15.87 GW across 11 projects under construction and 10.40 GW concurred by the CEA, on a CEA roadmap that reaches 105.56 GW by 2035-36 at an average ₹6 crore per MW. Demand is now underwritten by contract rather than hope: SECI's July 2026 auction cleared 1,344 MW of eight-hour storage at ₹108-110 lakh/MW/year, and SJVN cleared a further 590 MW in December 2026 at up to ₹140.95 lakh/MW/year on 40-year agreements. India keeps the civil works, the development, the site and the 40-year capacity payment. It does not keep the reversible pump-turbine: ANDRITZ alone is executing seven Indian projects totalling more than 11 GW, Voith and GE Vernova hold the rest, and BHEL — the only Indian company claiming the technology, qualified to a 350 MW unit size with its own hydraulic laboratory at Bhopal — has not won a single PSP order. That single node is the whole localisation story.",
   "metrics": [
     {
@@ -1061,7 +1061,7 @@
     "capital": 2,
     "technology": 2,
     "cycle": 4,
-    "valuation": null,
+    "valuation": 3,
     "risk": 3
   },
   "scoreBasis": {
@@ -1072,7 +1072,7 @@
     "capital": "₹6 crore/MW, a 20/30/30/20 spend curve, six to seven years to first revenue, and ₹5.8 lakh crore of programme capex — the most capital-hungry node in Indian clean energy after nuclear, carried 88% by private balance sheets. The offset is a 25-40 year contracted annuity on a 100-year asset, which is exactly what long-tenor debt wants. 2, not 3: the asset is financeable but the equity is locked up for most of a decade before the first rupee of capacity payment, and interest during construction is a material line item.",
     "technology": "Mature and stable — a 130-year-old technology with 75-80% round-trip efficiency and no obsolescence risk from any competing chemistry at eight-hour duration. India's position in it is derivative: the design and the model testing happen abroad, and BHEL's in-house capability is generation-old. 2, not 1: variable-speed units, seawater schemes and the digital layer are genuine incremental frontiers, and BHEL does hold a NABL-accredited hydraulic laboratory — an asset almost nobody else in the country has.",
     "cycle": "Early-cycle inflection, and the inflection is 2026. Fifteen years of near-zero additions ended with Tehri and Pinnapuram; then 15.87 GW entered construction, the TBCB guidelines landed in February 2025, the ISTS waiver was notified in June 2025, and three sovereign auctions cleared between July and December 2026 with tariffs moving up. 4, not 5: this is the point in an infrastructure cycle where announced capacity typically disappoints, and 85% of the FY2030-31 scheduled capacity has not started construction.",
-    "valuation": null,
+    "valuation": "Read on the six listed utilities that carry the PSP pipelines, at the 29 December 2026 close: NHPC 17.8x trailing and 15.0x forward, 1.76x book, 52% above its ten-year median of 11.7x yet at the bottom of its own three-year range; SJVN 23.5x, 1.58x book, ROE 4.6%; Torrent Power 24.4-25.1x, 20.3-21.2x forward, at its own four-year median of 25.8x; Tata Power 17.8-24.5x (sources differ on the earnings base) against a five-year median of 32.1x; JSW Energy 31.8-37.6x, EV/EBITDA 14.0x, ROE 6.3%; Adani Green 77.7-96.7x, 8.1x book. Median ~24x trailing and 15-21x forward. 3, not 4: no PSP is earning yet - the pipelines run to SCOD 2028-29, so the multiple discounts a construction pipeline rather than storage cash flows; 3, not 2: NHPC and Tata Power sit at the cheap end of their own ranges and every forward multiple is below the trailing one.",
     "risk": "Concentrated and identifiable rather than diffuse: one imported machine node, three civil contractors, a clearance calendar that cannot compress much further, and discom credit behind 40-year receivables. Execution precedent is poor — Koyna Left Bank twelve years late, Tehri five-fold over budget — and 85% of late-decade capacity is unstarted. Offsetting it, the fuel is water in a closed loop, there is no technology obsolescence risk at eight-hour duration, offtake is contracted for 25-40 years, and policy support has been consistent across three governments. 3, not 2: the risks are schedule and execution, not existential, and unlike BESS there is no foreign export-control regime that can switch the industry off."
   },
   "footnote": "Phase 1 of a phased dissection. Scope INDIA, NSE/BSE listed universe, investment-research interest, breadth-first, with foreign and private players shown only as context. Data labels: [REPORTED-T1] regulatory, exchange and official statistics; [REPORTED-T2] established media and research houses; [REPORTED-T3] trade or supplier commentary; [DERIVED], [INFERENCE], [CONFLICTING DATA], [CALCULATED] where marked. Value and volume are kept separate and CAGRs are labelled where calculated. Where counts differ — concurred capacity is 8,140 MW in July 2026 and 10,400 MW in October 2026, and pipeline shares differ between iFOREST and PCCI because their scopes differ — the range is shown rather than averaged. Regulatory calendar is not maintained as a separate section: dated decisions sit inside the sections that own them and in the digest's watch items.",
@@ -1094,11 +1094,15 @@
       "label": "Speciality Steels — India (HSLA plate for penstocks and pressure shafts, and the electrical steel behind generator transformers)"
     }
   ],
-  "updated": "2026-12-18",
+  "updated": "2026-12-30",
   "changes": [
     {
       "date": "2026-12-18",
       "note": "Added node-level valueCapture (8 segments scored) and bound 8 valuePools to their node ids; the entry previously carried no valueCapture and no pool carried a node. Segments scored from the entry's own segment disclosure, DGTR/FAI/CEA evidence already in the file; scores, scoreBasis, metrics, nodes and bottlenecks unchanged."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Valuation scored 3 (was null). Basis: the six listed utilities carrying PSP pipelines at the 29 Dec 2026 close - NHPC 17.8x trailing / 15.0x forward, 1.76x book, 52% above its 10-year median of 11.7x but at the bottom of its 3-year range; SJVN 23.5x; Torrent Power 24.4-25.1x at its own 4-year median of 25.8x; Tata Power 17.8-24.5x vs a 5-year median of 32.1x; JSW Energy 31.8-37.6x; Adani Green 77.7-96.7x. Median ~24x trailing, 15-21x forward; no PSP is earning before SCOD 2028-29. Sources: stockanalysis.com, GuruFocus, stockexact, NDTV Profit, livemint, PhonePe Invest, 29 Dec 2026. scoreAsOf set to 2026-12-30; no other score, node, metric or valueCapture changed."
     }
   ]
 }

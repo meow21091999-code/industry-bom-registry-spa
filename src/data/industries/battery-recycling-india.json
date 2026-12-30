@@ -736,7 +736,7 @@
     "capital": 3,
     "technology": 2,
     "cycle": 5,
-    "valuation": null,
+    "valuation": 3,
     "risk": 3
   },
   "scoreBasis": {
@@ -747,10 +747,10 @@
     "capital": "A lead smelter is Rs 10-400 crore depending on scale and pollution control; a hydrometallurgical train plus a lab is a mid-size industrial investment; the Rs 1,500 crore scheme co-funds it. 3, not 2: capital intensity is moderate against a mine or a fab, but working capital on scrap is heavy.",
     "technology": "Process chemistry is well understood globally and the Indian gap is impurity control, analytics and qualification rather than novel science; the domestic equipment industry is mechanical only. 2, not 3: little proprietary technology sits in Indian hands today.",
     "cycle": "Three dated turns in one quarter: the black-mass export ban on 10 November 2026, collection targets starting 2026-27 for two- and three-wheeler EV batteries, and recycled content from 1 April 2027 - on top of a November 2026 capex-support scheme for lithium and nickel processing. 5, not 4: the regulatory cycle has just turned decisively.",
-    "valuation": "Not scored: no current market prices or multiples were gathered for the listed comparables in this pass, and four of the five most relevant operators are unlisted. Coverage is absent rather than unfavourable.",
+    "valuation": "Scored on the three listed lead-recycling pure-plays at the 29 December 2026 close: Gravita India 24.6-25.0x trailing and 20.2x forward, 3.75x book, EV/EBITDA 18.9x, ROE 15%, 6% above its ten-year median P/E of 23.2 and close to its three-year low of 23.3; Pondy Oxides 21.1x trailing and 16.6x forward, 3.4x book, ROE 16.3%, against a FY2026 year-end P/E of 9.4x; Nile 8.2x, 1.3x book, ROE 20%, 4% below its ten-year median of 8.5 and near its three-year low, on quarterly earnings down 77% year on year (GuruFocus, NDTV Profit, stockanalysis.com, Value Research, 29 Dec 2026). Median ~21x against a metals industry P/E of 9.4x, and the group has de-rated 28-48% over the year. 3, not 4: the multiples sit at the group's own medians rather than at a discount, on a lead half that is a commodity conversion margin and a lithium half that earns almost nothing yet. 3, not 2: forward P/E is 16-20x and Nile is close to its own record low.",
     "risk": "A purity gap, informal and inconsistent feedstock, an LFP shift that lowers revenue per tonne, an over-built lead smelting base and no magnet recycling at all. 3, not 2: feedstock is domestic, policy is now supportive, and capital at risk per plant is modest."
   },
-  "scoreAsOf": "2026-12-04",
+  "scoreAsOf": "2026-12-30",
   "footnote": "Breadth-first Phase 1 covering lead-acid, lithium-ion and magnet recycling in India, NSE/BSE universe with context players. Capacity figures come from government and NITI Aayog data cited by IEEFA and from CPCB registers; they are not an audited industry census and utilisation varies widely between operators. Three different capacity concepts circulate - 75,500 t of black-mass refining capacity, 5.17 lakh t of registered lithium-ion processing capacity, and about 50,000 t of installed capacity per RMI - and they are not interchangeable. The informal share of lead-acid recycling is genuinely contested (30% to 90% depending on source) and is shown as a range, not a point. No listed Indian pure-play exists in lithium-ion refining; the listed map is concentrated in secondary lead. Data labels: [REPORTED-T1], [REPORTED-T2], [REPORTED-T3], [CALCULATED], [DERIVED], [INFERENCE], [SCENARIO], [CONFLICTING DATA].",
   "derived_from": {
     "slug": "advanced-materials-critical-minerals-india",
@@ -869,11 +869,15 @@
       "basis": "5% of profit and no industrial scale in India today, but it is the country's only non-mined dysprosium and terbium and 100% of Dy/Tb is imported, so a qualified domestic supplier would price against a fully imported alternative. Separation capability, not feedstock, is the barrier — IREL's Bhopal facility, Lohum's 2,000 t magnet line and swarf from the new magnet plants are the whole pipeline. No revenue, capital or working-capital data exists at this scale, so roic and cash_conversion are null."
     }
   ],
-  "updated": "2026-12-17",
+  "updated": "2026-12-30",
   "changes": [
     {
       "date": "2026-12-17",
       "note": "Added valueCapture (absent before): 6 segments scored — labreak, hydromet, epr, shred, collect, magnet — and a node id attached to each of the 6 existing valuePools (shares unchanged, total 100). scores and scoreBasis untouched. Evidence is the entry's own 2025-26 figures: 672 registered lead units against 35.3 lakh t of authorised capacity and 16 lakh t of scrap, about 500 t of battery-grade salt in 2025, and the CPCB credit asymmetry at the 29 October 2026 snapshot."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Valuation scored 3 (was null). Basis: listed lead-recycling pure-plays at the 29 Dec 2026 close - Gravita India 24.6-25.0x trailing / 20.2x forward, 3.75x book, EV/EBITDA 18.9x, ROE 15%, 6% above its 10-year median of 23.2 and near its 3-year low; Pondy Oxides 21.1x trailing / 16.6x forward, 3.4x book, vs a FY2026 year-end P/E of 9.4x; Nile 8.2x, 1.3x book, ROE 20%, 4% below its 10-year median of 8.5. Median ~21x against a metals industry P/E of 9.4x. Sources: GuruFocus, NDTV Profit, stockanalysis.com, Value Research, 29 Dec 2026. scoreAsOf set to 2026-12-30; no other score, node, metric or valueCapture changed."
     }
   ]
 }

@@ -587,7 +587,7 @@
     "capital": 3,
     "technology": 2,
     "cycle": 4,
-    "valuation": null,
+    "valuation": 2,
     "risk": 2
   },
   "scoreBasis": {
@@ -598,10 +598,10 @@
     "capital": "A specialty gas plant of about 1,000 t/yr is roughly Rs 130 crore on an indicative basis, and an ASU-based hub Rs 500 crore - large but not fab-scale. 3, not 2: within reach of a mid-cap with an anchor contract.",
     "technology": "The molecules are known; the ppb purification, trace analysis, handling and audit systems are not Indian. 2, not 3: this is the one materials chain where India has essentially no process technology of its own.",
     "cycle": "Semicon 2.0 was approved in July 2026 and its materials pillar portal opened in November 2026, the first fabs are commissioning and three suppliers have announced plants within a year. 4, not 5: no materials scheme disbursement has happened yet.",
-    "valuation": "The listed exposures are a gas supplier inside a global major and a specialty-chemical company whose semiconductor revenue is immaterial until FY28; no clean multiple can be attributed to this node. Coverage is absent rather than unfavourable.",
+    "valuation": "Read on the listed Indian names with a semiconductor-gas or wet-chemical exposure, at the 29 December 2026 close: Linde India 105x trailing and 94x forward, 11.9x book, ROE 13.8%; TANFAC 107x against a FY2026 year-end P/E of 53.3x; Gujarat Fluorochemicals 87x, 7.2x book, ROE 8.0%; Acutaas Chemicals 84x and 63x forward, 19.7x book; Navin Fluorine 66x, mid-range of its own 47.6-72.3x FY2024-26 year-end series, 13.6x book; Stallion India Fluorochemicals 42-49x, 3.0x book. Median ~85x against a specialty-chemicals sector P/E of 34-41x. 2, not 1: for most of these names the semiconductor line is still a pilot or a newly incorporated subsidiary that has not shipped, and the sector they are measured against already trades at 34-41x.",
     "risk": "Purity and qualification gaps, no contracted offtake under the announced hubs, one anchor customer, imported analytical instruments and a technology base that is not Indian. 2, not 3: the demand is real but almost every risk sits with the supplier."
   },
-  "scoreAsOf": "2026-12-03",
+  "scoreAsOf": "2026-12-30",
   "footnote": "Phase 2 drill-down of the 'Semiconductor & electronics materials' system in the Advanced Materials & Critical Minerals entry, covering gases and wet chemicals specifically. Scope INDIA, NSE/BSE universe, investment research, depth-first. The Rs 130 crore cost for a 1,000 t/yr NF3/WF6 plant is a [REPORTED-T3] consultancy estimate used as a planning anchor, not a quotation; the Rs 500 crore Dholera hub and the Rs 800 crore Fujifilm investment are company and press-reported figures. No supply agreement between any gas supplier and Tata Electronics is public, and this entry does not assume one. Data labels: [REPORTED-T1], [REPORTED-T2], [REPORTED-T3], [CALCULATED], [DERIVED], [UNAVAILABLE], [INFERENCE].",
   "derived_from": {
     "slug": "advanced-materials-critical-minerals-india",
@@ -629,7 +629,7 @@
       "label": "Industrial Gases - India (the bulk gas industry these fabs draw on)"
     }
   ],
-  "updated": "2026-12-22",
+  "updated": "2026-12-30",
   "changes": [
     {
       "date": "2026-12-16",
@@ -638,6 +638,10 @@
     {
       "date": "2026-12-22",
       "note": "Coverage pass: worked 8 of the 9 unmapped nodes. 10 company entries added across 6 nodes (9 distinct companies): Linde India (bulk, asu), Stallion India Fluorochemicals, Navin Fluorine International and Gujarat Fluorochemicals (spec), TANFAC Industries and Gujarat Alkalies and Chemicals (wet), Acutaas Chemicals (resist), CG Power and Industrial Solutions and Kaynes Technology (customer). 2 recorded as having no listed player in this universe: targets (JX Advanced Metals, Materion, Tosoh and Plansee supply; Innomet still developing) and lab (unlisted SGS, Intertek and Bureau Veritas arms). Sources: FY2025-26 annual reports, NSE/BSE filings Sep-Dec 2026, HDFC Securities 21 Sep 2026, Business Today 20 Dec 2026. Scores, scoreBasis, valueCapture, metrics and digest untouched."
+    },
+    {
+      "date": "2026-12-30",
+      "note": "Valuation scored 2 (was null). Basis: listed Indian semiconductor-gas and wet-chemical exposures at the 29 Dec 2026 close - Linde India 105x trailing / 94x forward, 11.9x book; TANFAC 107x vs a FY2026 year-end P/E of 53.3x; Gujarat Fluorochemicals 87x; Acutaas Chemicals 84x / 63x forward, 19.7x book; Navin Fluorine 66x, mid-range of its FY2024-26 year-end series of 47.6-72.3x; Stallion India Fluorochemicals 42-49x. Median ~85x against a specialty-chemicals sector P/E of 34-41x. Sources: stockanalysis.com, NDTV Profit, 5paisa, Dhan, Value Research, PhonePe Invest, 29-30 Dec 2026. scoreAsOf set to 2026-12-30; no other score, node, metric or valueCapture changed."
     }
   ]
 }
