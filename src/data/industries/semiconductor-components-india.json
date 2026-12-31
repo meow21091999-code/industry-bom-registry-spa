@@ -219,7 +219,7 @@
    "level": 2,
    "priority": "high",
    "bottleneck": true,
-   "fn": "Design software, standard-cell libraries, memory compilers and interface IP that every chip design requires before a wafer is ordered.",
+   "fn": "Design software, standard-cell libraries, memory compilers and interface IP that every chip design requires before a wafer is ordered. No listed player in this universe: the tools are Synopsys, Cadence and Siemens EDA (plus Arm for CPU IP); Indian listed design-services firms (MosChip, ASM Technologies, Sasken) license the tools but do not sell EDA (checked December 2026).",
    "importDep": "Total - no Indian EDA vendor; licences are bought in dollars and are subject to export licensing",
    "concentration": "Global oligopoly (Synopsys, Cadence, Siemens EDA) with foundry-tied IP ecosystems",
    "companies": []
@@ -289,10 +289,18 @@
    "level": 2,
    "priority": "high",
    "bottleneck": true,
-   "fn": "The physical package: BT/ABF substrates, leadframes, gold and copper bond wire, epoxy moulding compound, solder balls and thermal interface materials.",
+   "fn": "The physical package: BT/ABF substrates, leadframes, gold and copper bond wire, epoxy moulding compound, solder balls and thermal interface materials. No listed player in this universe makes the substrates, leadframes or moulding compound: these are imported from Japan, Taiwan and Korea, and the first domestic plants are private - Suvarna Innovations (copper-alloy leadframe MoU with Gujarat, Rs 300 crore, December 2026), KINESIS Semiconductor Wire Solutions (bonding wire, Chennai) and SUBSTRAM (underfills, epoxy resins, solder pastes) - none at commercial scale as of 25 December 2026. The listed exposure is process chemistry: Grauer & Weil supplies leadframe deflash and plating chemistries and lines.",
    "importDep": "Near total - substrates, leadframes and moulding compounds are imported",
    "concentration": "Japan, Taiwan and Korea dominate substrates and moulding compounds; 3D Glass Solutions (Bhubaneswar, Rs 1,943 cr) is the first Indian glass-substrate project",
-   "companies": []
+   "companies": [
+    {
+     "name": "Grauer & Weil (India) Ltd",
+     "ticker": "NSE: GRAUWEIL · BSE: 505710",
+     "exposure": "supplier",
+     "metrics": "Supplies leadframe deflash and electroplating chemistries and lines (Growel) to backend packaging; semiconductor share of revenue not disclosed [INFERENCE]",
+     "evidence": "Grauer & Weil FY2024-25 annual report; SemiBase company profile, accessed December 2026"
+    }
+   ]
   },
   {
    "id": "testequip",
@@ -300,7 +308,7 @@
    "level": 2,
    "priority": "med",
    "bottleneck": false,
-   "fn": "Automated test equipment, probe stations, burn-in and reliability systems that qualify every packaged device before shipment.",
+   "fn": "Automated test equipment, probe stations, burn-in and reliability systems that qualify every packaged device before shipment. No listed player in this universe: chip ATE is a global oligopoly (Advantest, Teradyne, Cohu), and Teradyne imports its testers into India while expanding a Bengaluru office (EE Times, 31 December 2026); Indian ATE builders are private (Accurex Solutions, BigEndian, Nano Connect Semicon). Rossell Techsys (NSE: ROSSTECH) builds ATE for aerospace and defence, not chip testers.",
    "importDep": "Total - no Indian ATE manufacturer",
    "concentration": "Global oligopoly (Advantest, Teradyne, Cohu)",
    "companies": []
@@ -431,10 +439,18 @@
    "level": 3,
    "priority": "high",
    "bottleneck": true,
-   "fn": "Light-sensitive resist, photoacid generators, developers and anti-reflective coatings that transfer the circuit pattern onto the wafer.",
+   "fn": "Light-sensitive resist, photoacid generators, developers and anti-reflective coatings that transfer the circuit pattern onto the wafer. Acutaas Chemicals (Baba Fine Chemicals) is the only Indian maker of photoresist chemicals; the resist formulation itself is still imported.",
    "importDep": "Total - no Indian resist plant; the first moves are a Korea-based JV using Indian feedstock and Fujifilm's Dholera plan",
    "concentration": "Tokyo Ohka, JSR and Shin-Etsu together about 60.5% of the global market, stronger still at ArF and EUV",
-   "companies": []
+   "companies": [
+    {
+     "name": "Acutaas Chemicals Ltd (Baba Fine Chemicals)",
+     "ticker": "NSE/BSE: ACUTAAS",
+     "exposure": "direct",
+     "metrics": "India's only maker of electronic-grade photoresist chemicals, via 55%-owned Baba Fine Chemicals; semiconductor chemicals revenue Rs 157 mn in FY26, under 2% of group revenue [REPORTED-T1]",
+     "evidence": "Acutaas Chemicals FY2025-26 annual report and corporate presentation, May 2026; HDFC Securities company update, 21 September 2026"
+    }
+   ]
   },
   {
    "id": "wetchem",
@@ -468,7 +484,7 @@
    "level": 3,
    "priority": "med",
    "bottleneck": true,
-   "fn": "Planarisation slurries and ALD/CVD precursors that control film thickness and defectivity at each metal and dielectric layer.",
+   "fn": "Planarisation slurries and ALD/CVD precursors that control film thickness and defectivity at each metal and dielectric layer. No listed player in this universe: CMP slurries and ALD/CVD precursors come from Entegris, CMC Materials (Merck KGaA), Fujimi, DuPont, Soulbrain and DNF. Listed Indian specialty-chemical firms sit in adjacent process chemicals - Tatva Chintan has one qualified semiconductor chemical and Aether Industries makes low-dielectric monomers, which its management explicitly separates from fab-level consumables such as CMP chemicals - and none sells a CMP slurry or deposition precursor at commercial scale (December 2026).",
    "importDep": "Total - no Indian producer",
    "concentration": "Entegris, CMC Materials, Merck KGaA and a handful of Japanese and Korean specialists",
    "companies": []
@@ -543,7 +559,7 @@
    "level": 2,
    "priority": "high",
    "bottleneck": true,
-   "fn": "The patterning engine of a fab: scanners, coaters, track systems, and the deposition, etch and implant tools around them.",
+   "fn": "The patterning engine of a fab: scanners, coaters, track systems, and the deposition, etch and implant tools around them. No listed player in this universe: ASML is the single source for leading-edge scanners and Applied Materials, Lam Research and Tokyo Electron hold the process-tool oligopoly. Listed Indian exposure is subsystem engineering, not tools - ASM Technologies (NSE/BSE: ASMTEC) engineers PVD/CVD/etch/CMP subsystems through its ASM-HHV joint venture with Hind High Vacuum - and private KASFAB Tools builds parts for Applied, Lam and TEL.",
    "importDep": "Total - every Indian fab tool is imported; export-control licensing gates what can be shipped",
    "concentration": "ASML is a single supplier for leading-edge lithography; Applied, Lam and TEL hold the process-tool oligopoly",
    "companies": []
@@ -557,7 +573,29 @@
    "fn": "Cleanrooms, ultra-pure water, bulk gas distribution, cryogenic supply, waste treatment, high-reliability power and precision HVAC that let a fab run at yield.",
    "importDep": "High on design and equipment; Indian EPC and HVAC firms participate but fab-grade references are scarce",
    "concentration": "Global cleanroom and UPW specialists (Exyte, M+W, Kurita, Organo) with Indian EPC subcontractors",
-   "companies": []
+   "companies": [
+    {
+     "name": "Ion Exchange (India) Ltd",
+     "ticker": "NSE/BSE: IONEXCHANGE",
+     "exposure": "direct",
+     "metrics": "Ultrapure water, EDI polishing, CMP/etch effluent treatment and ZLD systems sold to semiconductor fabs; engineering 58% of FY26 revenue [REPORTED-T2]",
+     "evidence": "Ion Exchange semiconductor solutions page, accessed December 2026; Financial Express, 7 June 2026"
+    },
+    {
+     "name": "VA Tech Wabag Ltd",
+     "ticker": "NSE: WABAG",
+     "exposure": "direct",
+     "metrics": "UPW, ETP and ZLD for semiconductor-grade and solar fabs; RenewSys Hyderabad reference; semiconductor orders still small [REPORTED-T2]",
+     "evidence": "WABAG high-purity water offering page; WABAG FY26 investor presentation, 25 May 2026"
+    },
+    {
+     "name": "Fabtech Technologies Cleanrooms Ltd",
+     "ticker": "NSE: FABCLEAN · BSE: 544332",
+     "exposure": "direct",
+     "metrics": "Modular cleanroom panels, T-grid ceilings and HVAC; semiconductor orders include CG Semi and Tata Projects (Micron); order book Rs 468 cr at 30 September 2026; listed January 2025 [REPORTED-T1]",
+     "evidence": "Fabtech Cleanrooms investor presentation, 31 October 2026; BSE filing on the AART stake, 11 August 2025"
+    }
+   ]
   },
   {
    "id": "ems",
@@ -634,7 +672,15 @@
    "fn": "Process, yield, equipment, packaging and design engineers, plus certified cleanroom technicians - the constraint that money cannot buy quickly.",
    "importDep": "Not a traded good, but senior fab talent is imported from Taiwan, Korea and Japan on expatriate contracts",
    "concentration": "Concentrated in Bengaluru, Hyderabad, Noida and the new Sanand-Dholera cluster",
-   "companies": []
+   "companies": [
+    {
+     "name": "TeamLease Services Ltd",
+     "ticker": "NSE: TEAMLEASE · BSE: 539658",
+     "exposure": "indirect",
+     "metrics": "Degree Apprenticeship vertical names semiconductor a focus industry and runs a semiconductor manufacturing programme with IIT Delhi; no separate semiconductor revenue disclosed [REPORTED-T2]",
+     "evidence": "TeamLease Q1 FY27 earnings call transcript, August 2026; TimesTech interview, 29 September 2025; Careers360, 7 January 2025"
+    }
+   ]
   },
   {
    "id": "eol",
@@ -1256,6 +1302,13 @@
   {
    "slug": "semiconductor-gases-chemicals-india",
    "label": "Semiconductor Gases & Wet Chemicals — INDIA"
+  }
+ ],
+ "updated": "2027-01-01",
+ "changes": [
+  {
+   "date": "2027-01-01",
+   "note": "Coverage pass, 1 January 2027: worked 8 of the 9 empty nodes (eol left). Mapped 5 company entries into 4 previously empty nodes - photoresist to Acutaas Chemicals (NSE/BSE: ACUTAAS), packagemats to Grauer & Weil (supplier, leadframe plating chemistry), infra to Ion Exchange, VA Tech Wabag and Fabtech Cleanrooms (FABCLEAN), skills to TeamLease (indirect). Recorded 'no listed player in this universe' with the supplying importers or private firms for eda, packagemats manufacturing, testequip, cmp and litho. Sources: Acutaas FY2025-26 annual report and HDFC Securities note (21 Sep 2026); Ion Exchange and WABAG semiconductor pages; Fabtech Cleanrooms investor presentation (31 Oct 2026); TeamLease Q1 FY27 call; EE Times (31 Dec 2026); JRST materials note (25 Dec 2026); PIB and Vibrant Gujarat coverage of Suvarna Innovations (Dec 2026)."
   }
  ]
 }
