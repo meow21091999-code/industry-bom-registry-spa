@@ -184,7 +184,7 @@
       "level": 1,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Designs and assembles the arm: castings and links, six joints, dress-pack, controller integration, payload and repeatability specification, warranty. In India this layer is import-and-integrate — the global majors plus Chinese entrants supply the machine, and local firms add application engineering and service.",
+      "fn": "Designs and assembles the arm: castings and links, six joints, dress-pack, controller integration, payload and repeatability specification, warranty. In India this layer is import-and-integrate — the global majors plus Chinese entrants supply the machine, and local firms add application engineering and service. Coverage 2027-01-02: no listed player in this universe - ABB India (NSE: ABB) was the one listed Indian entity with a robotics business and it exited: the board approved a slump sale of the Robotics Business to unlisted ABB Robotics India Pvt Ltd for Rs 1,568.20 crore on 26 Jan 2026, shareholders approved on 27 Feb 2026, the Business Transfer Agreement was executed effective 1 Mar 2026, and the subsidiary was then sold to ABB Robotics Schweiz AG. Robotics was 3.6% of ABB India's FY2024 turnover. The manipulator layer is served only by unlisted Indian arms of the global majors (Fanuc India, Yaskawa India, KUKA India, ABB Robotics India) and by Chinese entrants; the listed integrators Affordable Robotic & Automation and Patil Automation build cells around third-party arms rather than arms of their own. [REPORTED-T1] ABB India NSE/BSE disclosure, 2 Mar 2026 (BTA of 1 Mar 2026, Rs 1,568.20 crore, 3.6% of FY2024 turnover); [REPORTED-T1] ABB India results for the half year to 30 Jun 2026, 31 Jul 2026 (robotics as discontinued operations).",
       "importDep": "High — the overwhelming majority of units sold in India arrive as complete imported machines; domestic value is limited to assembly, fixtures, programming and service",
       "concentration": "Global oligopoly — Fanuc, Yaskawa, ABB and KUKA, with Chinese entrants taking 37.9% of India's robot import value by 2025-26",
       "companies": []
@@ -195,7 +195,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Aluminium and iron castings, machined links, joint housings, wrists and mounting flanges that carry payload and stiffness. Roughly 10-28% of arm cost, and the most machinable part of the robot for an Indian supplier.",
+      "fn": "Aluminium and iron castings, machined links, joint housings, wrists and mounting flanges that carry payload and stiffness. Roughly 10-28% of arm cost, and the most machinable part of the robot for an Indian supplier. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed Indian foundry or machining firm discloses making robot-arm castings, machined links, joint housings or wrists. Robot-grade thin-wall aluminium castings come from unlisted specialists (Pahwa MetalTech, Sadguru Autocomponents) or from offshore. The listed die-casters hold the capability but disclose no robotics work: Craftsman Automation (NSE: CRAFTSMAN) reports aluminium castings for powertrain, structural automotive and e-vehicle parts only, and Sansera Engineering (NSE: SANSERA) reports automotive forgings plus aerospace, defence and semiconductor. [REPORTED-T1] Craftsman Automation and Sansera Engineering annual reports 2025-26.",
       "importDep": "Medium — castings and machining are available domestically at industrial grade; robotic-grade thin-wall aluminium castings with dimensional stability are imported with the OEM",
       "concentration": "Fragmented globally; no Indian supplier discloses robot-specific casting revenue",
       "companies": []
@@ -336,7 +336,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Absolute optical or magnetic encoders, one or two per joint, set positioning accuracy and repeatability. A dual-encoder configuration on cobots and SCARA robots is worth about 1% of robot sales globally on Interact Analysis estimates — small in value, decisive in performance.",
+      "fn": "Absolute optical or magnetic encoders, one or two per joint, set positioning accuracy and repeatability. A dual-encoder configuration on cobots and SCARA robots is worth about 1% of robot sales globally on Interact Analysis estimates — small in value, decisive in performance. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed Indian company makes absolute optical or magnetic rotary encoders at robot grade. Indian encoder manufacture is unlisted (Encoders India, Jayashree Encoders, Puretronics, Electronica Mechatronic Systems) and the joint-grade part is imported from Heidenhain, Renishaw, Tamagawa, Omron and Kuebler. [REPORTED-T2] Company and product disclosures, 2025-2026.",
       "importDep": "Very high — no Indian encoder maker at robot grade; optical encoder production needs cleanroom assembly and optical alignment",
       "concentration": "Oligopoly — Heidenhain, Renishaw, Tamagawa, Omron, Fanuc (captive)",
       "companies": []
@@ -373,7 +373,7 @@
       "level": 1,
       "priority": "med",
       "bottleneck": false,
-      "fn": "Grippers, vacuum cups, welding torches, dispensing heads, tool changers and fixtures — the part that touches the work and therefore the part a customer specifies. A welding cell's economics are set here, not in the arm.",
+      "fn": "Grippers, vacuum cups, welding torches, dispensing heads, tool changers and fixtures — the part that touches the work and therefore the part a customer specifies. A welding cell's economics are set here, not in the arm. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed Indian firm makes robot grippers, vacuum cups, welding torches, dispensing heads or tool changers at industrial grade. That supply is imported (Schunk, SMC, Festo, Destaco) or made by unlisted firms (Zimmer Group India, Grippo EOAT, Star Seiki India, Scandinavian Robot Systems India). The only listed overlap is welding fixtures and jigs, delivered inside turnkey projects by Affordable Robotic & Automation (NSE: AFFORDABLE) and Patil Automation (NSE: PATILAUTOM). [REPORTED-T2] Company and product disclosures, 2025-2026.",
       "importDep": "High — precision grippers, servo tool changers and force-controlled end-effectors are imported; Indian firms build fixtures, torch packages and simple grippers",
       "concentration": "Fragmented — Schunk, Zimmer, SMC, Destaco globally; Indian supply is fragmented and largely captive to integrators",
       "companies": []
@@ -384,7 +384,7 @@
       "level": 2,
       "priority": "low",
       "bottleneck": false,
-      "fn": "Continuous-flex power, encoder and Ethernet cables routed through the arm, plus IP67 connectors. The classic hidden failure point: a cable that survives ten million flex cycles is a materials problem, not a copper problem.",
+      "fn": "Continuous-flex power, encoder and Ethernet cables routed through the arm, plus IP67 connectors. The classic hidden failure point: a cable that survives ten million flex cycles is a materials problem, not a copper problem. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed Indian cable maker discloses continuous-flex robot dress-pack cable or IP67 circular connectors. Polycab India (NSE: POLYCAB) and KEI Industries (NSE: KEI) disclose power, control, instrumentation and specialty flexible cables with no torsion-rated robot dress-pack grade; that grade is imported (Igus, Lapp, Helukabel, Leoni, Harting) or made by unlisted firms (Paras Wires, Rolliflex Cables, Scandinavian Robot Systems India). [REPORTED-T1] Polycab and KEI Industries annual reports 2025-26.",
       "importDep": "Medium — standard industrial cable is made in India at scale; continuous-flex robot dress-pack cable and IP67 circular connectors are imported",
       "concentration": "Concentrated at the top — Igus, Lapp, Helukabel, Harting, TE",
       "companies": []
@@ -398,7 +398,15 @@
       "fn": "Safety PLCs and relays, light curtains, laser scanners, safe torque-off, speed-and-separation monitoring and the risk assessment that lets a human work beside the machine. Cobot adoption is gated here, not in the mechanics.",
       "importDep": "Very high — safety-rated components and certified safety controllers are imported; the risk assessment and validation service is local",
       "concentration": "Oligopoly — SICK, Pilz, Schmersal, Rockwell, Siemens",
-      "companies": []
+      "companies": [
+        {
+          "name": "Siemens Ltd",
+          "ticker": "NSE/BSE: SIEMENS",
+          "exposure": "indirect",
+          "metrics": "Sells and services the safety-rated control layer in India - SIMATIC S7-1500F fail-safe CPUs (SIL2/SIL3, PLd/PLe), SIRIUS 3SK safety relays and the 3RK3 modular safety system - through its Digital Industries business. Management has said Digital Industries carries little local manufacturing value-add in India, so these reach the market as imports sold and serviced by the listed entity; no separate functional-safety revenue is disclosed.",
+          "evidence": "[REPORTED-T1] Siemens Ltd Q4 and 12M FY2025 analyst and investor meet transcript, 12 Sep 2025 (Digital Industries local manufacturing); Siemens Ltd Annual Report 2024-25, Digital Industries segment. Honeywell Automation India (NSE: HONAUT) was checked - single-segment process automation with no machine-safety line. The only Indian maker of certified Cat 4 / SIL 3 / PLe light curtains and laser scanners is unlisted Orbital Mekatronik Systems."
+        }
+      ]
     },
     {
       "id": "integration",
@@ -652,7 +660,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "ISO 9283 performance testing (repeatability, path accuracy), ISO 10218-1/-2 safety validation, ISO/TS 15066 cobot power-and-force limits, IEC 61000 EMC, IEC 61508 and ISO 13849 functional safety, IP rating, and the laser-tracker calibration that proves any of it. Without this layer, no Indian-built robot can be sold into a serious plant.",
+      "fn": "ISO 9283 performance testing (repeatability, path accuracy), ISO 10218-1/-2 safety validation, ISO/TS 15066 cobot power-and-force limits, IEC 61000 EMC, IEC 61508 and ISO 13849 functional safety, IP rating, and the laser-tracker calibration that proves any of it. Without this layer, no Indian-built robot can be sold into a serious plant. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed Indian laboratory is verified for robot performance or safety testing (ISO 9283, ISO 10218, ISO/TS 15066, IEC 61508 / ISO 13849, laser-tracker calibration). Vimta Labs (NSE: VIMTA) discloses EMC, RF, environmental, electrical-safety and general performance testing but no robot scope. Certification is done by unlisted Indian arms of foreign bodies (SGS India, TUV SUD India, ITC India). ARAI and iCAT are a society and an autonomous body under the Ministry of Heavy Industries, not listed companies. [REPORTED-T2] Laboratory scope disclosures 2025-2026; Ministry of Heavy Industries institutional listings.",
       "importDep": "Very high — no Indian laboratory is verified for robot performance and safety certification; Indian manufacturers test abroad or rely on OEM self-declaration",
       "concentration": "Foreign notified bodies and test houses (TUV, SGS, UL, Intertek); Indian NABL labs cover electrical safety and EMC, not robot performance",
       "companies": []
@@ -666,7 +674,22 @@
       "fn": "Preventive maintenance, spare parts, breakdown support, retrofit and lifecycle extension across an installed base of 52,570 units — plus leasing and RaaS models that move the customer from capex to opex. The highest-margin pool in the chain and the most defensible, because it follows the installed brand.",
       "importDep": "Medium — spares are imported with the brand; labour and service engineering are local",
       "concentration": "Held by OEM service arms — Fanuc India, ABB Robotics India, Yaskawa India, KUKA India — all unlisted; independent service is fragmented",
-      "companies": []
+      "companies": [
+        {
+          "name": "Affordable Robotic & Automation Ltd",
+          "ticker": "NSE: AFFORDABLE / BSE: 541402",
+          "exposure": "indirect",
+          "metrics": "Runs a robots-as-a-service vertical through wholly owned subsidiaries ARAL RaaS Pvt Ltd and ARAL RaaS International LLC (RaaS operating since 2022, Humro brand from 2025); about 300 robots/yr in-house batch capacity at Wadki, Pune and 7,000+ welding robots delivered, with service continuing to the tenth year of a system's life. Its RaaS fleet is its own warehouse-robot product, not the third-party industrial installed base, so the OEM service arms remain unlisted.",
+          "evidence": "[REPORTED-T1] ARAPL Annual Report 2025-26, filed 8 Sep 2026 (ARAL RaaS subsidiaries, RaaS since 2022, capacity, welding robots delivered); ARAPL Annual Report 2024-25 (Humro RaaS brand)."
+        },
+        {
+          "name": "Patil Automation Ltd",
+          "ticker": "NSE: PATILAUTOM",
+          "exposure": "indirect",
+          "metrics": "Turnkey welding and assembly line builder, NSE Emerge listed June 2025, that also provides repair, maintenance, modification and upgrade services on the installed robotic welding lines it has delivered; about 2 lakh sq ft across three Chakan plants, roughly 85% capacity utilisation in FY26 and an order book of Rs 130+ crore at October 2026. Listing is under 18 months old.",
+          "evidence": "[REPORTED-T1] Patil Automation prospectus, 19 Jun 2025 (clients seek to establish, expand, upgrade, modify or repair their production set-up; repair, maintenance and modification services; robotic cells and welding fixtures); Patil Automation investor presentation, 12 Nov 2026 (NSE Emerge listing June 2025, capacity, order book)."
+        }
+      ]
     },
     {
       "id": "recycling",
@@ -1201,11 +1224,15 @@
       "label": "Machine Tools — INDIA"
     }
   ],
-  "updated": "2026-12-18",
+  "updated": "2027-01-02",
   "changes": [
     {
       "date": "2026-12-18",
       "note": "First publication. Company names aligned to the registry's canonical master-list names (ABB India Ltd, Siemens India, Sona Comstar, Schaeffler India Ltd, Bonfiglioli Transmissions Ltd and others) so that the click-through company pages and the /companies roll-up resolve to one row per listed entity."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "Coverage pass: worked 8 of the 9 unmapped nodes. 2 mapped - safety to Siemens Ltd (NSE/BSE: SIEMENS, SIMATIC fail-safe CPUs and SIRIUS 3SK safety relays sold and serviced in India, imported rather than locally made; Q4 and 12M FY2025 analyst call 12 Sep 2025) and aftermarket to Affordable Robotic & Automation (NSE: AFFORDABLE, RaaS subsidiaries ARAL RaaS; AR 2025-26) and Patil Automation (NSE: PATILAUTOM, repair, maintenance and modification on installed robotic lines; prospectus 19 Jun 2025, investor presentation 12 Nov 2026). 6 recorded as having no listed player in this universe: robot-oem (ABB India sold its Robotics Business to unlisted ABB Robotics India for Rs 1,568.20 crore, effective 1 Mar 2026 - NSE/BSE disclosure 2 Mar 2026), encoders, testing, end-effectors, structure and cabling. Scores, scoreBasis, valueCapture, metrics and digest untouched."
     }
   ]
 }

@@ -169,7 +169,29 @@
       "fn": "Finished lubricating oils, greases, process oils and the base stocks they are made from, sold into Indian automotive, industrial and transformer markets.",
       "importDep": "High — over 3 MMT of base oil and ₹2,871 cr of additive packages a year",
       "concentration": "Fragmented at blending; concentrated upstream",
-      "companies": []
+      "companies": [
+        {
+          "name": "Indian Oil Corporation Ltd (SERVO)",
+          "ticker": "NSE: IOC / BSE: 530965",
+          "exposure": "direct",
+          "metrics": "The largest finished-lubricants marketer in India - IndianOil states it holds over 27% of the market across about 5,200 formulations and 1,600 grades - and it also supplies Group I and Group II base stocks from its own refineries.",
+          "evidence": "[REPORTED-T1] IndianOil market-share disclosure as carried in the Ken Research India automotive engine oils report, Aug 2026; IndianOil annual report 2025-26."
+        },
+        {
+          "name": "Castrol India Ltd",
+          "ticker": "NSE: CASTROLIND / BSE: 500870",
+          "exposure": "direct",
+          "metrics": "Second listed participant at roughly 20% of the finished-lubricants market (about 27% two-wheeler, 38% passenger car), three blending plants at Patalganga, Paharpur and Silvassa, and CY2024 volume of 234 million litres; it makes neither base oil nor additive chemistry and buys both.",
+          "evidence": "[REPORTED-T2] HDFC Securities note on Castrol India, 10 Feb 2025 (share by segment); [REPORTED-T1] Castrol India annual report 2025."
+        },
+        {
+          "name": "Gulf Oil Lubricants India Ltd",
+          "ticker": "NSE: GULFOILLUB / BSE: 538567",
+          "exposure": "direct",
+          "metrics": "Third listed lubricant major at 6-8% of the core lubricants market, FY2025-26 revenue above Rs 3,500 crore, with adBlue, EV-charging and bike-service adjacencies built on the same brand and distribution.",
+          "evidence": "[REPORTED-T1] Gulf Oil Lubricants investor presentation, NSE filing 4 Jun 2025 (FY25 revenue above Rs 3,500 crore); [REPORTED-T2] Dalal & Broacha result update, 27 May 2025 (6-8% core share)."
+        }
+      ]
     },
     {
       "id": "baseoil",
@@ -276,10 +298,18 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The base stock behind every full-synthetic product. India has no production; blenders buy the stock and sell the formulation.",
-      "importDep": "Total — no Indian PAO or ester capacity",
+      "fn": "The base stock behind every full-synthetic product. India has no production; blenders buy the stock and sell the formulation. Coverage 2027-01-02: the no-Indian-production premise is now only half true - synthetic esters are made in India by Savita Oil Technologies at Mahad (5,000 t/yr, Phase 2 commissioned 28 Feb 2026), but PAO and GTL base oils are still not produced in India and are imported. Apar Industries (NSE: APARINDS) sells a synthetic ester transformer oil but buys the ester stock rather than making it. [REPORTED-T1] Savita Oil filing, 28 Feb 2026.",
+      "importDep": "Total for PAO and GTL - no Indian capacity; synthetic esters now made by Savita Oil at Mahad (5,000 t/yr)",
       "concentration": "Global oligopoly (ExxonMobil, Chevron Phillips, Ineos, Neste and a handful of others)",
-      "companies": []
+      "companies": [
+        {
+          "name": "Savita Oil Technologies Ltd",
+          "ticker": "NSE: SOTL / BSE: 524667",
+          "exposure": "direct",
+          "metrics": "The one listed Indian maker of a synthetic base stock: a synthetic ester plant at Mahad, Phase 1 commissioned 16 Oct 2023 and Phase 2 on 28 Feb 2026, designed at 5,000 t/yr (about 3,000 t/yr initial operating capacity) and cited as expandable to 8,000 t/yr. Esters are made from palm kernel, coconut and castor fatty acids for transformer fluids (Transol Synth), EV and immersion-cooling fluids, and automotive and industrial base stock (Savsol). PAO and GTL base oils remain fully imported - ExxonMobil, Ineos and Chevron Phillips hold over 80% of global PAO.",
+          "evidence": "[REPORTED-T1] Savita Oil NSE/BSE filing, 28 Feb 2026 (commissioning of Phase 2 of the synthetic ester plant at Mahad); [REPORTED-T1] Savita Oil Annual Report 2024-25 (5,000 t/yr design, about 3,000 t/yr initial); [REPORTED-T2] Lubes'N'Greases, 9 Mar 2026."
+        }
+      ]
     },
     {
       "id": "naphthenic",
@@ -375,7 +405,15 @@
       "fn": "The formulated product a blender actually buys, matched to API/ACEA/OEM specification. Owning the package is owning the specification; not owning it makes the blender a mixer.",
       "importDep": "Total at the technology level — the four majors control the chemistry even where they fill locally",
       "concentration": "Global oligopoly, over 80% of capacity across 31 plants",
-      "companies": []
+      "companies": [
+        {
+          "name": "Chennai Petroleum Corporation Ltd - 50% shareholder in Indian Additives Ltd (IAL)",
+          "ticker": "NSE: CHENNPETRO / BSE: 500110",
+          "exposure": "conglomerate",
+          "metrics": "The DI-package plant in India is Indian Additives Ltd, an unlisted 50:50 JV of CPCL and Chevron Oronite at Manali, Chennai (commissioned 1993) - the second-largest domestic lubricant-additive player, selling packages under Chevron's Oronite brand under licence and supplying IOCL, BPCL, HPCL, Gulf Oil and Shell. CPCL's exposure is an equity-method 50% stake, not a business segment. Lubrizol India belongs to Lubrizol, not to a listed Indian company.",
+          "evidence": "[REPORTED-T1] CPCL disclosure on Indian Additives Ltd (50:50 with Chevron Oronite; Manali plant commissioned 1993); [REPORTED-T1] CARE Ratings rationale for Indian Additives Ltd, 10 Feb 2025 (second-largest domestic additive player, 10-12 customers, Oronite brand licence)."
+        }
+      ]
     },
     {
       "id": "comp",
@@ -383,10 +421,25 @@
       "level": 3,
       "priority": "med",
       "bottleneck": false,
-      "fn": "The individual chemistries inside a package. Some — like ZDDP and VI improver polymers — are made in India; most high-value components are not.",
+      "fn": "The individual chemistries inside a package. Some — like ZDDP and VI improver polymers — are made in India; most high-value components are not. Coverage 2027-01-02: the listed component makers are Yasho Industries (ZDDP and antioxidants) and Vinati Organics (phenolic antioxidants). Dorf Ketal, which makes a wider component range, is unlisted and withdrew its IPO in September 2025; the LubeAdd brand belongs to privately held Fine Orgokem, not to listed Fine Organic Industries (NSE: FINEORG).",
       "importDep": "High",
       "concentration": "Concentrated; some merchant supply outside the big four",
-      "companies": []
+      "companies": [
+        {
+          "name": "Yasho Industries Ltd",
+          "ticker": "NSE: YASHO / BSE: 541167",
+          "exposure": "direct",
+          "metrics": "Makes lubricant additive components in India under the YALUB and YAPOX brands at Vapi - primary, secondary and mixed ZDDP, aminic and phenolic antioxidants, dithiocarbamates, thiadiazole EP and corrosion inhibitors, triazole metal deactivators and molybdenum friction modifiers; in lubricant additives since 2010. The FY2025-26 annual report records a 15-year, customer-funded supply agreement with a global MNC for lubricant additives from a new Pakhajan plant, about Rs 150 crore of annual revenue from Q1 FY2027-28.",
+          "evidence": "[REPORTED-T1] Yasho Industries Annual Report 2025-26 (Pakhajan 15-year supply agreement, about Rs 150 crore per year from Q1 FY2027-28); Yasho Industries lubricant additives product brochure, 2024 (ZDDP, antioxidant and friction-modifier range)."
+        },
+        {
+          "name": "Vinati Organics Ltd",
+          "ticker": "NSE: VINATIORGA / BSE: 524200",
+          "exposure": "supplier",
+          "metrics": "Makes VEENOX L135 (CAS 125643-61-0), a liquid phenolic antioxidant for engine, gear, hydraulic, transmission and turbine oils and greases, at Mahad; the FY2025-26 report records a newly developed lubricant-additive antioxidant with a long-term customer contract. It makes antioxidants only - not detergents, dispersants, VI improvers or pour-point depressants.",
+          "evidence": "[REPORTED-T1] Vinati Organics Annual Report 2025-26 (lubricant-additive antioxidant development and long-term contract; BSE 524200 / NSE VINATIORGA); Vinati Organics VEENOX L135 product page, 2026."
+        }
+      ]
     },
     {
       "id": "ial",
@@ -832,7 +885,29 @@
       "fn": "The structuring agent that turns oil into grease. Lithium hydroxide supply and price is the single input risk in this node, and India does not mine lithium.",
       "importDep": "High — lithium hydroxide and 12-hydroxystearic acid imported",
       "concentration": "Global lithium chemical oligopoly",
-      "companies": []
+      "companies": [
+        {
+          "name": "Jayant Agro-Organics Ltd",
+          "ticker": "NSE: JAYAGROGN / BSE: 524330",
+          "exposure": "supplier",
+          "metrics": "Makes 12-hydroxystearic acid and methyl 12-hydroxystearate from castor oil at its Baroda units - the soap-forming acid for lithium 12-hydroxystearate greases; installed 12-HSA capacity of 15,576 t/yr alongside 43,000 t/yr of castor oil, and about 100 castor-derivative products across 7 sites. Castor oil and its derivatives are 100% of turnover.",
+          "evidence": "[REPORTED-T1] Jayant Agro-Organics Annual Report 2025-26 (7 sites; castor oil 53% and derivatives 47% of turnover); company product list (12-hydroxystearic acid, methyl 12-hydroxystearate); installed 12-HSA capacity of 15,576 t/yr per the company's capacity disclosure."
+        },
+        {
+          "name": "Indo Borax & Chemicals Ltd",
+          "ticker": "NSE: INDOBORAX / BSE: 524342",
+          "exposure": "supplier",
+          "metrics": "Makes lithium hydroxide monohydrate at Pithampur, Madhya Pradesh, and names lubricant-grease manufacture as its use; a single-segment chemical maker that buys its lithium feedstock in, since India mines no lithium. The lithium business also serves EV batteries, so grease is a small share of a small company.",
+          "evidence": "[REPORTED-T1] Indo Borax & Chemicals Annual Report 2024-25 (lithium hydroxide monohydrate used in manufacturing lubricant greases; Pithampur plant; lithium hydroxide bought in at prevailing prices)."
+        },
+        {
+          "name": "Ashapura Minechem Ltd",
+          "ticker": "NSE: ASHAPURMIN / BSE: 527001",
+          "exposure": "supplier",
+          "metrics": "Makes organophilic bentonite (organoclay, Clayfil grades) for lubricating greases - the clay-thickener input - within the world's third-largest bentonite business; bentonite is 48% of turnover, so grease-grade organoclay is a minor share.",
+          "evidence": "[REPORTED-T1] Ashapura Minechem BRSR FY2023-24 (bentonite 48.28% of turnover); company Bentonite & Allied Minerals product page (organoclay used in lubricating greases)."
+        }
+      ]
     },
     {
       "id": "channel",
@@ -937,7 +1012,7 @@
       "level": 2,
       "priority": "high",
       "bottleneck": true,
-      "fn": "Gathering drain oil from garages, fleets and industry. Independent garages generate 35–45% of used oil that never enters a formal channel — this is the physical constraint on the whole EPR system.",
+      "fn": "Gathering drain oil from garages, fleets and industry. Independent garages generate 35–45% of used oil that never enters a formal channel — this is the physical constraint on the whole EPR system. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed company runs a used-oil collection network or a re-refinery. Collection is an informal trade of garages, fleet operators and small PCB-authorised reprocessors, and the visible re-refiner (IFP Petro Products) is unlisted. Gravita India (NSE: GRAVITA) was checked and has no used-lubricant-oil segment; Fine Refiners, a Bhavnagar re-refiner, had an SME IPO approved in May 2026 but was not listed as of end-December 2026. [REPORTED-T2] MoEF&CC committee record on used-oil collection; company disclosures 2025-2026.",
       "importDep": "None",
       "concentration": "Highly fragmented; collection agents largely informal",
       "companies": []
@@ -967,7 +1042,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": true,
-      "fn": "The process train that decides whether used oil becomes BIS-spec base oil or low-value fuel. Under 25% of India's authorised capacity can currently reach BIS specification.",
+      "fn": "The process train that decides whether used oil becomes BIS-spec base oil or low-value fuel. Under 25% of India's authorised capacity can currently reach BIS specification. Coverage 2027-01-02: no listed player in this universe - the re-refining process train (dehydration, thin-film or wiped-film distillation, hydrofinishing) is supplied in India by unlisted private engineering firms (Linus Projects, Thermopac, ChemSepT, SEMCO, Balaji Consultants) and the technology is licensed from a few international licensors. ISGEC Heavy Engineering (NSE: ISGEC), Anup Engineering (NSE: ANUP) and Praj Industries (NSE: PRAJIND) were checked - all supply evaporators for sugar, ZLD and ethanol duty, and none discloses a used-oil re-refining licence. [REPORTED-T2] Company product disclosures, 2025-2026.",
       "importDep": "High at the equipment level — hydrofinishing and wiped-film units are imported",
       "concentration": "Technology held by a few international licensors",
       "companies": []
@@ -1000,7 +1075,7 @@
       "level": 2,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Sequence tests on fired engines — the expensive, slow part of getting an approval. India has limited bench capacity, so approvals are bought abroad along with the additive package.",
+      "fn": "Sequence tests on fired engines — the expensive, slow part of getting an approval. India has limited bench capacity, so approvals are bought abroad along with the additive package. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed Indian entity runs fired-engine bench testing for lubricant approvals. The work sits with ARAI (a society under the Ministry of Heavy Industries), iCAT (an autonomous body under the National Automotive Board) and CSIR-Indian Institute of Petroleum, and the API and ACEA sequence tests are run abroad (Intertek, SwRI). [REPORTED-T2] ARAI and iCAT institutional disclosures; laboratory capability statements 2025-2026.",
       "importDep": "High",
       "concentration": "Few laboratories worldwide",
       "companies": []
@@ -1126,7 +1201,7 @@
         "cells": {
           "baseoil": "D",
           "g2": "-",
-          "synth": "-",
+          "synth": "D",
           "additives": "-",
           "blending": "D",
           "auto": "I",
@@ -1518,6 +1593,13 @@
     {
       "slug": "ice-powertrain-india",
       "label": "ICE Powertrain — INDIA"
+    }
+  ],
+  "updated": "2027-01-02",
+  "changes": [
+    {
+      "date": "2027-01-02",
+      "note": "Coverage pass: worked 8 of the 14 unmapped nodes. 5 mapped - lubricants (level 0) to Indian Oil Corporation (NSE: IOC, over 27% share), Castrol India (NSE: CASTROLIND, about 20%) and Gulf Oil Lubricants (NSE: GULFOILLUB, 6-8%); synth to Savita Oil Technologies (NSE: SOTL, synthetic ester plant at Mahad, Phase 2 commissioned 28 Feb 2026, 5,000 t/yr) and the node's importDep corrected from 'no Indian PAO or ester capacity' to PAO and GTL only; di to Chennai Petroleum Corporation (NSE: CHENNPETRO, 50% of Indian Additives Ltd); comp to Yasho Industries (NSE: YASHO, ZDDP and antioxidants) and Vinati Organics (NSE: VINATIORGA, phenolic antioxidant); thickener to Jayant Agro-Organics (NSE: JAYAGROGN, 12-HSA), Indo Borax (NSE: INDOBORAX, lithium hydroxide monohydrate) and Ashapura Minechem (NSE: ASHAPURMIN, organoclay). 3 recorded as having no listed player in this universe: collect, hydro and bench. Matrix cell: Savita Oil's synth cell changed from '-' to 'D' to match the node mapping. Sources: Savita Oil filing 28 Feb 2026; Yasho Industries, Vinati Organics, Jayant Agro-Organics, Indo Borax and Ashapura annual reports 2024-26; CPCL and CARE Ratings disclosures on Indian Additives Ltd; Castrol and Gulf Oil investor disclosures 2025. Scores, scoreBasis, valueCapture, metrics and digest untouched."
     }
   ]
 }

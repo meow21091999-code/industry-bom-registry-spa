@@ -824,7 +824,15 @@
       "fn": "Multi-pass cold rolling, typically on a 6-Hi or Sendzimir mill, to final gauge with thickness tolerance and flatness tight enough for automatic core cutting.",
       "importDep": "Very high - no Indian mill builds 6-Hi or Sendzimir cold mills of this class.",
       "concentration": "SMS group, Primetals, Danieli, Mitsubishi-Hitachi and Tenova supply essentially all of it.",
-      "companies": []
+      "companies": [
+        {
+          "name": "JSW Steel Ltd (through the unlisted 50:50 JV JSW JFE Electrical Steel)",
+          "ticker": "NSE: JSWSTEEL / BSE: 500228",
+          "exposure": "indirect",
+          "metrics": "Operates India's only CRGO cold-reduction line at the JSW JFE Electrical Steel plant, Nashik - 50,000 t/yr, about 102% utilisation in H1FY26 and roughly 15% of the domestic CRGO market; the expansion to 250,000 t/yr by FY30 explicitly includes 6-Hi cold rolling mills. The mill itself is not built in India: no listed Indian company makes a 6-Hi or Sendzimir mill of this class.",
+          "evidence": "[REPORTED-T1] JSW Steel Integrated Annual Report 2025-26 (Nashik CRGO expansion, 6-Hi cold rolling mills); [REPORTED-T1] CARE Ratings rationale on JSW JFE Electrical Steel Nashik, 12 Jan 2026 (50,000 t/yr, about 15% share, about 102% utilisation H1FY26). ISGEC Heavy Engineering (NSE: ISGEC) and Electrotherm (India) (NSE: ELECTHERM) were checked - neither builds a 6-Hi or Sendzimir CRGO cold mill."
+        }
+      ]
     },
     {
       "id": "crgo-decarb",
@@ -854,7 +862,15 @@
       "fn": "A 1,100-1,200 C hydrogen anneal over several days in which inhibitor-controlled grain growth produces the Goss texture. This is the step the technology barrier actually sits in.",
       "importDep": "Total for equipment and know-how - the Ministry of Steel stated in January 2025 that CRGO technology is not available with any Indian steelmaker.",
       "concentration": "Know-how held by JFE, Nippon Steel, POSCO, thyssenkrupp, Baosteel, NLMK; furnaces by Ebner, LOI/Tenova and Chinese OEMs.",
-      "companies": []
+      "companies": [
+        {
+          "name": "JSW Steel Ltd (through the unlisted 50:50 JV JSW JFE Electrical Steel)",
+          "ticker": "NSE: JSWSTEEL / BSE: 500228",
+          "exposure": "indirect",
+          "metrics": "The only high-temperature hydrogen box annealing (secondary recrystallisation) operation in India runs at JSW JFE Electrical Steel, Nashik - 50,000 t/yr today, 250,000 t/yr by FY30, with new tunnel furnaces in the expansion. The furnace itself is imported: no listed Indian company builds CRGO box annealing furnaces, which come from Ebner, LOI/Tenova and Chinese OEMs.",
+          "evidence": "[REPORTED-T1] JSW Steel Integrated Annual Report 2025-26 (Nashik expansion, tunnel furnaces, alternate-supplier development for furnace roll components); [REPORTED-T1] CARE Ratings rationale, 12 Jan 2026. ISGEC Heavy Engineering (NSE: ISGEC) and Electrotherm (India) (NSE: ELECTHERM) were checked - neither supplies this class of annealing furnace."
+        }
+      ]
     },
     {
       "id": "crgo-inhibitor",
@@ -862,7 +878,7 @@
       "level": 3,
       "priority": "high",
       "bottleneck": false,
-      "fn": "AlN/MnS inhibitors that pin grain boundaries until the right moment, and the MgO slurry that controls surface oxidation and glass film formation.",
+      "fn": "AlN/MnS inhibitors that pin grain boundaries until the right moment, and the MgO slurry that controls surface oxidation and glass film formation. Coverage 2027-01-02: no listed player in this universe - no NSE/BSE-listed company makes the AlN/MnS inhibitor system or a CRGO-grade MgO annealing separator. The separator and coating chemistry is imported from a global niche (Shanxi Yinsheng in China, Tateho Chemical in Japan, ICL-IP, Martin Marietta Magnesia Specialties); the Indian magnesite producers that could in principle supply it (Tamil Nadu Magnesite, Almora Magnesite) are unlisted and do not make electrical-steel-grade MgO. The only Indian plant applying the MgO slurry is JSW JFE Electrical Steel Nashik, an unlisted JV running licensed JFE/thyssenkrupp chemistry. [REPORTED-T2] JSW Steel Integrated Annual Report 2025-26; CARE Ratings rationale 12 Jan 2026.",
       "importDep": "High - separator and coating chemistry is bought from a handful of Japanese, European and Chinese suppliers.",
       "concentration": "Niche single-source supply; grade-specific.",
       "companies": []
@@ -932,7 +948,29 @@
       "fn": "Oxygen, titanium and tramp-element control, narrow hardenability bands, controlled Si for internal oxidation, and fine grain size - the difference between a gear that survives 10^7 cycles and one that does not.",
       "importDep": "This is a capability gap, not a trade gap: it is why 37-42% of case-hardening steel is still imported.",
       "concentration": "Concentrated in plants with vacuum degassing and good ladle practice.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Kalyani Steels Ltd",
+          "ticker": "NSE: KSL / BSE: 500235",
+          "exposure": "direct",
+          "metrics": "Ginigera integrated plant, 250,000 t/yr: three mini blast furnaces on captive iron ore (low tramp elements) to an EOF, 2x50 t ladle furnace, 2x50 t vacuum degassing and a bloom caster, with vacuum to H2 of 1.5 ppm or below and O2 of 15 ppm or below. Clean gear steel for crankshafts, camshafts and gears is the core business - FY26 sales 243,388 t on revenue of Rs 1,902 crore, running close to full utilisation.",
+          "evidence": "[REPORTED-T1] Kalyani Steels Annual Report 2025-26 (2x50 t ladle furnace, 2x50 t vacuum degassing, 250,000 t/yr capacity, FY26 volumes and financials); company disclosures on the ABB ladle refining furnace and ALD vacuum degasser."
+        },
+        {
+          "name": "Vardhman Special Steels Ltd",
+          "ticker": "NSE: VSSL / BSE: 534392",
+          "exposure": "direct",
+          "metrics": "35 t UHP electric arc furnace with two ladle refining furnaces and a vacuum degassing unit; 300,000 t/yr melting and 270,000 t/yr rolling capacity; gear steel to automotive OEMs, with a high Ni-Mo gear steel developed in FY26.",
+          "evidence": "[REPORTED-T1] Vardhman Special Steels Annual Report 2025-26 and NSE investor presentation, 22 Jul 2026; [REPORTED-T2] CRISIL rating rationale, 30 Apr 2026 (35 t EAF, vacuum degassing, bloom caster)."
+        },
+        {
+          "name": "Sunflag Iron & Steel Co Ltd",
+          "ticker": "NSE: SUNFLAG / BSE: 500404",
+          "exposure": "direct",
+          "metrics": "Mannesmann Demag 50/60 t ladle heating furnace plus a 60 t vacuum degassing unit, with VIM/VAR/ESR remelting available; 4.98 lakh t of steel melted in FY26 across gear and bearing grades.",
+          "evidence": "[REPORTED-T1] Sunflag Iron & Steel Annual Report 2025-26; [REPORTED-T2] CARE Ratings rationale, 13 Feb 2026."
+        }
+      ]
     },
     {
       "id": "bearing-grades",
@@ -962,7 +1000,29 @@
       "fn": "Bearing life is set by inclusion size and distribution, carbide banding and retained austenite - metallurgy that is measured in microns and bought on a mill certificate.",
       "importDep": "Capability gap - the reason high-end bearing steel is imported even when tonnage capacity exists.",
       "concentration": "Very few plants can hold the cleanliness specification heat after heat.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Kalyani Steels Ltd",
+          "ticker": "NSE: KSL / BSE: 500235",
+          "exposure": "direct",
+          "metrics": "Bearing steel is a named product line (34Cr4, 40Cr4B and 5130 grades) sold as ultra-clean bearing and gear steel, made by the ore route through 2x50 t ladle furnace and 2x50 t vacuum degassing (O2 15 ppm or below, H2 1.5 ppm or below) and continuous bloom casting; 250,000 t/yr at Ginigera.",
+          "evidence": "[REPORTED-T1] Kalyani Steels Annual Report 2025-26 and company bearing-steel product pages (inclusion morphology and gas-content control)."
+        },
+        {
+          "name": "Sunflag Iron & Steel Co Ltd",
+          "ticker": "NSE: SUNFLAG / BSE: 500404",
+          "exposure": "direct",
+          "metrics": "Ball-bearing steel is in the product range and a new bearing grade for ball application was developed in FY2025-26; about 5 lakh t/yr rolled capacity at roughly 94% utilisation in FY26, with VIM/VAR/ESR remelting available for cleaner heats.",
+          "evidence": "[REPORTED-T1] Sunflag Iron & Steel Annual Report 2025-26 (bearing grades for ball application developed in FY26; ball bearing steel range); [REPORTED-T2] CARE Ratings rationale, 13 Feb 2026."
+        },
+        {
+          "name": "Vardhman Special Steels Ltd",
+          "ticker": "NSE: VSSL / BSE: 534392",
+          "exposure": "direct",
+          "metrics": "Ball-bearing grades sold alongside gear steel from two ladle refining furnaces and a vacuum degassing unit; bearings named as a target segment of its planned non-automotive push.",
+          "evidence": "[REPORTED-T1] Vardhman Special Steels Annual Report 2025-26 (ball bearing grades; bearings as a target segment)."
+        }
+      ]
     },
     {
       "id": "forging-sbq",
@@ -992,7 +1052,15 @@
       "fn": "Large ingots (tens to hundreds of tonnes) for turbine and generator rotors, nuclear pressure-vessel and steam-generator forgings, and hydro and defence components - a capability India does not fully hold.",
       "importDep": "Very high - heavy forging ingots are imported from Japan Steel Works, Doosan, Saarschmiede and Chinese heavy mills.",
       "concentration": "Global handful; domestic heavy forging relies on imported ingot.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Larsen & Toubro Ltd (through wholly owned L&T Special Steels & Heavy Forgings, Hazira)",
+          "ticker": "NSE: LT / BSE: 500400",
+          "exposure": "conglomerate",
+          "metrics": "LTSSHF, Hazira: 120 t electric arc furnace, ladle refining furnace, VD/VOD, vacuum ingot casting, polygonal ingots up to 210 t across 80+ grades and a 9,000-10,000 t open-die press; FY26 steel melt 36,000 t and heaviest forging 70 t. Sole Indian maker of finished forgings above 15 t, and in FY26 delivered the first indigenous 9-22 t industrial steam turbine rotor forgings to BHEL, previously imported. Heavy forgings of Rs 564 crore plus ingots of Rs 157 crore in FY26 - a minor share of L&T's consolidated revenue, so exposure is conglomerate.",
+          "evidence": "[REPORTED-T1] L&T Special Steels & Heavy Forgings Annual Report FY2025-26 (wholly owned subsidiary; 120 t EAF, 9,000 t press, ingots to 210 t, 36,000 t melt, BHEL rotor forgings, sales split); [REPORTED-T1] L&T Annual Review 2026 (26,233 t dispatched, 210 t heaviest ingot, sole Indian maker above 15 t). Bharat Forge, MIDHANI and BHEL were checked - none makes ingots of this class."
+        }
+      ]
     },
     {
       "id": "eaf",
@@ -1029,7 +1097,22 @@
       "fn": "Deoxidation, desulphurisation, degassing and inclusion flotation - the step that turns a heat into clean steel. Without it, bearing and gear grades are not makeable at all.",
       "importDep": "High for equipment (SMS Mevac, Primetals, Danieli); the process skill is domestic but thin.",
       "concentration": "Equipment oligopoly; capability concentrated in a dozen Indian plants.",
-      "companies": []
+      "companies": [
+        {
+          "name": "Electrotherm (India) Ltd - Engineering & Technologies division",
+          "ticker": "NSE: ELECTHERM / BSE: 526608",
+          "exposure": "supplier",
+          "metrics": "The one listed Indian builder of the ladle-furnace half of this node: Ladle Refining Furnaces and its patented Electrotherm Refining Furnace (de-phosphorisation and de-sulphurisation up to 50 points, gas removal to about 30 ppm O2), plus AOD converters and electric arc furnaces; 4,000+ furnaces supplied and exports to 72 countries, with CE-marked LRF. It does not make vacuum degassing equipment - the VD/VOD half is imported from SMS Mevac, Primetals, Danieli and ALD.",
+          "evidence": "[REPORTED-T1] Electrotherm (India) Ltd Engineering & Technologies division product disclosures (ladle refining furnace and ELdFOS process pages), 2026; [REPORTED-T1] Electrotherm NSE/BSE filing, scrip 526608 / NSE symbol ELECTHERM, 21 May 2026."
+        },
+        {
+          "name": "Kalyani Steels Ltd",
+          "ticker": "NSE: KSL / BSE: 500235",
+          "exposure": "direct",
+          "metrics": "Operates the refining step itself: 2x50 t ladle furnace (ABB ladle refining furnace) and 2x50 t vacuum degassing (ALD vacuum degasser) at Ginigera, delivering H2 of 1.5 ppm or below and O2 of 15 ppm or below - the operating end of this node in the listed universe.",
+          "evidence": "[REPORTED-T1] Kalyani Steels Annual Report 2025-26 (LF 2x50 t, VD 2x50 t); company disclosures on the ABB ladle refining furnace and ALD vacuum degasser."
+        }
+      ]
     },
     {
       "id": "caster",
@@ -1067,7 +1150,7 @@
       "level": 3,
       "priority": "med",
       "bottleneck": true,
-      "fn": "Work rolls and backup rolls for cold and hot mills, and the furnace rolls that carry strip through annealing lines - consumables that determine surface quality and line availability.",
+      "fn": "Work rolls and backup rolls for cold and hot mills, and the furnace rolls that carry strip through annealing lines - consumables that determine surface quality and line availability. Coverage 2027-01-02: no listed player in this universe - no operating NSE/BSE-listed maker of forged mill rolls or CRGO-line furnace rolls. Tayo Rolls (BSE: 504961) is the one listed Indian forged-roll maker but has not operated since May 2016 and is in corporate insolvency, with trading suspended from December 2024. Forged rolls come from unlisted Indian firms (Okosu Forged Rolls, Apex Rolls India, P S Rolls) and imports (NKMZ, Union Electric Steel/Ampco, Japanese and Chinese roll makers); ceramic hearth rolls come from Vesuvius Zyarock's Chinese plant, with Vesuvius India (NSE: VESUVIUS) distributing rather than making them. JSW Steel's FY2025-26 annual report still lists development of alternate suppliers for critical furnace roll components as an open task. [REPORTED-T1] JSW Steel Integrated Annual Report 2025-26; [REPORTED-T2] roll-maker and insolvency disclosures, 2024-2026.",
       "importDep": "High - CRGO-grade furnace rolls and forged rolls are imported; JSW's own FY27 priorities list developing alternate suppliers for critical furnace roll components.",
       "concentration": "Few global suppliers (Hitachi, Nippon Steel Rolls, Kennametal, European forges).",
       "companies": []
@@ -1130,11 +1213,15 @@
       "label": "Pumped Hydro Storage (PSP) — INDIA"
     }
   ],
-  "updated": "2026-12-18",
+  "updated": "2027-01-02",
   "changes": [
     {
       "date": "2026-12-18",
       "note": "Added node-level valueCapture (5 segments scored) and bound 5 valuePools to their node ids; the entry previously carried no valueCapture and no pool carried a node. Segments scored from the entry's own segment disclosure, DGTR/FAI/CEA evidence already in the file; scores, scoreBasis, metrics, nodes and bottlenecks unchanged."
+    },
+    {
+      "date": "2027-01-02",
+      "note": "Coverage pass: worked 8 of the 11 unmapped nodes. 6 mapped - crgo-coldroll, crgo-boxanneal and forging-heavy to JSW Steel (NSE: JSWSTEEL, via the unlisted JSW JFE Electrical Steel JV) and Larsen & Toubro (NSE: LT, via wholly owned L&T Special Steels & Heavy Forgings, ingots to 210 t, FY26 36,000 t melt); gear-cleanliness and bearing-fatigue to Kalyani Steels (NSE: KSL), Vardhman Special Steels (NSE: VSSL) and Sunflag Iron & Steel (NSE: SUNFLAG) on disclosed ladle furnace and vacuum degassing; secondary to Electrotherm (India) (NSE: ELECTHERM, ladle refining furnaces only - VD/VOD is imported) and Kalyani Steels. 2 recorded as having no listed player in this universe: crgo-inhibitor (MgO separator and inhibitor chemistry, imported from Shanxi Yinsheng, Tateho, ICL-IP) and rolls (Tayo Rolls non-operating since 2016; forged and ceramic hearth rolls imported). Sources: JSW Steel Integrated Annual Report 2025-26; CARE Ratings rationale on JSW JFE Electrical Steel Nashik 12 Jan 2026; Kalyani Steels, Vardhman Special Steels and Sunflag Annual Reports 2025-26; LTSSHF Annual Report FY2025-26; L&T Annual Review 2026; Electrotherm product disclosures 2026. Scores, scoreBasis, valueCapture, metrics and digest untouched."
     }
   ]
 }
